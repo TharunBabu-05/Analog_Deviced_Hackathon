@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070b18"/><stop offset=".55" stop-color="#111c35"/><stop offset="1" stop-color="#24143d"/></linearGradient>
+    <linearGradient id="board" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0f766e"/><stop offset="1" stop-color="#164e63"/></linearGradient>
+    <linearGradient id="wire" x1="0" x2="1"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1000" height="480" rx="24" fill="url(#bg)"/>
+  <text x="500" y="52" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI,Arial" font-size="29" font-weight="800">MAX32690 EVKIT • QUICK PIN MAP</text>
+  <rect x="365" y="95" width="270" height="290" rx="26" fill="url(#board)" stroke="#5eead4" stroke-width="3"/>
+  <rect x="420" y="155" width="160" height="160" rx="22" fill="#0b1220" stroke="#99f6e4" stroke-width="3"/>
+  <text x="500" y="220" text-anchor="middle" fill="#f0fdfa" font-family="monospace" font-size="21" font-weight="700">MAX</text>
+  <text x="500" y="252" text-anchor="middle" fill="#67e8f9" font-family="monospace" font-size="18">32690</text>
+  <text x="500" y="282" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="13">CORTEX-M4F</text>
+  <g fill="#cbd5e1">
+    <circle cx="385" cy="125" r="5"/><circle cx="615" cy="125" r="5"/><circle cx="385" cy="355" r="5"/><circle cx="615" cy="355" r="5"/>
+  </g>
+  <g stroke="url(#wire)" stroke-width="4" fill="none" filter="url(#glow)">
+    <path d="M365 145H240V130H90"/><path d="M365 195H250V215H90"/><path d="M365 250H245V300H90"/>
+    <path d="M635 145H750V130H910"/><path d="M635 205H755V215H910"/><path d="M635 265H750V300H910"/>
+  </g>
+  <g font-family="Segoe UI,Arial">
+    <g fill="#e2e8f0"><text x="55" y="110" font-size="18" font-weight="700">D1 RED</text><text x="55" y="133" font-size="14">P0.14 • active-low</text>
+      <text x="55" y="195" font-size="18" font-weight="700">SW2 BUTTON</text><text x="55" y="218" font-size="14">P4.0 • active-low</text>
+      <text x="55" y="280" font-size="18" font-weight="700">UART2</text><text x="55" y="303" font-size="14">P1.9 RX / P1.10 TX</text>
+      <text x="755" y="110" font-size="18" font-weight="700">D2 GREEN</text><text x="755" y="133" font-size="14">P2.12 • active-low</text>
+      <text x="755" y="195" font-size="18" font-weight="700">TFT ST7735</text><text x="755" y="218" font-size="14">CLK P2.25 • MOSI P2.24</text>
+      <text x="755" y="280" font-size="18" font-weight="700">STEPPER</text><text x="755" y="303" font-size="14">STEP P0.8 • DIR P0.9</text>
+    </g>
+    <rect x="285" y="410" width="430" height="38" rx="19" fill="#0f172a" stroke="#334155"/>
+    <text x="500" y="435" text-anchor="middle" fill="#a5f3fc" font-size="15" font-weight="700">CHECK THE EVKIT SCHEMATIC BEFORE WIRING EXTERNAL LOADS</text>
+  </g>
+</svg>

@@ -19,6 +19,13 @@
 
 </div>
 
+<div align="center">
+
+| [⚡ Quick Start](#building) | [🧭 Modules](#workspace-map) | [🔌 Pin Map](#hardware-wiring-notes) | [🎮 Demo Gallery](#animated-demo-gallery) | [🛡️ Safety](#key-technical-lessons) |
+|:---:|:---:|:---:|:---:|:---:|
+
+</div>
+
 <br>
 
 This repository is a vibrant, hands-on learning portfolio for the **Analog Devices MAX32690EVKIT**, **CodeFusion Studio 2.3.0**, **Zephyr 4.3.0**, and the **Analog Devices MSDK/Cordio stack**.
@@ -35,6 +42,7 @@ It contains step-by-step firmware modules, Bluetooth demonstrations, display exp
 - [Animated System Map](#animated-system-map)
 - [Workspace Map](#workspace-map)
 - [Project Details](#project-details)
+- [Animated Demo Gallery](#animated-demo-gallery)
 - [Board-Proof Media](#board-proof-media)
 - [Hardware Wiring Notes](#hardware-wiring-notes)
 - [Development Environment](#development-environment)
@@ -114,7 +122,7 @@ It contains step-by-step firmware modules, Bluetooth demonstrations, display exp
 
 <div align="center">
 
-<img src=".github/assets/system-map.svg" alt="Animated MAX32690 software and hardware system map" width="92%">
+<img src=".github/assets/system-map.svg" alt="MAX32690 software and hardware system map" width="92%">
 
 </div>
 
@@ -179,7 +187,7 @@ Some folders contain build outputs, repeated backups, PDFs, generated HTML, scre
 
 <div align="center">
 
-<img src=".github/assets/learning-path.svg" alt="Animated MAX32690 learning path" width="92%">
+<img src=".github/assets/learning-path.svg" alt="MAX32690 learning path infographic" width="92%">
 
 <img src=".github/assets/learning-pulse.gif" alt="Animated MAX32690 learning workflow" width="92%">
 
@@ -231,6 +239,12 @@ help
 ```
 
 Primary source: [`03_uart_shell/m4/src/main.c`](./03_uart_shell/m4/src/main.c)
+
+<div align="center">
+
+<img src=".github/assets/uart-shell-loop.gif" alt="Animated UART LED shell example" width="78%">
+
+</div>
 
 ### 04 - Timer-Interrupt PWM Fade
 
@@ -291,6 +305,12 @@ R, r, G, g, B, b
 
 Primary source: [`09_ble_led/main.c`](./09_ble_led/main.c)
 
+<div align="center">
+
+<img src=".github/assets/ble-command-loop.gif" alt="Animated BLE phone-to-board LED command flow" width="78%">
+
+</div>
+
 ### 11 - TFT Dino Game
 
 The Dino game uses the on-board 128 x 128 ST7735R panel and SW2 for jump/start input.
@@ -307,6 +327,12 @@ The Dino game uses the on-board 128 x 128 ST7735R panel and SW2 for jump/start i
 The Zephyr `display_write()` path is too slow for this game and does not handle partial rectangles reliably in this configuration. The project therefore uses direct-register drawing after Zephyr initializes the panel.
 
 Primary source: [`11_tft_dino_game/m4/src/main.c`](./11_tft_dino_game/m4/src/main.c)
+
+<div align="center">
+
+<img src=".github/assets/tft-dino-loop.gif" alt="Animated pixel-art preview of the TFT Dino game" width="78%">
+
+</div>
 
 ### 12 - BLE Dino Game
 
@@ -402,7 +428,37 @@ Primary source: [`15_msdk_dosa_spiral/main.c`](./15_msdk_dosa_spiral/main.c)
 
 ---
 
+## Animated Demo Gallery
+
+<div align="center">
+
+| 🖥️ **Serial Shell** | 📡 **BLE Control** | 🦖 **TFT Game** |
+|:---:|:---:|:---:|
+| <img src=".github/assets/uart-shell-loop.gif" alt="UART shell LED animation" width="270"> | <img src=".github/assets/ble-command-loop.gif" alt="BLE command animation" width="270"> | <img src=".github/assets/tft-dino-loop.gif" alt="Pixel Dino game animation" width="270"> |
+| [Open module 03](./03_uart_shell/) | [Open module 09](./09_ble_led/) | [Open module 11](./11_tft_dino_game/) |
+
+</div>
+
+The local GIFs loop without external image services. The banner, pin map, system map, and module journey are repository-hosted SVG graphics; their colors and layout remain crisp at different screen sizes.
+
+<details>
+<summary><strong>🎞️ More visual assets</strong></summary>
+
+<div align="center">
+
+![Animated learning workflow](.github/assets/learning-pulse.gif)
+
+![Animated module progress](.github/assets/module-journey.svg)
+
+</div>
+
+</details>
+
+---
+
 ## Board-Proof Media
+
+> The animations below are explanatory previews. The UART screenshot and linked video are the repository's actual board evidence.
 
 <div align="center">
 
@@ -449,6 +505,12 @@ Use 1/8 microstepping for the 1600-pulse-per-revolution assumptions:
 - MS2 = GND
 
 Other microstep settings require the pulse-per-revolution constants to be updated.
+
+<div align="center">
+
+<img src=".github/assets/board-pinout.svg" alt="Colorful MAX32690 EVKIT pin map for LEDs, button, UART, TFT, and stepper" width="92%">
+
+</div>
 
 ### Joystick
 
