@@ -1,0 +1,2018 @@
+Trivially needed symbols: flash_area_erased_val/69 flash_area_get_device/68 flash_area_has_driver/67 flash_area_align/66 flash_area_flatten/65 flash_area_copy/64 flash_area_erase/63 flash_area_write/62 flash_area_read/61 flash_area_close/60 flash_area_open/59 flash_area_foreach/58
+
+
+Initial Symbol table:
+
+z_impl_flash_flatten/74 (z_impl_flash_flatten) @00000000073f4af0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: flash_flatten/48 
+  Calls: 
+z_impl_flash_copy/73 (z_impl_flash_copy) @00000000073f49d8
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: flash_copy/57 
+  Calls: 
+z_impl_device_is_ready/72 (z_impl_device_is_ready) @00000000073f48c0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: device_is_ready/28 
+  Calls: 
+flash_map_entries/71 (flash_map_entries) @00000000073f7500
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: flash_area_foreach/58 (read) get_flash_area_from_id/33 (read) 
+  Availability: not-ready
+  Varpool flags: read-only
+flash_map/70 (flash_map) @00000000073f7480
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: flash_area_foreach/58 (read) flash_area_open/59 (read) get_flash_area_from_id/33 (read) get_flash_area_from_id/33 (read) 
+  Availability: not-ready
+  Varpool flags:
+flash_area_erased_val/69 (flash_area_erased_val) @00000000073f47a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0000000001d89da0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_get_parameters/55 
+flash_area_get_device/68 (flash_area_get_device) @00000000073f4690
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000073f47a8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+flash_area_has_driver/67 (flash_area_has_driver) @00000000073f4578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000073f4690
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: device_is_ready/28 
+flash_area_align/66 (flash_area_align) @00000000073f4460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000073f4578
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_get_write_block_size/54 
+flash_area_flatten/65 (flash_area_flatten) @00000000073f4348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000073f4460
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_flatten/48 is_in_flash_area_bounds/34 
+flash_area_copy/64 (flash_area_copy) @00000000073f4230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000073f4348
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_copy/57 is_in_flash_area_bounds/34 is_in_flash_area_bounds/34 
+flash_area_erase/63 (flash_area_erase) @00000000073f4118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000073f4230
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_erase/45 is_in_flash_area_bounds/34 
+flash_area_write/62 (flash_area_write) @00000000073f4000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000073f4118
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_write/44 is_in_flash_area_bounds/34 
+flash_area_read/61 (flash_area_read) @00000000073e4e38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000073f4000
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_read/43 is_in_flash_area_bounds/34 
+flash_area_close/60 (flash_area_close) @00000000073e4d20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000073e4e38
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+flash_area_open/59 (flash_area_open) @00000000073e4c08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000073e4d20
+  References: flash_map/70 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: device_is_ready/28 get_flash_area_from_id/33 
+flash_area_foreach/58 (flash_area_foreach) @00000000073e4af0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000073e4c08
+  References: flash_map/70 (read) flash_map_entries/71 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+flash_copy/57 (flash_copy) @00000000073e49d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @00000000073f4348
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_copy/64 
+  Calls: z_impl_flash_copy/73 
+flash_ex_op/56 (flash_ex_op) @00000000073e48c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+flash_get_parameters/55 (flash_get_parameters) @00000000073e47a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000001d89da0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_erased_val/69 
+  Calls: z_impl_flash_get_parameters/41 
+flash_get_write_block_size/54 (flash_get_write_block_size) @00000000073e4690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @00000000073f4578
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_align/66 
+  Calls: z_impl_flash_get_write_block_size/40 
+flash_read_jedec_id/53 (flash_read_jedec_id) @00000000073e4578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+flash_sfdp_read/52 (flash_sfdp_read) @00000000073e4460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+flash_get_page_count/51 (flash_get_page_count) @00000000073e4348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+flash_get_page_info_by_idx/50 (flash_get_page_info_by_idx) @00000000073e4230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+flash_get_page_info_by_offs/49 (flash_get_page_info_by_offs) @00000000073e4118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+flash_flatten/48 (flash_flatten) @00000000073e4000
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @00000000073f4460
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_flatten/65 
+  Calls: z_impl_flash_flatten/74 
+flash_fill/47 (flash_fill) @00000000073c1e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+flash_get_size/46 (flash_get_size) @00000000073c1d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+flash_erase/45 (flash_erase) @00000000073c1c08
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @00000000073f4230
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_erase/63 
+  Calls: z_impl_flash_erase/38 
+flash_write/44 (flash_write) @00000000073c1af0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @00000000073f4118
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_write/62 
+  Calls: z_impl_flash_write/37 
+flash_read/43 (flash_read) @00000000073c19d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @00000000073f4000
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_read/61 
+  Calls: z_impl_flash_read/36 
+z_impl_flash_ex_op/42 (z_impl_flash_ex_op) @00000000073c18c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_flash_get_parameters/41 (z_impl_flash_get_parameters) @00000000073c17a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000001d89da0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_get_parameters/55 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+z_impl_flash_get_write_block_size/40 (z_impl_flash_get_write_block_size) @00000000073c1690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @00000000073f4578
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_get_write_block_size/54 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+z_impl_flash_get_size/39 (z_impl_flash_get_size) @00000000073c1578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_flash_erase/38 (z_impl_flash_erase) @00000000073c1460
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @00000000073f4230
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_erase/45 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+z_impl_flash_write/37 (z_impl_flash_write) @00000000073c1348
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @00000000073f4118
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_write/44 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+z_impl_flash_read/36 (z_impl_flash_read) @00000000073c1230
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @00000000073f4000
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_read/43 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+flash_params_get_erase_cap/35 (flash_params_get_erase_cap) @00000000073c1118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+is_in_flash_area_bounds/34 (is_in_flash_area_bounds) @00000000073c1000
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @00000000073c19d8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_flatten/65 flash_area_copy/64 flash_area_copy/64 flash_area_erase/63 flash_area_write/62 flash_area_read/61 
+  Calls: 
+get_flash_area_from_id/33 (get_flash_area_from_id) @0000000007383e38
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @00000000073838c0
+  References: flash_map/70 (read) flash_map/70 (read) flash_map_entries/71 (read) 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_open/59 
+  Calls: 
+flash_area_device_is_ready/32 (flash_area_device_is_ready) @0000000007383d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+device_get_by_dt_nodelabel/31 (device_get_by_dt_nodelabel) @0000000007383c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+device_deinit/30 (device_deinit) @0000000007383af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+device_init/29 (device_init) @00000000073839d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+device_is_ready/28 (device_is_ready) @00000000073838c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @00000000073e4d20
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_has_driver/67 flash_area_open/59 
+  Calls: z_impl_device_is_ready/72 
+device_get_binding/27 (device_get_binding) @00000000073837a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_is_user_context/26 (k_is_user_context) @0000000007383690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_syscall_trap/25 (z_syscall_trap) @0000000007383578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+device_from_handle/24 (device_from_handle) @00000000072c1460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+device_handle_get/23 (device_handle_get) @00000000072c1348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_mem_unmap/22 (k_mem_unmap) @00000000072a49d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_mem_map/21 (k_mem_map) @00000000072a48c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_mem_virt_addr/20 (k_mem_virt_addr) @00000000072a4690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_mem_phys_addr/19 (k_mem_phys_addr) @00000000072a4578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_state_in_constraints/18 (pm_state_in_constraints) @00000000072a4460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_state_get/17 (pm_state_get) @00000000072a4348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_state_cpu_get_all/16 (pm_state_cpu_get_all) @00000000072a4230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_count_bits/15 (sys_count_bits) @0000000006e82000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+util_eq/14 (util_eq) @0000000006e5de38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+util_memeq/13 (util_memeq) @0000000006e5dd20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+mem_xor_128/12 (mem_xor_128) @0000000006e5dc08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+mem_xor_32/11 (mem_xor_32) @0000000006e5daf0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+mem_xor_n/10 (mem_xor_n) @0000000006e5d9d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sign_extend_64/9 (sign_extend_64) @0000000006e5d8c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sign_extend/8 (sign_extend) @0000000006e5d7a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+bin2bcd/7 (bin2bcd) @0000000006e5d690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+bcd2bin/6 (bcd2bin) @0000000006e5d578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+byteswp/5 (byteswp) @0000000006e5d460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+bytecpy/4 (bytecpy) @0000000006e5d348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+arithmetic_shift_right/3 (arithmetic_shift_right) @0000000006e5d230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+is_null_no_warn/2 (is_null_no_warn) @0000000006e5d118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+is_power_of_two/1 (is_power_of_two) @0000000006e5d000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+errno/0 (errno) @0000000005eb8080
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: tls-local-exec
+
+Removing unused symbols: flash_ex_op/56 flash_read_jedec_id/53 flash_sfdp_read/52 flash_get_page_count/51 flash_get_page_info_by_idx/50 flash_get_page_info_by_offs/49 flash_fill/47 flash_get_size/46 z_impl_flash_ex_op/42 z_impl_flash_get_size/39 flash_params_get_erase_cap/35 flash_area_device_is_ready/32 device_get_by_dt_nodelabel/31 device_deinit/30 device_init/29 device_get_binding/27 k_is_user_context/26 z_syscall_trap/25 device_from_handle/24 device_handle_get/23 k_mem_unmap/22 k_mem_map/21 k_mem_virt_addr/20 k_mem_phys_addr/19 pm_state_in_constraints/18 pm_state_get/17 pm_state_cpu_get_all/16 sys_count_bits/15 util_eq/14 util_memeq/13 mem_xor_128/12 mem_xor_32/11 mem_xor_n/10 sign_extend_64/9 sign_extend/8 bin2bcd/7 bcd2bin/6 byteswp/5 bytecpy/4 arithmetic_shift_right/3 is_null_no_warn/2 is_power_of_two/1 errno/0
+
+Reclaimed Symbol table:
+
+z_impl_flash_flatten/74 (z_impl_flash_flatten) @00000000073f4af0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: flash_flatten/48 
+  Calls: 
+z_impl_flash_copy/73 (z_impl_flash_copy) @00000000073f49d8
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: flash_copy/57 
+  Calls: 
+z_impl_device_is_ready/72 (z_impl_device_is_ready) @00000000073f48c0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: device_is_ready/28 
+  Calls: 
+flash_map_entries/71 (flash_map_entries) @00000000073f7500
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: flash_area_foreach/58 (read) get_flash_area_from_id/33 (read) 
+  Availability: not-ready
+  Varpool flags: read-only
+flash_map/70 (flash_map) @00000000073f7480
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: flash_area_foreach/58 (read) flash_area_open/59 (read) get_flash_area_from_id/33 (read) get_flash_area_from_id/33 (read) 
+  Availability: not-ready
+  Varpool flags:
+flash_area_erased_val/69 (flash_area_erased_val) @00000000073f47a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_get_parameters/55 
+flash_area_get_device/68 (flash_area_get_device) @00000000073f4690
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+flash_area_has_driver/67 (flash_area_has_driver) @00000000073f4578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: device_is_ready/28 
+flash_area_align/66 (flash_area_align) @00000000073f4460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_get_write_block_size/54 
+flash_area_flatten/65 (flash_area_flatten) @00000000073f4348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_flatten/48 is_in_flash_area_bounds/34 
+flash_area_copy/64 (flash_area_copy) @00000000073f4230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_copy/57 is_in_flash_area_bounds/34 is_in_flash_area_bounds/34 
+flash_area_erase/63 (flash_area_erase) @00000000073f4118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_erase/45 is_in_flash_area_bounds/34 
+flash_area_write/62 (flash_area_write) @00000000073f4000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_write/44 is_in_flash_area_bounds/34 
+flash_area_read/61 (flash_area_read) @00000000073e4e38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_read/43 is_in_flash_area_bounds/34 
+flash_area_close/60 (flash_area_close) @00000000073e4d20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+flash_area_open/59 (flash_area_open) @00000000073e4c08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: flash_map/70 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: device_is_ready/28 get_flash_area_from_id/33 
+flash_area_foreach/58 (flash_area_foreach) @00000000073e4af0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: flash_map/70 (read) flash_map_entries/71 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+flash_copy/57 (flash_copy) @00000000073e49d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_copy/64 
+  Calls: z_impl_flash_copy/73 
+flash_get_parameters/55 (flash_get_parameters) @00000000073e47a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_erased_val/69 
+  Calls: z_impl_flash_get_parameters/41 
+flash_get_write_block_size/54 (flash_get_write_block_size) @00000000073e4690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_align/66 
+  Calls: z_impl_flash_get_write_block_size/40 
+flash_flatten/48 (flash_flatten) @00000000073e4000
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_flatten/65 
+  Calls: z_impl_flash_flatten/74 
+flash_erase/45 (flash_erase) @00000000073c1c08
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_erase/63 
+  Calls: z_impl_flash_erase/38 
+flash_write/44 (flash_write) @00000000073c1af0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_write/62 
+  Calls: z_impl_flash_write/37 
+flash_read/43 (flash_read) @00000000073c19d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_read/61 
+  Calls: z_impl_flash_read/36 
+z_impl_flash_get_parameters/41 (z_impl_flash_get_parameters) @00000000073c17a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_get_parameters/55 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+z_impl_flash_get_write_block_size/40 (z_impl_flash_get_write_block_size) @00000000073c1690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_get_write_block_size/54 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+z_impl_flash_erase/38 (z_impl_flash_erase) @00000000073c1460
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_erase/45 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+z_impl_flash_write/37 (z_impl_flash_write) @00000000073c1348
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_write/44 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+z_impl_flash_read/36 (z_impl_flash_read) @00000000073c1230
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_read/43 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+is_in_flash_area_bounds/34 (is_in_flash_area_bounds) @00000000073c1000
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_flatten/65 flash_area_copy/64 flash_area_copy/64 flash_area_erase/63 flash_area_write/62 flash_area_read/61 
+  Calls: 
+get_flash_area_from_id/33 (get_flash_area_from_id) @0000000007383e38
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: flash_map/70 (read) flash_map/70 (read) flash_map_entries/71 (read) 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_open/59 
+  Calls: 
+device_is_ready/28 (device_is_ready) @00000000073838c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_has_driver/67 flash_area_open/59 
+  Calls: z_impl_device_is_ready/72 
+
+
+Initial Symbol table:
+
+z_impl_flash_flatten/74 (z_impl_flash_flatten) @00000000073f4af0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: flash_flatten/48 
+  Calls: 
+z_impl_flash_copy/73 (z_impl_flash_copy) @00000000073f49d8
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: flash_copy/57 
+  Calls: 
+z_impl_device_is_ready/72 (z_impl_device_is_ready) @00000000073f48c0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: device_is_ready/28 
+  Calls: 
+flash_map_entries/71 (flash_map_entries) @00000000073f7500
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: flash_area_foreach/58 (read) get_flash_area_from_id/33 (read) 
+  Availability: not-ready
+  Varpool flags: read-only
+flash_map/70 (flash_map) @00000000073f7480
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: flash_area_foreach/58 (read) flash_area_open/59 (read) get_flash_area_from_id/33 (read) get_flash_area_from_id/33 (read) 
+  Availability: not-ready
+  Varpool flags:
+flash_area_erased_val/69 (flash_area_erased_val) @00000000073f47a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_get_parameters/55 
+flash_area_get_device/68 (flash_area_get_device) @00000000073f4690
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+flash_area_has_driver/67 (flash_area_has_driver) @00000000073f4578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: device_is_ready/28 
+flash_area_align/66 (flash_area_align) @00000000073f4460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_get_write_block_size/54 
+flash_area_flatten/65 (flash_area_flatten) @00000000073f4348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_flatten/48 is_in_flash_area_bounds/34 
+flash_area_copy/64 (flash_area_copy) @00000000073f4230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_copy/57 is_in_flash_area_bounds/34 is_in_flash_area_bounds/34 
+flash_area_erase/63 (flash_area_erase) @00000000073f4118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_erase/45 is_in_flash_area_bounds/34 
+flash_area_write/62 (flash_area_write) @00000000073f4000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_write/44 is_in_flash_area_bounds/34 
+flash_area_read/61 (flash_area_read) @00000000073e4e38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_read/43 is_in_flash_area_bounds/34 
+flash_area_close/60 (flash_area_close) @00000000073e4d20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+flash_area_open/59 (flash_area_open) @00000000073e4c08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: flash_map/70 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: device_is_ready/28 get_flash_area_from_id/33 
+flash_area_foreach/58 (flash_area_foreach) @00000000073e4af0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: flash_map/70 (read) flash_map_entries/71 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+flash_copy/57 (flash_copy) @00000000073e49d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_copy/64 
+  Calls: z_impl_flash_copy/73 
+flash_get_parameters/55 (flash_get_parameters) @00000000073e47a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_erased_val/69 
+  Calls: z_impl_flash_get_parameters/41 
+flash_get_write_block_size/54 (flash_get_write_block_size) @00000000073e4690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_align/66 
+  Calls: z_impl_flash_get_write_block_size/40 
+flash_flatten/48 (flash_flatten) @00000000073e4000
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_flatten/65 
+  Calls: z_impl_flash_flatten/74 
+flash_erase/45 (flash_erase) @00000000073c1c08
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_erase/63 
+  Calls: z_impl_flash_erase/38 
+flash_write/44 (flash_write) @00000000073c1af0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_write/62 
+  Calls: z_impl_flash_write/37 
+flash_read/43 (flash_read) @00000000073c19d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_read/61 
+  Calls: z_impl_flash_read/36 
+z_impl_flash_get_parameters/41 (z_impl_flash_get_parameters) @00000000073c17a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_get_parameters/55 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+z_impl_flash_get_write_block_size/40 (z_impl_flash_get_write_block_size) @00000000073c1690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_get_write_block_size/54 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+z_impl_flash_erase/38 (z_impl_flash_erase) @00000000073c1460
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_erase/45 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+z_impl_flash_write/37 (z_impl_flash_write) @00000000073c1348
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_write/44 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+z_impl_flash_read/36 (z_impl_flash_read) @00000000073c1230
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_read/43 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+is_in_flash_area_bounds/34 (is_in_flash_area_bounds) @00000000073c1000
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_flatten/65 flash_area_copy/64 flash_area_copy/64 flash_area_erase/63 flash_area_write/62 flash_area_read/61 
+  Calls: 
+get_flash_area_from_id/33 (get_flash_area_from_id) @0000000007383e38
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: flash_map/70 (read) flash_map/70 (read) flash_map_entries/71 (read) 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_open/59 
+  Calls: 
+device_is_ready/28 (device_is_ready) @00000000073838c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_has_driver/67 flash_area_open/59 
+  Calls: z_impl_device_is_ready/72 
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+z_impl_flash_flatten/74 (z_impl_flash_flatten) @00000000073f4af0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: flash_flatten/48 
+  Calls: 
+z_impl_flash_copy/73 (z_impl_flash_copy) @00000000073f49d8
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: flash_copy/57 
+  Calls: 
+z_impl_device_is_ready/72 (z_impl_device_is_ready) @00000000073f48c0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: device_is_ready/28 
+  Calls: 
+flash_map_entries/71 (flash_map_entries) @00000000073f7500
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: flash_area_foreach/58 (read) get_flash_area_from_id/33 (read) 
+  Availability: not-ready
+  Varpool flags: read-only
+flash_map/70 (flash_map) @00000000073f7480
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: flash_area_foreach/58 (read) flash_area_open/59 (read) get_flash_area_from_id/33 (read) get_flash_area_from_id/33 (read) 
+  Availability: not-ready
+  Varpool flags:
+flash_area_erased_val/69 (flash_area_erased_val) @00000000073f47a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_get_parameters/55 
+flash_area_get_device/68 (flash_area_get_device) @00000000073f4690
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+flash_area_has_driver/67 (flash_area_has_driver) @00000000073f4578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: device_is_ready/28 
+flash_area_align/66 (flash_area_align) @00000000073f4460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_get_write_block_size/54 
+flash_area_flatten/65 (flash_area_flatten) @00000000073f4348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_flatten/48 is_in_flash_area_bounds/34 
+flash_area_copy/64 (flash_area_copy) @00000000073f4230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_copy/57 is_in_flash_area_bounds/34 is_in_flash_area_bounds/34 
+flash_area_erase/63 (flash_area_erase) @00000000073f4118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_erase/45 is_in_flash_area_bounds/34 
+flash_area_write/62 (flash_area_write) @00000000073f4000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_write/44 is_in_flash_area_bounds/34 
+flash_area_read/61 (flash_area_read) @00000000073e4e38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_read/43 is_in_flash_area_bounds/34 
+flash_area_close/60 (flash_area_close) @00000000073e4d20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+flash_area_open/59 (flash_area_open) @00000000073e4c08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: flash_map/70 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: device_is_ready/28 get_flash_area_from_id/33 
+flash_area_foreach/58 (flash_area_foreach) @00000000073e4af0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: flash_map/70 (read) flash_map_entries/71 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+flash_copy/57 (flash_copy) @00000000073e49d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_copy/64 
+  Calls: z_impl_flash_copy/73 
+flash_get_parameters/55 (flash_get_parameters) @00000000073e47a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_erased_val/69 
+  Calls: z_impl_flash_get_parameters/41 
+flash_get_write_block_size/54 (flash_get_write_block_size) @00000000073e4690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_align/66 
+  Calls: z_impl_flash_get_write_block_size/40 
+flash_flatten/48 (flash_flatten) @00000000073e4000
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_flatten/65 
+  Calls: z_impl_flash_flatten/74 
+flash_erase/45 (flash_erase) @00000000073c1c08
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_erase/63 
+  Calls: z_impl_flash_erase/38 
+flash_write/44 (flash_write) @00000000073c1af0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_write/62 
+  Calls: z_impl_flash_write/37 
+flash_read/43 (flash_read) @00000000073c19d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_read/61 
+  Calls: z_impl_flash_read/36 
+z_impl_flash_get_parameters/41 (z_impl_flash_get_parameters) @00000000073c17a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_get_parameters/55 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+z_impl_flash_get_write_block_size/40 (z_impl_flash_get_write_block_size) @00000000073c1690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_get_write_block_size/54 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+z_impl_flash_erase/38 (z_impl_flash_erase) @00000000073c1460
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_erase/45 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+z_impl_flash_write/37 (z_impl_flash_write) @00000000073c1348
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_write/44 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+z_impl_flash_read/36 (z_impl_flash_read) @00000000073c1230
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_read/43 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+is_in_flash_area_bounds/34 (is_in_flash_area_bounds) @00000000073c1000
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_flatten/65 flash_area_copy/64 flash_area_copy/64 flash_area_erase/63 flash_area_write/62 flash_area_read/61 
+  Calls: 
+get_flash_area_from_id/33 (get_flash_area_from_id) @0000000007383e38
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: flash_map/70 (read) flash_map/70 (read) flash_map_entries/71 (read) 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_open/59 
+  Calls: 
+device_is_ready/28 (device_is_ready) @00000000073838c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: flash_area_has_driver/67 flash_area_open/59 
+  Calls: z_impl_device_is_ready/72 
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+z_impl_flash_flatten/74 (z_impl_flash_flatten) @00000000073f4af0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: flash_flatten/48 
+  Calls: 
+z_impl_flash_copy/73 (z_impl_flash_copy) @00000000073f49d8
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: flash_copy/57 
+  Calls: 
+z_impl_device_is_ready/72 (z_impl_device_is_ready) @00000000073f48c0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: device_is_ready/28 
+  Calls: 
+flash_map_entries/71 (flash_map_entries) @00000000073f7500
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: get_flash_area_from_id/33 (read) flash_area_foreach/58 (read) 
+  Availability: not_available
+  Varpool flags: read-only
+flash_map/70 (flash_map) @00000000073f7480
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: flash_area_foreach/58 (read) get_flash_area_from_id/33 (read) get_flash_area_from_id/33 (read) flash_area_open/59 (read) 
+  Availability: not_available
+  Varpool flags:
+flash_area_erased_val/69 (flash_area_erased_val) @00000000073f47a8
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: flash_get_parameters/55 
+flash_area_get_device/68 (flash_area_get_device) @00000000073f4690
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+flash_area_has_driver/67 (flash_area_has_driver) @00000000073f4578
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: device_is_ready/28 
+flash_area_align/66 (flash_area_align) @00000000073f4460
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: flash_get_write_block_size/54 
+flash_area_flatten/65 (flash_area_flatten) @00000000073f4348
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: flash_flatten/48 is_in_flash_area_bounds/34 
+flash_area_copy/64 (flash_area_copy) @00000000073f4230
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: flash_copy/57 is_in_flash_area_bounds/34 is_in_flash_area_bounds/34 
+flash_area_erase/63 (flash_area_erase) @00000000073f4118
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: flash_erase/45 is_in_flash_area_bounds/34 
+flash_area_write/62 (flash_area_write) @00000000073f4000
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: flash_write/44 is_in_flash_area_bounds/34 
+flash_area_read/61 (flash_area_read) @00000000073e4e38
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: flash_read/43 is_in_flash_area_bounds/34 
+flash_area_close/60 (flash_area_close) @00000000073e4d20
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+flash_area_open/59 (flash_area_open) @00000000073e4c08
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: flash_map/70 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: device_is_ready/28 get_flash_area_from_id/33 
+flash_area_foreach/58 (flash_area_foreach) @00000000073e4af0
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: flash_map/70 (read) flash_map_entries/71 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+flash_copy/57 (flash_copy) @00000000073e49d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: flash_area_copy/64 
+  Calls: z_impl_flash_copy/73 
+flash_get_parameters/55 (flash_get_parameters) @00000000073e47a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: flash_area_erased_val/69 
+  Calls: z_impl_flash_get_parameters/41 
+flash_get_write_block_size/54 (flash_get_write_block_size) @00000000073e4690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: flash_area_align/66 
+  Calls: z_impl_flash_get_write_block_size/40 
+flash_flatten/48 (flash_flatten) @00000000073e4000
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: flash_area_flatten/65 
+  Calls: z_impl_flash_flatten/74 
+flash_erase/45 (flash_erase) @00000000073c1c08
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: flash_area_erase/63 
+  Calls: z_impl_flash_erase/38 
+flash_write/44 (flash_write) @00000000073c1af0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: flash_area_write/62 
+  Calls: z_impl_flash_write/37 
+flash_read/43 (flash_read) @00000000073c19d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: flash_area_read/61 
+  Calls: z_impl_flash_read/36 
+z_impl_flash_get_parameters/41 (z_impl_flash_get_parameters) @00000000073c17a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: flash_get_parameters/55 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+z_impl_flash_get_write_block_size/40 (z_impl_flash_get_write_block_size) @00000000073c1690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: flash_get_write_block_size/54 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+z_impl_flash_erase/38 (z_impl_flash_erase) @00000000073c1460
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: flash_erase/45 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+z_impl_flash_write/37 (z_impl_flash_write) @00000000073c1348
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: flash_write/44 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+z_impl_flash_read/36 (z_impl_flash_read) @00000000073c1230
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: flash_read/43 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+is_in_flash_area_bounds/34 (is_in_flash_area_bounds) @00000000073c1000
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: flash_area_flatten/65 flash_area_copy/64 flash_area_copy/64 flash_area_erase/63 flash_area_write/62 flash_area_read/61 
+  Calls: 
+get_flash_area_from_id/33 (get_flash_area_from_id) @0000000007383e38
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: flash_map/70 (read) flash_map/70 (read) flash_map_entries/71 (read) 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: flash_area_open/59 
+  Calls: 
+device_is_ready/28 (device_is_ready) @00000000073838c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: flash_area_has_driver/67 flash_area_open/59 
+  Calls: z_impl_device_is_ready/72 
+Trivially needed variables:
+Removing variables:
+
+Final Symbol table:
+
+z_impl_flash_flatten/74 (z_impl_flash_flatten) @00000000073f4af0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_flash_copy/73 (z_impl_flash_copy) @00000000073f49d8
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_device_is_ready/72 (z_impl_device_is_ready) @00000000073f48c0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+flash_map_entries/71 (flash_map_entries) @00000000073f7500
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Varpool flags: read-only
+flash_map/70 (flash_map) @00000000073f7480
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Varpool flags:
+flash_area_erased_val/69 (flash_area_erased_val) @00000000073f47a8
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.flash_area_erased_val (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+flash_area_get_device/68 (flash_area_get_device) @00000000073f4690
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.flash_area_get_device (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+flash_area_has_driver/67 (flash_area_has_driver) @00000000073f4578
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.flash_area_has_driver (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+flash_area_align/66 (flash_area_align) @00000000073f4460
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.flash_area_align (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+flash_area_flatten/65 (flash_area_flatten) @00000000073f4348
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.flash_area_flatten (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+flash_area_copy/64 (flash_area_copy) @00000000073f4230
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.flash_area_copy (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+flash_area_erase/63 (flash_area_erase) @00000000073f4118
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.flash_area_erase (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+flash_area_write/62 (flash_area_write) @00000000073f4000
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.flash_area_write (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+flash_area_read/61 (flash_area_read) @00000000073e4e38
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.flash_area_read (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+flash_area_close/60 (flash_area_close) @00000000073e4d20
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.flash_area_close (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+flash_area_open/59 (flash_area_open) @00000000073e4c08
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.flash_area_open (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+flash_area_foreach/58 (flash_area_foreach) @00000000073e4af0
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.flash_area_foreach (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+flash_copy/57 (flash_copy) @00000000073e49d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.flash_copy (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+flash_get_parameters/55 (flash_get_parameters) @00000000073e47a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.flash_get_parameters (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+flash_get_write_block_size/54 (flash_get_write_block_size) @00000000073e4690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.flash_get_write_block_size (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+flash_flatten/48 (flash_flatten) @00000000073e4000
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.flash_flatten (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+flash_erase/45 (flash_erase) @00000000073c1c08
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.flash_erase (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+flash_write/44 (flash_write) @00000000073c1af0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.flash_write (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+flash_read/43 (flash_read) @00000000073c19d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.flash_read (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+z_impl_flash_get_parameters/41 (z_impl_flash_get_parameters) @00000000073c17a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.z_impl_flash_get_parameters (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+z_impl_flash_get_write_block_size/40 (z_impl_flash_get_write_block_size) @00000000073c1690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.z_impl_flash_get_write_block_size (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+z_impl_flash_erase/38 (z_impl_flash_erase) @00000000073c1460
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.z_impl_flash_erase (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+z_impl_flash_write/37 (z_impl_flash_write) @00000000073c1348
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.z_impl_flash_write (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+z_impl_flash_read/36 (z_impl_flash_read) @00000000073c1230
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.z_impl_flash_read (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+is_in_flash_area_bounds/34 (is_in_flash_area_bounds) @00000000073c1000
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.is_in_flash_area_bounds (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+get_flash_area_from_id/33 (get_flash_area_from_id) @0000000007383e38
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.get_flash_area_from_id (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+device_is_ready/28 (device_is_ready) @00000000073838c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.device_is_ready (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 

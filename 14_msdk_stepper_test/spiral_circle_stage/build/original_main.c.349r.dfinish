@@ -1,0 +1,103 @@
+
+;; Function main (main, funcdef_no=146, decl_uid=9354, cgraph_uid=147, symbol_order=149) (executed once)
+
+(note 1 0 3 NOTE_INSN_DELETED)
+(note 3 1 28 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn/f 28 3 29 2 (parallel [
+            (set (mem/c:BLK (pre_modify:SI (reg/f:SI 13 sp)
+                        (plus:SI (reg/f:SI 13 sp)
+                            (const_int -8 [0xfffffffffffffff8]))) [1  A8])
+                (unspec:BLK [
+                        (reg:SI 3 r3)
+                    ] UNSPEC_PUSH_MULT))
+            (use (reg:SI 14 lr))
+        ]) "original_main.c":241:1 384 {*push_multi}
+     (expr_list:REG_DEAD (reg:SI 14 lr)
+        (expr_list:REG_DEAD (reg:SI 3 r3)
+            (expr_list:REG_FRAME_RELATED_EXPR (sequence [
+                        (set/f (reg/f:SI 13 sp)
+                            (plus:SI (reg/f:SI 13 sp)
+                                (const_int -8 [0xfffffffffffffff8])))
+                        (set/f (mem/c:SI (reg/f:SI 13 sp) [1  S4 A32])
+                            (reg:SI 3 r3))
+                        (set/f (mem/c:SI (plus:SI (reg/f:SI 13 sp)
+                                    (const_int 4 [0x4])) [1  S4 A32])
+                            (reg:SI 14 lr))
+                    ])
+                (nil)))))
+(note 29 28 2 2 NOTE_INSN_PROLOGUE_END)
+(note 2 29 36 2 NOTE_INSN_FUNCTION_BEG)
+(note 36 2 6 2 original_main.c:242 NOTE_INSN_BEGIN_STMT)
+(note 6 36 7 2 NOTE_INSN_DELETED)
+(insn 7 6 8 2 (set (reg:SI 0 r0)
+        (mem:SI (label_ref 44) [0  S4 A32])) "original_main.c":242:5 760 {*thumb2_movsi_vfp}
+     (expr_list:REG_EQUAL (symbol_ref/v/f:SI ("*.LC0") [flags 0x82]  <var_decl 0000012f1de65870 *.LC0>)
+        (nil)))
+(call_insn 8 7 37 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("puts") [flags 0x41]  <function_decl 0000012f1d7c6600 __builtin_puts>) [0 __builtin_puts S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "original_main.c":242:5 295 {*call_value_symbol}
+     (expr_list:REG_CALL_ARG_LOCATION (expr_list:REG_DEP_TRUE (concat:SI (reg:SI 0 r0)
+                (symbol_ref/v/f:SI ("*.LC0") [flags 0x82]  <var_decl 0000012f1de65870 *.LC0>))
+            (nil))
+        (expr_list:REG_UNUSED (reg:SI 0 r0)
+            (nil)))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(note 37 8 38 2 original_main.c:243 NOTE_INSN_BEGIN_STMT)
+(note 38 37 11 2 original_main.c:249 NOTE_INSN_BEGIN_STMT)
+(note 11 38 12 2 NOTE_INSN_DELETED)
+(insn 12 11 13 2 (set (reg:SI 0 r0)
+        (mem:SI (const:SI (plus:SI (label_ref 44)
+                    (const_int 4 [0x4]))) [0  S4 A32])) "original_main.c":249:9 760 {*thumb2_movsi_vfp}
+     (expr_list:REG_EQUAL (symbol_ref/v/f:SI ("*.LC1") [flags 0x82]  <var_decl 0000012f1de65900 *.LC1>)
+        (nil)))
+(call_insn 13 12 18 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("puts") [flags 0x41]  <function_decl 0000012f1d7c6600 __builtin_puts>) [0 __builtin_puts S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "original_main.c":249:9 295 {*call_value_symbol}
+     (expr_list:REG_CALL_ARG_LOCATION (expr_list:REG_DEP_TRUE (concat:SI (reg:SI 0 r0)
+                (symbol_ref/v/f:SI ("*.LC1") [flags 0x82]  <var_decl 0000012f1de65900 *.LC1>))
+            (nil))
+        (expr_list:REG_UNUSED (reg:SI 0 r0)
+            (nil)))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(code_label 18 13 14 3 2 (nil) [1 uses])
+(note 14 18 39 3 [bb 3] NOTE_INSN_BASIC_BLOCK)
+(note 39 14 40 3 original_main.c:250 NOTE_INSN_BEGIN_STMT)
+(note 40 39 41 3 original_main.c:250 NOTE_INSN_BEGIN_STMT)
+(note 41 40 34 3 original_main.c:250 NOTE_INSN_BEGIN_STMT)
+(jump_insn 34 41 35 3 (set (pc)
+        (label_ref 18)) 288 {*arm_jump}
+     (nil)
+ -> 18)
+(barrier 35 34 42)
+(code_label 42 35 43 5 (nil) [0 uses])
+(insn 43 42 44 (unspec_volatile [
+            (const_int 0 [0])
+        ] VUNSPEC_ALIGN) 391 {align_4}
+     (nil))
+(code_label 44 43 45 4 (nil) [0 uses])
+(insn 45 44 46 (unspec_volatile [
+            (symbol_ref/v/f:SI ("*.LC0") [flags 0x82]  <var_decl 0000012f1de65870 *.LC0>)
+        ] VUNSPEC_POOL_4) 396 {consttable_4}
+     (nil))
+(insn 46 45 47 (unspec_volatile [
+            (symbol_ref/v/f:SI ("*.LC1") [flags 0x82]  <var_decl 0000012f1de65900 *.LC1>)
+        ] VUNSPEC_POOL_4) 396 {consttable_4}
+     (nil))
+(insn 47 46 48 (unspec_volatile [
+            (const_int 0 [0])
+        ] VUNSPEC_POOL_END) 393 {consttable_end}
+     (nil))
+(barrier 48 47 27)
+(note 27 48 0 NOTE_INSN_DELETED)

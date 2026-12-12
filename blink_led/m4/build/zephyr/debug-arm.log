@@ -1,0 +1,78 @@
+=cmd-param-changed,param="logging enabled",value="on"
+14^done
+(gdb) 
+&"Function \"abort\" not defined.\n"
+~"Make breakpoint pending on future shared library load? (y or [n]) [answered N; input not from terminal]\n"
+15^done
+(gdb) 
+&"Function \"_exit\" not defined.\n"
+~"Make breakpoint pending on future shared library load? (y or [n]) [answered N; input not from terminal]\n"
+16^done
+(gdb) 
+=cmd-param-changed,param="remotetimeout",value="60"
+17^done
+(gdb) 
+@"CMSIS-DAP command mismatch. Expected 0x5 received 0x12\n"
+@"[max32xxx.cpu] Polling failed, trying to reexamine\n"
+@"SWD DPIDR 0x2ba01477\n"
+@"[max32xxx.cpu] Cortex-M4 r0p1 processor detected\n"
+@"[max32xxx.cpu] target has 6 breakpoints, 4 watchpoints\n"
+@"[max32xxx.cpu] Examination succeed\n"
+@"CMSIS-DAP command mismatch. Sent 0x10 received 0x12\n"
+@"CMSIS-DAP command CMD_DAP_SWJ_PINS failed.\n"
+@"CMSIS-DAP: Interface reset failed\n"
+@"SRST error\n"
+@"CMSIS-DAP command mismatch. Sent 0x12 received 0x5\n"
+@"CMSIS-DAP command mismatch. Sent 0x11 received 0x5\n"
+@"CMSIS-DAP command CMD_DAP_SWJ_CLOCK failed.\n"
+@"SWD DPIDR 0x2ba01477\n"
+@"CMSIS-DAP command mismatch. Expected 0x5 received 0x12\n"
+@"[max32xxx.cpu] DP initialisation failed\n"
+@"CMSIS-DAP command mismatch. Expected 0x5 received 0x12\n"
+@"[max32xxx.cpu] Polling failed, trying to reexamine\n"
+@"CMSIS-DAP command mismatch. Sent 0x12 received 0x5\n"
+@"CMSIS-DAP command mismatch. Sent 0x11 received 0x5\n"
+@"CMSIS-DAP command CMD_DAP_SWJ_CLOCK failed.\n"
+@"SWD DPIDR 0x2ba01477\n"
+@"CMSIS-DAP command mismatch. Expected 0x5 received 0x12\n"
+@"[max32xxx.cpu] Examination failed\n"
+@"[max32xxx.cpu] Examination failed, GDB will be halted. Polling again in 100ms\n"
+18^done
+(gdb) 
+19+download,{section="rom_start",section-size="512",total-size="728557"}
+19+download,{section="rom_start",section-sent="512",section-size="512",total-sent="512",total-size="728557"}
+19+download,{section="text",section-size="66864",total-size="728557"}
+19+download,{section=".ARM.exidx",section-size="8",total-size="728557"}
+19+download,{section="initlevel",section-size="112",total-size="728557"}
+19+download,{section="device_area",section-size="288",total-size="728557"}
+19+download,{section="sw_isr_table",section-size="896",total-size="728557"}
+19+download,{section="flash_driver_api_area",section-size="24",total-size="728557"}
+19+download,{section="gpio_driver_api_area",section-size="36",total-size="728557"}
+19+download,{section="clock_control_driver_api_area",section-size="28",total-size="728557"}
+19+download,{section="uart_driver_api_area",section-size="76",total-size="728557"}
+19+download,{section="log_const_area",section-size="104",total-size="728557"}
+19+download,{section="log_backend_area",section-size="16",total-size="728557"}
+19+download,{section="zephyr_dbg_info",section-size="65",total-size="728557"}
+19+download,{section="rodata",section-size="5264",total-size="728557"}
+19+download,{section=".ramfunc",section-size="4096",total-size="728557"}
+19+download,{section="datas",section-size="148",total-size="728557"}
+19+download,{section="device_states",section-size="20",total-size="728557"}
+19+download,{section="log_mpsc_pbuf_area",section-size="56",total-size="728557"}
+19+download,{section="log_msg_ptr_area",section-size="4",total-size="728557"}
+19+download,{section="k_heap_area",section-size="20",total-size="728557"}
+19+download,{section="k_sem_area",section-size="32",total-size="728557"}
+19+download,{section=".last_section",section-size="4",total-size="728557"}
+=thread-exited,id="1",group-id="i1"
+=thread-group-exited,id="i1"
+19^error,msg="Remote communication error.  Target disconnected.: Not a directory."
+(gdb) 
+&"\"monitor\" command not supported by this target.\n"
+20^error,msg="\"monitor\" command not supported by this target."
+(gdb) 
+21^done
+(gdb) 
+22^error,msg="The program is not being run."
+(gdb) 
+23^error,msg="You can't do that when your target is `exec'"
+(gdb) 
+^exit

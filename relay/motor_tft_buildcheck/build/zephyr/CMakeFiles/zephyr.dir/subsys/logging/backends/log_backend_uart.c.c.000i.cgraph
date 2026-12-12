@@ -1,0 +1,6253 @@
+Trivially needed symbols: log_backend_uart/648 log_backend_uart_api/641 log_const_log_uart/628
+
+
+Initial Symbol table:
+
+log_format_func_t_get/651 (log_format_func_t_get) @0000000007c77578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: process/636 
+  Calls: 
+log_output_dropped_process/650 (log_output_dropped_process) @0000000007c77460
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: log_backend_std_dropped/543 
+  Calls: 
+__device_dts_ord_57/649 (__device_dts_ord_57) @0000000007cb3980
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: log_backend_uart_init/638 (addr) panic/639 (addr) char_out/635 (addr) 
+  Availability: not-ready
+  Varpool flags: read-only
+log_backend_uart/648 (log_backend_uart) @0000000007c7b400
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition section:._log_backend.static.log_backend_uart_
+  Aux: @0000000001d89da0
+  References: log_backend_uart_api/641 (addr) backend_cb_log_backend_uart/647 (addr) 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+backend_cb_log_backend_uart/647 (backend_cb_log_backend_uart) @0000000007c7b300
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  Aux: @0000000001d89da0
+  References: lbu_cb_ctx/646 (addr) 
+  Referring: log_backend_uart/648 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized
+lbu_cb_ctx/646 (lbu_cb_ctx) @0000000007c7b280
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  Aux: @0000000001d89da0
+  References: lbu_output/644 (addr) lbu_data/645 (addr) 
+  Referring: backend_cb_log_backend_uart/647 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+lbu_data/645 (lbu_data) @0000000007c7b200
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  Aux: @0000000007c7b180
+  References: 
+  Referring: lbu_cb_ctx/646 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized
+lbu_output/644 (lbu_output) @0000000007c7b180
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  Aux: @0000000001d89da0
+  References: char_out/635 (addr) lbu_output_control_block/643 (addr) lbu_buffer/642 (addr) 
+  Referring: lbu_cb_ctx/646 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+lbu_output_control_block/643 (lbu_output_control_block) @0000000007c7b100
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  Aux: @0000000007b40c08
+  References: 
+  Referring: lbu_output/644 (addr) 
+  Availability: not-ready
+  Varpool flags:
+lbu_buffer/642 (lbu_buffer) @0000000007c7b080
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  Aux: @0000000007c7b100
+  References: 
+  Referring: lbu_output/644 (addr) 
+  Availability: not-ready
+  Varpool flags:
+log_backend_uart_api/641 (log_backend_uart_api) @0000000007c7b000
+  Type: variable definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @0000000007c7b400
+  References: process/636 (addr) dropped/640 (addr) panic/639 (addr) log_backend_uart_init/638 (addr) format_set/637 (addr) 
+  Referring: log_backend_uart/648 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+dropped/640 (dropped) @0000000007c77230
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  Aux: @0000000007b40d20
+  References: 
+  Referring: log_backend_uart_api/641 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: log_backend_std_dropped/543 
+panic/639 (panic) @0000000007c77118
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  Aux: @0000000007c77230
+  References: __device_dts_ord_57/649 (addr) 
+  Referring: log_backend_uart_api/641 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: log_backend_std_panic/542 
+log_backend_uart_init/638 (log_backend_uart_init) @0000000007c77000
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  Aux: @0000000007c77118
+  References: __device_dts_ord_57/649 (addr) 
+  Referring: log_backend_uart_api/641 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: log_output_ctx_set/519 
+format_set/637 (format_set) @0000000007b40e38
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  Aux: @0000000007c77000
+  References: 
+  Referring: log_backend_uart_api/641 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: 
+process/636 (process) @0000000007b40d20
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  Aux: @0000000007c7b400
+  References: 
+  Referring: log_backend_uart_api/641 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: log_format_func_t_get/651 log_backend_std_get_flags/541 
+   Indirect callnum speculative call targets: 0
+char_out/635 (char_out) @0000000007b40c08
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  Aux: @0000000001d89da0
+  References: __device_dts_ord_57/649 (addr) 
+  Referring: lbu_output/644 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: pm_device_runtime_put_async/625 uart_poll_out/583 pm_device_runtime_get/623 
+dict_char_out_hex/634 (dict_char_out_hex) @0000000007b40af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_callback/633 (uart_callback) @0000000007b409d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+LOG_HEX_SEP/632 (LOG_HEX_SEP) @0000000007b3cb80
+  Type: variable definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+__log_level/631 (__log_level) @0000000007b3cb00
+  Type: variable definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+__log_current_dynamic_data/630 (__log_current_dynamic_data) @0000000007b3ca00
+  Type: variable definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+__log_current_const_data/629 (__log_current_const_data) @0000000007b3c880
+  Type: variable definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+log_const_log_uart/628 (log_const_log_uart) @0000000007b3c600
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition public section:._log_const.static.log_const_log_uart_
+  Aux: @0000000007c7b000
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+pm_device_runtime_usage/627 (pm_device_runtime_usage) @0000000007b37d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_device_runtime_is_enabled/626 (pm_device_runtime_is_enabled) @0000000007b37c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_device_runtime_put_async/625 (pm_device_runtime_put_async) @0000000007b37af0
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @0000000001d89da0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: char_out/635 
+  Calls: 
+pm_device_runtime_put/624 (pm_device_runtime_put) @0000000007b379d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_device_runtime_get/623 (pm_device_runtime_get) @0000000007b378c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @0000000007b0baf0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: char_out/635 
+  Calls: 
+pm_device_runtime_disable/622 (pm_device_runtime_disable) @0000000007b377a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_device_runtime_enable/621 (pm_device_runtime_enable) @0000000007b37690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_device_runtime_auto_enable/620 (pm_device_runtime_auto_enable) @0000000007b37578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_device_driver_deinit/619 (pm_device_driver_deinit) @0000000007b37460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_device_driver_init/618 (pm_device_driver_init) @0000000007b37348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_device_is_powered/617 (pm_device_is_powered) @0000000007b37230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_device_power_domain_remove/616 (pm_device_power_domain_remove) @0000000007b37118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_device_power_domain_add/615 (pm_device_power_domain_add) @0000000007b37000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_device_on_power_domain/614 (pm_device_on_power_domain) @0000000007b23e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_device_wakeup_is_capable/613 (pm_device_wakeup_is_capable) @0000000007b23d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_device_wakeup_is_enabled/612 (pm_device_wakeup_is_enabled) @0000000007b23c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_device_wakeup_enable/611 (pm_device_wakeup_enable) @0000000007b23af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_device_is_busy/610 (pm_device_is_busy) @0000000007b239d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_device_is_any_busy/609 (pm_device_is_any_busy) @0000000007b238c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_device_busy_clear/608 (pm_device_busy_clear) @0000000007b237a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_device_busy_set/607 (pm_device_busy_set) @0000000007b23690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_device_init_off/606 (pm_device_init_off) @0000000007b23578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_device_init_suspended/605 (pm_device_init_suspended) @0000000007b23460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_device_state_get/604 (pm_device_state_get) @0000000007b23348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_drv_cmd/603 (uart_drv_cmd) @0000000007b23230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_line_ctrl_get/602 (uart_line_ctrl_get) @0000000007b23118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_line_ctrl_set/601 (uart_line_ctrl_set) @0000000007b23000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_rx_disable/600 (uart_rx_disable) @0000000007b15e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_rx_enable_u16/599 (uart_rx_enable_u16) @0000000007b15d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_rx_enable/598 (uart_rx_enable) @0000000007b15c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_tx_abort/597 (uart_tx_abort) @0000000007b15af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_tx_u16/596 (uart_tx_u16) @0000000007b159d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_tx/595 (uart_tx) @0000000007b158c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_irq_update/594 (uart_irq_update) @0000000007b157a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_irq_is_pending/593 (uart_irq_is_pending) @0000000007b15690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_irq_err_disable/592 (uart_irq_err_disable) @0000000007b15578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_irq_err_enable/591 (uart_irq_err_enable) @0000000007b15460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_irq_rx_disable/590 (uart_irq_rx_disable) @0000000007b15348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_irq_rx_enable/589 (uart_irq_rx_enable) @0000000007b15230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_irq_tx_disable/588 (uart_irq_tx_disable) @0000000007b15118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_irq_tx_enable/587 (uart_irq_tx_enable) @0000000007b15000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_config_get/586 (uart_config_get) @0000000007b0be38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_configure/585 (uart_configure) @0000000007b0bd20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_poll_out_u16/584 (uart_poll_out_u16) @0000000007b0bc08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_poll_out/583 (uart_poll_out) @0000000007b0baf0
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @0000000007b37af0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: char_out/635 
+  Calls: z_impl_uart_poll_out/547 
+uart_poll_in_u16/582 (uart_poll_in_u16) @0000000007b0b9d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_poll_in/581 (uart_poll_in) @0000000007b0b8c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_err_check/580 (uart_err_check) @0000000007b0b7a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_drv_cmd/579 (z_impl_uart_drv_cmd) @0000000007b0b690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_line_ctrl_get/578 (z_impl_uart_line_ctrl_get) @0000000007b0b578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_line_ctrl_set/577 (z_impl_uart_line_ctrl_set) @0000000007b0b460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_rx_disable/576 (z_impl_uart_rx_disable) @0000000007b0b348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_rx_buf_rsp_u16/575 (uart_rx_buf_rsp_u16) @0000000007b0b230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_rx_buf_rsp/574 (uart_rx_buf_rsp) @0000000007b0b118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_rx_enable_u16/573 (z_impl_uart_rx_enable_u16) @0000000007b0b000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_rx_enable/572 (z_impl_uart_rx_enable) @0000000007afee38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_tx_abort/571 (z_impl_uart_tx_abort) @0000000007afed20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_tx_u16/570 (z_impl_uart_tx_u16) @0000000007afec08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_tx/569 (z_impl_uart_tx) @0000000007afeaf0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_callback_set/568 (uart_callback_set) @0000000007afe9d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_irq_callback_set/567 (uart_irq_callback_set) @0000000007afe8c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_irq_callback_user_data_set/566 (uart_irq_callback_user_data_set) @0000000007afe7a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_irq_update/565 (z_impl_uart_irq_update) @0000000007afe690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_irq_is_pending/564 (z_impl_uart_irq_is_pending) @0000000007afe578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_irq_err_disable/563 (z_impl_uart_irq_err_disable) @0000000007afe460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_irq_err_enable/562 (z_impl_uart_irq_err_enable) @0000000007afe348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_irq_rx_ready/561 (uart_irq_rx_ready) @0000000007afe230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_irq_tx_complete/560 (uart_irq_tx_complete) @0000000007afe118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_irq_rx_disable/559 (z_impl_uart_irq_rx_disable) @0000000007afe000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_irq_rx_enable/558 (z_impl_uart_irq_rx_enable) @0000000007ae9e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_irq_tx_ready/557 (uart_irq_tx_ready) @0000000007ae9d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_irq_tx_disable/556 (z_impl_uart_irq_tx_disable) @0000000007ae9c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_irq_tx_enable/555 (z_impl_uart_irq_tx_enable) @0000000007ae9af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_fifo_read_u16/554 (uart_fifo_read_u16) @0000000007ae99d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_fifo_read/553 (uart_fifo_read) @0000000007ae98c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_fifo_fill_u16/552 (uart_fifo_fill_u16) @0000000007ae97a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+uart_fifo_fill/551 (uart_fifo_fill) @0000000007ae9690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_config_get/550 (z_impl_uart_config_get) @0000000007ae9578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_configure/549 (z_impl_uart_configure) @0000000007ae9460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_poll_out_u16/548 (z_impl_uart_poll_out_u16) @0000000007ae9348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_poll_out/547 (z_impl_uart_poll_out) @0000000007ae9230
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @0000000007b37af0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: uart_poll_out/583 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+z_impl_uart_poll_in_u16/546 (z_impl_uart_poll_in_u16) @0000000007ae9118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_poll_in/545 (z_impl_uart_poll_in) @0000000007ae9000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_uart_err_check/544 (z_impl_uart_err_check) @0000000007828e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_backend_std_dropped/543 (log_backend_std_dropped) @0000000007828000
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @0000000007b40d20
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: dropped/640 
+  Calls: log_output_dropped_process/650 
+log_backend_std_panic/542 (log_backend_std_panic) @0000000007808e38
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @0000000007c77230
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: panic/639 
+  Calls: log_output_flush/518 
+log_backend_std_get_flags/541 (log_backend_std_get_flags) @0000000007808d20
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @0000000007c7b400
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: process/636 
+  Calls: 
+log_generic/540 (log_generic) @0000000007808c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_log_printf_arg_checker/539 (z_log_printf_arg_checker) @0000000007808af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_source_id/538 (log_source_id) @00000000078089d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_dynamic_source_id/537 (log_dynamic_source_id) @00000000078088c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_const_source_id/536 (log_const_source_id) @00000000078087a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_log_minimal_level_to_char/535 (z_log_minimal_level_to_char) @0000000007808578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_backend_notify/534 (log_backend_notify) @0000000007808348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_backend_format_set/533 (log_backend_format_set) @0000000007808230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_backend_is_active/532 (log_backend_is_active) @0000000007808118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_backend_deactivate/531 (log_backend_deactivate) @0000000007808000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_backend_activate/530 (log_backend_activate) @0000000007ab5e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_backend_count_get/529 (log_backend_count_get) @0000000007ab5d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_backend_get/528 (log_backend_get) @0000000007ab5c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_backend_id_get/527 (log_backend_id_get) @0000000007ab5af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_backend_id_set/526 (log_backend_id_set) @0000000007ab59d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_backend_panic/525 (log_backend_panic) @0000000007ab58c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_backend_dropped/524 (log_backend_dropped) @0000000007ab57a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_backend_msg_process/523 (log_backend_msg_process) @0000000007ab5690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_backend_is_ready/522 (log_backend_is_ready) @0000000007ab5578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_backend_init/521 (log_backend_init) @0000000007ab5460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_output_hostname_set/520 (log_output_hostname_set) @0000000007ab5348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_output_ctx_set/519 (log_output_ctx_set) @0000000007ab5230
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @0000000007c77118
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_backend_uart_init/638 
+  Calls: 
+log_output_flush/518 (log_output_flush) @0000000007ab5118
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @0000000007c77230
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_backend_std_panic/542 
+  Calls: log_output_write/517 
+log_output_write/517 (log_output_write) @0000000007ab5000
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @0000000007c77230
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_output_flush/518 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+k_float_enable/516 (k_float_enable) @0000000007aa1e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_float_disable/515 (k_float_disable) @0000000007aa1d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_str_out/514 (k_str_out) @0000000007aa1c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_poll_signal_raise/513 (k_poll_signal_raise) @0000000007aa1af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_poll_signal_check/512 (k_poll_signal_check) @0000000007aa19d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_poll_signal_reset/511 (k_poll_signal_reset) @0000000007aa18c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_poll_signal_init/510 (k_poll_signal_init) @0000000007aa17a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_poll/509 (k_poll) @0000000007aa1690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_pipe_close/508 (k_pipe_close) @0000000007aa1578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_pipe_reset/507 (k_pipe_reset) @0000000007aa1460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_pipe_read/506 (k_pipe_read) @0000000007aa1348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_pipe_write/505 (k_pipe_write) @0000000007aa1230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_pipe_init/504 (k_pipe_init) @0000000007aa1118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_msgq_num_used_get/503 (k_msgq_num_used_get) @0000000007aa1000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_msgq_get_attrs/502 (k_msgq_get_attrs) @0000000007a11e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_msgq_num_free_get/501 (k_msgq_num_free_get) @0000000007a11d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_msgq_purge/500 (k_msgq_purge) @0000000007a11c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_msgq_peek_at/499 (k_msgq_peek_at) @0000000007a11af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_msgq_peek/498 (k_msgq_peek) @0000000007a119d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_msgq_get/497 (k_msgq_get) @0000000007a118c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_msgq_put_front/496 (k_msgq_put_front) @0000000007a117a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_msgq_put/495 (k_msgq_put) @0000000007a11690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_msgq_alloc_init/494 (k_msgq_alloc_init) @0000000007a11578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_sem_count_get/493 (k_sem_count_get) @0000000007a11460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_sem_reset/492 (k_sem_reset) @0000000007a11348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_sem_give/491 (k_sem_give) @0000000007a11230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_sem_take/490 (k_sem_take) @0000000007a11118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_sem_init/489 (k_sem_init) @0000000007a11000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_condvar_wait/488 (k_condvar_wait) @0000000007a05e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_condvar_broadcast/487 (k_condvar_broadcast) @0000000007a05d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_condvar_signal/486 (k_condvar_signal) @0000000007a05c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_condvar_init/485 (k_condvar_init) @0000000007a05af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_mutex_unlock/484 (k_mutex_unlock) @0000000007a059d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_mutex_lock/483 (k_mutex_lock) @0000000007a058c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_mutex_init/482 (k_mutex_init) @0000000007a057a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_stack_pop/481 (k_stack_pop) @0000000007a05690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_stack_push/480 (k_stack_push) @0000000007a05578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_stack_alloc_init/479 (k_stack_alloc_init) @0000000007a05460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_event_wait_all_safe/478 (k_event_wait_all_safe) @0000000007a05348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_event_wait_safe/477 (k_event_wait_safe) @0000000007a05230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_event_wait_all/476 (k_event_wait_all) @0000000007a05118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_event_wait/475 (k_event_wait) @0000000007a05000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_event_clear/474 (k_event_clear) @00000000079f4e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_event_set_masked/473 (k_event_set_masked) @00000000079f4d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_event_set/472 (k_event_set) @00000000079f4c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_event_post/471 (k_event_post) @00000000079f4af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_event_init/470 (k_event_init) @00000000079f49d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_futex_wake/469 (k_futex_wake) @00000000079f48c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_futex_wait/468 (k_futex_wait) @00000000079f47a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_queue_peek_tail/467 (k_queue_peek_tail) @00000000079f4690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_queue_peek_head/466 (k_queue_peek_head) @00000000079f4578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_queue_is_empty/465 (k_queue_is_empty) @00000000079f4460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_queue_get/464 (k_queue_get) @00000000079f4348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_queue_alloc_prepend/463 (k_queue_alloc_prepend) @00000000079f4230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_queue_alloc_append/462 (k_queue_alloc_append) @00000000079f4118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_queue_cancel_wait/461 (k_queue_cancel_wait) @00000000079f4000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_queue_init/460 (k_queue_init) @00000000079eae38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_uptime_ticks/459 (k_uptime_ticks) @00000000079ead20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_timer_user_data_get/458 (k_timer_user_data_get) @00000000079eac08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_timer_user_data_set/457 (k_timer_user_data_set) @00000000079eaaf0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_timer_remaining_ticks/456 (k_timer_remaining_ticks) @00000000079ea9d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_timer_expires_ticks/455 (k_timer_expires_ticks) @00000000079ea8c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_timer_status_sync/454 (k_timer_status_sync) @00000000079ea7a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_timer_status_get/453 (k_timer_status_get) @00000000079ea690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_timer_stop/452 (k_timer_stop) @00000000079ea578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_timer_start/451 (k_timer_start) @00000000079ea460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_name_copy/450 (k_thread_name_copy) @00000000079ea348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_name_set/449 (k_thread_name_set) @00000000079ea230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_custom_data_get/448 (k_thread_custom_data_get) @00000000079ea118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_custom_data_set/447 (k_thread_custom_data_set) @00000000079ea000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_is_preempt_thread/446 (k_is_preempt_thread) @00000000079dde38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_resume/445 (k_thread_resume) @00000000079ddd20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_suspend/444 (k_thread_suspend) @00000000079ddc08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_reschedule/443 (k_reschedule) @00000000079ddaf0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_absolute_deadline_set/442 (k_thread_absolute_deadline_set) @00000000079dd9d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_deadline_set/441 (k_thread_deadline_set) @00000000079dd8c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_priority_set/440 (k_thread_priority_set) @00000000079dd7a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_priority_get/439 (k_thread_priority_get) @00000000079dd690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_timeout_remaining_ticks/438 (k_thread_timeout_remaining_ticks) @00000000079dd578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_timeout_expires_ticks/437 (k_thread_timeout_expires_ticks) @00000000079dd460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_abort/436 (k_thread_abort) @00000000079dd348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_sched_current_thread_query/435 (k_sched_current_thread_query) @00000000079dd230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_wakeup/434 (k_wakeup) @00000000079dd118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_yield/433 (k_yield) @00000000079dd000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_busy_wait/432 (k_busy_wait) @0000000007994e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_usleep/431 (k_usleep) @0000000007994d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_sleep/430 (k_sleep) @0000000007994c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_join/429 (k_thread_join) @0000000007994af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_stack_space_get/428 (k_thread_stack_space_get) @00000000079949d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_create/427 (k_thread_create) @00000000079948c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_stack_free/426 (k_thread_stack_free) @00000000079947a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_stack_alloc/425 (k_thread_stack_alloc) @0000000007994690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_cpu_atomic_idle/424 (k_cpu_atomic_idle) @0000000007994578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_cpu_idle/423 (k_cpu_idle) @0000000007994460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_mem_slab_num_free_get/422 (k_mem_slab_num_free_get) @0000000007994230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_mem_slab_max_used_get/421 (k_mem_slab_max_used_get) @0000000007994118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_mem_slab_num_used_get/420 (k_mem_slab_num_used_get) @0000000007994000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_k_msgq_num_used_get/419 (z_impl_k_msgq_num_used_get) @000000000796de38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_k_msgq_num_free_get/418 (z_impl_k_msgq_num_free_get) @000000000796dd20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_work_user_queue_thread_get/417 (k_work_user_queue_thread_get) @000000000796daf0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_work_user_submit_to_queue/416 (k_work_user_submit_to_queue) @000000000796d9d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_work_user_is_pending/415 (k_work_user_is_pending) @000000000796d8c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_work_user_init/414 (k_work_user_init) @000000000796d7a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_work_queue_thread_get/413 (k_work_queue_thread_get) @000000000796d578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_work_delayable_remaining_get/412 (k_work_delayable_remaining_get) @000000000796d460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_work_delayable_expires_get/411 (k_work_delayable_expires_get) @000000000796d348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_work_delayable_is_pending/410 (k_work_delayable_is_pending) @000000000796d230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_work_delayable_from_work/409 (k_work_delayable_from_work) @000000000796d118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_work_is_pending/408 (k_work_is_pending) @000000000792be38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_k_sem_count_get/407 (z_impl_k_sem_count_get) @000000000792bc08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_event_test/406 (k_event_test) @000000000792baf0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_k_queue_is_empty/405 (z_impl_k_queue_is_empty) @000000000792b9d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_cycle_get_64/404 (k_cycle_get_64) @000000000792b8c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_cycle_get_32/403 (k_cycle_get_32) @000000000792b7a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_uptime_delta/402 (k_uptime_delta) @000000000792b690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_uptime_seconds/401 (k_uptime_seconds) @000000000792b578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_uptime_get_32/400 (k_uptime_get_32) @000000000792b460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_uptime_get/399 (k_uptime_get) @000000000792b348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_k_timer_user_data_get/398 (z_impl_k_timer_user_data_get) @000000000792b230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_k_timer_user_data_set/397 (z_impl_k_timer_user_data_set) @000000000792b118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_timer_remaining_get/396 (k_timer_remaining_get) @000000000792b000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_k_timer_remaining_ticks/395 (z_impl_k_timer_remaining_ticks) @00000000078f4e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_k_timer_expires_ticks/394 (z_impl_k_timer_expires_ticks) @00000000078f4d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_start/393 (k_thread_start) @00000000078f48c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_k_thread_timeout_remaining_ticks/392 (z_impl_k_thread_timeout_remaining_ticks) @00000000078f47a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_k_thread_timeout_expires_ticks/391 (z_impl_k_thread_timeout_expires_ticks) @00000000078f4690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_current_get/390 (k_current_get) @00000000078f4578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_tls_current/389 (z_tls_current) @00000000078f9580
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: tls-local-exec
+k_is_pre_kernel/388 (k_is_pre_kernel) @00000000078f4460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_msleep/387 (k_msleep) @00000000078f4348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_heap_assign/386 (k_thread_heap_assign) @00000000078f4230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_foreach_unlocked_filter_by_cpu/385 (k_thread_foreach_unlocked_filter_by_cpu) @00000000078f4118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_foreach_filter_by_cpu/384 (k_thread_foreach_filter_by_cpu) @00000000078f4000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_thread_runtime_stats_longest_frame_reset/383 (k_thread_runtime_stats_longest_frame_reset) @00000000078dfe38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_get_finish/382 (ring_buf_get_finish) @00000000078dfd20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_get_claim/381 (ring_buf_get_claim) @00000000078dfc08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_put_finish/380 (ring_buf_put_finish) @00000000078dfaf0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_put_claim/379 (ring_buf_put_claim) @00000000078df9d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_size_get/378 (ring_buf_size_get) @00000000078df8c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_capacity_get/377 (ring_buf_capacity_get) @00000000078df7a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_item_space_get/376 (ring_buf_item_space_get) @00000000078df690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_space_get/375 (ring_buf_space_get) @00000000078df578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_reset/374 (ring_buf_reset) @00000000078df460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_is_empty/373 (ring_buf_is_empty) @00000000078df348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_item_init/372 (ring_buf_item_init) @00000000078df230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_init/371 (ring_buf_init) @00000000078df118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_internal_reset/370 (ring_buf_internal_reset) @00000000078df000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_object_alloc_size/369 (k_object_alloc_size) @00000000078bae38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_object_alloc/368 (k_object_alloc) @00000000078bad20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_object_release/367 (k_object_release) @00000000078bac08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_object_access_grant/366 (k_object_access_grant) @00000000078baaf0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_object_free/365 (k_object_free) @00000000078ba9d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_k_object_alloc_size/364 (z_impl_k_object_alloc_size) @00000000078ba8c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_k_object_alloc/363 (z_impl_k_object_alloc) @00000000078ba7a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_object_is_valid/362 (k_object_is_valid) @00000000078ba690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_object_access_all_grant/361 (k_object_access_all_grant) @00000000078ba578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_k_object_release/360 (z_impl_k_object_release) @00000000078ba460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_object_access_revoke/359 (k_object_access_revoke) @00000000078ba348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_impl_k_object_access_grant/358 (z_impl_k_object_access_grant) @00000000078ba230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_object_create_dynamic/357 (k_object_create_dynamic) @00000000078ba118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_object_create_dynamic_aligned/356 (k_object_create_dynamic_aligned) @00000000078ba000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_object_init/355 (k_object_init) @0000000007895e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+K_KERNEL_STACK_BUFFER/354 (K_KERNEL_STACK_BUFFER) @0000000007895d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_stack_ptr_align/353 (z_stack_ptr_align) @0000000007895af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+irq_disconnect_dynamic/352 (irq_disconnect_dynamic) @00000000078959d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+irq_connect_dynamic/351 (irq_connect_dynamic) @00000000078958c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_spin_release/350 (k_spin_release) @00000000078957a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_spin_unlock/349 (k_spin_unlock) @0000000007895690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_spin_trylock/348 (k_spin_trylock) @0000000007895578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_spin_lock/347 (k_spin_lock) @0000000007895460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_spinlock_validate_post/346 (z_spinlock_validate_post) @0000000007895348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_spinlock_validate_pre/345 (z_spinlock_validate_pre) @0000000007895230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_clock_nanosleep/344 (sys_clock_nanosleep) @0000000007895118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_clock_settime/343 (sys_clock_settime) @0000000007895000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_clock_getrtoffset/342 (sys_clock_getrtoffset) @000000000784be38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_timepoint_expired/341 (sys_timepoint_expired) @000000000784bd20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_timepoint_cmp/340 (sys_timepoint_cmp) @000000000784bc08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__printf_float/339 (__printf_float) @000000000784b8c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_sflist_len/338 (sys_sflist_len) @000000000784b460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_sflist_find_and_remove/337 (sys_sflist_find_and_remove) @000000000784b348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_sflist_remove/336 (sys_sflist_remove) @000000000784b230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_sflist_get/335 (sys_sflist_get) @000000000784b118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_sflist_get_not_empty/334 (sys_sflist_get_not_empty) @000000000784b000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_sflist_insert/333 (sys_sflist_insert) @000000000783fe38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_sflist_merge_sflist/332 (sys_sflist_merge_sflist) @000000000783fd20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_sflist_append_list/331 (sys_sflist_append_list) @000000000783fc08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_sflist_append/330 (sys_sflist_append) @000000000783faf0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_sflist_prepend/329 (sys_sflist_prepend) @000000000783f9d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_sflist_peek_next/328 (sys_sflist_peek_next) @000000000783f8c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_sflist_peek_next_no_check/327 (sys_sflist_peek_next_no_check) @000000000783f7a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_sflist_is_empty/326 (sys_sflist_is_empty) @000000000783f578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_sfnode_flags_set/325 (sys_sfnode_flags_set) @000000000783f348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_sfnode_init/324 (sys_sfnode_init) @000000000783f230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_sfnode_flags_get/323 (sys_sfnode_flags_get) @000000000783f118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_sflist_peek_tail/322 (sys_sflist_peek_tail) @000000000783f000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_sflist_peek_head/321 (sys_sflist_peek_head) @00000000077fbe38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_sflist_tail_set/320 (z_sflist_tail_set) @00000000077fbd20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_sflist_head_set/319 (z_sflist_head_set) @00000000077fbc08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_sfnode_next_set/318 (z_sfnode_next_set) @00000000077fbaf0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_sfnode_next_peek/317 (z_sfnode_next_peek) @00000000077fb9d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_sflist_init/316 (sys_sflist_init) @00000000077fb8c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_log_msg_static_create/315 (z_log_msg_static_create) @00000000077fb348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_log_msg_simple_create_2/314 (z_log_msg_simple_create_2) @00000000077fb230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_log_msg_simple_create_1/313 (z_log_msg_simple_create_1) @00000000077fb118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_log_msg_simple_create_0/312 (z_log_msg_simple_create_0) @00000000077fb000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_msg_get_package/311 (log_msg_get_package) @00000000077b7e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_msg_get_data/310 (log_msg_get_data) @00000000077b7d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_msg_get_tid/309 (log_msg_get_tid) @00000000077b7c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_msg_get_timestamp/308 (log_msg_get_timestamp) @00000000077b7af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_msg_get_source/307 (log_msg_get_source) @00000000077b79d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_msg_get_level/306 (log_msg_get_level) @00000000077b78c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_msg_get_domain/305 (log_msg_get_domain) @00000000077b77a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_msg_generic_get_wlen/304 (log_msg_generic_get_wlen) @00000000077b7690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_msg_get_total_wlen/303 (log_msg_get_total_wlen) @00000000077b7578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_log_item_is_msg/302 (z_log_item_is_msg) @00000000077b7460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_log_msg_runtime_create/301 (z_log_msg_runtime_create) @00000000077b7348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+cbpprintf/300 (cbpprintf) @00000000077b7230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+cbvprintf_tagged_args/299 (cbvprintf_tagged_args) @00000000077b7118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+cbprintf_fsc_package/298 (cbprintf_fsc_package) @00000000077b7000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+cbprintf_package_copy/297 (cbprintf_package_copy) @00000000075dee38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_cbprintf_cpy/296 (z_cbprintf_cpy) @00000000075ded20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_cbprintf_wcpy/295 (z_cbprintf_wcpy) @00000000075dec08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_write64/294 (sys_write64) @00000000075de9d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_read64/293 (sys_read64) @00000000075de8c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_write32/292 (sys_write32) @00000000075de7a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_read32/291 (sys_read32) @00000000075de690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_write16/290 (sys_write16) @00000000075de578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_read16/289 (sys_read16) @00000000075de460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_write8/288 (sys_write8) @00000000075de348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_read8/287 (sys_read8) @00000000075de230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_bitfield_test_and_clear_bit/286 (sys_bitfield_test_and_clear_bit) @00000000075de118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_bitfield_test_and_set_bit/285 (sys_bitfield_test_and_set_bit) @00000000075de000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_test_and_clear_bit/284 (sys_test_and_clear_bit) @00000000075bde38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_test_and_set_bit/283 (sys_test_and_set_bit) @00000000075bdd20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_bitfield_test_bit/282 (sys_bitfield_test_bit) @00000000075bdc08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_bitfield_clear_bit/281 (sys_bitfield_clear_bit) @00000000075bdaf0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_bitfield_set_bit/280 (sys_bitfield_set_bit) @00000000075bd9d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_clear_bits/279 (sys_clear_bits) @00000000075bd8c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_set_bits/278 (sys_set_bits) @00000000075bd7a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_test_bit/277 (sys_test_bit) @00000000075bd690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_clear_bit/276 (sys_clear_bit) @00000000075bd578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_set_bit/275 (sys_set_bit) @00000000075bd460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+arch_irq_unlocked/274 (arch_irq_unlocked) @00000000075bd348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+arch_irq_unlock/273 (arch_irq_unlock) @00000000075bd230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+arch_irq_lock/272 (arch_irq_lock) @00000000075bd118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_CheckChar/271 (ITM_CheckChar) @00000000075bd000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_ReceiveChar/270 (ITM_ReceiveChar) @00000000075a6e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_SendChar/269 (ITM_SendChar) @00000000075a6d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SysTick_Config/268 (SysTick_Config) @00000000075a6c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SCB_GetFPUType/267 (SCB_GetFPUType) @00000000075a6af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Load/266 (ARM_MPU_Load) @00000000075a69d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_OrderedMemcpy/265 (ARM_MPU_OrderedMemcpy) @00000000075a68c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegionEx/264 (ARM_MPU_SetRegionEx) @00000000075a67a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegion/263 (ARM_MPU_SetRegion) @00000000075a6690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_ClrRegion/262 (ARM_MPU_ClrRegion) @00000000075a6578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Disable/261 (ARM_MPU_Disable) @00000000075a6460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Enable/260 (ARM_MPU_Enable) @00000000075a6348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SystemReset/259 (__NVIC_SystemReset) @00000000075a6230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetVector/258 (__NVIC_GetVector) @00000000075a6118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetVector/257 (__NVIC_SetVector) @00000000075a6000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_DecodePriority/256 (NVIC_DecodePriority) @0000000007538e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_EncodePriority/255 (NVIC_EncodePriority) @0000000007538d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriority/254 (__NVIC_GetPriority) @0000000007538c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriority/253 (__NVIC_SetPriority) @0000000007538af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetActive/252 (__NVIC_GetActive) @00000000075389d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_ClearPendingIRQ/251 (__NVIC_ClearPendingIRQ) @00000000075388c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPendingIRQ/250 (__NVIC_SetPendingIRQ) @00000000075387a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPendingIRQ/249 (__NVIC_GetPendingIRQ) @0000000007538690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_DisableIRQ/248 (__NVIC_DisableIRQ) @0000000007538578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetEnableIRQ/247 (__NVIC_GetEnableIRQ) @0000000007538460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_EnableIRQ/246 (__NVIC_EnableIRQ) @0000000007538348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriorityGrouping/245 (__NVIC_GetPriorityGrouping) @0000000007538230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriorityGrouping/244 (__NVIC_SetPriorityGrouping) @0000000007538118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FAULTMASK/243 (__set_FAULTMASK) @0000000007538000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FAULTMASK/242 (__get_FAULTMASK) @0000000007529e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI_MAX/241 (__set_BASEPRI_MAX) @0000000007529d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI/240 (__set_BASEPRI) @0000000007529c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_BASEPRI/239 (__get_BASEPRI) @0000000007529af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PRIMASK/238 (__set_PRIMASK) @00000000075299d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PRIMASK/237 (__get_PRIMASK) @00000000075298c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_MSP/236 (__set_MSP) @00000000075297a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_MSP/235 (__get_MSP) @0000000007529690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PSP/234 (__set_PSP) @0000000007529578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PSP/233 (__get_PSP) @0000000007529460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_xPSR/232 (__get_xPSR) @0000000007529348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_APSR/231 (__get_APSR) @0000000007529230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_IPSR/230 (__get_IPSR) @0000000007529118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_CONTROL/229 (__set_CONTROL) @0000000007529000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_CONTROL/228 (__get_CONTROL) @0000000007519e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMMLA/227 (__SMMLA) @0000000007519d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTAB16_RORn/226 (__SXTAB16_RORn) @0000000007519c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTB16_RORn/225 (__SXTB16_RORn) @0000000007519af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FPSCR/224 (__set_FPSCR) @00000000075199d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FPSCR/223 (__get_FPSCR) @00000000075198c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_fault_irq/222 (__disable_fault_irq) @00000000075197a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__enable_fault_irq/221 (__enable_fault_irq) @0000000007519690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_irq/220 (__disable_irq) @0000000007519578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__enable_irq/219 (__enable_irq) @0000000007519460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRT/218 (__STRT) @0000000007519348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRHT/217 (__STRHT) @0000000007519230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRBT/216 (__STRBT) @0000000007519118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRT/215 (__LDRT) @0000000007519000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRHT/214 (__LDRHT) @000000000750be38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRBT/213 (__LDRBT) @000000000750bd20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RRX/212 (__RRX) @000000000750bc08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXW/211 (__STREXW) @000000000750baf0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXW/210 (__LDREXW) @000000000750b9d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXH/209 (__STREXH) @000000000750b8c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXH/208 (__LDREXH) @000000000750b7a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXB/207 (__STREXB) @000000000750b690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXB/206 (__LDREXB) @000000000750b578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLREX/205 (__CLREX) @000000000750b460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLZ/204 (__CLZ) @000000000750b348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RBIT/203 (__RBIT) @000000000750b230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ROR/202 (__ROR) @000000000750b118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REVSH/201 (__REVSH) @000000000750b000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV16/200 (__REV16) @00000000074f3e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV/199 (__REV) @00000000074f3d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DMB/198 (__DMB) @00000000074f3c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DSB/197 (__DSB) @00000000074f3af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ISB/196 (__ISB) @00000000074f39d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlawt/195 (__smlawt) @00000000074f37a8
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlawb/194 (__smlawb) @00000000074f3690
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlatt/193 (__smlatt) @00000000074f3578
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlabt/192 (__smlabt) @00000000074f3460
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlatb/191 (__smlatb) @00000000074f3348
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlabb/190 (__smlabb) @00000000074f3230
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qdbl/189 (__qdbl) @00000000074f3118
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsub/188 (__qsub) @00000000074f3000
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qadd/187 (__qadd) @00000000074e5e38
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ignore_saturation/186 (__ignore_saturation) @00000000074e5d20
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smuadx/185 (__smuadx) @00000000074e5c08
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smuad/184 (__smuad) @00000000074e5af0
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsdx/183 (__smlsdx) @00000000074e59d8
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsd/182 (__smlsd) @00000000074e58c0
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smladx/181 (__smladx) @00000000074e57a8
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlad/180 (__smlad) @00000000074e5690
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usub16/179 (__usub16) @00000000074e5578
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usax/178 (__usax) @00000000074e5460
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uasx/177 (__uasx) @00000000074e5348
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uadd16/176 (__uadd16) @00000000074e5230
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ssub16/175 (__ssub16) @00000000074e5118
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ssax/174 (__ssax) @00000000074e5000
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sasx/173 (__sasx) @00000000074dbe38
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sadd16/172 (__sadd16) @00000000074dbd20
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usub8/171 (__usub8) @00000000074dbc08
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uadd8/170 (__uadd8) @00000000074dbaf0
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ssub8/169 (__ssub8) @00000000074db9d8
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sadd8/168 (__sadd8) @00000000074db8c0
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sel/167 (__sel) @00000000074db7a8
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsldx/166 (__smlsldx) @00000000074db690
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsld/165 (__smlsld) @00000000074db578
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlaldx/164 (__smlaldx) @00000000074db460
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlald/163 (__smlald) @00000000074db348
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usada8/162 (__usada8) @00000000074db230
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usad8/161 (__usad8) @00000000074db118
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smusdx/160 (__smusdx) @00000000074db000
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smusd/159 (__smusd) @00000000074d1e38
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqsub16/158 (__uqsub16) @00000000074d1d20
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqsax/157 (__uqsax) @00000000074d1c08
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqasx/156 (__uqasx) @00000000074d1af0
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqadd16/155 (__uqadd16) @00000000074d19d8
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhsub16/154 (__uhsub16) @00000000074d18c0
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhsax/153 (__uhsax) @00000000074d17a8
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhasx/152 (__uhasx) @00000000074d1690
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhadd16/151 (__uhadd16) @00000000074d1578
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shsub16/150 (__shsub16) @00000000074d1460
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shsax/149 (__shsax) @00000000074d1348
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shasx/148 (__shasx) @00000000074d1230
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shadd16/147 (__shadd16) @00000000074d1118
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsub16/146 (__qsub16) @00000000074d1000
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsax/145 (__qsax) @00000000074c8e38
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qasx/144 (__qasx) @00000000074c8d20
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qadd16/143 (__qadd16) @00000000074c8c08
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqsub8/142 (__uqsub8) @00000000074c8af0
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqadd8/141 (__uqadd8) @00000000074c89d8
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhsub8/140 (__uhsub8) @00000000074c88c0
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhadd8/139 (__uhadd8) @00000000074c87a8
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shsub8/138 (__shsub8) @00000000074c8690
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shadd8/137 (__shadd8) @00000000074c8578
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsub8/136 (__qsub8) @00000000074c8460
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qadd8/135 (__qadd8) @00000000074c8348
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uxtb16/134 (__uxtb16) @00000000074c8230
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uxtab16/133 (__uxtab16) @00000000074c8118
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sxtb16/132 (__sxtb16) @00000000074c8000
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sxtab16/131 (__sxtab16) @000000000747de38
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrrc2/130 (__arm_mrrc2) @000000000747dd20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcrr2/129 (__arm_mcrr2) @000000000747dc08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrrc/128 (__arm_mrrc) @000000000747daf0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcrr/127 (__arm_mcrr) @000000000747d9d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrc2/126 (__arm_mrc2) @000000000747d8c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcr2/125 (__arm_mcr2) @000000000747d7a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stc2l/124 (__arm_stc2l) @000000000747d690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stc2/123 (__arm_stc2) @000000000747d578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldc2l/122 (__arm_ldc2l) @000000000747d460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldc2/121 (__arm_ldc2) @000000000747d348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_cdp2/120 (__arm_cdp2) @000000000747d230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrc/119 (__arm_mrc) @000000000747d118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcr/118 (__arm_mcr) @000000000747d000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stcl/117 (__arm_stcl) @000000000741ee38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stc/116 (__arm_stc) @000000000741ed20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldcl/115 (__arm_ldcl) @000000000741ec08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldc/114 (__arm_ldc) @000000000741eaf0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_cdp/113 (__arm_cdp) @000000000741e9d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+find_lsb_set/112 (find_lsb_set) @000000000741e8c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+find_msb_set/111 (find_msb_set) @000000000741e7a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+arch_nop/110 (arch_nop) @000000000741e690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+arch_k_cycle_get_64/109 (arch_k_cycle_get_64) @000000000741e578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+arch_k_cycle_get_32/108 (arch_k_cycle_get_32) @000000000741e460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+arch_isr_direct_footer/107 (arch_isr_direct_footer) @000000000741e348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+arch_isr_direct_header/106 (arch_isr_direct_header) @000000000741e230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+device_get_by_dt_nodelabel/105 (device_get_by_dt_nodelabel) @000000000741e000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+device_deinit/104 (device_deinit) @00000000073ece38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+device_init/103 (device_init) @00000000073ecd20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+device_is_ready/102 (device_is_ready) @00000000073ecc08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+device_get_binding/101 (device_get_binding) @00000000073ecaf0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_is_user_context/100 (k_is_user_context) @00000000073ec9d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_syscall_trap/99 (z_syscall_trap) @00000000073ec8c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+device_from_handle/98 (device_from_handle) @0000000006f8f7a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+device_handle_get/97 (device_handle_get) @0000000006f8f690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_mem_unmap/96 (k_mem_unmap) @0000000006f8f230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_mem_map/95 (k_mem_map) @0000000006f8f118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_mem_virt_addr/94 (k_mem_virt_addr) @0000000006f5de38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_mem_phys_addr/93 (k_mem_phys_addr) @0000000006f5dd20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_state_in_constraints/92 (pm_state_in_constraints) @0000000006f5dc08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_state_get/91 (pm_state_get) @0000000006f5daf0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_state_cpu_get_all/90 (pm_state_cpu_get_all) @0000000006f5d9d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+arch_num_cpus/89 (arch_num_cpus) @0000000006eb6460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+arch_proc_id/88 (arch_proc_id) @0000000006eb6348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+arch_curr_cpu/87 (arch_curr_cpu) @0000000006eb6230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+rb_walk/86 (rb_walk) @0000000006e7de38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+rb_get_max/85 (rb_get_max) @0000000006e7dd20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+rb_get_min/84 (rb_get_min) @0000000006e7dc08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_find_and_remove/83 (sys_slist_find_and_remove) @0000000006e7d9d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_len/82 (sys_slist_len) @0000000006e7d8c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_find/81 (sys_slist_find) @0000000006e7d7a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_remove/80 (sys_slist_remove) @0000000006e7d690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_get/79 (sys_slist_get) @0000000006e7d578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_get_not_empty/78 (sys_slist_get_not_empty) @0000000006e7d460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_insert/77 (sys_slist_insert) @0000000006e7d348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_merge_slist/76 (sys_slist_merge_slist) @0000000006e7d230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_append_list/75 (sys_slist_append_list) @0000000006e7d118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_append/74 (sys_slist_append) @0000000006e7d000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_prepend/73 (sys_slist_prepend) @0000000006e74e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_peek_next/72 (sys_slist_peek_next) @0000000006e74d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_peek_next_no_check/71 (sys_slist_peek_next_no_check) @0000000006e74c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_is_empty/70 (sys_slist_is_empty) @0000000006e749d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_peek_tail/69 (sys_slist_peek_tail) @0000000006e747a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_peek_head/68 (sys_slist_peek_head) @0000000006e74690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_slist_tail_set/67 (z_slist_tail_set) @0000000006e74578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_slist_head_set/66 (z_slist_head_set) @0000000006e74460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_snode_next_set/65 (z_snode_next_set) @0000000006e74348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_snode_next_peek/64 (z_snode_next_peek) @0000000006e74230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_init/63 (sys_slist_init) @0000000006e74118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_heap_validate/62 (sys_heap_validate) @0000000006e46af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_dlist_len/61 (sys_dlist_len) @0000000006e469d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_dlist_get/60 (sys_dlist_get) @0000000006e467a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_dlist_remove/59 (sys_dlist_remove) @0000000006e46690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_dlist_dequeue/58 (sys_dlist_dequeue) @0000000006e46578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_dlist_insert_at/57 (sys_dlist_insert_at) @0000000006e46460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_dlist_insert/56 (sys_dlist_insert) @0000000006e46348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_dlist_prepend/55 (sys_dlist_prepend) @0000000006e46230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_dlist_append/54 (sys_dlist_append) @0000000006e46118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_dlist_peek_tail/53 (sys_dlist_peek_tail) @0000000006e46000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_dlist_peek_prev/52 (sys_dlist_peek_prev) @0000000006e33e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_dlist_peek_prev_no_check/51 (sys_dlist_peek_prev_no_check) @0000000006e33d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_dlist_peek_next/50 (sys_dlist_peek_next) @0000000006e33c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_dlist_peek_next_no_check/49 (sys_dlist_peek_next_no_check) @0000000006e33af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_dlist_peek_head_not_empty/48 (sys_dlist_peek_head_not_empty) @0000000006e339d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_dlist_peek_head/47 (sys_dlist_peek_head) @0000000006e338c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_dlist_has_multiple_nodes/46 (sys_dlist_has_multiple_nodes) @0000000006e337a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_dlist_is_empty/45 (sys_dlist_is_empty) @0000000006e33690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_dlist_is_tail/44 (sys_dlist_is_tail) @0000000006e33578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_dlist_is_head/43 (sys_dlist_is_head) @0000000006e33460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_dnode_is_linked/42 (sys_dnode_is_linked) @0000000006e33348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_dnode_init/41 (sys_dnode_init) @0000000006e33230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_dlist_init/40 (sys_dlist_init) @0000000006e33118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+atomic_set_bit_to/39 (atomic_set_bit_to) @0000000006e33000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+atomic_set_bit/38 (atomic_set_bit) @0000000006e28e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+atomic_clear_bit/37 (atomic_clear_bit) @0000000006e28d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+atomic_test_and_set_bit/36 (atomic_test_and_set_bit) @0000000006e28c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+atomic_test_and_clear_bit/35 (atomic_test_and_clear_bit) @0000000006e28af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+atomic_test_bit/34 (atomic_test_bit) @0000000006e289d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+atomic_nand/33 (atomic_nand) @0000000006e28690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+atomic_and/32 (atomic_and) @0000000006e28578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+atomic_xor/31 (atomic_xor) @0000000006e28460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+atomic_or/30 (atomic_or) @0000000006e28348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+atomic_ptr_clear/29 (atomic_ptr_clear) @0000000006e28230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+atomic_clear/28 (atomic_clear) @0000000006e28118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+atomic_ptr_set/27 (atomic_ptr_set) @0000000006e28000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+atomic_set/26 (atomic_set) @0000000006e06e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+atomic_ptr_get/25 (atomic_ptr_get) @0000000006e06d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+atomic_get/24 (atomic_get) @0000000006e06c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+atomic_dec/23 (atomic_dec) @0000000006e06af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+atomic_inc/22 (atomic_inc) @0000000006e069d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+atomic_sub/21 (atomic_sub) @0000000006e068c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+atomic_add/20 (atomic_add) @0000000006e067a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+atomic_ptr_cas/19 (atomic_ptr_cas) @0000000006e06690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+atomic_cas/18 (atomic_cas) @0000000006e06578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+arch_cohere_stacks/17 (arch_cohere_stacks) @0000000006e06460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+arch_mem_coherent/16 (arch_mem_coherent) @0000000006e06348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_count_bits/15 (sys_count_bits) @000000000680fe38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+util_eq/14 (util_eq) @000000000680fd20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+util_memeq/13 (util_memeq) @000000000680fc08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+mem_xor_128/12 (mem_xor_128) @000000000680faf0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+mem_xor_32/11 (mem_xor_32) @000000000680f9d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+mem_xor_n/10 (mem_xor_n) @000000000680f8c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sign_extend_64/9 (sign_extend_64) @000000000680f7a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sign_extend/8 (sign_extend) @000000000680f690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+bin2bcd/7 (bin2bcd) @000000000680f578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+bcd2bin/6 (bcd2bin) @000000000680f460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+byteswp/5 (byteswp) @000000000680f348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+bytecpy/4 (bytecpy) @000000000680f230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+arithmetic_shift_right/3 (arithmetic_shift_right) @000000000680f118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+is_null_no_warn/2 (is_null_no_warn) @000000000680f000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+is_power_of_two/1 (is_power_of_two) @0000000006278e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+errno/0 (errno) @0000000006225d80
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: tls-local-exec
+
+Removing unused symbols: dict_char_out_hex/634 uart_callback/633 LOG_HEX_SEP/632 __log_level/631 __log_current_dynamic_data/630 __log_current_const_data/629 pm_device_runtime_usage/627 pm_device_runtime_is_enabled/626 pm_device_runtime_put/624 pm_device_runtime_disable/622 pm_device_runtime_enable/621 pm_device_runtime_auto_enable/620 pm_device_driver_deinit/619 pm_device_driver_init/618 pm_device_is_powered/617 pm_device_power_domain_remove/616 pm_device_power_domain_add/615 pm_device_on_power_domain/614 pm_device_wakeup_is_capable/613 pm_device_wakeup_is_enabled/612 pm_device_wakeup_enable/611 pm_device_is_busy/610 pm_device_is_any_busy/609 pm_device_busy_clear/608 pm_device_busy_set/607 pm_device_init_off/606 pm_device_init_suspended/605 pm_device_state_get/604 uart_drv_cmd/603 uart_line_ctrl_get/602 uart_line_ctrl_set/601 uart_rx_disable/600 uart_rx_enable_u16/599 uart_rx_enable/598 uart_tx_abort/597 uart_tx_u16/596 uart_tx/595 uart_irq_update/594 uart_irq_is_pending/593 uart_irq_err_disable/592 uart_irq_err_enable/591 uart_irq_rx_disable/590 uart_irq_rx_enable/589 uart_irq_tx_disable/588 uart_irq_tx_enable/587 uart_config_get/586 uart_configure/585 uart_poll_out_u16/584 uart_poll_in_u16/582 uart_poll_in/581 uart_err_check/580 z_impl_uart_drv_cmd/579 z_impl_uart_line_ctrl_get/578 z_impl_uart_line_ctrl_set/577 z_impl_uart_rx_disable/576 uart_rx_buf_rsp_u16/575 uart_rx_buf_rsp/574 z_impl_uart_rx_enable_u16/573 z_impl_uart_rx_enable/572 z_impl_uart_tx_abort/571 z_impl_uart_tx_u16/570 z_impl_uart_tx/569 uart_callback_set/568 uart_irq_callback_set/567 uart_irq_callback_user_data_set/566 z_impl_uart_irq_update/565 z_impl_uart_irq_is_pending/564 z_impl_uart_irq_err_disable/563 z_impl_uart_irq_err_enable/562 uart_irq_rx_ready/561 uart_irq_tx_complete/560 z_impl_uart_irq_rx_disable/559 z_impl_uart_irq_rx_enable/558 uart_irq_tx_ready/557 z_impl_uart_irq_tx_disable/556 z_impl_uart_irq_tx_enable/555 uart_fifo_read_u16/554 uart_fifo_read/553 uart_fifo_fill_u16/552 uart_fifo_fill/551 z_impl_uart_config_get/550 z_impl_uart_configure/549 z_impl_uart_poll_out_u16/548 z_impl_uart_poll_in_u16/546 z_impl_uart_poll_in/545 z_impl_uart_err_check/544 log_generic/540 z_log_printf_arg_checker/539 log_source_id/538 log_dynamic_source_id/537 log_const_source_id/536 z_log_minimal_level_to_char/535 log_backend_notify/534 log_backend_format_set/533 log_backend_is_active/532 log_backend_deactivate/531 log_backend_activate/530 log_backend_count_get/529 log_backend_get/528 log_backend_id_get/527 log_backend_id_set/526 log_backend_panic/525 log_backend_dropped/524 log_backend_msg_process/523 log_backend_is_ready/522 log_backend_init/521 log_output_hostname_set/520 k_float_enable/516 k_float_disable/515 k_str_out/514 k_poll_signal_raise/513 k_poll_signal_check/512 k_poll_signal_reset/511 k_poll_signal_init/510 k_poll/509 k_pipe_close/508 k_pipe_reset/507 k_pipe_read/506 k_pipe_write/505 k_pipe_init/504 k_msgq_num_used_get/503 k_msgq_get_attrs/502 k_msgq_num_free_get/501 k_msgq_purge/500 k_msgq_peek_at/499 k_msgq_peek/498 k_msgq_get/497 k_msgq_put_front/496 k_msgq_put/495 k_msgq_alloc_init/494 k_sem_count_get/493 k_sem_reset/492 k_sem_give/491 k_sem_take/490 k_sem_init/489 k_condvar_wait/488 k_condvar_broadcast/487 k_condvar_signal/486 k_condvar_init/485 k_mutex_unlock/484 k_mutex_lock/483 k_mutex_init/482 k_stack_pop/481 k_stack_push/480 k_stack_alloc_init/479 k_event_wait_all_safe/478 k_event_wait_safe/477 k_event_wait_all/476 k_event_wait/475 k_event_clear/474 k_event_set_masked/473 k_event_set/472 k_event_post/471 k_event_init/470 k_futex_wake/469 k_futex_wait/468 k_queue_peek_tail/467 k_queue_peek_head/466 k_queue_is_empty/465 k_queue_get/464 k_queue_alloc_prepend/463 k_queue_alloc_append/462 k_queue_cancel_wait/461 k_queue_init/460 k_uptime_ticks/459 k_timer_user_data_get/458 k_timer_user_data_set/457 k_timer_remaining_ticks/456 k_timer_expires_ticks/455 k_timer_status_sync/454 k_timer_status_get/453 k_timer_stop/452 k_timer_start/451 k_thread_name_copy/450 k_thread_name_set/449 k_thread_custom_data_get/448 k_thread_custom_data_set/447 k_is_preempt_thread/446 k_thread_resume/445 k_thread_suspend/444 k_reschedule/443 k_thread_absolute_deadline_set/442 k_thread_deadline_set/441 k_thread_priority_set/440 k_thread_priority_get/439 k_thread_timeout_remaining_ticks/438 k_thread_timeout_expires_ticks/437 k_thread_abort/436 k_sched_current_thread_query/435 k_wakeup/434 k_yield/433 k_busy_wait/432 k_usleep/431 k_sleep/430 k_thread_join/429 k_thread_stack_space_get/428 k_thread_create/427 k_thread_stack_free/426 k_thread_stack_alloc/425 k_cpu_atomic_idle/424 k_cpu_idle/423 k_mem_slab_num_free_get/422 k_mem_slab_max_used_get/421 k_mem_slab_num_used_get/420 z_impl_k_msgq_num_used_get/419 z_impl_k_msgq_num_free_get/418 k_work_user_queue_thread_get/417 k_work_user_submit_to_queue/416 k_work_user_is_pending/415 k_work_user_init/414 k_work_queue_thread_get/413 k_work_delayable_remaining_get/412 k_work_delayable_expires_get/411 k_work_delayable_is_pending/410 k_work_delayable_from_work/409 k_work_is_pending/408 z_impl_k_sem_count_get/407 k_event_test/406 z_impl_k_queue_is_empty/405 k_cycle_get_64/404 k_cycle_get_32/403 k_uptime_delta/402 k_uptime_seconds/401 k_uptime_get_32/400 k_uptime_get/399 z_impl_k_timer_user_data_get/398 z_impl_k_timer_user_data_set/397 k_timer_remaining_get/396 z_impl_k_timer_remaining_ticks/395 z_impl_k_timer_expires_ticks/394 k_thread_start/393 z_impl_k_thread_timeout_remaining_ticks/392 z_impl_k_thread_timeout_expires_ticks/391 k_current_get/390 z_tls_current/389 k_is_pre_kernel/388 k_msleep/387 k_thread_heap_assign/386 k_thread_foreach_unlocked_filter_by_cpu/385 k_thread_foreach_filter_by_cpu/384 k_thread_runtime_stats_longest_frame_reset/383 ring_buf_get_finish/382 ring_buf_get_claim/381 ring_buf_put_finish/380 ring_buf_put_claim/379 ring_buf_size_get/378 ring_buf_capacity_get/377 ring_buf_item_space_get/376 ring_buf_space_get/375 ring_buf_reset/374 ring_buf_is_empty/373 ring_buf_item_init/372 ring_buf_init/371 ring_buf_internal_reset/370 k_object_alloc_size/369 k_object_alloc/368 k_object_release/367 k_object_access_grant/366 k_object_free/365 z_impl_k_object_alloc_size/364 z_impl_k_object_alloc/363 k_object_is_valid/362 k_object_access_all_grant/361 z_impl_k_object_release/360 k_object_access_revoke/359 z_impl_k_object_access_grant/358 k_object_create_dynamic/357 k_object_create_dynamic_aligned/356 k_object_init/355 K_KERNEL_STACK_BUFFER/354 z_stack_ptr_align/353 irq_disconnect_dynamic/352 irq_connect_dynamic/351 k_spin_release/350 k_spin_unlock/349 k_spin_trylock/348 k_spin_lock/347 z_spinlock_validate_post/346 z_spinlock_validate_pre/345 sys_clock_nanosleep/344 sys_clock_settime/343 sys_clock_getrtoffset/342 sys_timepoint_expired/341 sys_timepoint_cmp/340 __printf_float/339 sys_sflist_len/338 sys_sflist_find_and_remove/337 sys_sflist_remove/336 sys_sflist_get/335 sys_sflist_get_not_empty/334 sys_sflist_insert/333 sys_sflist_merge_sflist/332 sys_sflist_append_list/331 sys_sflist_append/330 sys_sflist_prepend/329 sys_sflist_peek_next/328 sys_sflist_peek_next_no_check/327 sys_sflist_is_empty/326 sys_sfnode_flags_set/325 sys_sfnode_init/324 sys_sfnode_flags_get/323 sys_sflist_peek_tail/322 sys_sflist_peek_head/321 z_sflist_tail_set/320 z_sflist_head_set/319 z_sfnode_next_set/318 z_sfnode_next_peek/317 sys_sflist_init/316 z_log_msg_static_create/315 z_log_msg_simple_create_2/314 z_log_msg_simple_create_1/313 z_log_msg_simple_create_0/312 log_msg_get_package/311 log_msg_get_data/310 log_msg_get_tid/309 log_msg_get_timestamp/308 log_msg_get_source/307 log_msg_get_level/306 log_msg_get_domain/305 log_msg_generic_get_wlen/304 log_msg_get_total_wlen/303 z_log_item_is_msg/302 z_log_msg_runtime_create/301 cbpprintf/300 cbvprintf_tagged_args/299 cbprintf_fsc_package/298 cbprintf_package_copy/297 z_cbprintf_cpy/296 z_cbprintf_wcpy/295 sys_write64/294 sys_read64/293 sys_write32/292 sys_read32/291 sys_write16/290 sys_read16/289 sys_write8/288 sys_read8/287 sys_bitfield_test_and_clear_bit/286 sys_bitfield_test_and_set_bit/285 sys_test_and_clear_bit/284 sys_test_and_set_bit/283 sys_bitfield_test_bit/282 sys_bitfield_clear_bit/281 sys_bitfield_set_bit/280 sys_clear_bits/279 sys_set_bits/278 sys_test_bit/277 sys_clear_bit/276 sys_set_bit/275 arch_irq_unlocked/274 arch_irq_unlock/273 arch_irq_lock/272 ITM_CheckChar/271 ITM_ReceiveChar/270 ITM_SendChar/269 SysTick_Config/268 SCB_GetFPUType/267 ARM_MPU_Load/266 ARM_MPU_OrderedMemcpy/265 ARM_MPU_SetRegionEx/264 ARM_MPU_SetRegion/263 ARM_MPU_ClrRegion/262 ARM_MPU_Disable/261 ARM_MPU_Enable/260 __NVIC_SystemReset/259 __NVIC_GetVector/258 __NVIC_SetVector/257 NVIC_DecodePriority/256 NVIC_EncodePriority/255 __NVIC_GetPriority/254 __NVIC_SetPriority/253 __NVIC_GetActive/252 __NVIC_ClearPendingIRQ/251 __NVIC_SetPendingIRQ/250 __NVIC_GetPendingIRQ/249 __NVIC_DisableIRQ/248 __NVIC_GetEnableIRQ/247 __NVIC_EnableIRQ/246 __NVIC_GetPriorityGrouping/245 __NVIC_SetPriorityGrouping/244 __set_FAULTMASK/243 __get_FAULTMASK/242 __set_BASEPRI_MAX/241 __set_BASEPRI/240 __get_BASEPRI/239 __set_PRIMASK/238 __get_PRIMASK/237 __set_MSP/236 __get_MSP/235 __set_PSP/234 __get_PSP/233 __get_xPSR/232 __get_APSR/231 __get_IPSR/230 __set_CONTROL/229 __get_CONTROL/228 __SMMLA/227 __SXTAB16_RORn/226 __SXTB16_RORn/225 __set_FPSCR/224 __get_FPSCR/223 __disable_fault_irq/222 __enable_fault_irq/221 __disable_irq/220 __enable_irq/219 __STRT/218 __STRHT/217 __STRBT/216 __LDRT/215 __LDRHT/214 __LDRBT/213 __RRX/212 __STREXW/211 __LDREXW/210 __STREXH/209 __LDREXH/208 __STREXB/207 __LDREXB/206 __CLREX/205 __CLZ/204 __RBIT/203 __ROR/202 __REVSH/201 __REV16/200 __REV/199 __DMB/198 __DSB/197 __ISB/196 __smlawt/195 __smlawb/194 __smlatt/193 __smlabt/192 __smlatb/191 __smlabb/190 __qdbl/189 __qsub/188 __qadd/187 __ignore_saturation/186 __smuadx/185 __smuad/184 __smlsdx/183 __smlsd/182 __smladx/181 __smlad/180 __usub16/179 __usax/178 __uasx/177 __uadd16/176 __ssub16/175 __ssax/174 __sasx/173 __sadd16/172 __usub8/171 __uadd8/170 __ssub8/169 __sadd8/168 __sel/167 __smlsldx/166 __smlsld/165 __smlaldx/164 __smlald/163 __usada8/162 __usad8/161 __smusdx/160 __smusd/159 __uqsub16/158 __uqsax/157 __uqasx/156 __uqadd16/155 __uhsub16/154 __uhsax/153 __uhasx/152 __uhadd16/151 __shsub16/150 __shsax/149 __shasx/148 __shadd16/147 __qsub16/146 __qsax/145 __qasx/144 __qadd16/143 __uqsub8/142 __uqadd8/141 __uhsub8/140 __uhadd8/139 __shsub8/138 __shadd8/137 __qsub8/136 __qadd8/135 __uxtb16/134 __uxtab16/133 __sxtb16/132 __sxtab16/131 __arm_mrrc2/130 __arm_mcrr2/129 __arm_mrrc/128 __arm_mcrr/127 __arm_mrc2/126 __arm_mcr2/125 __arm_stc2l/124 __arm_stc2/123 __arm_ldc2l/122 __arm_ldc2/121 __arm_cdp2/120 __arm_mrc/119 __arm_mcr/118 __arm_stcl/117 __arm_stc/116 __arm_ldcl/115 __arm_ldc/114 __arm_cdp/113 find_lsb_set/112 find_msb_set/111 arch_nop/110 arch_k_cycle_get_64/109 arch_k_cycle_get_32/108 arch_isr_direct_footer/107 arch_isr_direct_header/106 device_get_by_dt_nodelabel/105 device_deinit/104 device_init/103 device_is_ready/102 device_get_binding/101 k_is_user_context/100 z_syscall_trap/99 device_from_handle/98 device_handle_get/97 k_mem_unmap/96 k_mem_map/95 k_mem_virt_addr/94 k_mem_phys_addr/93 pm_state_in_constraints/92 pm_state_get/91 pm_state_cpu_get_all/90 arch_num_cpus/89 arch_proc_id/88 arch_curr_cpu/87 rb_walk/86 rb_get_max/85 rb_get_min/84 sys_slist_find_and_remove/83 sys_slist_len/82 sys_slist_find/81 sys_slist_remove/80 sys_slist_get/79 sys_slist_get_not_empty/78 sys_slist_insert/77 sys_slist_merge_slist/76 sys_slist_append_list/75 sys_slist_append/74 sys_slist_prepend/73 sys_slist_peek_next/72 sys_slist_peek_next_no_check/71 sys_slist_is_empty/70 sys_slist_peek_tail/69 sys_slist_peek_head/68 z_slist_tail_set/67 z_slist_head_set/66 z_snode_next_set/65 z_snode_next_peek/64 sys_slist_init/63 sys_heap_validate/62 sys_dlist_len/61 sys_dlist_get/60 sys_dlist_remove/59 sys_dlist_dequeue/58 sys_dlist_insert_at/57 sys_dlist_insert/56 sys_dlist_prepend/55 sys_dlist_append/54 sys_dlist_peek_tail/53 sys_dlist_peek_prev/52 sys_dlist_peek_prev_no_check/51 sys_dlist_peek_next/50 sys_dlist_peek_next_no_check/49 sys_dlist_peek_head_not_empty/48 sys_dlist_peek_head/47 sys_dlist_has_multiple_nodes/46 sys_dlist_is_empty/45 sys_dlist_is_tail/44 sys_dlist_is_head/43 sys_dnode_is_linked/42 sys_dnode_init/41 sys_dlist_init/40 atomic_set_bit_to/39 atomic_set_bit/38 atomic_clear_bit/37 atomic_test_and_set_bit/36 atomic_test_and_clear_bit/35 atomic_test_bit/34 atomic_nand/33 atomic_and/32 atomic_xor/31 atomic_or/30 atomic_ptr_clear/29 atomic_clear/28 atomic_ptr_set/27 atomic_set/26 atomic_ptr_get/25 atomic_get/24 atomic_dec/23 atomic_inc/22 atomic_sub/21 atomic_add/20 atomic_ptr_cas/19 atomic_cas/18 arch_cohere_stacks/17 arch_mem_coherent/16 sys_count_bits/15 util_eq/14 util_memeq/13 mem_xor_128/12 mem_xor_32/11 mem_xor_n/10 sign_extend_64/9 sign_extend/8 bin2bcd/7 bcd2bin/6 byteswp/5 bytecpy/4 arithmetic_shift_right/3 is_null_no_warn/2 is_power_of_two/1 errno/0
+
+Reclaimed Symbol table:
+
+log_format_func_t_get/651 (log_format_func_t_get) @0000000007c77578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: process/636 
+  Calls: 
+log_output_dropped_process/650 (log_output_dropped_process) @0000000007c77460
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: log_backend_std_dropped/543 
+  Calls: 
+__device_dts_ord_57/649 (__device_dts_ord_57) @0000000007cb3980
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: log_backend_uart_init/638 (addr) panic/639 (addr) char_out/635 (addr) 
+  Availability: not-ready
+  Varpool flags: read-only
+log_backend_uart/648 (log_backend_uart) @0000000007c7b400
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition section:._log_backend.static.log_backend_uart_
+  References: log_backend_uart_api/641 (addr) backend_cb_log_backend_uart/647 (addr) 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+backend_cb_log_backend_uart/647 (backend_cb_log_backend_uart) @0000000007c7b300
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: lbu_cb_ctx/646 (addr) 
+  Referring: log_backend_uart/648 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized
+lbu_cb_ctx/646 (lbu_cb_ctx) @0000000007c7b280
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: lbu_output/644 (addr) lbu_data/645 (addr) 
+  Referring: backend_cb_log_backend_uart/647 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+lbu_data/645 (lbu_data) @0000000007c7b200
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: lbu_cb_ctx/646 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized
+lbu_output/644 (lbu_output) @0000000007c7b180
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: char_out/635 (addr) lbu_output_control_block/643 (addr) lbu_buffer/642 (addr) 
+  Referring: lbu_cb_ctx/646 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+lbu_output_control_block/643 (lbu_output_control_block) @0000000007c7b100
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: lbu_output/644 (addr) 
+  Availability: not-ready
+  Varpool flags:
+lbu_buffer/642 (lbu_buffer) @0000000007c7b080
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: lbu_output/644 (addr) 
+  Availability: not-ready
+  Varpool flags:
+log_backend_uart_api/641 (log_backend_uart_api) @0000000007c7b000
+  Type: variable definition analyzed
+  Visibility: semantic_interposition public
+  References: process/636 (addr) dropped/640 (addr) panic/639 (addr) log_backend_uart_init/638 (addr) format_set/637 (addr) 
+  Referring: log_backend_uart/648 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+dropped/640 (dropped) @0000000007c77230
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  References: 
+  Referring: log_backend_uart_api/641 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: log_backend_std_dropped/543 
+panic/639 (panic) @0000000007c77118
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  References: __device_dts_ord_57/649 (addr) 
+  Referring: log_backend_uart_api/641 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: log_backend_std_panic/542 
+log_backend_uart_init/638 (log_backend_uart_init) @0000000007c77000
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  References: __device_dts_ord_57/649 (addr) 
+  Referring: log_backend_uart_api/641 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: log_output_ctx_set/519 
+format_set/637 (format_set) @0000000007b40e38
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  References: 
+  Referring: log_backend_uart_api/641 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: 
+process/636 (process) @0000000007b40d20
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  References: 
+  Referring: log_backend_uart_api/641 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: log_format_func_t_get/651 log_backend_std_get_flags/541 
+   Indirect callnum speculative call targets: 0
+char_out/635 (char_out) @0000000007b40c08
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  References: __device_dts_ord_57/649 (addr) 
+  Referring: lbu_output/644 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: pm_device_runtime_put_async/625 uart_poll_out/583 pm_device_runtime_get/623 
+log_const_log_uart/628 (log_const_log_uart) @0000000007b3c600
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition public section:._log_const.static.log_const_log_uart_
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+pm_device_runtime_put_async/625 (pm_device_runtime_put_async) @0000000007b37af0
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: char_out/635 
+  Calls: 
+pm_device_runtime_get/623 (pm_device_runtime_get) @0000000007b378c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: char_out/635 
+  Calls: 
+uart_poll_out/583 (uart_poll_out) @0000000007b0baf0
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: char_out/635 
+  Calls: z_impl_uart_poll_out/547 
+z_impl_uart_poll_out/547 (z_impl_uart_poll_out) @0000000007ae9230
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: uart_poll_out/583 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+log_backend_std_dropped/543 (log_backend_std_dropped) @0000000007828000
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: dropped/640 
+  Calls: log_output_dropped_process/650 
+log_backend_std_panic/542 (log_backend_std_panic) @0000000007808e38
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: panic/639 
+  Calls: log_output_flush/518 
+log_backend_std_get_flags/541 (log_backend_std_get_flags) @0000000007808d20
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: process/636 
+  Calls: 
+log_output_ctx_set/519 (log_output_ctx_set) @0000000007ab5230
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_backend_uart_init/638 
+  Calls: 
+log_output_flush/518 (log_output_flush) @0000000007ab5118
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_backend_std_panic/542 
+  Calls: log_output_write/517 
+log_output_write/517 (log_output_write) @0000000007ab5000
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_output_flush/518 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+
+
+Initial Symbol table:
+
+log_format_func_t_get/651 (log_format_func_t_get) @0000000007c77578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: process/636 
+  Calls: 
+log_output_dropped_process/650 (log_output_dropped_process) @0000000007c77460
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: log_backend_std_dropped/543 
+  Calls: 
+__device_dts_ord_57/649 (__device_dts_ord_57) @0000000007cb3980
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: log_backend_uart_init/638 (addr) panic/639 (addr) char_out/635 (addr) 
+  Availability: not-ready
+  Varpool flags: read-only
+log_backend_uart/648 (log_backend_uart) @0000000007c7b400
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition section:._log_backend.static.log_backend_uart_
+  References: log_backend_uart_api/641 (addr) backend_cb_log_backend_uart/647 (addr) 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+backend_cb_log_backend_uart/647 (backend_cb_log_backend_uart) @0000000007c7b300
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: lbu_cb_ctx/646 (addr) 
+  Referring: log_backend_uart/648 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized
+lbu_cb_ctx/646 (lbu_cb_ctx) @0000000007c7b280
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: lbu_output/644 (addr) lbu_data/645 (addr) 
+  Referring: backend_cb_log_backend_uart/647 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+lbu_data/645 (lbu_data) @0000000007c7b200
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: lbu_cb_ctx/646 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized
+lbu_output/644 (lbu_output) @0000000007c7b180
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: char_out/635 (addr) lbu_output_control_block/643 (addr) lbu_buffer/642 (addr) 
+  Referring: lbu_cb_ctx/646 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+lbu_output_control_block/643 (lbu_output_control_block) @0000000007c7b100
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: lbu_output/644 (addr) 
+  Availability: not-ready
+  Varpool flags:
+lbu_buffer/642 (lbu_buffer) @0000000007c7b080
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: lbu_output/644 (addr) 
+  Availability: not-ready
+  Varpool flags:
+log_backend_uart_api/641 (log_backend_uart_api) @0000000007c7b000
+  Type: variable definition analyzed
+  Visibility: semantic_interposition public
+  References: process/636 (addr) dropped/640 (addr) panic/639 (addr) log_backend_uart_init/638 (addr) format_set/637 (addr) 
+  Referring: log_backend_uart/648 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+dropped/640 (dropped) @0000000007c77230
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  References: 
+  Referring: log_backend_uart_api/641 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: log_backend_std_dropped/543 
+panic/639 (panic) @0000000007c77118
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  References: __device_dts_ord_57/649 (addr) 
+  Referring: log_backend_uart_api/641 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: log_backend_std_panic/542 
+log_backend_uart_init/638 (log_backend_uart_init) @0000000007c77000
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  References: __device_dts_ord_57/649 (addr) 
+  Referring: log_backend_uart_api/641 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: log_output_ctx_set/519 
+format_set/637 (format_set) @0000000007b40e38
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  References: 
+  Referring: log_backend_uart_api/641 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: 
+process/636 (process) @0000000007b40d20
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  References: 
+  Referring: log_backend_uart_api/641 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: log_format_func_t_get/651 log_backend_std_get_flags/541 
+   Indirect callnum speculative call targets: 0
+char_out/635 (char_out) @0000000007b40c08
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  References: __device_dts_ord_57/649 (addr) 
+  Referring: lbu_output/644 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: pm_device_runtime_put_async/625 uart_poll_out/583 pm_device_runtime_get/623 
+log_const_log_uart/628 (log_const_log_uart) @0000000007b3c600
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition public section:._log_const.static.log_const_log_uart_
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+pm_device_runtime_put_async/625 (pm_device_runtime_put_async) @0000000007b37af0
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: char_out/635 
+  Calls: 
+pm_device_runtime_get/623 (pm_device_runtime_get) @0000000007b378c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: char_out/635 
+  Calls: 
+uart_poll_out/583 (uart_poll_out) @0000000007b0baf0
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: char_out/635 
+  Calls: z_impl_uart_poll_out/547 
+z_impl_uart_poll_out/547 (z_impl_uart_poll_out) @0000000007ae9230
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: uart_poll_out/583 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+log_backend_std_dropped/543 (log_backend_std_dropped) @0000000007828000
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: dropped/640 
+  Calls: log_output_dropped_process/650 
+log_backend_std_panic/542 (log_backend_std_panic) @0000000007808e38
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: panic/639 
+  Calls: log_output_flush/518 
+log_backend_std_get_flags/541 (log_backend_std_get_flags) @0000000007808d20
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: process/636 
+  Calls: 
+log_output_ctx_set/519 (log_output_ctx_set) @0000000007ab5230
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_backend_uart_init/638 
+  Calls: 
+log_output_flush/518 (log_output_flush) @0000000007ab5118
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_backend_std_panic/542 
+  Calls: log_output_write/517 
+log_output_write/517 (log_output_write) @0000000007ab5000
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_output_flush/518 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+log_format_func_t_get/651 (log_format_func_t_get) @0000000007c77578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: process/636 
+  Calls: 
+log_output_dropped_process/650 (log_output_dropped_process) @0000000007c77460
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: log_backend_std_dropped/543 
+  Calls: 
+__device_dts_ord_57/649 (__device_dts_ord_57) @0000000007cb3980
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: log_backend_uart_init/638 (addr) panic/639 (addr) char_out/635 (addr) 
+  Availability: not-ready
+  Varpool flags: read-only
+log_backend_uart/648 (log_backend_uart) @0000000007c7b400
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition section:._log_backend.static.log_backend_uart_
+  References: log_backend_uart_api/641 (addr) backend_cb_log_backend_uart/647 (addr) 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+backend_cb_log_backend_uart/647 (backend_cb_log_backend_uart) @0000000007c7b300
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: lbu_cb_ctx/646 (addr) 
+  Referring: log_backend_uart/648 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized
+lbu_cb_ctx/646 (lbu_cb_ctx) @0000000007c7b280
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: lbu_output/644 (addr) lbu_data/645 (addr) 
+  Referring: backend_cb_log_backend_uart/647 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+lbu_data/645 (lbu_data) @0000000007c7b200
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: lbu_cb_ctx/646 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized
+lbu_output/644 (lbu_output) @0000000007c7b180
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: char_out/635 (addr) lbu_output_control_block/643 (addr) lbu_buffer/642 (addr) 
+  Referring: lbu_cb_ctx/646 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+lbu_output_control_block/643 (lbu_output_control_block) @0000000007c7b100
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: lbu_output/644 (addr) 
+  Availability: not-ready
+  Varpool flags:
+lbu_buffer/642 (lbu_buffer) @0000000007c7b080
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: lbu_output/644 (addr) 
+  Availability: not-ready
+  Varpool flags:
+log_backend_uart_api/641 (log_backend_uart_api) @0000000007c7b000
+  Type: variable definition analyzed
+  Visibility: semantic_interposition public
+  References: process/636 (addr) dropped/640 (addr) panic/639 (addr) log_backend_uart_init/638 (addr) format_set/637 (addr) 
+  Referring: log_backend_uart/648 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+dropped/640 (dropped) @0000000007c77230
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  References: 
+  Referring: log_backend_uart_api/641 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: log_backend_std_dropped/543 
+panic/639 (panic) @0000000007c77118
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  References: __device_dts_ord_57/649 (addr) 
+  Referring: log_backend_uart_api/641 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: log_backend_std_panic/542 
+log_backend_uart_init/638 (log_backend_uart_init) @0000000007c77000
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  References: __device_dts_ord_57/649 (addr) 
+  Referring: log_backend_uart_api/641 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: log_output_ctx_set/519 
+format_set/637 (format_set) @0000000007b40e38
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  References: 
+  Referring: log_backend_uart_api/641 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: 
+process/636 (process) @0000000007b40d20
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  References: 
+  Referring: log_backend_uart_api/641 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: log_format_func_t_get/651 log_backend_std_get_flags/541 
+   Indirect callnum speculative call targets: 0
+char_out/635 (char_out) @0000000007b40c08
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Address is taken.
+  References: __device_dts_ord_57/649 (addr) 
+  Referring: lbu_output/644 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: pm_device_runtime_put_async/625 uart_poll_out/583 pm_device_runtime_get/623 
+log_const_log_uart/628 (log_const_log_uart) @0000000007b3c600
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition public section:._log_const.static.log_const_log_uart_
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+pm_device_runtime_put_async/625 (pm_device_runtime_put_async) @0000000007b37af0
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: char_out/635 
+  Calls: 
+pm_device_runtime_get/623 (pm_device_runtime_get) @0000000007b378c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: char_out/635 
+  Calls: 
+uart_poll_out/583 (uart_poll_out) @0000000007b0baf0
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: char_out/635 
+  Calls: z_impl_uart_poll_out/547 
+z_impl_uart_poll_out/547 (z_impl_uart_poll_out) @0000000007ae9230
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: uart_poll_out/583 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+log_backend_std_dropped/543 (log_backend_std_dropped) @0000000007828000
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: dropped/640 
+  Calls: log_output_dropped_process/650 
+log_backend_std_panic/542 (log_backend_std_panic) @0000000007808e38
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: panic/639 
+  Calls: log_output_flush/518 
+log_backend_std_get_flags/541 (log_backend_std_get_flags) @0000000007808d20
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: process/636 
+  Calls: 
+log_output_ctx_set/519 (log_output_ctx_set) @0000000007ab5230
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_backend_uart_init/638 
+  Calls: 
+log_output_flush/518 (log_output_flush) @0000000007ab5118
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_backend_std_panic/542 
+  Calls: log_output_write/517 
+log_output_write/517 (log_output_write) @0000000007ab5000
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_output_flush/518 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+log_format_func_t_get/651 (log_format_func_t_get) @0000000007c77578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: process/636 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+log_output_dropped_process/650 (log_output_dropped_process) @0000000007c77460
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: dropped/640 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+__device_dts_ord_57/649 (__device_dts_ord_57) @0000000007cb3980
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: char_out/635 (read) char_out/635 (addr) 
+  Availability: not_available
+  Varpool flags: read-only
+log_backend_uart/648 (log_backend_uart) @0000000007c7b400
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition prevailing_def_ironly section:._log_backend.static.log_backend_uart_
+  References: log_backend_uart_api/641 (addr) backend_cb_log_backend_uart/647 (addr) 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+backend_cb_log_backend_uart/647 (backend_cb_log_backend_uart) @0000000007c7b300
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: lbu_cb_ctx/646 (addr) 
+  Referring: log_backend_uart/648 (addr) 
+  Availability: available
+  Varpool flags: initialized
+lbu_cb_ctx/646 (lbu_cb_ctx) @0000000007c7b280
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: lbu_output/644 (addr) lbu_data/645 (addr) 
+  Referring: backend_cb_log_backend_uart/647 (addr) 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+lbu_data/645 (lbu_data) @0000000007c7b200
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: lbu_cb_ctx/646 (addr) 
+  Availability: available
+  Varpool flags: initialized
+lbu_output/644 (lbu_output) @0000000007c7b180
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: char_out/635 (addr) lbu_output_control_block/643 (addr) lbu_buffer/642 (addr) 
+  Referring: lbu_cb_ctx/646 (addr) 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+lbu_output_control_block/643 (lbu_output_control_block) @0000000007c7b100
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: lbu_output/644 (addr) 
+  Availability: available
+  Varpool flags:
+lbu_buffer/642 (lbu_buffer) @0000000007c7b080
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: lbu_output/644 (addr) 
+  Availability: available
+  Varpool flags:
+log_backend_uart_api/641 (log_backend_uart_api) @0000000007c7b000
+  Type: variable definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: process/636 (addr) dropped/640 (addr) panic/639 (addr) log_backend_uart_init/638 (addr) format_set/637 (addr) 
+  Referring: log_backend_uart/648 (addr) 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+dropped/640 (dropped) @0000000007c77230
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  Address is taken.
+  References: 
+  Referring: log_backend_uart_api/641 (addr) 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: log_output_dropped_process/650 (1073741824 (estimated locally),1.00 per call) 
+panic/639 (panic) @0000000007c77118
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  Address is taken.
+  References: 
+  Referring: log_backend_uart_api/641 (addr) 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: log_output_flush/518 (inlined) (1073741824 (estimated locally),1.00 per call) 
+log_backend_uart_init/638 (log_backend_uart_init) @0000000007c77000
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  Address is taken.
+  References: 
+  Referring: log_backend_uart_api/641 (addr) 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn
+  Called by: 
+  Calls: 
+format_set/637 (format_set) @0000000007b40e38
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  Address is taken.
+  References: 
+  Referring: log_backend_uart_api/641 (addr) 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn
+  Called by: 
+  Calls: 
+process/636 (process) @0000000007b40d20
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  Address is taken.
+  References: 
+  Referring: log_backend_uart_api/641 (addr) 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: log_format_func_t_get/651 (1073741824 (estimated locally),1.00 per call) 
+   Indirect call(1073741824 (estimated locally),1.00 per call) num speculative call targets: 0
+char_out/635 (char_out) @0000000007b40c08
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  Address is taken.
+  References: __device_dts_ord_57/649 (read) __device_dts_ord_57/649 (addr) 
+  Referring: lbu_output/644 (addr) 
+  Availability: available
+  Function flags: count:118111600 (estimated locally) body
+  Called by: 
+  Calls: 
+   Indirect call(955630225 (estimated locally),8.09 per call) num speculative call targets: 0
+log_const_log_uart/628 (log_const_log_uart) @0000000007b3c600
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible semantic_interposition public section:._log_const.static.log_const_log_uart_
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+log_output_flush/518 (log_output_flush) @0000000007ab5118
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: 
+  Function log_output_flush/518 is inline copy in panic/639
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local
+  Called by: panic/639 (inlined) (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+   Indirect call(8687547547 (estimated locally),8.09 per call) num speculative call targets: 0
+Trivially needed variables: log_backend_uart/648 log_backend_uart_api/641 log_const_log_uart/628
+Removing variables:
+
+Final Symbol table:
+
+log_format_func_t_get/651 (log_format_func_t_get) @0000000007c77578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+log_output_dropped_process/650 (log_output_dropped_process) @0000000007c77460
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+__device_dts_ord_57/649 (__device_dts_ord_57) @0000000007cb3980
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Varpool flags: read-only
+log_backend_uart/648 (log_backend_uart) @0000000007c7b400
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition prevailing_def_ironly asm_written section:._log_backend.static.log_backend_uart_
+  Aux: @0000000000000001
+  References: log_backend_uart_api/641 (addr) backend_cb_log_backend_uart/647 (addr) 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+backend_cb_log_backend_uart/647 (backend_cb_log_backend_uart) @0000000007c7b300
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.data.backend_cb_log_backend_uart (implicit_section)
+  Aux: @0000000000000001
+  References: lbu_cb_ctx/646 (addr) 
+  Referring: log_backend_uart/648 (addr) 
+  Availability: available
+  Varpool flags: initialized
+lbu_cb_ctx/646 (lbu_cb_ctx) @0000000007c7b280
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.rodata.lbu_cb_ctx (implicit_section)
+  Aux: @0000000000000001
+  References: lbu_output/644 (addr) lbu_data/645 (addr) 
+  Referring: backend_cb_log_backend_uart/647 (addr) 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+lbu_data/645 (lbu_data) @0000000007c7b200
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.bss.lbu_data (implicit_section)
+  Aux: @0000000007c7b180
+  References: 
+  Referring: lbu_cb_ctx/646 (addr) 
+  Availability: available
+  Varpool flags: initialized
+lbu_output/644 (lbu_output) @0000000007c7b180
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.rodata.lbu_output (implicit_section)
+  Aux: @0000000000000001
+  References: char_out/635 (addr) lbu_output_control_block/643 (addr) lbu_buffer/642 (addr) 
+  Referring: lbu_cb_ctx/646 (addr) 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+lbu_output_control_block/643 (lbu_output_control_block) @0000000007c7b100
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.bss.lbu_output_control_block (implicit_section)
+  Aux: @0000000000000001
+  References: 
+  Referring: lbu_output/644 (addr) 
+  Availability: available
+  Varpool flags:
+lbu_buffer/642 (lbu_buffer) @0000000007c7b080
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.bss.lbu_buffer (implicit_section)
+  Aux: @0000000007c7b100
+  References: 
+  Referring: lbu_output/644 (addr) 
+  Availability: available
+  Varpool flags:
+log_backend_uart_api/641 (log_backend_uart_api) @0000000007c7b000
+  Type: variable definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.rodata.log_backend_uart_api (implicit_section)
+  Aux: @0000000007c7b400
+  References: process/636 (addr) dropped/640 (addr) panic/639 (addr) log_backend_uart_init/638 (addr) format_set/637 (addr) 
+  Referring: log_backend_uart/648 (addr) 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+dropped/640 (dropped) @0000000007c77230
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.dropped (implicit_section)
+  Address is taken.
+  References: 
+  Referring: log_backend_uart_api/641 (addr) 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+panic/639 (panic) @0000000007c77118
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.panic (implicit_section)
+  Address is taken.
+  References: 
+  Referring: log_backend_uart_api/641 (addr) 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+log_backend_uart_init/638 (log_backend_uart_init) @0000000007c77000
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.log_backend_uart_init (implicit_section)
+  Address is taken.
+  References: 
+  Referring: log_backend_uart_api/641 (addr) 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn
+  Called by: 
+  Calls: 
+format_set/637 (format_set) @0000000007b40e38
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.format_set (implicit_section)
+  Address is taken.
+  References: 
+  Referring: log_backend_uart_api/641 (addr) 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn
+  Called by: 
+  Calls: 
+process/636 (process) @0000000007b40d20
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.process (implicit_section)
+  Address is taken.
+  References: 
+  Referring: log_backend_uart_api/641 (addr) 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+char_out/635 (char_out) @0000000007b40c08
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.char_out (implicit_section)
+  Address is taken.
+  References: 
+  Referring: lbu_output/644 (addr) 
+  Availability: available
+  Function flags: count:118111600 (estimated locally)
+  Called by: 
+  Calls: 
+log_const_log_uart/628 (log_const_log_uart) @0000000007b3c600
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible semantic_interposition asm_written public section:._log_const.static.log_const_log_uart_
+  Aux: @0000000007c7b000
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known

@@ -1,0 +1,89 @@
+=cmd-param-changed,param="logging enabled",value="on"
+14^done
+(gdb) 
+&"warning: could not convert 'abort' from the host encoding (CP1252) to UTF-32.\nThis normally should not happen, please file a bug report."
+&"\n"
+~"Temporary breakpoint 1 at 0x10008de0\n"
+=breakpoint-created,bkpt={number="1",type="breakpoint",disp="del",enabled="y",addr="0x10008de0",at="<abort+8>",thread-groups=["i1"],times="0",original-location="abort"}
+~"Note: automatically using hardware breakpoints for read-only addresses.\n"
+15^done
+(gdb) 
+~"Temporary breakpoint 2 at 0x10008e70\n"
+=breakpoint-created,bkpt={number="2",type="breakpoint",disp="del",enabled="y",addr="0x10008e70",at="<_exit>",thread-groups=["i1"],times="0",original-location="_exit"}
+16^done
+(gdb) 
+=cmd-param-changed,param="remotetimeout",value="60"
+17^done
+(gdb) 
+@"SWD DPIDR 0x2ba01477\n"
+@"[max32xxx.cpu] halted due to breakpoint, current mode: Thread \n"
+@"xPSR: 0x01000000 pc: 0x0000fff4 msp: 0x2000a900\n"
+18^done
+(gdb) 
+19+download,{section=".text",section-size="41664",total-size="534950"}
+19+download,{section=".text",section-sent="16080",section-size="41664",total-sent="16080",total-size="534950"}
+19+download,{section=".ARM.exidx",section-size="8",total-size="534950"}
+19+download,{section=".data",section-size="2284",total-size="534950"}
+=breakpoint-modified,bkpt={number="1",type="breakpoint",disp="del",enabled="y",addr="0x10008ddc",at="<abort+4>",thread-groups=["i1"],times="0",original-location="abort"}
+19^done,address="0x10000814",load-size="43956",transfer-rate="217464",write-rate="8791"
+(gdb) 
+@"SWD DPIDR 0x2ba01477\n"
+@"[max32xxx.cpu] halted due to breakpoint, current mode: Thread \n"
+@"xPSR: 0x01000000 pc: 0x0000fff4 msp: 0x2000a900\n"
+20^done
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+21^done
+(gdb) 
+22^done,bkpt={number="3",type="breakpoint",disp="del",enabled="y",addr="0x100004ac",func="main",file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\circle\\m4\\src\\main.c",line="128",thread-groups=["i1"],times="0",original-location="-function main"}
+(gdb) 
+23^running
+*running,thread-id="all"
+(gdb) 
+=thread-created,id="2",group-id="i1"
+~"[New Thread 1]\n"
+=breakpoint-modified,bkpt={number="3",type="breakpoint",disp="del",enabled="y",addr="0x100004ac",func="main",file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\circle\\m4\\src\\main.c",line="128",thread-groups=["i1"],times="1",original-location="-function main"}
+~"[Remote target exited]\n"
+=thread-exited,id="1",group-id="i1"
+~"[Switching to Thread 1]\n"
+~"\n"
+~"Thread 2 \"max32xxx.cpu\" hit Temporary breakpoint 3, main () at src/main.c:128\n"
+~"128\t{\n"
+*stopped,reason="breakpoint-hit",disp="del",bkptno="3",frame={addr="0x100004ac",func="main",args=[],file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\circle\\m4\\src\\main.c",line="128",arch="armv7e-m"},thread-id="2",stopped-threads="all"
+=breakpoint-deleted,id="3"
+24^done,thread-ids={thread-id="2"},current-thread-id="2",number-of-threads="1"
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+25^done
+(gdb) 
+26^done,threads=[{id="2",target-id="Thread 1",details="Name: max32xxx.cpu, state: breakpoint",name="max32xxx.cpu",frame={level="0",addr="0x100004ac",func="main",args=[],file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\circle\\m4\\src\\main.c",line="128",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+27^done,stack=[frame={level="0",addr="0x100004ac",func="main",file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\circle\\m4\\src\\main.c",line="128",arch="armv7e-m"}]
+(gdb) 
+28^done,frame={level="0",addr="0x100004ac",func="main",file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\circle\\m4\\src\\main.c",line="128",arch="armv7e-m"}
+(gdb) 
+29^done,thread-ids={thread-id="2"},current-thread-id="2",number-of-threads="1"
+(gdb) 
+30^done,threads=[{id="2",target-id="Thread 1",details="Name: max32xxx.cpu, state: breakpoint",name="max32xxx.cpu",frame={level="0",addr="0x100004ac",func="main",args=[],file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\circle\\m4\\src\\main.c",line="128",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+31^done,name="hover_1a855d108ff7797a51f71fadf1780dbb186f928f6656c08e26137578f897663d",numchild="6",value="{...}",type="mxc_gpio_cfg_t",has_more="0"
+(gdb) 
+32^done,numchild="6",children=[child={name="hover_1a855d108ff7797a51f71fadf1780dbb186f928f6656c08e26137578f897663d.port",exp="port",numchild="40",value="0x200008e0",type="mxc_gpio_regs_t *"},child={name="hover_1a855d108ff7797a51f71fadf1780dbb186f928f6656c08e26137578f897663d.mask",exp="mask",numchild="0",value="1",type="uint32_t"},child={name="hover_1a855d108ff7797a51f71fadf1780dbb186f928f6656c08e26137578f897663d.func",exp="func",numchild="0",value="224",type="mxc_gpio_func_t"},child={name="hover_1a855d108ff7797a51f71fadf1780dbb186f928f6656c08e26137578f897663d.pad",exp="pad",numchild="0",value="8",type="mxc_gpio_pad_t"},child={name="hover_1a855d108ff7797a51f71fadf1780dbb186f928f6656c08e26137578f897663d.vssel",exp="vssel",numchild="0",value="MXC_GPIO_VSSEL_VDDIO",type="mxc_gpio_vssel_t"},child={name="hover_1a855d108ff7797a51f71fadf1780dbb186f928f6656c08e26137578f897663d.drvstr",exp="drvstr",numchild="0",value="32",type="mxc_gpio_drvstr_t"}],has_more="0"
+(gdb) 
+33^running
+*running,thread-id="all"
+(gdb) 
+34^done
+(gdb) 
+~"\nThread "
+~"2 \"max32xxx.cpu\" received signal SIGINT, Interrupt.\n"
+~"MXC_Delay (us=us@entry=500) at C:/analog/cfs/2.3.0/SDK/MAX/Libraries/PeriphDrivers/Source/SYS/mxc_delay.c:243\n"
+~"243\t    while (SysTick->VAL > endtick) {}\n"
+*stopped,reason="signal-received",signal-name="SIGINT",signal-meaning="Interrupt",frame={addr="0x10001c2e",func="MXC_Delay",args=[{name="us",value="500"},{name="us@entry",value="500"}],file="C:/analog/cfs/2.3.0/SDK/MAX/Libraries/PeriphDrivers/Source/SYS/mxc_delay.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\MAX\\Libraries\\PeriphDrivers\\Source\\SYS\\mxc_delay.c",line="243",arch="armv7e-m"},thread-id="2",stopped-threads="all"
+35^done
+(gdb) 
+=thread-exited,id="2",group-id="i1"
+=thread-group-exited,id="i1"
+36^done
+(gdb) 
+^exit

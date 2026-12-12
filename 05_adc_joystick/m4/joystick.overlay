@@ -1,0 +1,49 @@
+/*
+ * Dual-axis joystick on the MAX32690 EvKit.
+ *
+ *   Joystick VRX -> divider -> JH6 pin "0" = AIN0 (P3.0)
+ *   Joystick VRY -> divider -> JH6 pin "1" = AIN1 (P3.1)
+ *   Joystick SW  ->            P2.0 (internal pull-up, pressed = low)
+ *
+ * The ADC full scale is the 1.25 V internal reference and the MAX32690 has
+ * no input scaling, so the 3.3 V joystick outputs must be divided down.
+ *
+ * Applied after the generated board overlay via EXTRA_DTC_OVERLAY_FILE.
+ */
+
+/ {
+	zephyr,user {
+		io-channels = <&adc 0>, <&adc 1>;
+		/* VDDIOH (3.3 V) so a 3.3 V pull-up on the module can't harm the pin */
+		joystick-sw-gpios = <&gpio2 0 (GPIO_ACTIVE_LOW | GPIO_PULL_UP |
+					       MAX32_GPIO_VSEL_VDDIOH)>;
+	};
+};
+
+&adc {
+	status = "okay";
+	pinctrl-0 = <&ain0_p3_0 &ain1_p3_1>;
+	pinctrl-names = "default";
+	#address-cells = <1>;
+	#size-cells = <0>;
+
+	/* X axis */
+	channel@0 {
+		reg = <0>;
+		zephyr,gain = "ADC_GAIN_1";
+		zephyr,reference = "ADC_REF_INTERNAL";
+		zephyr,acquisition-time = <ADC_ACQ_TIME_DEFAULT>;
+		zephyr,resolution = <12>;
+		zephyr,vref-mv = <1250>;
+	};
+
+	/* Y axis */
+	channel@1 {
+		reg = <1>;
+		zephyr,gain = "ADC_GAIN_1";
+		zephyr,reference = "ADC_REF_INTERNAL";
+		zephyr,acquisition-time = <ADC_ACQ_TIME_DEFAULT>;
+		zephyr,resolution = <12>;
+		zephyr,vref-mv = <1250>;
+	};
+};

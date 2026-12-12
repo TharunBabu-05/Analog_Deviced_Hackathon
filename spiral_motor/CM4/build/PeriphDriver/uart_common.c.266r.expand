@@ -1,0 +1,199 @@
+
+;; Function MXC_UART_Common_ReadCharacter (MXC_UART_Common_ReadCharacter, funcdef_no=138, decl_uid=6118, cgraph_uid=139, symbol_order=139)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 21.
+Merging block 6 into block 5...
+Merged blocks 5 and 6.
+Merged 5 and 6 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 4 NOTE_INSN_DELETED)
+(note 4 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 4 3 2 (set (reg/v/f:SI 116 [ uart ])
+        (reg:SI 0 r0 [ uart ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":25:1 -1
+     (nil))
+(note 3 2 6 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 6 3 13 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":27:5 -1
+     (nil))
+(code_label 13 6 7 4 2 (nil) [1 uses])
+(note 7 13 8 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 8 7 9 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":27:52 discrim 1 -1
+     (nil))
+(debug_insn 9 8 10 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":27:46 discrim 1 -1
+     (nil))
+(insn 10 9 11 4 (set (reg:SI 0 r0)
+        (reg/v/f:SI 116 [ uart ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":27:12 discrim 1 -1
+     (nil))
+(call_insn 11 10 12 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_UART_GetRXFIFOAvailable") [flags 0x41]  <function_decl 000001e6ba37d800 MXC_UART_GetRXFIFOAvailable>) [0 MXC_UART_GetRXFIFOAvailable S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":27:12 discrim 1 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 12 11 14 4 (set (reg:SI 114 [ _1 ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":27:12 discrim 1 -1
+     (nil))
+(insn 14 12 15 4 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 114 [ _1 ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":27:46 discrim 1 -1
+     (nil))
+(jump_insn 15 14 16 4 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 13)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":27:46 discrim 1 -1
+     (int_list:REG_BR_PROB 955630228 (nil))
+ -> 13)
+(note 16 15 17 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 17 16 18 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":30:5 -1
+     (nil))
+(insn 18 17 19 5 (set (reg:SI 0 r0)
+        (reg/v/f:SI 116 [ uart ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":30:12 -1
+     (nil))
+(call_insn 19 18 20 5 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_UART_ReadCharacterRaw") [flags 0x41]  <function_decl 000001e6ba37d000 MXC_UART_ReadCharacterRaw>) [0 MXC_UART_ReadCharacterRaw S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":30:12 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 20 19 24 5 (set (reg:SI 115 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":30:12 -1
+     (nil))
+(insn 24 20 25 5 (set (reg/i:SI 0 r0)
+        (reg:SI 115 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":31:1 -1
+     (nil))
+(insn 25 24 0 5 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":31:1 -1
+     (nil))
+
+;; Function MXC_UART_Common_WriteCharacter (MXC_UART_Common_WriteCharacter, funcdef_no=139, decl_uid=6121, cgraph_uid=140, symbol_order=140)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 23.
+Merging block 6 into block 5...
+Merged blocks 5 and 6.
+Merged 5 and 6 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 5 NOTE_INSN_DELETED)
+(note 5 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 5 3 2 (set (reg/v/f:SI 116 [ uart ])
+        (reg:SI 0 r0 [ uart ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":34:1 -1
+     (nil))
+(insn 3 2 4 2 (set (reg/v:SI 117 [ character ])
+        (reg:SI 1 r1 [ character ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":34:1 -1
+     (nil))
+(note 4 3 7 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 7 4 14 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":36:5 -1
+     (nil))
+(code_label 14 7 8 4 5 (nil) [1 uses])
+(note 8 14 9 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 9 8 10 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":36:52 discrim 1 -1
+     (nil))
+(debug_insn 10 9 11 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":36:46 discrim 1 -1
+     (nil))
+(insn 11 10 12 4 (set (reg:SI 0 r0)
+        (reg/v/f:SI 116 [ uart ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":36:12 discrim 1 -1
+     (nil))
+(call_insn 12 11 13 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_UART_GetTXFIFOAvailable") [flags 0x41]  <function_decl 000001e6ba37db00 MXC_UART_GetTXFIFOAvailable>) [0 MXC_UART_GetTXFIFOAvailable S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":36:12 discrim 1 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 13 12 15 4 (set (reg:SI 114 [ _1 ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":36:12 discrim 1 -1
+     (nil))
+(insn 15 13 16 4 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 114 [ _1 ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":36:46 discrim 1 -1
+     (nil))
+(jump_insn 16 15 17 4 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 14)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":36:46 discrim 1 -1
+     (int_list:REG_BR_PROB 955630228 (nil))
+ -> 14)
+(note 17 16 18 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 18 17 19 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":39:5 -1
+     (nil))
+(insn 19 18 20 5 (set (reg:SI 1 r1)
+        (reg/v:SI 117 [ character ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":39:12 -1
+     (nil))
+(insn 20 19 21 5 (set (reg:SI 0 r0)
+        (reg/v/f:SI 116 [ uart ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":39:12 -1
+     (nil))
+(call_insn 21 20 22 5 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_UART_WriteCharacterRaw") [flags 0x41]  <function_decl 000001e6ba37d100 MXC_UART_WriteCharacterRaw>) [0 MXC_UART_WriteCharacterRaw S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":39:12 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:QI (use (reg:SI 1 r1))
+                (nil)))))
+(insn 22 21 26 5 (set (reg:SI 115 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":39:12 -1
+     (nil))
+(insn 26 22 27 5 (set (reg/i:SI 0 r0)
+        (reg:SI 115 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":40:1 -1
+     (nil))
+(insn 27 26 0 5 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/UART/uart_common.c":40:1 -1
+     (nil))

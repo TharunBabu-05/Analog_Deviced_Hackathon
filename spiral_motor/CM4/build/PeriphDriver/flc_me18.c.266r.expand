@@ -1,0 +1,3018 @@
+
+;; Function MXC_FLC_ME18_Flash_Operation (MXC_FLC_ME18_Flash_Operation, funcdef_no=138, decl_uid=8191, cgraph_uid=139, symbol_order=139)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+Edge 2->4 redirected to 7
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Merging block 7 into block 6...
+Merged blocks 6 and 7.
+Merged 6 and 7 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 6 NOTE_INSN_DELETED)
+(note 6 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 6 3 2 (set (reg/v/f:SI 121 [ flc ])
+        (reg:SI 0 r0 [ flc ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":43:1 -1
+     (nil))
+(note 3 2 8 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 8 3 9 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":61:5 -1
+     (nil))
+(insn 9 8 10 2 (set (reg:SI 122)
+        (const_int 1073913856 [0x4002a000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":61:5 -1
+     (nil))
+(insn 10 9 11 2 (set (reg:SI 0 r0)
+        (reg:SI 122)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":61:5 -1
+     (nil))
+(call_insn 11 10 12 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_ICC_Flush") [flags 0x41]  <function_decl 000001a299919000 MXC_ICC_Flush>) [0 MXC_ICC_Flush S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":61:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 12 11 13 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":62:5 -1
+     (nil))
+(insn 13 12 14 2 (set (reg:SI 123)
+        (const_int 1073915904 [0x4002a800])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":62:5 -1
+     (nil))
+(insn 14 13 15 2 (set (reg:SI 0 r0)
+        (reg:SI 123)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":62:5 -1
+     (nil))
+(call_insn 15 14 16 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_ICC_Flush") [flags 0x41]  <function_decl 000001a299919000 MXC_ICC_Flush>) [0 MXC_ICC_Flush S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":62:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 16 15 17 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":65:5 -1
+     (nil))
+(insn 17 16 18 2 (set (reg:SI 124)
+        (const_int 1073909760 [0x40029000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":65:60 -1
+     (nil))
+(insn 18 17 19 2 (set (reg:CC 100 cc)
+        (compare:CC (reg/v/f:SI 121 [ flc ])
+            (reg:SI 124))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":65:60 -1
+     (nil))
+(jump_insn 19 18 20 2 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 46)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":65:60 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 751619284 (nil))
+ -> 46)
+(note 20 19 4 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(insn 4 20 43 4 (set (reg:SI 117 [ iftmp.0_4 ])
+        (const_int 268435456 [0x10000000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":65:60 discrim 1 -1
+     (nil))
+(jump_insn 43 4 44 4 (set (pc)
+        (label_ref 21)) -1
+     (nil)
+ -> 21)
+(barrier 44 43 46)
+(code_label 46 44 45 5 3 (nil) [1 uses])
+(note 45 46 5 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(insn 5 45 21 5 (set (reg:SI 117 [ iftmp.0_4 ])
+        (const_int 271581184 [0x10300000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":65:60 discrim 2 -1
+     (nil))
+(code_label 21 5 22 6 2 (nil) [1 uses])
+(note 22 21 23 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 23 22 24 6 (var_location:SI base (reg:SI 117 [ iftmp.0_4 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":65:14 discrim 4 -1
+     (nil))
+(debug_insn 24 23 25 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":66:5 -1
+     (nil))
+(debug_insn 25 24 26 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":67:5 -1
+     (nil))
+(debug_insn 26 25 27 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":68:5 -1
+     (nil))
+(insn 27 26 28 6 (set (reg/v/f:SI 118 [ line_addr ])
+        (reg:SI 117 [ iftmp.0_4 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":68:15 -1
+     (nil))
+(debug_insn 28 27 29 6 (var_location:SI line_addr (reg/v/f:SI 118 [ line_addr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":68:15 -1
+     (nil))
+(debug_insn 29 28 30 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":69:5 -1
+     (nil))
+(insn 30 29 31 6 (set (reg:SI 114 [ _1 ])
+        (mem/v:SI (reg/v/f:SI 118 [ line_addr ]) [2 *line_addr_9+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":69:12 -1
+     (nil))
+(insn 31 30 32 6 (set (mem/v/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [2 line+0 S4 A32])
+        (reg:SI 114 [ _1 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":69:10 -1
+     (nil))
+(debug_insn 32 31 33 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":70:5 -1
+     (nil))
+(insn 33 32 34 6 (set (reg:SI 115 [ _2 ])
+        (plus:SI (reg:SI 117 [ iftmp.0_4 ])
+            (const_int 16384 [0x4000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":70:35 -1
+     (nil))
+(insn 34 33 35 6 (set (reg/v/f:SI 119 [ line_addr ])
+        (reg:SI 115 [ _2 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":70:15 -1
+     (nil))
+(debug_insn 35 34 36 6 (var_location:SI line_addr (reg/v/f:SI 119 [ line_addr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":70:15 -1
+     (nil))
+(debug_insn 36 35 37 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":71:5 -1
+     (nil))
+(insn 37 36 38 6 (set (reg:SI 116 [ _3 ])
+        (mem/v:SI (reg/v/f:SI 119 [ line_addr ]) [2 *line_addr_11+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":71:12 -1
+     (nil))
+(insn 38 37 39 6 (set (mem/v/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [2 line+0 S4 A32])
+        (reg:SI 116 [ _3 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":71:10 -1
+     (nil))
+(debug_insn 39 38 40 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":72:5 -1
+     (nil))
+(insn 40 39 0 6 (set (reg:SI 120 [ vol.1_13 ])
+        (mem/v/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [2 line+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":72:5 -1
+     (nil))
+
+;; Function MXC_FLC_ME18_GetByAddress (MXC_FLC_ME18_GetByAddress, funcdef_no=139, decl_uid=8198, cgraph_uid=140, symbol_order=140)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+;; Generating RTL for gimple basic block 6
+
+;; Generating RTL for gimple basic block 7
+
+;; Generating RTL for gimple basic block 8
+
+;; Generating RTL for gimple basic block 9
+
+;; Generating RTL for gimple basic block 10
+Edge 8->10 redirected to 13
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Redirecting jump 22 from 12 to 13.
+Redirecting jump 37 from 12 to 13.
+Redirecting jump 51 from 12 to 13.
+Redirecting jump 74 from 12 to 13.
+Merging block 12 into block 11...
+Merged blocks 11 and 12.
+Merged 11 and 12 without moving.
+Removing jump 68.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 10 NOTE_INSN_DELETED)
+(note 10 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 10 3 2 (set (reg/v/f:SI 119 [ flc ])
+        (reg:SI 0 r0 [ flc ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":77:1 -1
+     (nil))
+(insn 3 2 4 2 (set (reg/v:SI 120 [ addr ])
+        (reg:SI 1 r1 [ addr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":77:1 -1
+     (nil))
+(note 4 3 12 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 12 4 13 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":78:5 -1
+     (nil))
+(insn 13 12 16 2 (set (reg:SI 114 [ _1 ])
+        (plus:SI (reg/v:SI 120 [ addr ])
+            (const_int -268435456 [0xfffffffff0000000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":78:39 -1
+     (nil))
+(insn 16 13 17 2 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 114 [ _1 ])
+            (const_int 3145728 [0x300000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":78:8 -1
+     (nil))
+(jump_insn 17 16 18 2 (set (pc)
+        (if_then_else (geu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 24)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":78:8 -1
+     (int_list:REG_BR_PROB 536870916 (nil))
+ -> 24)
+(note 18 17 19 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 19 18 20 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":79:9 -1
+     (nil))
+(insn 20 19 21 4 (set (reg:SI 121)
+        (const_int 1073909760 [0x40029000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":79:14 -1
+     (nil))
+(insn 21 20 7 4 (set (mem/f:SI (reg/v/f:SI 119 [ flc ]) [1 *flc_9(D)+0 S4 A32])
+        (reg:SI 121)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":79:14 -1
+     (nil))
+(insn 7 21 22 4 (set (reg:SI 118 [ <retval> ])
+        (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":91:12 -1
+     (nil))
+(jump_insn 22 7 23 4 (set (pc)
+        (label_ref:SI 70)) 288 {*arm_jump}
+     (nil)
+ -> 70)
+(barrier 23 22 24)
+(code_label 24 23 25 5 9 (nil) [1 uses])
+(note 25 24 26 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 26 25 27 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":80:12 -1
+     (nil))
+(insn 27 26 28 5 (set (reg:SI 122)
+        (plus:SI (reg/v:SI 120 [ addr ])
+            (const_int -285212672 [0xffffffffef000000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":80:46 -1
+     (nil))
+(insn 28 27 31 5 (set (reg:SI 115 [ _2 ])
+        (plus:SI (reg:SI 122)
+            (const_int 13631488 [0xd00000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":80:46 -1
+     (expr_list:REG_EQUAL (plus:SI (reg/v:SI 120 [ addr ])
+            (const_int -271581184 [0xffffffffefd00000]))
+        (nil)))
+(insn 31 28 32 5 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 115 [ _2 ])
+            (const_int 262144 [0x40000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":80:15 -1
+     (nil))
+(jump_insn 32 31 33 5 (set (pc)
+        (if_then_else (geu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 39)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":80:15 -1
+     (int_list:REG_BR_PROB 536870916 (nil))
+ -> 39)
+(note 33 32 34 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 34 33 35 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":82:9 -1
+     (nil))
+(insn 35 34 36 6 (set (reg:SI 123)
+        (const_int 1073910784 [0x40029400])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":82:14 -1
+     (nil))
+(insn 36 35 6 6 (set (mem/f:SI (reg/v/f:SI 119 [ flc ]) [1 *flc_9(D)+0 S4 A32])
+        (reg:SI 123)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":82:14 -1
+     (nil))
+(insn 6 36 37 6 (set (reg:SI 118 [ <retval> ])
+        (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":91:12 -1
+     (nil))
+(jump_insn 37 6 38 6 (set (pc)
+        (label_ref:SI 70)) 288 {*arm_jump}
+     (nil)
+ -> 70)
+(barrier 38 37 39)
+(code_label 39 38 40 7 11 (nil) [1 uses])
+(note 40 39 41 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 41 40 42 7 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":83:12 -1
+     (nil))
+(insn 42 41 45 7 (set (reg:SI 116 [ _3 ])
+        (plus:SI (reg/v:SI 120 [ addr ])
+            (const_int -276824064 [0xffffffffef800000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":83:45 -1
+     (nil))
+(insn 45 42 46 7 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 116 [ _3 ])
+            (const_int 8192 [0x2000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":83:15 -1
+     (nil))
+(jump_insn 46 45 47 7 (set (pc)
+        (if_then_else (geu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 53)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":83:15 -1
+     (int_list:REG_BR_PROB 536870916 (nil))
+ -> 53)
+(note 47 46 48 8 [bb 8] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 48 47 49 8 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":84:9 -1
+     (nil))
+(insn 49 48 50 8 (set (reg:SI 124)
+        (const_int 1073909760 [0x40029000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":84:14 -1
+     (nil))
+(insn 50 49 9 8 (set (mem/f:SI (reg/v/f:SI 119 [ flc ]) [1 *flc_9(D)+0 S4 A32])
+        (reg:SI 124)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":84:14 -1
+     (nil))
+(insn 9 50 51 8 (set (reg:SI 118 [ <retval> ])
+        (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":91:12 -1
+     (nil))
+(jump_insn 51 9 52 8 (set (pc)
+        (label_ref:SI 70)) 288 {*arm_jump}
+     (nil)
+ -> 70)
+(barrier 52 51 53)
+(code_label 53 52 54 9 12 (nil) [1 uses])
+(note 54 53 55 9 [bb 9] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 55 54 56 9 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":85:12 -1
+     (nil))
+(insn 56 55 57 9 (set (reg:SI 125)
+        (plus:SI (reg/v:SI 120 [ addr ])
+            (const_int -276824064 [0xffffffffef800000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":85:45 -1
+     (nil))
+(insn 57 56 60 9 (set (reg:SI 117 [ _4 ])
+        (plus:SI (reg:SI 125)
+            (const_int -8192 [0xffffffffffffe000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":85:45 -1
+     (expr_list:REG_EQUAL (plus:SI (reg/v:SI 120 [ addr ])
+            (const_int -276832256 [0xffffffffef7fe000]))
+        (nil)))
+(insn 60 57 61 9 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 117 [ _4 ])
+            (const_int 8192 [0x2000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":85:15 -1
+     (nil))
+(jump_insn 61 60 62 9 (set (pc)
+        (if_then_else (geu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 77)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":85:15 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 11166916 (nil))
+ -> 77)
+(note 62 61 63 10 [bb 10] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 63 62 64 10 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":86:9 -1
+     (nil))
+(insn 64 63 65 10 (set (reg:SI 126)
+        (const_int 1073910784 [0x40029400])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":86:14 -1
+     (nil))
+(insn 65 64 8 10 (set (mem/f:SI (reg/v/f:SI 119 [ flc ]) [1 *flc_9(D)+0 S4 A32])
+        (reg:SI 126)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":86:14 -1
+     (nil))
+(insn 8 65 74 10 (set (reg:SI 118 [ <retval> ])
+        (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":91:12 -1
+     (nil))
+(jump_insn 74 8 75 10 (set (pc)
+        (label_ref:SI 70)) 288 {*arm_jump}
+     (nil)
+ -> 70)
+(barrier 75 74 77)
+(code_label 77 75 76 11 13 (nil) [1 uses])
+(note 76 77 5 11 [bb 11] NOTE_INSN_BASIC_BLOCK)
+(insn 5 76 70 11 (set (reg:SI 118 [ <retval> ])
+        (const_int -3 [0xfffffffffffffffd])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":88:16 -1
+     (nil))
+(code_label 70 5 73 13 8 (nil) [4 uses])
+(note 73 70 71 13 [bb 13] NOTE_INSN_BASIC_BLOCK)
+(insn 71 73 72 13 (set (reg/i:SI 0 r0)
+        (reg:SI 118 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":92:1 -1
+     (nil))
+(insn 72 71 0 13 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":92:1 -1
+     (nil))
+
+;; Function MXC_FLC_ME18_GetPhysicalAddress (MXC_FLC_ME18_GetPhysicalAddress, funcdef_no=140, decl_uid=8202, cgraph_uid=141, symbol_order=141)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+;; Generating RTL for gimple basic block 6
+
+;; Generating RTL for gimple basic block 7
+
+;; Generating RTL for gimple basic block 8
+
+;; Generating RTL for gimple basic block 9
+
+;; Generating RTL for gimple basic block 10
+Edge 8->10 redirected to 13
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Redirecting jump 21 from 12 to 13.
+Redirecting jump 35 from 12 to 13.
+Redirecting jump 51 from 12 to 13.
+Redirecting jump 76 from 12 to 13.
+Merging block 12 into block 11...
+Merged blocks 11 and 12.
+Merged 11 and 12 without moving.
+Removing jump 70.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 10 NOTE_INSN_DELETED)
+(note 10 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 10 3 2 (set (reg/v:SI 123 [ addr ])
+        (reg:SI 0 r0 [ addr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":96:1 -1
+     (nil))
+(insn 3 2 4 2 (set (reg/v/f:SI 124 [ result ])
+        (reg:SI 1 r1 [ result ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":96:1 -1
+     (nil))
+(note 4 3 12 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 12 4 13 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":97:5 -1
+     (nil))
+(insn 13 12 16 2 (set (reg:SI 114 [ _1 ])
+        (plus:SI (reg/v:SI 123 [ addr ])
+            (const_int -268435456 [0xfffffffff0000000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":97:39 -1
+     (nil))
+(insn 16 13 17 2 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 114 [ _1 ])
+            (const_int 3145728 [0x300000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":97:8 -1
+     (nil))
+(jump_insn 17 16 18 2 (set (pc)
+        (if_then_else (geu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 23)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":97:8 -1
+     (int_list:REG_BR_PROB 536870916 (nil))
+ -> 23)
+(note 18 17 19 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 19 18 20 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":98:9 -1
+     (nil))
+(insn 20 19 7 4 (set (mem:SI (reg/v/f:SI 124 [ result ]) [2 *result_13(D)+0 S4 A32])
+        (reg:SI 114 [ _1 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":98:17 -1
+     (nil))
+(insn 7 20 21 4 (set (reg:SI 122 [ <retval> ])
+        (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":111:12 -1
+     (nil))
+(jump_insn 21 7 22 4 (set (pc)
+        (label_ref:SI 72)) 288 {*arm_jump}
+     (nil)
+ -> 72)
+(barrier 22 21 23)
+(code_label 23 22 24 5 17 (nil) [1 uses])
+(note 24 23 25 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 25 24 26 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":99:12 -1
+     (nil))
+(insn 26 25 27 5 (set (reg:SI 125)
+        (plus:SI (reg/v:SI 123 [ addr ])
+            (const_int -285212672 [0xffffffffef000000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":99:46 -1
+     (nil))
+(insn 27 26 30 5 (set (reg:SI 115 [ _2 ])
+        (plus:SI (reg:SI 125)
+            (const_int 13631488 [0xd00000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":99:46 -1
+     (expr_list:REG_EQUAL (plus:SI (reg/v:SI 123 [ addr ])
+            (const_int -271581184 [0xffffffffefd00000]))
+        (nil)))
+(insn 30 27 31 5 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 115 [ _2 ])
+            (const_int 262144 [0x40000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":99:15 -1
+     (nil))
+(jump_insn 31 30 32 5 (set (pc)
+        (if_then_else (geu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 37)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":99:15 -1
+     (int_list:REG_BR_PROB 536870916 (nil))
+ -> 37)
+(note 32 31 33 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 33 32 34 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":101:9 -1
+     (nil))
+(insn 34 33 6 6 (set (mem:SI (reg/v/f:SI 124 [ result ]) [2 *result_13(D)+0 S4 A32])
+        (reg:SI 114 [ _1 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":101:17 -1
+     (nil))
+(insn 6 34 35 6 (set (reg:SI 122 [ <retval> ])
+        (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":111:12 -1
+     (nil))
+(jump_insn 35 6 36 6 (set (pc)
+        (label_ref:SI 72)) 288 {*arm_jump}
+     (nil)
+ -> 72)
+(barrier 36 35 37)
+(code_label 37 36 38 7 19 (nil) [1 uses])
+(note 38 37 39 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 39 38 40 7 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":102:12 -1
+     (nil))
+(insn 40 39 43 7 (set (reg:SI 116 [ _3 ])
+        (plus:SI (reg/v:SI 123 [ addr ])
+            (const_int -276824064 [0xffffffffef800000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":102:45 -1
+     (nil))
+(insn 43 40 44 7 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 116 [ _3 ])
+            (const_int 8192 [0x2000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":102:15 -1
+     (nil))
+(jump_insn 44 43 45 7 (set (pc)
+        (if_then_else (geu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 53)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":102:15 -1
+     (int_list:REG_BR_PROB 536870916 (nil))
+ -> 53)
+(note 45 44 46 8 [bb 8] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 46 45 47 8 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":103:9 -1
+     (nil))
+(insn 47 46 48 8 (set (reg:SI 117 [ _4 ])
+        (zero_extract:SI (reg/v:SI 123 [ addr ])
+            (const_int 13 [0xd])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":103:25 -1
+     (nil))
+(insn 48 47 49 8 (set (reg:SI 126)
+        (plus:SI (reg:SI 117 [ _4 ])
+            (const_int 536870912 [0x20000000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":103:74 -1
+     (nil))
+(insn 49 48 50 8 (set (reg:SI 118 [ _5 ])
+        (plus:SI (reg:SI 126)
+            (const_int 3145728 [0x300000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":103:74 -1
+     (expr_list:REG_EQUAL (plus:SI (reg:SI 117 [ _4 ])
+            (const_int 540016640 [0x20300000]))
+        (nil)))
+(insn 50 49 9 8 (set (mem:SI (reg/v/f:SI 124 [ result ]) [2 *result_13(D)+0 S4 A32])
+        (reg:SI 118 [ _5 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":103:17 -1
+     (nil))
+(insn 9 50 51 8 (set (reg:SI 122 [ <retval> ])
+        (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":111:12 -1
+     (nil))
+(jump_insn 51 9 52 8 (set (pc)
+        (label_ref:SI 72)) 288 {*arm_jump}
+     (nil)
+ -> 72)
+(barrier 52 51 53)
+(code_label 53 52 54 9 20 (nil) [1 uses])
+(note 54 53 55 9 [bb 9] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 55 54 56 9 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":104:12 -1
+     (nil))
+(insn 56 55 57 9 (set (reg:SI 127)
+        (plus:SI (reg/v:SI 123 [ addr ])
+            (const_int -276824064 [0xffffffffef800000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":104:45 -1
+     (nil))
+(insn 57 56 60 9 (set (reg:SI 119 [ _6 ])
+        (plus:SI (reg:SI 127)
+            (const_int -8192 [0xffffffffffffe000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":104:45 -1
+     (expr_list:REG_EQUAL (plus:SI (reg/v:SI 123 [ addr ])
+            (const_int -276832256 [0xffffffffef7fe000]))
+        (nil)))
+(insn 60 57 61 9 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 119 [ _6 ])
+            (const_int 8192 [0x2000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":104:15 -1
+     (nil))
+(jump_insn 61 60 62 9 (set (pc)
+        (if_then_else (geu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 79)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":104:15 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 11166916 (nil))
+ -> 79)
+(note 62 61 63 10 [bb 10] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 63 62 64 10 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":105:9 -1
+     (nil))
+(insn 64 63 65 10 (set (reg:SI 120 [ _7 ])
+        (zero_extract:SI (reg/v:SI 123 [ addr ])
+            (const_int 13 [0xd])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":105:47 -1
+     (nil))
+(insn 65 64 66 10 (set (reg:SI 128)
+        (plus:SI (reg:SI 120 [ _7 ])
+            (const_int 268435456 [0x10000000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":105:96 -1
+     (nil))
+(insn 66 65 67 10 (set (reg:SI 121 [ _8 ])
+        (plus:SI (reg:SI 128)
+            (const_int 262144 [0x40000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":105:96 -1
+     (expr_list:REG_EQUAL (plus:SI (reg:SI 120 [ _7 ])
+            (const_int 268697600 [0x10040000]))
+        (nil)))
+(insn 67 66 8 10 (set (mem:SI (reg/v/f:SI 124 [ result ]) [2 *result_13(D)+0 S4 A32])
+        (reg:SI 121 [ _8 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":105:17 -1
+     (nil))
+(insn 8 67 76 10 (set (reg:SI 122 [ <retval> ])
+        (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":111:12 -1
+     (nil))
+(jump_insn 76 8 77 10 (set (pc)
+        (label_ref:SI 72)) 288 {*arm_jump}
+     (nil)
+ -> 72)
+(barrier 77 76 79)
+(code_label 79 77 78 11 21 (nil) [1 uses])
+(note 78 79 5 11 [bb 11] NOTE_INSN_BASIC_BLOCK)
+(insn 5 78 72 11 (set (reg:SI 122 [ <retval> ])
+        (const_int -3 [0xfffffffffffffffd])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":108:16 -1
+     (nil))
+(code_label 72 5 75 13 16 (nil) [4 uses])
+(note 75 72 73 13 [bb 13] NOTE_INSN_BASIC_BLOCK)
+(insn 73 75 74 13 (set (reg/i:SI 0 r0)
+        (reg:SI 122 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":112:1 -1
+     (nil))
+(insn 74 73 0 13 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":112:1 -1
+     (nil))
+
+;; Function MXC_FLC_Init (MXC_FLC_Init, funcdef_no=141, decl_uid=8047, cgraph_uid=142, symbol_order=142)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 7.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 3 NOTE_INSN_DELETED)
+(note 3 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 2 3 5 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 5 2 6 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":117:5 -1
+     (nil))
+(insn 6 5 10 2 (set (reg:SI 114 [ <retval> ])
+        (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":117:12 discrim 1 -1
+     (nil))
+(insn 10 6 11 2 (set (reg/i:SI 0 r0)
+        (reg:SI 114 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":118:1 -1
+     (nil))
+(insn 11 10 0 2 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":118:1 -1
+     (nil))
+
+;; Function MXC_FLC_Busy (MXC_FLC_Busy, funcdef_no=142, decl_uid=8049, cgraph_uid=144, symbol_order=144)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 8.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 3 NOTE_INSN_DELETED)
+(note 3 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 2 3 5 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 5 2 6 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":128:5 -1
+     (nil))
+(call_insn 6 5 7 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_RevA_Busy") [flags 0x41]  <function_decl 000001a29990b800 MXC_FLC_RevA_Busy>) [0 MXC_FLC_RevA_Busy S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":128:12 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+(insn 7 6 11 2 (set (reg:SI 114 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":128:12 -1
+     (nil))
+(insn 11 7 12 2 (set (reg/i:SI 0 r0)
+        (reg:SI 114 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":129:1 -1
+     (nil))
+(insn 12 11 0 2 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":129:1 -1
+     (nil))
+
+;; Function MXC_FLC_MassErase (MXC_FLC_MassErase, funcdef_no=143, decl_uid=8051, cgraph_uid=145, symbol_order=145)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Edge 2->6 redirected to 7
+Edge 4->6 redirected to 7
+Merging block 6 into block 5...
+Merged blocks 5 and 6.
+Merged 5 and 6 without moving.
+Removing jump 35.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 3 NOTE_INSN_DELETED)
+(note 3 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 2 3 5 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 5 2 6 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":134:5 -1
+     (nil))
+(debug_insn 6 5 7 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":136:5 -1
+     (nil))
+(insn 7 6 8 2 (set (reg:SI 115)
+        (const_int 1073909760 [0x40029000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":136:16 -1
+     (nil))
+(insn 8 7 9 2 (set (reg:SI 0 r0)
+        (reg:SI 115)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":136:16 -1
+     (nil))
+(call_insn 9 8 10 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_RevA_MassErase") [flags 0x41]  <function_decl 000001a29990b900 MXC_FLC_RevA_MassErase>) [0 MXC_FLC_RevA_MassErase S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":136:16 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 10 9 11 2 (set (reg/v:SI 114 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":136:16 -1
+     (nil))
+(debug_insn 11 10 12 2 (var_location:SI err (reg/v:SI 114 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":136:16 -1
+     (nil))
+(insn 12 11 13 2 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 114 [ <retval> ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":136:8 discrim 1 -1
+     (nil))
+(jump_insn 13 12 14 2 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 37)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":136:8 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 548896828 (nil))
+ -> 37)
+(note 14 13 15 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 15 14 16 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":140:5 -1
+     (nil))
+(insn 16 15 17 4 (set (reg:SI 116)
+        (const_int 1073910784 [0x40029400])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":140:16 -1
+     (nil))
+(insn 17 16 18 4 (set (reg:SI 0 r0)
+        (reg:SI 116)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":140:16 -1
+     (nil))
+(call_insn 18 17 19 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_RevA_MassErase") [flags 0x41]  <function_decl 000001a29990b900 MXC_FLC_RevA_MassErase>) [0 MXC_FLC_RevA_MassErase S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":140:16 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 19 18 20 4 (set (reg/v:SI 114 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":140:16 -1
+     (nil))
+(debug_insn 20 19 21 4 (var_location:SI err (reg/v:SI 114 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":140:16 -1
+     (nil))
+(insn 21 20 22 4 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 114 [ <retval> ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":140:8 discrim 1 -1
+     (nil))
+(jump_insn 22 21 23 4 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 37)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":140:8 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 548896828 (nil))
+ -> 37)
+(note 23 22 24 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 24 23 25 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":145:5 -1
+     (nil))
+(insn 25 24 26 5 (set (reg:SI 117)
+        (const_int 1073909760 [0x40029000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":145:5 -1
+     (nil))
+(insn 26 25 27 5 (set (reg:SI 0 r0)
+        (reg:SI 117)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":145:5 -1
+     (nil))
+(call_insn 27 26 28 5 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_FLC_ME18_Flash_Operation") [flags 0x3]  <function_decl 000001a299919300 MXC_FLC_ME18_Flash_Operation>) [0 MXC_FLC_ME18_Flash_Operation S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":145:5 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 28 27 29 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":146:5 -1
+     (nil))
+(insn 29 28 30 5 (set (reg:SI 118)
+        (const_int 1073910784 [0x40029400])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":146:5 -1
+     (nil))
+(insn 30 29 31 5 (set (reg:SI 0 r0)
+        (reg:SI 118)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":146:5 -1
+     (nil))
+(call_insn 31 30 32 5 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_FLC_ME18_Flash_Operation") [flags 0x3]  <function_decl 000001a299919300 MXC_FLC_ME18_Flash_Operation>) [0 MXC_FLC_ME18_Flash_Operation S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":146:5 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 32 31 37 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":148:5 -1
+     (nil))
+(code_label 37 32 40 7 25 (nil) [2 uses])
+(note 40 37 38 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(insn 38 40 39 7 (set (reg/i:SI 0 r0)
+        (reg/v:SI 114 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":149:1 -1
+     (nil))
+(insn 39 38 0 7 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":149:1 -1
+     (nil))
+
+;; Function MXC_FLC_PageErase (MXC_FLC_PageErase, funcdef_no=144, decl_uid=8053, cgraph_uid=147, symbol_order=147)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+;; Generating RTL for gimple basic block 6
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Edge 2->7 redirected to 8
+Edge 4->7 redirected to 8
+Edge 5->7 redirected to 8
+Merging block 7 into block 6...
+Merged blocks 6 and 7.
+Merged 6 and 7 without moving.
+Removing jump 47.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 4 NOTE_INSN_DELETED)
+(note 4 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 4 3 2 (set (reg/v:SI 118 [ address ])
+        (reg:SI 0 r0 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":158:1 -1
+     (nil))
+(note 3 2 6 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 6 3 7 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":159:5 -1
+     (nil))
+(debug_insn 7 6 8 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":160:5 -1
+     (nil))
+(debug_insn 8 7 9 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":161:5 -1
+     (nil))
+(debug_insn 9 8 10 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":163:5 -1
+     (nil))
+(insn 10 9 11 2 (set (reg:SI 119)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -4 [0xfffffffffffffffc]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":163:16 -1
+     (nil))
+(insn 11 10 12 2 (set (reg:SI 1 r1)
+        (reg:SI 119)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":163:16 -1
+     (nil))
+(insn 12 11 13 2 (set (reg:SI 0 r0)
+        (reg/v:SI 118 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":163:16 -1
+     (nil))
+(call_insn 13 12 14 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_ME18_GetPhysicalAddress") [flags 0x3]  <function_decl 000001a299919700 MXC_FLC_ME18_GetPhysicalAddress>) [0 MXC_FLC_ME18_GetPhysicalAddress S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":163:16 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(insn 14 13 15 2 (set (reg/v:SI 117 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":163:16 -1
+     (nil))
+(debug_insn 15 14 16 2 (var_location:SI err (reg/v:SI 117 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":163:16 -1
+     (nil))
+(insn 16 15 17 2 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 117 [ <retval> ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":163:8 discrim 1 -1
+     (nil))
+(jump_insn 17 16 18 2 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 49)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":163:8 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 548896828 (nil))
+ -> 49)
+(note 18 17 19 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 19 18 20 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":167:5 -1
+     (nil))
+(insn 20 19 21 4 (set (reg:SI 120)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -8 [0xfffffffffffffff8]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":167:16 -1
+     (nil))
+(insn 21 20 22 4 (set (reg:SI 1 r1)
+        (reg/v:SI 118 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":167:16 -1
+     (nil))
+(insn 22 21 23 4 (set (reg:SI 0 r0)
+        (reg:SI 120)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":167:16 -1
+     (nil))
+(call_insn 23 22 24 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_ME18_GetByAddress") [flags 0x3]  <function_decl 000001a299919500 MXC_FLC_ME18_GetByAddress>) [0 MXC_FLC_ME18_GetByAddress S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":167:16 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(insn 24 23 25 4 (set (reg/v:SI 117 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":167:16 -1
+     (nil))
+(debug_insn 25 24 26 4 (var_location:SI err (reg/v:SI 117 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":167:16 -1
+     (nil))
+(insn 26 25 27 4 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 117 [ <retval> ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":167:8 discrim 1 -1
+     (nil))
+(jump_insn 27 26 28 4 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 49)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":167:8 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 548896828 (nil))
+ -> 49)
+(note 28 27 29 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 29 28 30 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":171:5 -1
+     (nil))
+(insn 30 29 31 5 (set (reg:SI 121)
+        (mem/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [2 physicalAddress+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":171:16 -1
+     (nil))
+(insn 31 30 32 5 (set (reg:SI 122)
+        (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -8 [0xfffffffffffffff8])) [1 flc+0 S4 A64])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":171:16 -1
+     (nil))
+(insn 32 31 33 5 (set (reg:SI 1 r1)
+        (reg:SI 121)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":171:16 -1
+     (nil))
+(insn 33 32 34 5 (set (reg:SI 0 r0)
+        (reg:SI 122)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":171:16 -1
+     (nil))
+(call_insn 34 33 35 5 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_RevA_PageErase") [flags 0x41]  <function_decl 000001a29990ba00 MXC_FLC_RevA_PageErase>) [0 MXC_FLC_RevA_PageErase S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":171:16 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(insn 35 34 36 5 (set (reg/v:SI 117 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":171:16 -1
+     (nil))
+(debug_insn 36 35 37 5 (var_location:SI err (reg/v:SI 117 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":171:16 -1
+     (nil))
+(insn 37 36 38 5 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 117 [ <retval> ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":171:8 discrim 1 -1
+     (nil))
+(jump_insn 38 37 39 5 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 49)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":171:8 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 548896828 (nil))
+ -> 49)
+(note 39 38 40 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 40 39 41 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":176:5 -1
+     (nil))
+(insn 41 40 42 6 (set (reg:SI 123)
+        (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -8 [0xfffffffffffffff8])) [1 flc+0 S4 A64])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":176:5 -1
+     (nil))
+(insn 42 41 43 6 (set (reg:SI 0 r0)
+        (reg:SI 123)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":176:5 -1
+     (nil))
+(call_insn 43 42 44 6 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_FLC_ME18_Flash_Operation") [flags 0x3]  <function_decl 000001a299919300 MXC_FLC_ME18_Flash_Operation>) [0 MXC_FLC_ME18_Flash_Operation S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":176:5 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 44 43 49 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":178:5 -1
+     (nil))
+(code_label 49 44 52 8 31 (nil) [3 uses])
+(note 52 49 50 8 [bb 8] NOTE_INSN_BASIC_BLOCK)
+(insn 50 52 51 8 (set (reg/i:SI 0 r0)
+        (reg/v:SI 117 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":179:1 -1
+     (nil))
+(insn 51 50 0 8 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":179:1 -1
+     (nil))
+
+;; Function MXC_FLC_Read (MXC_FLC_Read, funcdef_no=145, decl_uid=8057, cgraph_uid=148, symbol_order=148)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Edge 2->5 redirected to 6
+Merging block 5 into block 4...
+Merged blocks 4 and 5.
+Merged 4 and 5 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 6 NOTE_INSN_DELETED)
+(note 6 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 6 3 2 (set (reg/v:SI 116 [ address ])
+        (reg:SI 0 r0 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":183:1 -1
+     (nil))
+(insn 3 2 4 2 (set (reg/v/f:SI 117 [ buffer ])
+        (reg:SI 1 r1 [ buffer ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":183:1 -1
+     (nil))
+(insn 4 3 5 2 (set (reg/v:SI 118 [ len ])
+        (reg:SI 2 r2 [ len ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":183:1 -1
+     (nil))
+(note 5 4 8 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 8 5 9 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":184:5 -1
+     (nil))
+(insn 9 8 12 2 (set (reg:SI 115 [ _2 ])
+        (plus:SI (reg/v:SI 116 [ address ])
+            (const_int -268435456 [0xfffffffff0000000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":184:38 -1
+     (nil))
+(insn 12 9 13 2 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 115 [ _2 ])
+            (const_int 3407872 [0x340000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":184:8 -1
+     (nil))
+(jump_insn 13 12 14 2 (set (pc)
+        (if_then_else (geu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 22)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":184:8 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 548896828 (nil))
+ -> 22)
+(note 14 13 15 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 15 14 16 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":188:5 -1
+     (nil))
+(insn 16 15 17 4 (set (reg:SI 2 r2)
+        (reg/v:SI 118 [ len ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":188:5 -1
+     (nil))
+(insn 17 16 18 4 (set (reg:SI 1 r1)
+        (reg/v/f:SI 117 [ buffer ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":188:5 -1
+     (nil))
+(insn 18 17 19 4 (set (reg:SI 0 r0)
+        (reg/v:SI 116 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":188:5 -1
+     (nil))
+(call_insn 19 18 22 4 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_FLC_Com_Read") [flags 0x41]  <function_decl 000001a299904900 MXC_FLC_Com_Read>) [0 MXC_FLC_Com_Read S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":188:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (expr_list:SI (use (reg:SI 2 r2))
+                    (nil))))))
+(code_label 22 19 23 6 35 (nil) [1 uses])
+(note 23 22 0 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+
+;; Function MXC_FLC_Write (MXC_FLC_Write, funcdef_no=146, decl_uid=8061, cgraph_uid=149, symbol_order=149)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 14.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 6 NOTE_INSN_DELETED)
+(note 6 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 6 3 2 (set (reg/v:SI 115 [ address ])
+        (reg:SI 0 r0 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":193:1 -1
+     (nil))
+(insn 3 2 4 2 (set (reg/v:SI 116 [ length ])
+        (reg:SI 1 r1 [ length ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":193:1 -1
+     (nil))
+(insn 4 3 5 2 (set (reg/v/f:SI 117 [ buffer ])
+        (reg:SI 2 r2 [ buffer ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":193:1 -1
+     (nil))
+(note 5 4 8 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 8 5 9 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":194:5 -1
+     (nil))
+(insn 9 8 10 2 (set (reg:SI 2 r2)
+        (reg/v/f:SI 117 [ buffer ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":194:12 -1
+     (nil))
+(insn 10 9 11 2 (set (reg:SI 1 r1)
+        (reg/v:SI 116 [ length ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":194:12 -1
+     (nil))
+(insn 11 10 12 2 (set (reg:SI 0 r0)
+        (reg/v:SI 115 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":194:12 -1
+     (nil))
+(call_insn 12 11 13 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_Com_Write") [flags 0x41]  <function_decl 000001a299904800 MXC_FLC_Com_Write>) [0 MXC_FLC_Com_Write S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":194:12 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (expr_list:SI (use (reg:SI 2 r2))
+                    (nil))))))
+(insn 13 12 17 2 (set (reg:SI 114 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":194:12 -1
+     (nil))
+(insn 17 13 18 2 (set (reg/i:SI 0 r0)
+        (reg:SI 114 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":195:1 -1
+     (nil))
+(insn 18 17 0 2 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":195:1 -1
+     (nil))
+
+;; Function MXC_FLC_Write32 (MXC_FLC_Write32, funcdef_no=147, decl_uid=8064, cgraph_uid=150, symbol_order=150)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Edge 2->6 redirected to 7
+Edge 4->6 redirected to 7
+Merging block 6 into block 5...
+Merged blocks 5 and 6.
+Merged 5 and 6 without moving.
+Removing jump 50.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 5 NOTE_INSN_DELETED)
+(note 5 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 5 3 2 (set (reg/v:SI 119 [ address ])
+        (reg:SI 0 r0 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":199:1 -1
+     (nil))
+(insn 3 2 4 2 (set (reg/v:SI 120 [ data ])
+        (reg:SI 1 r1 [ data ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":199:1 -1
+     (nil))
+(note 4 3 7 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 7 4 8 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":200:5 -1
+     (nil))
+(debug_insn 8 7 9 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":201:5 -1
+     (nil))
+(debug_insn 9 8 10 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":202:5 -1
+     (nil))
+(debug_insn 10 9 11 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":204:5 -1
+     (nil))
+(insn 11 10 12 2 (set (reg/v:SI 117 [ aligned ])
+        (and:SI (reg/v:SI 119 [ address ])
+            (const_int -16 [0xfffffffffffffff0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":204:13 -1
+     (nil))
+(debug_insn 12 11 13 2 (var_location:SI aligned (reg/v:SI 117 [ aligned ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":204:13 -1
+     (nil))
+(debug_insn 13 12 14 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":205:5 -1
+     (nil))
+(insn 14 13 15 2 (set (reg:SI 121)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -4 [0xfffffffffffffffc]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":205:16 -1
+     (nil))
+(insn 15 14 16 2 (set (reg:SI 1 r1)
+        (reg:SI 121)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":205:16 -1
+     (nil))
+(insn 16 15 17 2 (set (reg:SI 0 r0)
+        (reg/v:SI 117 [ aligned ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":205:16 -1
+     (nil))
+(call_insn 17 16 18 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_ME18_GetPhysicalAddress") [flags 0x3]  <function_decl 000001a299919700 MXC_FLC_ME18_GetPhysicalAddress>) [0 MXC_FLC_ME18_GetPhysicalAddress S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":205:16 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(insn 18 17 19 2 (set (reg/v:SI 118 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":205:16 -1
+     (nil))
+(debug_insn 19 18 20 2 (var_location:SI err (reg/v:SI 118 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":205:16 -1
+     (nil))
+(insn 20 19 21 2 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 118 [ <retval> ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":205:8 discrim 1 -1
+     (nil))
+(jump_insn 21 20 22 2 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 52)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":205:8 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 548896828 (nil))
+ -> 52)
+(note 22 21 23 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 23 22 24 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":209:5 -1
+     (nil))
+(insn 24 23 25 4 (set (reg:SI 122)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -8 [0xfffffffffffffff8]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":209:16 -1
+     (nil))
+(insn 25 24 26 4 (set (reg:SI 1 r1)
+        (reg/v:SI 119 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":209:16 -1
+     (nil))
+(insn 26 25 27 4 (set (reg:SI 0 r0)
+        (reg:SI 122)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":209:16 -1
+     (nil))
+(call_insn 27 26 28 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_ME18_GetByAddress") [flags 0x3]  <function_decl 000001a299919500 MXC_FLC_ME18_GetByAddress>) [0 MXC_FLC_ME18_GetByAddress S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":209:16 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(insn 28 27 29 4 (set (reg/v:SI 118 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":209:16 -1
+     (nil))
+(debug_insn 29 28 30 4 (var_location:SI err (reg/v:SI 118 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":209:16 -1
+     (nil))
+(insn 30 29 31 4 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 118 [ <retval> ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":209:8 discrim 1 -1
+     (nil))
+(jump_insn 31 30 32 4 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 52)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":209:8 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 548896828 (nil))
+ -> 52)
+(note 32 31 33 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 33 32 34 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":213:5 -1
+     (nil))
+(insn 34 33 35 5 (set (reg:SI 123)
+        (mem/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [2 physicalAddress+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":213:11 -1
+     (nil))
+(insn 35 34 36 5 (set (reg:SI 124)
+        (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -8 [0xfffffffffffffff8])) [1 flc+0 S4 A64])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":213:11 -1
+     (nil))
+(insn 36 35 37 5 (set (reg:SI 3 r3)
+        (reg:SI 123)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":213:11 -1
+     (nil))
+(insn 37 36 38 5 (set (reg:SI 2 r2)
+        (reg/v:SI 120 [ data ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":213:11 -1
+     (nil))
+(insn 38 37 39 5 (set (reg:SI 1 r1)
+        (reg/v:SI 119 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":213:11 -1
+     (nil))
+(insn 39 38 40 5 (set (reg:SI 0 r0)
+        (reg:SI 124)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":213:11 -1
+     (nil))
+(call_insn 40 39 41 5 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_RevA_Write32Using128") [flags 0x41]  <function_decl 000001a29990bc00 MXC_FLC_RevA_Write32Using128>) [0 MXC_FLC_RevA_Write32Using128 S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":213:11 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (expr_list:SI (use (reg:SI 2 r2))
+                    (expr_list:SI (use (reg:SI 3 r3))
+                        (nil)))))))
+(insn 41 40 42 5 (set (reg/v:SI 118 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":213:11 -1
+     (nil))
+(debug_insn 42 41 43 5 (var_location:SI err (reg/v:SI 118 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":213:11 -1
+     (nil))
+(debug_insn 43 42 44 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":216:5 -1
+     (nil))
+(insn 44 43 45 5 (set (reg:SI 125)
+        (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -8 [0xfffffffffffffff8])) [1 flc+0 S4 A64])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":216:5 -1
+     (nil))
+(insn 45 44 46 5 (set (reg:SI 0 r0)
+        (reg:SI 125)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":216:5 -1
+     (nil))
+(call_insn 46 45 47 5 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_FLC_ME18_Flash_Operation") [flags 0x3]  <function_decl 000001a299919300 MXC_FLC_ME18_Flash_Operation>) [0 MXC_FLC_ME18_Flash_Operation S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":216:5 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 47 46 52 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":218:5 -1
+     (nil))
+(code_label 52 47 55 7 41 (nil) [2 uses])
+(note 55 52 53 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(insn 53 55 54 7 (set (reg/i:SI 0 r0)
+        (reg/v:SI 118 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":219:1 -1
+     (nil))
+(insn 54 53 0 7 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":219:1 -1
+     (nil))
+
+;; Function MXC_FLC_Write128 (MXC_FLC_Write128, funcdef_no=148, decl_uid=8067, cgraph_uid=152, symbol_order=152)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+;; Generating RTL for gimple basic block 6
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Edge 2->7 redirected to 8
+Edge 4->7 redirected to 8
+Edge 5->7 redirected to 8
+Merging block 7 into block 6...
+Merged blocks 6 and 7.
+Merged 6 and 7 without moving.
+Removing jump 57.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 5 NOTE_INSN_DELETED)
+(note 5 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 5 3 2 (set (reg/v:SI 119 [ address ])
+        (reg:SI 0 r0 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":228:1 -1
+     (nil))
+(insn 3 2 4 2 (set (reg/v/f:SI 120 [ data ])
+        (reg:SI 1 r1 [ data ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":228:1 -1
+     (nil))
+(note 4 3 7 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 7 4 8 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":229:5 -1
+     (nil))
+(debug_insn 8 7 9 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":230:5 -1
+     (nil))
+(debug_insn 9 8 10 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":231:5 -1
+     (nil))
+(debug_insn 10 9 11 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":233:5 -1
+     (nil))
+(insn 11 10 12 2 (set (reg/v:SI 117 [ aligned ])
+        (and:SI (reg/v:SI 119 [ address ])
+            (const_int -16 [0xfffffffffffffff0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":233:13 -1
+     (nil))
+(debug_insn 12 11 13 2 (var_location:SI aligned (reg/v:SI 117 [ aligned ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":233:13 -1
+     (nil))
+(debug_insn 13 12 14 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":234:5 -1
+     (nil))
+(insn 14 13 15 2 (set (reg:SI 121)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -4 [0xfffffffffffffffc]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":234:16 -1
+     (nil))
+(insn 15 14 16 2 (set (reg:SI 1 r1)
+        (reg:SI 121)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":234:16 -1
+     (nil))
+(insn 16 15 17 2 (set (reg:SI 0 r0)
+        (reg/v:SI 117 [ aligned ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":234:16 -1
+     (nil))
+(call_insn 17 16 18 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_ME18_GetPhysicalAddress") [flags 0x3]  <function_decl 000001a299919700 MXC_FLC_ME18_GetPhysicalAddress>) [0 MXC_FLC_ME18_GetPhysicalAddress S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":234:16 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(insn 18 17 19 2 (set (reg/v:SI 118 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":234:16 -1
+     (nil))
+(debug_insn 19 18 20 2 (var_location:SI err (reg/v:SI 118 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":234:16 -1
+     (nil))
+(insn 20 19 21 2 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 118 [ <retval> ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":234:8 discrim 1 -1
+     (nil))
+(jump_insn 21 20 22 2 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 59)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":234:8 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 548896828 (nil))
+ -> 59)
+(note 22 21 23 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 23 22 24 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":238:5 -1
+     (nil))
+(insn 24 23 25 4 (set (reg:SI 122)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -8 [0xfffffffffffffff8]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":238:16 -1
+     (nil))
+(insn 25 24 26 4 (set (reg:SI 1 r1)
+        (reg/v:SI 119 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":238:16 -1
+     (nil))
+(insn 26 25 27 4 (set (reg:SI 0 r0)
+        (reg:SI 122)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":238:16 -1
+     (nil))
+(call_insn 27 26 28 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_ME18_GetByAddress") [flags 0x3]  <function_decl 000001a299919500 MXC_FLC_ME18_GetByAddress>) [0 MXC_FLC_ME18_GetByAddress S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":238:16 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(insn 28 27 29 4 (set (reg/v:SI 118 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":238:16 -1
+     (nil))
+(debug_insn 29 28 30 4 (var_location:SI err (reg/v:SI 118 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":238:16 -1
+     (nil))
+(insn 30 29 31 4 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 118 [ <retval> ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":238:8 discrim 1 -1
+     (nil))
+(jump_insn 31 30 32 4 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 59)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":238:8 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 548896828 (nil))
+ -> 59)
+(note 32 31 33 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 33 32 34 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":242:5 -1
+     (nil))
+(insn 34 33 35 5 (set (reg:SI 123)
+        (mem/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [2 physicalAddress+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":242:16 -1
+     (nil))
+(insn 35 34 36 5 (set (reg:SI 124)
+        (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -8 [0xfffffffffffffff8])) [1 flc+0 S4 A64])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":242:16 -1
+     (nil))
+(insn 36 35 37 5 (set (reg:SI 2 r2)
+        (reg/v/f:SI 120 [ data ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":242:16 -1
+     (nil))
+(insn 37 36 38 5 (set (reg:SI 1 r1)
+        (reg:SI 123)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":242:16 -1
+     (nil))
+(insn 38 37 39 5 (set (reg:SI 0 r0)
+        (reg:SI 124)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":242:16 -1
+     (nil))
+(call_insn 39 38 40 5 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_RevA_Write128") [flags 0x41]  <function_decl 000001a29990bd00 MXC_FLC_RevA_Write128>) [0 MXC_FLC_RevA_Write128 S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":242:16 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (expr_list:SI (use (reg:SI 2 r2))
+                    (nil))))))
+(insn 40 39 41 5 (set (reg/v:SI 118 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":242:16 -1
+     (nil))
+(debug_insn 41 40 42 5 (var_location:SI err (reg/v:SI 118 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":242:16 -1
+     (nil))
+(insn 42 41 43 5 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 118 [ <retval> ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":242:8 discrim 1 -1
+     (nil))
+(jump_insn 43 42 44 5 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 59)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":242:8 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 548896828 (nil))
+ -> 59)
+(note 44 43 45 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 45 44 46 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":248:5 -1
+     (nil))
+(insn 46 45 47 6 (set (reg:SI 125)
+        (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -8 [0xfffffffffffffff8])) [1 flc+0 S4 A64])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":248:5 -1
+     (nil))
+(insn 47 46 48 6 (set (reg:SI 0 r0)
+        (reg:SI 125)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":248:5 -1
+     (nil))
+(call_insn 48 47 49 6 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_FLC_ME18_Flash_Operation") [flags 0x3]  <function_decl 000001a299919300 MXC_FLC_ME18_Flash_Operation>) [0 MXC_FLC_ME18_Flash_Operation S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":248:5 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 49 48 50 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":250:5 -1
+     (nil))
+(insn 50 49 51 6 (set (reg:SI 2 r2)
+        (reg/v/f:SI 120 [ data ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":250:12 -1
+     (nil))
+(insn 51 50 52 6 (set (reg:SI 1 r1)
+        (const_int 4 [0x4])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":250:12 -1
+     (nil))
+(insn 52 51 53 6 (set (reg:SI 0 r0)
+        (reg/v:SI 119 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":250:12 -1
+     (nil))
+(call_insn 53 52 54 6 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_Com_VerifyData") [flags 0x41]  <function_decl 000001a299904700 MXC_FLC_Com_VerifyData>) [0 MXC_FLC_Com_VerifyData S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":250:12 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (expr_list:SI (use (reg:SI 2 r2))
+                    (nil))))))
+(insn 54 53 59 6 (set (reg/v:SI 118 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":250:12 -1
+     (nil))
+(code_label 59 54 62 8 45 (nil) [3 uses])
+(note 62 59 60 8 [bb 8] NOTE_INSN_BASIC_BLOCK)
+(insn 60 62 61 8 (set (reg/i:SI 0 r0)
+        (reg/v:SI 118 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":251:1 -1
+     (nil))
+(insn 61 60 0 8 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":251:1 -1
+     (nil))
+
+;; Function MXC_FLC_EnableInt (MXC_FLC_EnableInt, funcdef_no=149, decl_uid=8069, cgraph_uid=153, symbol_order=153)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 10.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 4 NOTE_INSN_DELETED)
+(note 4 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 4 3 2 (set (reg/v:SI 115 [ mask ])
+        (reg:SI 0 r0 [ mask ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":255:1 -1
+     (nil))
+(note 3 2 6 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 6 3 7 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":256:5 -1
+     (nil))
+(insn 7 6 8 2 (set (reg:SI 0 r0)
+        (reg/v:SI 115 [ mask ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":256:12 -1
+     (nil))
+(call_insn 8 7 9 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_RevA_EnableInt") [flags 0x41]  <function_decl 000001a299910000 MXC_FLC_RevA_EnableInt>) [0 MXC_FLC_RevA_EnableInt S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":256:12 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 9 8 13 2 (set (reg:SI 114 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":256:12 -1
+     (nil))
+(insn 13 9 14 2 (set (reg/i:SI 0 r0)
+        (reg:SI 114 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":257:1 -1
+     (nil))
+(insn 14 13 0 2 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":257:1 -1
+     (nil))
+
+;; Function MXC_FLC_DisableInt (MXC_FLC_DisableInt, funcdef_no=150, decl_uid=8071, cgraph_uid=154, symbol_order=154)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 10.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 4 NOTE_INSN_DELETED)
+(note 4 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 4 3 2 (set (reg/v:SI 115 [ mask ])
+        (reg:SI 0 r0 [ mask ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":261:1 -1
+     (nil))
+(note 3 2 6 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 6 3 7 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":262:5 -1
+     (nil))
+(insn 7 6 8 2 (set (reg:SI 0 r0)
+        (reg/v:SI 115 [ mask ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":262:12 -1
+     (nil))
+(call_insn 8 7 9 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_RevA_DisableInt") [flags 0x41]  <function_decl 000001a299910100 MXC_FLC_RevA_DisableInt>) [0 MXC_FLC_RevA_DisableInt S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":262:12 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 9 8 13 2 (set (reg:SI 114 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":262:12 -1
+     (nil))
+(insn 13 9 14 2 (set (reg/i:SI 0 r0)
+        (reg:SI 114 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":263:1 -1
+     (nil))
+(insn 14 13 0 2 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":263:1 -1
+     (nil))
+
+;; Function MXC_FLC_GetFlags (MXC_FLC_GetFlags, funcdef_no=151, decl_uid=8073, cgraph_uid=155, symbol_order=155)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 8.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 3 NOTE_INSN_DELETED)
+(note 3 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 2 3 5 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 5 2 6 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":268:5 -1
+     (nil))
+(call_insn 6 5 7 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_RevA_GetFlags") [flags 0x41]  <function_decl 000001a299910200 MXC_FLC_RevA_GetFlags>) [0 MXC_FLC_RevA_GetFlags S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":268:12 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+(insn 7 6 11 2 (set (reg:SI 114 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":268:12 -1
+     (nil))
+(insn 11 7 12 2 (set (reg/i:SI 0 r0)
+        (reg:SI 114 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":269:1 -1
+     (nil))
+(insn 12 11 0 2 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":269:1 -1
+     (nil))
+
+;; Function MXC_FLC_ClearFlags (MXC_FLC_ClearFlags, funcdef_no=152, decl_uid=8075, cgraph_uid=156, symbol_order=156)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 10.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 4 NOTE_INSN_DELETED)
+(note 4 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 4 3 2 (set (reg/v:SI 115 [ mask ])
+        (reg:SI 0 r0 [ mask ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":273:1 -1
+     (nil))
+(note 3 2 6 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 6 3 7 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":274:5 -1
+     (nil))
+(insn 7 6 8 2 (set (reg:SI 0 r0)
+        (reg/v:SI 115 [ mask ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":274:12 -1
+     (nil))
+(call_insn 8 7 9 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_RevA_ClearFlags") [flags 0x41]  <function_decl 000001a299910300 MXC_FLC_RevA_ClearFlags>) [0 MXC_FLC_RevA_ClearFlags S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":274:12 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 9 8 13 2 (set (reg:SI 114 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":274:12 -1
+     (nil))
+(insn 13 9 14 2 (set (reg/i:SI 0 r0)
+        (reg:SI 114 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":275:1 -1
+     (nil))
+(insn 14 13 0 2 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":275:1 -1
+     (nil))
+
+;; Function MXC_FLC_UnlockInfoBlock (MXC_FLC_UnlockInfoBlock, funcdef_no=153, decl_uid=8077, cgraph_uid=157, symbol_order=157)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 12.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 4 NOTE_INSN_DELETED)
+(note 4 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 4 3 2 (set (reg/v:SI 115 [ address ])
+        (reg:SI 0 r0 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":279:1 -1
+     (nil))
+(note 3 2 6 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 6 3 7 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":280:5 -1
+     (nil))
+(insn 7 6 8 2 (set (reg:SI 116)
+        (const_int 1073909760 [0x40029000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":280:12 -1
+     (nil))
+(insn 8 7 9 2 (set (reg:SI 1 r1)
+        (reg/v:SI 115 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":280:12 -1
+     (nil))
+(insn 9 8 10 2 (set (reg:SI 0 r0)
+        (reg:SI 116)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":280:12 -1
+     (nil))
+(call_insn 10 9 11 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_RevA_UnlockInfoBlock") [flags 0x41]  <function_decl 000001a299910400 MXC_FLC_RevA_UnlockInfoBlock>) [0 MXC_FLC_RevA_UnlockInfoBlock S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":280:12 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(insn 11 10 15 2 (set (reg:SI 114 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":280:12 -1
+     (nil))
+(insn 15 11 16 2 (set (reg/i:SI 0 r0)
+        (reg:SI 114 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":281:1 -1
+     (nil))
+(insn 16 15 0 2 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":281:1 -1
+     (nil))
+
+;; Function MXC_FLC_LockInfoBlock (MXC_FLC_LockInfoBlock, funcdef_no=154, decl_uid=8079, cgraph_uid=158, symbol_order=158)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 12.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 4 NOTE_INSN_DELETED)
+(note 4 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 4 3 2 (set (reg/v:SI 115 [ address ])
+        (reg:SI 0 r0 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":285:1 -1
+     (nil))
+(note 3 2 6 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 6 3 7 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":286:5 -1
+     (nil))
+(insn 7 6 8 2 (set (reg:SI 116)
+        (const_int 1073909760 [0x40029000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":286:12 -1
+     (nil))
+(insn 8 7 9 2 (set (reg:SI 1 r1)
+        (reg/v:SI 115 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":286:12 -1
+     (nil))
+(insn 9 8 10 2 (set (reg:SI 0 r0)
+        (reg:SI 116)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":286:12 -1
+     (nil))
+(call_insn 10 9 11 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_RevA_LockInfoBlock") [flags 0x41]  <function_decl 000001a299910500 MXC_FLC_RevA_LockInfoBlock>) [0 MXC_FLC_RevA_LockInfoBlock S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":286:12 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(insn 11 10 15 2 (set (reg:SI 114 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":286:12 -1
+     (nil))
+(insn 15 11 16 2 (set (reg/i:SI 0 r0)
+        (reg:SI 114 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":287:1 -1
+     (nil))
+(insn 16 15 0 2 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":287:1 -1
+     (nil))
+
+;; Function MXC_FLC_BlockPageWrite (MXC_FLC_BlockPageWrite, funcdef_no=155, decl_uid=8081, cgraph_uid=159, symbol_order=159)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+;; Generating RTL for gimple basic block 6
+
+;; Generating RTL for gimple basic block 7
+
+;; Generating RTL for gimple basic block 8
+Edge 2->8 redirected to 11
+Edge 6->8 redirected to 12
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Edge 4->11 redirected to 12
+Redirecting jump 40 from 11 to 12.
+Redirecting jump 65 from 11 to 12.
+Redirecting jump 69 from 11 to 12.
+Merging block 11 into block 10...
+Merged blocks 10 and 11.
+Merged 10 and 11 without moving.
+Removing jump 59.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 6 NOTE_INSN_DELETED)
+(note 6 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 6 3 2 (set (reg/v:SI 117 [ address ])
+        (reg:SI 0 r0 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":291:1 -1
+     (nil))
+(note 3 2 8 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 8 3 9 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":292:5 -1
+     (nil))
+(debug_insn 9 8 10 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":294:5 -1
+     (nil))
+(insn 10 9 13 2 (set (reg:SI 114 [ _1 ])
+        (plus:SI (reg/v:SI 117 [ address ])
+            (const_int -268435456 [0xfffffffff0000000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":294:39 -1
+     (nil))
+(insn 13 10 14 2 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 114 [ _1 ])
+            (const_int 3407872 [0x340000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":294:8 -1
+     (nil))
+(jump_insn 14 13 15 2 (set (pc)
+        (if_then_else (gtu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 68)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":294:8 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 22441212 (nil))
+ -> 68)
+(note 15 14 16 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 16 15 17 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":299:5 -1
+     (nil))
+(debug_insn 17 16 18 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":300:5 -1
+     (nil))
+(insn 18 17 19 4 (set (reg:SI 118)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -4 [0xfffffffffffffffc]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":300:16 -1
+     (nil))
+(insn 19 18 20 4 (set (reg:SI 1 r1)
+        (reg/v:SI 117 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":300:16 -1
+     (nil))
+(insn 20 19 21 4 (set (reg:SI 0 r0)
+        (reg:SI 118)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":300:16 -1
+     (nil))
+(call_insn 21 20 22 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_ME18_GetByAddress") [flags 0x3]  <function_decl 000001a299919500 MXC_FLC_ME18_GetByAddress>) [0 MXC_FLC_ME18_GetByAddress S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":300:16 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(insn 22 21 23 4 (set (reg/v:SI 116 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":300:16 -1
+     (nil))
+(debug_insn 23 22 24 4 (var_location:SI err (reg/v:SI 116 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":300:16 -1
+     (nil))
+(insn 24 23 25 4 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 116 [ <retval> ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":300:8 discrim 1 -1
+     (nil))
+(jump_insn 25 24 26 4 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 61)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":300:8 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 365072228 (nil))
+ -> 61)
+(note 26 25 27 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 27 26 28 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":305:5 -1
+     (nil))
+(insn 28 27 29 5 (set (reg/f:SI 115 [ flc.13_2 ])
+        (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [1 flc+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":305:13 -1
+     (nil))
+(insn 29 28 30 5 (set (reg:SI 119)
+        (const_int 1073909760 [0x40029000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":305:13 -1
+     (nil))
+(insn 30 29 31 5 (set (reg:CC 100 cc)
+        (compare:CC (reg/f:SI 115 [ flc.13_2 ])
+            (reg:SI 119))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":305:13 -1
+     (nil))
+(jump_insn 31 30 32 5 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 42)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":305:13 -1
+     (int_list:REG_BR_PROB 886588628 (nil))
+ -> 42)
+(note 32 31 33 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 33 32 34 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":307:9 -1
+     (nil))
+(insn 34 33 35 6 (set (reg:SI 1 r1)
+        (const_int 268435456 [0x10000000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":307:15 -1
+     (nil))
+(insn 35 34 36 6 (set (reg:SI 0 r0)
+        (reg/v:SI 117 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":307:15 -1
+     (nil))
+(call_insn 36 35 37 6 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_RevA_BlockPageWrite") [flags 0x41]  <function_decl 000001a299910600 MXC_FLC_RevA_BlockPageWrite>) [0 MXC_FLC_RevA_BlockPageWrite S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":307:15 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(insn 37 36 38 6 (set (reg/v:SI 116 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":307:15 -1
+     (nil))
+(debug_insn 38 37 39 6 (var_location:SI err (reg/v:SI 116 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":307:15 -1
+     (nil))
+(debug_insn 39 38 40 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":308:9 -1
+     (nil))
+(jump_insn 40 39 41 6 (set (pc)
+        (label_ref:SI 61)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":308:9 288 {*arm_jump}
+     (nil)
+ -> 61)
+(barrier 41 40 42)
+(code_label 42 41 43 7 67 (nil) [1 uses])
+(note 43 42 44 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(insn 44 43 45 7 (set (reg:SI 120)
+        (const_int 1073910784 [0x40029400])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":305:13 discrim 1 -1
+     (nil))
+(insn 45 44 46 7 (set (reg:CC 100 cc)
+        (compare:CC (reg/f:SI 115 [ flc.13_2 ])
+            (reg:SI 120))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":305:13 discrim 1 -1
+     (nil))
+(jump_insn 46 45 47 7 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 72)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":305:13 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 94704036 (nil))
+ -> 72)
+(note 47 46 48 8 [bb 8] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 48 47 49 8 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":310:9 -1
+     (nil))
+(insn 49 48 50 8 (set (reg:SI 121)
+        (const_int 271581184 [0x10300000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":310:15 -1
+     (nil))
+(insn 50 49 51 8 (set (reg:SI 1 r1)
+        (reg:SI 121)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":310:15 -1
+     (nil))
+(insn 51 50 52 8 (set (reg:SI 0 r0)
+        (reg/v:SI 117 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":310:15 -1
+     (nil))
+(call_insn 52 51 53 8 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_RevA_BlockPageWrite") [flags 0x41]  <function_decl 000001a299910600 MXC_FLC_RevA_BlockPageWrite>) [0 MXC_FLC_RevA_BlockPageWrite S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":310:15 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(insn 53 52 54 8 (set (reg/v:SI 116 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":310:15 -1
+     (nil))
+(debug_insn 54 53 55 8 (var_location:SI err (reg/v:SI 116 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":310:15 -1
+     (nil))
+(debug_insn 55 54 65 8 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":311:9 -1
+     (nil))
+(jump_insn 65 55 66 8 (set (pc)
+        (label_ref:SI 61)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":311:9 288 {*arm_jump}
+     (nil)
+ -> 61)
+(barrier 66 65 68)
+(code_label 68 66 67 9 68 (nil) [1 uses])
+(note 67 68 4 9 [bb 9] NOTE_INSN_BASIC_BLOCK)
+(insn 4 67 69 9 (set (reg/v:SI 116 [ <retval> ])
+        (const_int -4 [0xfffffffffffffffc])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":296:16 -1
+     (nil))
+(jump_insn 69 4 70 9 (set (pc)
+        (label_ref:SI 61)) 288 {*arm_jump}
+     (nil)
+ -> 61)
+(barrier 70 69 72)
+(code_label 72 70 71 10 69 (nil) [1 uses])
+(note 71 72 5 10 [bb 10] NOTE_INSN_BASIC_BLOCK)
+(insn 5 71 58 10 (set (reg/v:SI 116 [ <retval> ])
+        (const_int -4 [0xfffffffffffffffc])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":313:16 -1
+     (nil))
+(debug_insn 58 5 61 10 (var_location:SI err (clobber (const_int 0 [0]))) -1
+     (nil))
+(code_label 61 58 64 12 65 (nil) [4 uses])
+(note 64 61 62 12 [bb 12] NOTE_INSN_BASIC_BLOCK)
+(insn 62 64 63 12 (set (reg/i:SI 0 r0)
+        (reg/v:SI 116 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":317:1 -1
+     (nil))
+(insn 63 62 0 12 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":317:1 -1
+     (nil))
+
+;; Function MXC_FLC_BlockPageRead (MXC_FLC_BlockPageRead, funcdef_no=156, decl_uid=8083, cgraph_uid=160, symbol_order=160)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+;; Generating RTL for gimple basic block 6
+
+;; Generating RTL for gimple basic block 7
+
+;; Generating RTL for gimple basic block 8
+Edge 2->8 redirected to 11
+Edge 6->8 redirected to 12
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Edge 4->11 redirected to 12
+Redirecting jump 40 from 11 to 12.
+Redirecting jump 65 from 11 to 12.
+Redirecting jump 69 from 11 to 12.
+Merging block 11 into block 10...
+Merged blocks 10 and 11.
+Merged 10 and 11 without moving.
+Removing jump 59.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 6 NOTE_INSN_DELETED)
+(note 6 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 6 3 2 (set (reg/v:SI 117 [ address ])
+        (reg:SI 0 r0 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":321:1 -1
+     (nil))
+(note 3 2 8 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 8 3 9 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":322:5 -1
+     (nil))
+(debug_insn 9 8 10 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":323:5 -1
+     (nil))
+(debug_insn 10 9 11 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":325:5 -1
+     (nil))
+(insn 11 10 14 2 (set (reg:SI 114 [ _1 ])
+        (plus:SI (reg/v:SI 117 [ address ])
+            (const_int -268435456 [0xfffffffff0000000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":325:39 -1
+     (nil))
+(insn 14 11 15 2 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 114 [ _1 ])
+            (const_int 3407872 [0x340000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":325:8 -1
+     (nil))
+(jump_insn 15 14 16 2 (set (pc)
+        (if_then_else (gtu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 68)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":325:8 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 22441212 (nil))
+ -> 68)
+(note 16 15 17 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 17 16 18 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":330:5 -1
+     (nil))
+(insn 18 17 19 4 (set (reg:SI 118)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -4 [0xfffffffffffffffc]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":330:16 -1
+     (nil))
+(insn 19 18 20 4 (set (reg:SI 1 r1)
+        (reg/v:SI 117 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":330:16 -1
+     (nil))
+(insn 20 19 21 4 (set (reg:SI 0 r0)
+        (reg:SI 118)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":330:16 -1
+     (nil))
+(call_insn 21 20 22 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_ME18_GetByAddress") [flags 0x3]  <function_decl 000001a299919500 MXC_FLC_ME18_GetByAddress>) [0 MXC_FLC_ME18_GetByAddress S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":330:16 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(insn 22 21 23 4 (set (reg/v:SI 116 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":330:16 -1
+     (nil))
+(debug_insn 23 22 24 4 (var_location:SI err (reg/v:SI 116 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":330:16 -1
+     (nil))
+(insn 24 23 25 4 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 116 [ <retval> ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":330:8 discrim 1 -1
+     (nil))
+(jump_insn 25 24 26 4 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 61)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":330:8 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 365072228 (nil))
+ -> 61)
+(note 26 25 27 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 27 26 28 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":335:5 -1
+     (nil))
+(insn 28 27 29 5 (set (reg/f:SI 115 [ flc.17_2 ])
+        (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [1 flc+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":335:13 -1
+     (nil))
+(insn 29 28 30 5 (set (reg:SI 119)
+        (const_int 1073909760 [0x40029000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":335:13 -1
+     (nil))
+(insn 30 29 31 5 (set (reg:CC 100 cc)
+        (compare:CC (reg/f:SI 115 [ flc.17_2 ])
+            (reg:SI 119))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":335:13 -1
+     (nil))
+(jump_insn 31 30 32 5 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 42)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":335:13 -1
+     (int_list:REG_BR_PROB 886588628 (nil))
+ -> 42)
+(note 32 31 33 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 33 32 34 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":337:9 -1
+     (nil))
+(insn 34 33 35 6 (set (reg:SI 1 r1)
+        (const_int 268435456 [0x10000000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":337:15 -1
+     (nil))
+(insn 35 34 36 6 (set (reg:SI 0 r0)
+        (reg/v:SI 117 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":337:15 -1
+     (nil))
+(call_insn 36 35 37 6 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_RevA_BlockPageRead") [flags 0x41]  <function_decl 000001a299910700 MXC_FLC_RevA_BlockPageRead>) [0 MXC_FLC_RevA_BlockPageRead S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":337:15 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(insn 37 36 38 6 (set (reg/v:SI 116 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":337:15 -1
+     (nil))
+(debug_insn 38 37 39 6 (var_location:SI err (reg/v:SI 116 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":337:15 -1
+     (nil))
+(debug_insn 39 38 40 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":338:9 -1
+     (nil))
+(jump_insn 40 39 41 6 (set (pc)
+        (label_ref:SI 61)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":338:9 288 {*arm_jump}
+     (nil)
+ -> 61)
+(barrier 41 40 42)
+(code_label 42 41 43 7 79 (nil) [1 uses])
+(note 43 42 44 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(insn 44 43 45 7 (set (reg:SI 120)
+        (const_int 1073910784 [0x40029400])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":335:13 discrim 1 -1
+     (nil))
+(insn 45 44 46 7 (set (reg:CC 100 cc)
+        (compare:CC (reg/f:SI 115 [ flc.17_2 ])
+            (reg:SI 120))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":335:13 discrim 1 -1
+     (nil))
+(jump_insn 46 45 47 7 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 72)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":335:13 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 94704036 (nil))
+ -> 72)
+(note 47 46 48 8 [bb 8] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 48 47 49 8 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":340:9 -1
+     (nil))
+(insn 49 48 50 8 (set (reg:SI 121)
+        (const_int 271581184 [0x10300000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":340:15 -1
+     (nil))
+(insn 50 49 51 8 (set (reg:SI 1 r1)
+        (reg:SI 121)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":340:15 -1
+     (nil))
+(insn 51 50 52 8 (set (reg:SI 0 r0)
+        (reg/v:SI 117 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":340:15 -1
+     (nil))
+(call_insn 52 51 53 8 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_RevA_BlockPageRead") [flags 0x41]  <function_decl 000001a299910700 MXC_FLC_RevA_BlockPageRead>) [0 MXC_FLC_RevA_BlockPageRead S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":340:15 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(insn 53 52 54 8 (set (reg/v:SI 116 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":340:15 -1
+     (nil))
+(debug_insn 54 53 55 8 (var_location:SI err (reg/v:SI 116 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":340:15 -1
+     (nil))
+(debug_insn 55 54 65 8 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":341:9 -1
+     (nil))
+(jump_insn 65 55 66 8 (set (pc)
+        (label_ref:SI 61)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":341:9 288 {*arm_jump}
+     (nil)
+ -> 61)
+(barrier 66 65 68)
+(code_label 68 66 67 9 80 (nil) [1 uses])
+(note 67 68 4 9 [bb 9] NOTE_INSN_BASIC_BLOCK)
+(insn 4 67 69 9 (set (reg/v:SI 116 [ <retval> ])
+        (const_int -4 [0xfffffffffffffffc])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":327:16 -1
+     (nil))
+(jump_insn 69 4 70 9 (set (pc)
+        (label_ref:SI 61)) 288 {*arm_jump}
+     (nil)
+ -> 61)
+(barrier 70 69 72)
+(code_label 72 70 71 10 81 (nil) [1 uses])
+(note 71 72 5 10 [bb 10] NOTE_INSN_BASIC_BLOCK)
+(insn 5 71 58 10 (set (reg/v:SI 116 [ <retval> ])
+        (const_int -4 [0xfffffffffffffffc])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":343:16 -1
+     (nil))
+(debug_insn 58 5 61 10 (var_location:SI err (clobber (const_int 0 [0]))) -1
+     (nil))
+(code_label 61 58 64 12 77 (nil) [4 uses])
+(note 64 61 62 12 [bb 12] NOTE_INSN_BASIC_BLOCK)
+(insn 62 64 63 12 (set (reg/i:SI 0 r0)
+        (reg/v:SI 116 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":347:1 -1
+     (nil))
+(insn 63 62 0 12 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":347:1 -1
+     (nil))
+
+;; Function MXC_FLC_GetWELR (MXC_FLC_GetWELR, funcdef_no=157, decl_uid=8102, cgraph_uid=161, symbol_order=161)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+;; Generating RTL for gimple basic block 6
+
+;; Generating RTL for gimple basic block 7
+
+;; Generating RTL for gimple basic block 8
+
+;; Generating RTL for gimple basic block 9
+
+;; Generating RTL for gimple basic block 10
+Edge 2->10 redirected to 13
+Edge 3->10 redirected to 14
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Redirecting jump 33 from 13 to 14.
+Redirecting jump 40 from 13 to 14.
+Redirecting jump 47 from 13 to 14.
+Redirecting jump 54 from 13 to 14.
+Redirecting jump 61 from 13 to 14.
+Redirecting jump 76 from 13 to 14.
+Redirecting jump 80 from 13 to 14.
+Merging block 13 into block 12...
+Merged blocks 12 and 13.
+Merged 12 and 13 without moving.
+Removing jump 70.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 7 NOTE_INSN_DELETED)
+(note 7 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 7 3 2 (set (reg/v:SI 123 [ address ])
+        (reg:SI 0 r0 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":351:1 -1
+     (nil))
+(insn 3 2 4 2 (set (reg/v:SI 124 [ page_num ])
+        (reg:SI 1 r1 [ page_num ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":351:1 -1
+     (nil))
+(note 4 3 9 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 9 4 10 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":352:5 -1
+     (nil))
+(debug_insn 10 9 11 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":353:5 -1
+     (nil))
+(insn 11 10 12 2 (set (reg/v:SI 121 [ reg_num ])
+        (lshiftrt:SI (reg/v:SI 124 [ page_num ])
+            (const_int 5 [0x5]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":353:13 -1
+     (nil))
+(debug_insn 12 11 13 2 (var_location:SI reg_num (reg/v:SI 121 [ reg_num ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":353:13 -1
+     (nil))
+(debug_insn 13 12 14 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":356:5 -1
+     (nil))
+(debug_insn 14 13 15 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":357:5 -1
+     (nil))
+(insn 15 14 16 2 (set (reg:SI 125)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -4 [0xfffffffffffffffc]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":357:9 -1
+     (nil))
+(insn 16 15 17 2 (set (reg:SI 1 r1)
+        (reg/v:SI 123 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":357:9 -1
+     (nil))
+(insn 17 16 18 2 (set (reg:SI 0 r0)
+        (reg:SI 125)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":357:9 -1
+     (nil))
+(call_insn 18 17 19 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_ME18_GetByAddress") [flags 0x3]  <function_decl 000001a299919500 MXC_FLC_ME18_GetByAddress>) [0 MXC_FLC_ME18_GetByAddress S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":357:9 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(insn 19 18 20 2 (set (reg:SI 114 [ _1 ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":357:9 -1
+     (nil))
+(insn 20 19 21 2 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 114 [ _1 ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":357:8 discrim 1 -1
+     (nil))
+(jump_insn 21 20 22 2 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 79)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":357:8 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 186616332 (nil))
+ -> 79)
+(note 22 21 23 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 23 22 24 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":361:5 -1
+     (nil))
+(jump_insn 24 23 25 4 (parallel [
+            (set (pc)
+                (if_then_else (leu (reg/v:SI 121 [ reg_num ])
+                        (const_int 5 [0x5]))
+                    (mem/u/c:SI (plus:SI (mult:SI (reg/v:SI 121 [ reg_num ])
+                                (const_int 4 [0x4]))
+                            (label_ref:SI 25)) [0  S4 A32])
+                    (label_ref:SI 83)))
+            (clobber (reg:CC 100 cc))
+            (clobber (scratch:SI))
+            (use (label_ref:SI 25))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":361:5 -1
+     (insn_list:REG_LABEL_TARGET 68 (nil))
+ -> 25)
+(code_label 25 24 26 92 (nil) [2 uses])
+(jump_table_data 26 25 27 (addr_diff_vec:SI (label_ref:SI 25)
+         [
+            (label_ref:SI 28)
+            (label_ref:SI 35)
+            (label_ref:SI 42)
+            (label_ref:SI 49)
+            (label_ref:SI 56)
+            (label_ref:SI 63)
+        ]
+        (const_int 0 [0])
+        (const_int 0 [0])))
+(barrier 27 26 28)
+(code_label 28 27 29 5 97 (nil) [1 uses])
+(note 29 28 30 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 30 29 31 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":363:9 -1
+     (nil))
+(insn 31 30 32 5 (set (reg/f:SI 115 [ flc.20_2 ])
+        (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [1 flc+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":363:21 -1
+     (nil))
+(insn 32 31 33 5 (set (reg/f:SI 122 [ <retval> ])
+        (plus:SI (reg/f:SI 115 [ flc.20_2 ])
+            (const_int 128 [0x80]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":363:16 -1
+     (nil))
+(jump_insn 33 32 34 5 (set (pc)
+        (label_ref:SI 72)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":363:16 288 {*arm_jump}
+     (nil)
+ -> 72)
+(barrier 34 33 35)
+(code_label 35 34 36 6 96 (nil) [1 uses])
+(note 36 35 37 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 37 36 38 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":365:9 -1
+     (nil))
+(insn 38 37 39 6 (set (reg/f:SI 116 [ flc.21_3 ])
+        (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [1 flc+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":365:21 -1
+     (nil))
+(insn 39 38 40 6 (set (reg/f:SI 122 [ <retval> ])
+        (plus:SI (reg/f:SI 116 [ flc.21_3 ])
+            (const_int 136 [0x88]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":365:16 -1
+     (nil))
+(jump_insn 40 39 41 6 (set (pc)
+        (label_ref:SI 72)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":365:16 288 {*arm_jump}
+     (nil)
+ -> 72)
+(barrier 41 40 42)
+(code_label 42 41 43 7 95 (nil) [1 uses])
+(note 43 42 44 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 44 43 45 7 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":367:9 -1
+     (nil))
+(insn 45 44 46 7 (set (reg/f:SI 117 [ flc.22_4 ])
+        (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [1 flc+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":367:21 -1
+     (nil))
+(insn 46 45 47 7 (set (reg/f:SI 122 [ <retval> ])
+        (plus:SI (reg/f:SI 117 [ flc.22_4 ])
+            (const_int 144 [0x90]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":367:16 -1
+     (nil))
+(jump_insn 47 46 48 7 (set (pc)
+        (label_ref:SI 72)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":367:16 288 {*arm_jump}
+     (nil)
+ -> 72)
+(barrier 48 47 49)
+(code_label 49 48 50 8 94 (nil) [1 uses])
+(note 50 49 51 8 [bb 8] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 51 50 52 8 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":369:9 -1
+     (nil))
+(insn 52 51 53 8 (set (reg/f:SI 118 [ flc.23_5 ])
+        (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [1 flc+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":369:21 -1
+     (nil))
+(insn 53 52 54 8 (set (reg/f:SI 122 [ <retval> ])
+        (plus:SI (reg/f:SI 118 [ flc.23_5 ])
+            (const_int 152 [0x98]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":369:16 -1
+     (nil))
+(jump_insn 54 53 55 8 (set (pc)
+        (label_ref:SI 72)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":369:16 288 {*arm_jump}
+     (nil)
+ -> 72)
+(barrier 55 54 56)
+(code_label 56 55 57 9 93 (nil) [1 uses])
+(note 57 56 58 9 [bb 9] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 58 57 59 9 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":371:9 -1
+     (nil))
+(insn 59 58 60 9 (set (reg/f:SI 119 [ flc.24_6 ])
+        (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [1 flc+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":371:21 -1
+     (nil))
+(insn 60 59 61 9 (set (reg/f:SI 122 [ <retval> ])
+        (plus:SI (reg/f:SI 119 [ flc.24_6 ])
+            (const_int 160 [0xa0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":371:16 -1
+     (nil))
+(jump_insn 61 60 62 9 (set (pc)
+        (label_ref:SI 72)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":371:16 288 {*arm_jump}
+     (nil)
+ -> 72)
+(barrier 62 61 63)
+(code_label 63 62 64 10 91 (nil) [1 uses])
+(note 64 63 65 10 [bb 10] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 65 64 66 10 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":373:9 -1
+     (nil))
+(insn 66 65 67 10 (set (reg/f:SI 120 [ flc.25_7 ])
+        (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [1 flc+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":373:21 -1
+     (nil))
+(insn 67 66 76 10 (set (reg/f:SI 122 [ <retval> ])
+        (plus:SI (reg/f:SI 120 [ flc.25_7 ])
+            (const_int 168 [0xa8]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":373:16 -1
+     (nil))
+(jump_insn 76 67 77 10 (set (pc)
+        (label_ref:SI 72)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":373:16 288 {*arm_jump}
+     (nil)
+ -> 72)
+(barrier 77 76 79)
+(code_label 79 77 78 11 98 (nil) [1 uses])
+(note 78 79 5 11 [bb 11] NOTE_INSN_BASIC_BLOCK)
+(insn 5 78 80 11 (set (reg/f:SI 122 [ <retval> ])
+        (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":358:16 -1
+     (nil))
+(jump_insn 80 5 81 11 (set (pc)
+        (label_ref:SI 72)) 288 {*arm_jump}
+     (nil)
+ -> 72)
+(barrier 81 80 83)
+(code_label 83 81 82 12 99 (nil) [1 uses])
+(note 82 83 6 12 [bb 12] NOTE_INSN_BASIC_BLOCK)
+(insn 6 82 72 12 (set (reg/f:SI 122 [ <retval> ])
+        (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":361:5 -1
+     (nil))
+(code_label 72 6 75 14 89 (nil) [7 uses])
+(note 75 72 73 14 [bb 14] NOTE_INSN_BASIC_BLOCK)
+(insn 73 75 74 14 (set (reg/i:SI 0 r0)
+        (reg/f:SI 122 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":377:1 -1
+     (nil))
+(insn 74 73 0 14 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":377:1 -1
+     (nil))
+
+;; Function MXC_FLC_GetRLR (MXC_FLC_GetRLR, funcdef_no=158, decl_uid=8105, cgraph_uid=162, symbol_order=162)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+;; Generating RTL for gimple basic block 6
+
+;; Generating RTL for gimple basic block 7
+
+;; Generating RTL for gimple basic block 8
+
+;; Generating RTL for gimple basic block 9
+
+;; Generating RTL for gimple basic block 10
+Edge 2->10 redirected to 13
+Edge 3->10 redirected to 14
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Redirecting jump 33 from 13 to 14.
+Redirecting jump 40 from 13 to 14.
+Redirecting jump 47 from 13 to 14.
+Redirecting jump 54 from 13 to 14.
+Redirecting jump 61 from 13 to 14.
+Redirecting jump 76 from 13 to 14.
+Redirecting jump 80 from 13 to 14.
+Merging block 13 into block 12...
+Merged blocks 12 and 13.
+Merged 12 and 13 without moving.
+Removing jump 70.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 7 NOTE_INSN_DELETED)
+(note 7 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 7 3 2 (set (reg/v:SI 123 [ address ])
+        (reg:SI 0 r0 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":381:1 -1
+     (nil))
+(insn 3 2 4 2 (set (reg/v:SI 124 [ page_num ])
+        (reg:SI 1 r1 [ page_num ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":381:1 -1
+     (nil))
+(note 4 3 9 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 9 4 10 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":382:5 -1
+     (nil))
+(debug_insn 10 9 11 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":383:5 -1
+     (nil))
+(insn 11 10 12 2 (set (reg/v:SI 121 [ reg_num ])
+        (lshiftrt:SI (reg/v:SI 124 [ page_num ])
+            (const_int 5 [0x5]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":383:13 -1
+     (nil))
+(debug_insn 12 11 13 2 (var_location:SI reg_num (reg/v:SI 121 [ reg_num ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":383:13 -1
+     (nil))
+(debug_insn 13 12 14 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":385:5 -1
+     (nil))
+(debug_insn 14 13 15 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":386:5 -1
+     (nil))
+(insn 15 14 16 2 (set (reg:SI 125)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -4 [0xfffffffffffffffc]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":386:9 -1
+     (nil))
+(insn 16 15 17 2 (set (reg:SI 1 r1)
+        (reg/v:SI 123 [ address ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":386:9 -1
+     (nil))
+(insn 17 16 18 2 (set (reg:SI 0 r0)
+        (reg:SI 125)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":386:9 -1
+     (nil))
+(call_insn 18 17 19 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_ME18_GetByAddress") [flags 0x3]  <function_decl 000001a299919500 MXC_FLC_ME18_GetByAddress>) [0 MXC_FLC_ME18_GetByAddress S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":386:9 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(insn 19 18 20 2 (set (reg:SI 114 [ _1 ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":386:9 -1
+     (nil))
+(insn 20 19 21 2 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 114 [ _1 ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":386:8 discrim 1 -1
+     (nil))
+(jump_insn 21 20 22 2 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 79)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":386:8 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 186616332 (nil))
+ -> 79)
+(note 22 21 23 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 23 22 24 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":390:5 -1
+     (nil))
+(jump_insn 24 23 25 4 (parallel [
+            (set (pc)
+                (if_then_else (leu (reg/v:SI 121 [ reg_num ])
+                        (const_int 5 [0x5]))
+                    (mem/u/c:SI (plus:SI (mult:SI (reg/v:SI 121 [ reg_num ])
+                                (const_int 4 [0x4]))
+                            (label_ref:SI 25)) [0  S4 A32])
+                    (label_ref:SI 83)))
+            (clobber (reg:CC 100 cc))
+            (clobber (scratch:SI))
+            (use (label_ref:SI 25))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":390:5 -1
+     (insn_list:REG_LABEL_TARGET 68 (nil))
+ -> 25)
+(code_label 25 24 26 104 (nil) [2 uses])
+(jump_table_data 26 25 27 (addr_diff_vec:SI (label_ref:SI 25)
+         [
+            (label_ref:SI 28)
+            (label_ref:SI 35)
+            (label_ref:SI 42)
+            (label_ref:SI 49)
+            (label_ref:SI 56)
+            (label_ref:SI 63)
+        ]
+        (const_int 0 [0])
+        (const_int 0 [0])))
+(barrier 27 26 28)
+(code_label 28 27 29 5 109 (nil) [1 uses])
+(note 29 28 30 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 30 29 31 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":392:9 -1
+     (nil))
+(insn 31 30 32 5 (set (reg/f:SI 115 [ flc.26_2 ])
+        (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [1 flc+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":392:21 -1
+     (nil))
+(insn 32 31 33 5 (set (reg/f:SI 122 [ <retval> ])
+        (plus:SI (reg/f:SI 115 [ flc.26_2 ])
+            (const_int 132 [0x84]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":392:16 -1
+     (nil))
+(jump_insn 33 32 34 5 (set (pc)
+        (label_ref:SI 72)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":392:16 288 {*arm_jump}
+     (nil)
+ -> 72)
+(barrier 34 33 35)
+(code_label 35 34 36 6 108 (nil) [1 uses])
+(note 36 35 37 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 37 36 38 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":394:9 -1
+     (nil))
+(insn 38 37 39 6 (set (reg/f:SI 116 [ flc.27_3 ])
+        (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [1 flc+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":394:21 -1
+     (nil))
+(insn 39 38 40 6 (set (reg/f:SI 122 [ <retval> ])
+        (plus:SI (reg/f:SI 116 [ flc.27_3 ])
+            (const_int 140 [0x8c]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":394:16 -1
+     (nil))
+(jump_insn 40 39 41 6 (set (pc)
+        (label_ref:SI 72)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":394:16 288 {*arm_jump}
+     (nil)
+ -> 72)
+(barrier 41 40 42)
+(code_label 42 41 43 7 107 (nil) [1 uses])
+(note 43 42 44 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 44 43 45 7 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":396:9 -1
+     (nil))
+(insn 45 44 46 7 (set (reg/f:SI 117 [ flc.28_4 ])
+        (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [1 flc+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":396:21 -1
+     (nil))
+(insn 46 45 47 7 (set (reg/f:SI 122 [ <retval> ])
+        (plus:SI (reg/f:SI 117 [ flc.28_4 ])
+            (const_int 148 [0x94]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":396:16 -1
+     (nil))
+(jump_insn 47 46 48 7 (set (pc)
+        (label_ref:SI 72)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":396:16 288 {*arm_jump}
+     (nil)
+ -> 72)
+(barrier 48 47 49)
+(code_label 49 48 50 8 106 (nil) [1 uses])
+(note 50 49 51 8 [bb 8] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 51 50 52 8 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":398:9 -1
+     (nil))
+(insn 52 51 53 8 (set (reg/f:SI 118 [ flc.29_5 ])
+        (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [1 flc+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":398:21 -1
+     (nil))
+(insn 53 52 54 8 (set (reg/f:SI 122 [ <retval> ])
+        (plus:SI (reg/f:SI 118 [ flc.29_5 ])
+            (const_int 156 [0x9c]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":398:16 -1
+     (nil))
+(jump_insn 54 53 55 8 (set (pc)
+        (label_ref:SI 72)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":398:16 288 {*arm_jump}
+     (nil)
+ -> 72)
+(barrier 55 54 56)
+(code_label 56 55 57 9 105 (nil) [1 uses])
+(note 57 56 58 9 [bb 9] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 58 57 59 9 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":400:9 -1
+     (nil))
+(insn 59 58 60 9 (set (reg/f:SI 119 [ flc.30_6 ])
+        (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [1 flc+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":400:21 -1
+     (nil))
+(insn 60 59 61 9 (set (reg/f:SI 122 [ <retval> ])
+        (plus:SI (reg/f:SI 119 [ flc.30_6 ])
+            (const_int 164 [0xa4]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":400:16 -1
+     (nil))
+(jump_insn 61 60 62 9 (set (pc)
+        (label_ref:SI 72)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":400:16 288 {*arm_jump}
+     (nil)
+ -> 72)
+(barrier 62 61 63)
+(code_label 63 62 64 10 103 (nil) [1 uses])
+(note 64 63 65 10 [bb 10] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 65 64 66 10 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":402:9 -1
+     (nil))
+(insn 66 65 67 10 (set (reg/f:SI 120 [ flc.31_7 ])
+        (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [1 flc+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":402:21 -1
+     (nil))
+(insn 67 66 76 10 (set (reg/f:SI 122 [ <retval> ])
+        (plus:SI (reg/f:SI 120 [ flc.31_7 ])
+            (const_int 172 [0xac]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":402:16 -1
+     (nil))
+(jump_insn 76 67 77 10 (set (pc)
+        (label_ref:SI 72)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":402:16 288 {*arm_jump}
+     (nil)
+ -> 72)
+(barrier 77 76 79)
+(code_label 79 77 78 11 110 (nil) [1 uses])
+(note 78 79 5 11 [bb 11] NOTE_INSN_BASIC_BLOCK)
+(insn 5 78 80 11 (set (reg/f:SI 122 [ <retval> ])
+        (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":387:16 -1
+     (nil))
+(jump_insn 80 5 81 11 (set (pc)
+        (label_ref:SI 72)) 288 {*arm_jump}
+     (nil)
+ -> 72)
+(barrier 81 80 83)
+(code_label 83 81 82 12 111 (nil) [1 uses])
+(note 82 83 6 12 [bb 12] NOTE_INSN_BASIC_BLOCK)
+(insn 6 82 72 12 (set (reg/f:SI 122 [ <retval> ])
+        (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":390:5 -1
+     (nil))
+(code_label 72 6 75 14 101 (nil) [7 uses])
+(note 75 72 73 14 [bb 14] NOTE_INSN_BASIC_BLOCK)
+(insn 73 75 74 14 (set (reg/i:SI 0 r0)
+        (reg/f:SI 122 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":406:1 -1
+     (nil))
+(insn 74 73 0 14 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/FLC/flc_me18.c":406:1 -1
+     (nil))

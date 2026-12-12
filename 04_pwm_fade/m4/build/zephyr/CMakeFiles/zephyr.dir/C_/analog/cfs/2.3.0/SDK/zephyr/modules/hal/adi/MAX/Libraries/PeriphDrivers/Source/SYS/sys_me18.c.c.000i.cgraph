@@ -1,0 +1,3029 @@
+Trivially needed symbols: MXC_SYS_SetBypass/182 MXC_SYS_LockDAP_Permanent/181 MXC_SYS_RiscVClockRate/180 MXC_SYS_RISCVShutdown/179 MXC_SYS_RISCVRun/178 MXC_SYS_Reset_Periph/177 MXC_SYS_GetClockDiv/176 MXC_SYS_SetClockDiv/175 MXC_SYS_ClockCalibrate/174 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Timeout/172 MXC_SYS_ClockSourceDisable/171 MXC_SYS_ClockSourceEnable/170 MXC_SYS_RTCClockDisable/169 MXC_SYS_RTCClockEnable/168 MXC_SYS_ClockEnable/167 MXC_SYS_ClockDisable/166 MXC_SYS_IsClockEnabled/165 MXC_SYS_GetUSN/164 _state/159
+
+
+Initial Symbol table:
+
+MXC_FLC_Write128/196 (MXC_FLC_Write128) @00000000064c7d20
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_LockDAP_Permanent/181 
+  Calls: 
+MXC_FLC_Init/195 (MXC_FLC_Init) @00000000064c7c08
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_LockDAP_Permanent/181 
+  Calls: 
+SystemCoreClock/194 (SystemCoreClock) @000000000653e180
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_SYS_RiscVClockRate/180 (read) 
+  Availability: not-ready
+  Varpool flags:
+_binary_riscv_bin_start/193 (_binary_riscv_bin_start) @000000000652cf00
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_SYS_RISCVRun/178 (addr) 
+  Availability: not-ready
+  Varpool flags:
+MXC_Delay/192 (MXC_Delay) @00000000064c7af0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_ClockCalibrate/174 
+  Calls: 
+SystemCoreClockUpdate/191 (SystemCoreClockUpdate) @00000000064c79d8
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_SetClockDiv/175 MXC_SYS_Clock_Select/173 
+  Calls: 
+MXC_DelayAsync/190 (MXC_DelayAsync) @00000000064c78c0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_Clock_Timeout/172 
+  Calls: 
+gpio_cfg_extclk/189 (gpio_cfg_extclk) @00000000064d4c00
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_SYS_ClockSourceEnable/170 (addr) 
+  Availability: not-ready
+  Varpool flags: read-only
+MXC_GPIO_Config/188 (MXC_GPIO_Config) @00000000064c77a8
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_ClockSourceEnable/170 
+  Calls: 
+MXC_FLC_LockInfoBlock/187 (MXC_FLC_LockInfoBlock) @00000000064c7690
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_LockDAP_Permanent/181 MXC_SYS_GetUSN/164 MXC_SYS_GetUSN/164 
+  Calls: 
+MXC_CTB_Init/186 (MXC_CTB_Init) @00000000064c7578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_GetUSN/164 
+  Calls: 
+memcpy/185 (memcpy) @00000000064c7460
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_GetUSN/164 
+  Calls: 
+memset/184 (memset) @00000000064c7348
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_GetUSN/164 MXC_SYS_GetUSN/164 MXC_SYS_GetUSN/164 
+  Calls: 
+MXC_FLC_UnlockInfoBlock/183 (MXC_FLC_UnlockInfoBlock) @00000000064c7230
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_LockDAP_Permanent/181 MXC_SYS_GetUSN/164 
+  Calls: 
+MXC_SYS_SetBypass/182 (MXC_SYS_SetBypass) @00000000064c7118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0000000001d89da0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_LockDAP_Permanent/181 (MXC_SYS_LockDAP_Permanent) @00000000064c7000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000064c7118
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_FLC_LockInfoBlock/187 MXC_FLC_Write128/196 MXC_FLC_UnlockInfoBlock/183 MXC_FLC_Init/195 
+MXC_SYS_RiscVClockRate/180 (MXC_SYS_RiscVClockRate) @00000000064aee38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000064c7000
+  References: SystemCoreClock/194 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_RISCVShutdown/179 (MXC_SYS_RISCVShutdown) @00000000064aed20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000064aee38
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_RISCVRun/178 (MXC_SYS_RISCVRun) @00000000064aec08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000064aed20
+  References: _binary_riscv_bin_start/193 (addr) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_Reset_Periph/177 (MXC_SYS_Reset_Periph) @00000000064aeaf0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000064aec08
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_GetClockDiv/176 (MXC_SYS_GetClockDiv) @00000000064ae9d8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000064aeaf0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SYS_SetClockDiv/175 
+  Calls: 
+MXC_SYS_SetClockDiv/175 (MXC_SYS_SetClockDiv) @00000000064ae8c0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000064ae9d8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: SystemCoreClockUpdate/191 MXC_SYS_GetClockDiv/176 
+MXC_SYS_ClockCalibrate/174 (MXC_SYS_ClockCalibrate) @00000000064ae7a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000064ae8c0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_Delay/192 MXC_SYS_ClockSourceEnable/170 
+MXC_SYS_Clock_Select/173 (MXC_SYS_Clock_Select) @00000000064ae690
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000064ae7a8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: SystemCoreClockUpdate/191 MXC_SYS_Clock_Timeout/172 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 
+MXC_SYS_Clock_Timeout/172 (MXC_SYS_Clock_Timeout) @00000000064ae578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000064ae690
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SYS_Clock_Select/173 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 
+  Calls: MXC_DelayAsync/190 
+MXC_SYS_ClockSourceDisable/171 (MXC_SYS_ClockSourceDisable) @00000000064ae460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000064ae578
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_ClockSourceEnable/170 (MXC_SYS_ClockSourceEnable) @00000000064ae348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000064ae460
+  References: gpio_cfg_extclk/189 (addr) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SYS_ClockCalibrate/174 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 
+  Calls: MXC_SYS_Clock_Timeout/172 MXC_SYS_Clock_Timeout/172 MXC_SYS_Clock_Timeout/172 MXC_GPIO_Config/188 MXC_SYS_Clock_Timeout/172 MXC_SYS_Clock_Timeout/172 MXC_SYS_Clock_Timeout/172 
+MXC_SYS_RTCClockDisable/169 (MXC_SYS_RTCClockDisable) @00000000064ae230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000064ae348
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_RTCClockEnable/168 (MXC_SYS_RTCClockEnable) @00000000064ae118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000064ae230
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_ClockEnable/167 (MXC_SYS_ClockEnable) @00000000064ae000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000064ae118
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_ClockDisable/166 (MXC_SYS_ClockDisable) @00000000062dfe38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000064ae000
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_IsClockEnabled/165 (MXC_SYS_IsClockEnabled) @00000000062dfd20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000062dfe38
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_GetUSN/164 (MXC_SYS_GetUSN) @00000000062dfc08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000062dfd20
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_FLC_LockInfoBlock/187 MXC_FLC_LockInfoBlock/187 MXC_CTB_Init/186 memcpy/185 memset/184 memset/184 memset/184 MXC_FLC_UnlockInfoBlock/183 
+MXC_SYS_In_Crit_Section/163 (MXC_SYS_In_Crit_Section) @00000000062dfaf0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_Crit_Exit/162 (MXC_SYS_Crit_Exit) @00000000062df9d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_Crit_Enter/161 (MXC_SYS_Crit_Enter) @00000000062df8c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+_mxc_crit_get_state/160 (_mxc_crit_get_state) @00000000062df7a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+_state/159 (_state) @000000000632b880
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @00000000062dfc08
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+ITM_CheckChar/158 (ITM_CheckChar) @00000000062df690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_ReceiveChar/157 (ITM_ReceiveChar) @00000000062df578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_SendChar/156 (ITM_SendChar) @00000000062df460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SysTick_Config/155 (SysTick_Config) @00000000062df348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SCB_GetFPUType/154 (SCB_GetFPUType) @00000000062df230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Load/153 (ARM_MPU_Load) @00000000062df118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_OrderedMemcpy/152 (ARM_MPU_OrderedMemcpy) @00000000062df000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegionEx/151 (ARM_MPU_SetRegionEx) @00000000062c5e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegion/150 (ARM_MPU_SetRegion) @00000000062c5d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_ClrRegion/149 (ARM_MPU_ClrRegion) @00000000062c5c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Disable/148 (ARM_MPU_Disable) @00000000062c5af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Enable/147 (ARM_MPU_Enable) @00000000062c59d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SystemReset/146 (__NVIC_SystemReset) @00000000062c58c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetVector/145 (__NVIC_GetVector) @00000000062c57a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetVector/144 (__NVIC_SetVector) @00000000062c5690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_DecodePriority/143 (NVIC_DecodePriority) @00000000062c5578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_EncodePriority/142 (NVIC_EncodePriority) @00000000062c5460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriority/141 (__NVIC_GetPriority) @00000000062c5348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriority/140 (__NVIC_SetPriority) @00000000062c5230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetActive/139 (__NVIC_GetActive) @00000000062c5118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_ClearPendingIRQ/138 (__NVIC_ClearPendingIRQ) @00000000062c5000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPendingIRQ/137 (__NVIC_SetPendingIRQ) @000000000624de38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPendingIRQ/136 (__NVIC_GetPendingIRQ) @000000000624dd20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_DisableIRQ/135 (__NVIC_DisableIRQ) @000000000624dc08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetEnableIRQ/134 (__NVIC_GetEnableIRQ) @000000000624daf0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_EnableIRQ/133 (__NVIC_EnableIRQ) @000000000624d9d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriorityGrouping/132 (__NVIC_GetPriorityGrouping) @000000000624d8c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriorityGrouping/131 (__NVIC_SetPriorityGrouping) @000000000624d7a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FAULTMASK/130 (__set_FAULTMASK) @000000000624d690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FAULTMASK/129 (__get_FAULTMASK) @000000000624d578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI_MAX/128 (__set_BASEPRI_MAX) @000000000624d460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI/127 (__set_BASEPRI) @000000000624d348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_BASEPRI/126 (__get_BASEPRI) @000000000624d230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PRIMASK/125 (__set_PRIMASK) @000000000624d118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PRIMASK/124 (__get_PRIMASK) @000000000624d000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_MSP/123 (__set_MSP) @000000000623ae38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_MSP/122 (__get_MSP) @000000000623ad20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PSP/121 (__set_PSP) @000000000623ac08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PSP/120 (__get_PSP) @000000000623aaf0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_xPSR/119 (__get_xPSR) @000000000623a9d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_APSR/118 (__get_APSR) @000000000623a8c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_IPSR/117 (__get_IPSR) @000000000623a7a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_CONTROL/116 (__set_CONTROL) @000000000623a690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_CONTROL/115 (__get_CONTROL) @000000000623a578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMMLA/114 (__SMMLA) @000000000623a460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTAB16_RORn/113 (__SXTAB16_RORn) @000000000623a348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTB16_RORn/112 (__SXTB16_RORn) @000000000623a230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FPSCR/111 (__set_FPSCR) @000000000623a118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FPSCR/110 (__get_FPSCR) @000000000623a000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_fault_irq/109 (__disable_fault_irq) @000000000622de38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__enable_fault_irq/108 (__enable_fault_irq) @000000000622dd20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_irq/107 (__disable_irq) @000000000622dc08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__enable_irq/106 (__enable_irq) @000000000622daf0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRT/105 (__STRT) @000000000622d9d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRHT/104 (__STRHT) @000000000622d8c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRBT/103 (__STRBT) @000000000622d7a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRT/102 (__LDRT) @000000000622d690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRHT/101 (__LDRHT) @000000000622d578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRBT/100 (__LDRBT) @000000000622d460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RRX/99 (__RRX) @000000000622d348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXW/98 (__STREXW) @000000000622d230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXW/97 (__LDREXW) @000000000622d118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXH/96 (__STREXH) @000000000622d000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXH/95 (__LDREXH) @000000000621de38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXB/94 (__STREXB) @000000000621dd20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXB/93 (__LDREXB) @000000000621dc08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLREX/92 (__CLREX) @000000000621daf0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLZ/91 (__CLZ) @000000000621d9d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RBIT/90 (__RBIT) @000000000621d8c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ROR/89 (__ROR) @000000000621d7a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REVSH/88 (__REVSH) @000000000621d690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV16/87 (__REV16) @000000000621d578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV/86 (__REV) @000000000621d460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DMB/85 (__DMB) @000000000621d348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DSB/84 (__DSB) @000000000621d230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ISB/83 (__ISB) @000000000621d118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlawt/82 (__smlawt) @000000000620ce38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlawb/81 (__smlawb) @000000000620cd20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlatt/80 (__smlatt) @000000000620cc08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlabt/79 (__smlabt) @000000000620caf0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlatb/78 (__smlatb) @000000000620c9d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlabb/77 (__smlabb) @000000000620c8c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qdbl/76 (__qdbl) @000000000620c7a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsub/75 (__qsub) @000000000620c690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qadd/74 (__qadd) @000000000620c578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ignore_saturation/73 (__ignore_saturation) @000000000620c460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smuadx/72 (__smuadx) @000000000620c348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smuad/71 (__smuad) @000000000620c230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsdx/70 (__smlsdx) @000000000620c118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsd/69 (__smlsd) @000000000620c000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smladx/68 (__smladx) @0000000006204e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlad/67 (__smlad) @0000000006204d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usub16/66 (__usub16) @0000000006204c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usax/65 (__usax) @0000000006204af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uasx/64 (__uasx) @00000000062049d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uadd16/63 (__uadd16) @00000000062048c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ssub16/62 (__ssub16) @00000000062047a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ssax/61 (__ssax) @0000000006204690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sasx/60 (__sasx) @0000000006204578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sadd16/59 (__sadd16) @0000000006204460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usub8/58 (__usub8) @0000000006204348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uadd8/57 (__uadd8) @0000000006204230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ssub8/56 (__ssub8) @0000000006204118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sadd8/55 (__sadd8) @0000000006204000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sel/54 (__sel) @00000000061fbe38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsldx/53 (__smlsldx) @00000000061fbd20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsld/52 (__smlsld) @00000000061fbc08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlaldx/51 (__smlaldx) @00000000061fbaf0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlald/50 (__smlald) @00000000061fb9d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usada8/49 (__usada8) @00000000061fb8c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usad8/48 (__usad8) @00000000061fb7a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smusdx/47 (__smusdx) @00000000061fb690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smusd/46 (__smusd) @00000000061fb578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqsub16/45 (__uqsub16) @00000000061fb460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqsax/44 (__uqsax) @00000000061fb348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqasx/43 (__uqasx) @00000000061fb230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqadd16/42 (__uqadd16) @00000000061fb118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhsub16/41 (__uhsub16) @00000000061fb000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhsax/40 (__uhsax) @00000000061f1e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhasx/39 (__uhasx) @00000000061f1d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhadd16/38 (__uhadd16) @00000000061f1c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shsub16/37 (__shsub16) @00000000061f1af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shsax/36 (__shsax) @00000000061f19d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shasx/35 (__shasx) @00000000061f18c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shadd16/34 (__shadd16) @00000000061f17a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsub16/33 (__qsub16) @00000000061f1690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsax/32 (__qsax) @00000000061f1578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qasx/31 (__qasx) @00000000061f1460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qadd16/30 (__qadd16) @00000000061f1348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqsub8/29 (__uqsub8) @00000000061f1230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqadd8/28 (__uqadd8) @00000000061f1118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhsub8/27 (__uhsub8) @00000000061f1000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhadd8/26 (__uhadd8) @00000000061e7e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shsub8/25 (__shsub8) @00000000061e7d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shadd8/24 (__shadd8) @00000000061e7c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsub8/23 (__qsub8) @00000000061e7af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qadd8/22 (__qadd8) @00000000061e79d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uxtb16/21 (__uxtb16) @00000000061e78c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uxtab16/20 (__uxtab16) @00000000061e77a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sxtb16/19 (__sxtb16) @00000000061e7690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sxtab16/18 (__sxtab16) @00000000061e7578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrrc2/17 (__arm_mrrc2) @00000000061e7460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcrr2/16 (__arm_mcrr2) @00000000061e7348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrrc/15 (__arm_mrrc) @00000000061e7230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcrr/14 (__arm_mcrr) @00000000061e7118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrc2/13 (__arm_mrc2) @00000000061e7000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcr2/12 (__arm_mcr2) @00000000060e8e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stc2l/11 (__arm_stc2l) @00000000060e8d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stc2/10 (__arm_stc2) @00000000060e8c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldc2l/9 (__arm_ldc2l) @00000000060e8af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldc2/8 (__arm_ldc2) @00000000060e89d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_cdp2/7 (__arm_cdp2) @00000000060e88c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrc/6 (__arm_mrc) @00000000060e87a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcr/5 (__arm_mcr) @00000000060e8690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stcl/4 (__arm_stcl) @00000000060e8578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stc/3 (__arm_stc) @00000000060e8460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldcl/2 (__arm_ldcl) @00000000060e8348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldc/1 (__arm_ldc) @00000000060e8230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_cdp/0 (__arm_cdp) @00000000060e8118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+
+Removing unused symbols: MXC_SYS_In_Crit_Section/163 MXC_SYS_Crit_Exit/162 MXC_SYS_Crit_Enter/161 _mxc_crit_get_state/160 ITM_CheckChar/158 ITM_ReceiveChar/157 ITM_SendChar/156 SysTick_Config/155 SCB_GetFPUType/154 ARM_MPU_Load/153 ARM_MPU_OrderedMemcpy/152 ARM_MPU_SetRegionEx/151 ARM_MPU_SetRegion/150 ARM_MPU_ClrRegion/149 ARM_MPU_Disable/148 ARM_MPU_Enable/147 __NVIC_SystemReset/146 __NVIC_GetVector/145 __NVIC_SetVector/144 NVIC_DecodePriority/143 NVIC_EncodePriority/142 __NVIC_GetPriority/141 __NVIC_SetPriority/140 __NVIC_GetActive/139 __NVIC_ClearPendingIRQ/138 __NVIC_SetPendingIRQ/137 __NVIC_GetPendingIRQ/136 __NVIC_DisableIRQ/135 __NVIC_GetEnableIRQ/134 __NVIC_EnableIRQ/133 __NVIC_GetPriorityGrouping/132 __NVIC_SetPriorityGrouping/131 __set_FAULTMASK/130 __get_FAULTMASK/129 __set_BASEPRI_MAX/128 __set_BASEPRI/127 __get_BASEPRI/126 __set_PRIMASK/125 __get_PRIMASK/124 __set_MSP/123 __get_MSP/122 __set_PSP/121 __get_PSP/120 __get_xPSR/119 __get_APSR/118 __get_IPSR/117 __set_CONTROL/116 __get_CONTROL/115 __SMMLA/114 __SXTAB16_RORn/113 __SXTB16_RORn/112 __set_FPSCR/111 __get_FPSCR/110 __disable_fault_irq/109 __enable_fault_irq/108 __disable_irq/107 __enable_irq/106 __STRT/105 __STRHT/104 __STRBT/103 __LDRT/102 __LDRHT/101 __LDRBT/100 __RRX/99 __STREXW/98 __LDREXW/97 __STREXH/96 __LDREXH/95 __STREXB/94 __LDREXB/93 __CLREX/92 __CLZ/91 __RBIT/90 __ROR/89 __REVSH/88 __REV16/87 __REV/86 __DMB/85 __DSB/84 __ISB/83 __smlawt/82 __smlawb/81 __smlatt/80 __smlabt/79 __smlatb/78 __smlabb/77 __qdbl/76 __qsub/75 __qadd/74 __ignore_saturation/73 __smuadx/72 __smuad/71 __smlsdx/70 __smlsd/69 __smladx/68 __smlad/67 __usub16/66 __usax/65 __uasx/64 __uadd16/63 __ssub16/62 __ssax/61 __sasx/60 __sadd16/59 __usub8/58 __uadd8/57 __ssub8/56 __sadd8/55 __sel/54 __smlsldx/53 __smlsld/52 __smlaldx/51 __smlald/50 __usada8/49 __usad8/48 __smusdx/47 __smusd/46 __uqsub16/45 __uqsax/44 __uqasx/43 __uqadd16/42 __uhsub16/41 __uhsax/40 __uhasx/39 __uhadd16/38 __shsub16/37 __shsax/36 __shasx/35 __shadd16/34 __qsub16/33 __qsax/32 __qasx/31 __qadd16/30 __uqsub8/29 __uqadd8/28 __uhsub8/27 __uhadd8/26 __shsub8/25 __shadd8/24 __qsub8/23 __qadd8/22 __uxtb16/21 __uxtab16/20 __sxtb16/19 __sxtab16/18 __arm_mrrc2/17 __arm_mcrr2/16 __arm_mrrc/15 __arm_mcrr/14 __arm_mrc2/13 __arm_mcr2/12 __arm_stc2l/11 __arm_stc2/10 __arm_ldc2l/9 __arm_ldc2/8 __arm_cdp2/7 __arm_mrc/6 __arm_mcr/5 __arm_stcl/4 __arm_stc/3 __arm_ldcl/2 __arm_ldc/1 __arm_cdp/0
+
+Reclaimed Symbol table:
+
+MXC_FLC_Write128/196 (MXC_FLC_Write128) @00000000064c7d20
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_LockDAP_Permanent/181 
+  Calls: 
+MXC_FLC_Init/195 (MXC_FLC_Init) @00000000064c7c08
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_LockDAP_Permanent/181 
+  Calls: 
+SystemCoreClock/194 (SystemCoreClock) @000000000653e180
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_SYS_RiscVClockRate/180 (read) 
+  Availability: not-ready
+  Varpool flags:
+_binary_riscv_bin_start/193 (_binary_riscv_bin_start) @000000000652cf00
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_SYS_RISCVRun/178 (addr) 
+  Availability: not-ready
+  Varpool flags:
+MXC_Delay/192 (MXC_Delay) @00000000064c7af0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_ClockCalibrate/174 
+  Calls: 
+SystemCoreClockUpdate/191 (SystemCoreClockUpdate) @00000000064c79d8
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_SetClockDiv/175 MXC_SYS_Clock_Select/173 
+  Calls: 
+MXC_DelayAsync/190 (MXC_DelayAsync) @00000000064c78c0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_Clock_Timeout/172 
+  Calls: 
+gpio_cfg_extclk/189 (gpio_cfg_extclk) @00000000064d4c00
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_SYS_ClockSourceEnable/170 (addr) 
+  Availability: not-ready
+  Varpool flags: read-only
+MXC_GPIO_Config/188 (MXC_GPIO_Config) @00000000064c77a8
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_ClockSourceEnable/170 
+  Calls: 
+MXC_FLC_LockInfoBlock/187 (MXC_FLC_LockInfoBlock) @00000000064c7690
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_LockDAP_Permanent/181 MXC_SYS_GetUSN/164 MXC_SYS_GetUSN/164 
+  Calls: 
+MXC_CTB_Init/186 (MXC_CTB_Init) @00000000064c7578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_GetUSN/164 
+  Calls: 
+memcpy/185 (memcpy) @00000000064c7460
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_GetUSN/164 
+  Calls: 
+memset/184 (memset) @00000000064c7348
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_GetUSN/164 MXC_SYS_GetUSN/164 MXC_SYS_GetUSN/164 
+  Calls: 
+MXC_FLC_UnlockInfoBlock/183 (MXC_FLC_UnlockInfoBlock) @00000000064c7230
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_LockDAP_Permanent/181 MXC_SYS_GetUSN/164 
+  Calls: 
+MXC_SYS_SetBypass/182 (MXC_SYS_SetBypass) @00000000064c7118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_LockDAP_Permanent/181 (MXC_SYS_LockDAP_Permanent) @00000000064c7000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_FLC_LockInfoBlock/187 MXC_FLC_Write128/196 MXC_FLC_UnlockInfoBlock/183 MXC_FLC_Init/195 
+MXC_SYS_RiscVClockRate/180 (MXC_SYS_RiscVClockRate) @00000000064aee38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: SystemCoreClock/194 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_RISCVShutdown/179 (MXC_SYS_RISCVShutdown) @00000000064aed20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_RISCVRun/178 (MXC_SYS_RISCVRun) @00000000064aec08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: _binary_riscv_bin_start/193 (addr) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_Reset_Periph/177 (MXC_SYS_Reset_Periph) @00000000064aeaf0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_GetClockDiv/176 (MXC_SYS_GetClockDiv) @00000000064ae9d8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SYS_SetClockDiv/175 
+  Calls: 
+MXC_SYS_SetClockDiv/175 (MXC_SYS_SetClockDiv) @00000000064ae8c0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: SystemCoreClockUpdate/191 MXC_SYS_GetClockDiv/176 
+MXC_SYS_ClockCalibrate/174 (MXC_SYS_ClockCalibrate) @00000000064ae7a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_Delay/192 MXC_SYS_ClockSourceEnable/170 
+MXC_SYS_Clock_Select/173 (MXC_SYS_Clock_Select) @00000000064ae690
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: SystemCoreClockUpdate/191 MXC_SYS_Clock_Timeout/172 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 
+MXC_SYS_Clock_Timeout/172 (MXC_SYS_Clock_Timeout) @00000000064ae578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SYS_Clock_Select/173 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 
+  Calls: MXC_DelayAsync/190 
+MXC_SYS_ClockSourceDisable/171 (MXC_SYS_ClockSourceDisable) @00000000064ae460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_ClockSourceEnable/170 (MXC_SYS_ClockSourceEnable) @00000000064ae348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: gpio_cfg_extclk/189 (addr) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SYS_ClockCalibrate/174 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 
+  Calls: MXC_SYS_Clock_Timeout/172 MXC_SYS_Clock_Timeout/172 MXC_SYS_Clock_Timeout/172 MXC_GPIO_Config/188 MXC_SYS_Clock_Timeout/172 MXC_SYS_Clock_Timeout/172 MXC_SYS_Clock_Timeout/172 
+MXC_SYS_RTCClockDisable/169 (MXC_SYS_RTCClockDisable) @00000000064ae230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_RTCClockEnable/168 (MXC_SYS_RTCClockEnable) @00000000064ae118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_ClockEnable/167 (MXC_SYS_ClockEnable) @00000000064ae000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_ClockDisable/166 (MXC_SYS_ClockDisable) @00000000062dfe38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_IsClockEnabled/165 (MXC_SYS_IsClockEnabled) @00000000062dfd20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_GetUSN/164 (MXC_SYS_GetUSN) @00000000062dfc08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_FLC_LockInfoBlock/187 MXC_FLC_LockInfoBlock/187 MXC_CTB_Init/186 memcpy/185 memset/184 memset/184 memset/184 MXC_FLC_UnlockInfoBlock/183 
+_state/159 (_state) @000000000632b880
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+
+
+Initial Symbol table:
+
+MXC_FLC_Write128/196 (MXC_FLC_Write128) @00000000064c7d20
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_LockDAP_Permanent/181 
+  Calls: 
+MXC_FLC_Init/195 (MXC_FLC_Init) @00000000064c7c08
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_LockDAP_Permanent/181 
+  Calls: 
+SystemCoreClock/194 (SystemCoreClock) @000000000653e180
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_SYS_RiscVClockRate/180 (read) 
+  Availability: not-ready
+  Varpool flags:
+_binary_riscv_bin_start/193 (_binary_riscv_bin_start) @000000000652cf00
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_SYS_RISCVRun/178 (addr) 
+  Availability: not-ready
+  Varpool flags:
+MXC_Delay/192 (MXC_Delay) @00000000064c7af0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_ClockCalibrate/174 
+  Calls: 
+SystemCoreClockUpdate/191 (SystemCoreClockUpdate) @00000000064c79d8
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_SetClockDiv/175 MXC_SYS_Clock_Select/173 
+  Calls: 
+MXC_DelayAsync/190 (MXC_DelayAsync) @00000000064c78c0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_Clock_Timeout/172 
+  Calls: 
+gpio_cfg_extclk/189 (gpio_cfg_extclk) @00000000064d4c00
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_SYS_ClockSourceEnable/170 (addr) 
+  Availability: not-ready
+  Varpool flags: read-only
+MXC_GPIO_Config/188 (MXC_GPIO_Config) @00000000064c77a8
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_ClockSourceEnable/170 
+  Calls: 
+MXC_FLC_LockInfoBlock/187 (MXC_FLC_LockInfoBlock) @00000000064c7690
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_LockDAP_Permanent/181 MXC_SYS_GetUSN/164 MXC_SYS_GetUSN/164 
+  Calls: 
+MXC_CTB_Init/186 (MXC_CTB_Init) @00000000064c7578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_GetUSN/164 
+  Calls: 
+memcpy/185 (memcpy) @00000000064c7460
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_GetUSN/164 
+  Calls: 
+memset/184 (memset) @00000000064c7348
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_GetUSN/164 MXC_SYS_GetUSN/164 MXC_SYS_GetUSN/164 
+  Calls: 
+MXC_FLC_UnlockInfoBlock/183 (MXC_FLC_UnlockInfoBlock) @00000000064c7230
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_LockDAP_Permanent/181 MXC_SYS_GetUSN/164 
+  Calls: 
+MXC_SYS_SetBypass/182 (MXC_SYS_SetBypass) @00000000064c7118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_LockDAP_Permanent/181 (MXC_SYS_LockDAP_Permanent) @00000000064c7000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_FLC_LockInfoBlock/187 MXC_FLC_Write128/196 MXC_FLC_UnlockInfoBlock/183 MXC_FLC_Init/195 
+MXC_SYS_RiscVClockRate/180 (MXC_SYS_RiscVClockRate) @00000000064aee38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: SystemCoreClock/194 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_RISCVShutdown/179 (MXC_SYS_RISCVShutdown) @00000000064aed20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_RISCVRun/178 (MXC_SYS_RISCVRun) @00000000064aec08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: _binary_riscv_bin_start/193 (addr) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_Reset_Periph/177 (MXC_SYS_Reset_Periph) @00000000064aeaf0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_GetClockDiv/176 (MXC_SYS_GetClockDiv) @00000000064ae9d8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SYS_SetClockDiv/175 
+  Calls: 
+MXC_SYS_SetClockDiv/175 (MXC_SYS_SetClockDiv) @00000000064ae8c0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: SystemCoreClockUpdate/191 MXC_SYS_GetClockDiv/176 
+MXC_SYS_ClockCalibrate/174 (MXC_SYS_ClockCalibrate) @00000000064ae7a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_Delay/192 MXC_SYS_ClockSourceEnable/170 
+MXC_SYS_Clock_Select/173 (MXC_SYS_Clock_Select) @00000000064ae690
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: SystemCoreClockUpdate/191 MXC_SYS_Clock_Timeout/172 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 
+MXC_SYS_Clock_Timeout/172 (MXC_SYS_Clock_Timeout) @00000000064ae578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SYS_Clock_Select/173 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 
+  Calls: MXC_DelayAsync/190 
+MXC_SYS_ClockSourceDisable/171 (MXC_SYS_ClockSourceDisable) @00000000064ae460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_ClockSourceEnable/170 (MXC_SYS_ClockSourceEnable) @00000000064ae348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: gpio_cfg_extclk/189 (addr) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SYS_ClockCalibrate/174 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 
+  Calls: MXC_SYS_Clock_Timeout/172 MXC_SYS_Clock_Timeout/172 MXC_SYS_Clock_Timeout/172 MXC_GPIO_Config/188 MXC_SYS_Clock_Timeout/172 MXC_SYS_Clock_Timeout/172 MXC_SYS_Clock_Timeout/172 
+MXC_SYS_RTCClockDisable/169 (MXC_SYS_RTCClockDisable) @00000000064ae230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_RTCClockEnable/168 (MXC_SYS_RTCClockEnable) @00000000064ae118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_ClockEnable/167 (MXC_SYS_ClockEnable) @00000000064ae000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_ClockDisable/166 (MXC_SYS_ClockDisable) @00000000062dfe38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_IsClockEnabled/165 (MXC_SYS_IsClockEnabled) @00000000062dfd20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_GetUSN/164 (MXC_SYS_GetUSN) @00000000062dfc08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_FLC_LockInfoBlock/187 MXC_FLC_LockInfoBlock/187 MXC_CTB_Init/186 memcpy/185 memset/184 memset/184 memset/184 MXC_FLC_UnlockInfoBlock/183 
+_state/159 (_state) @000000000632b880
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+MXC_FLC_Write128/196 (MXC_FLC_Write128) @00000000064c7d20
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_LockDAP_Permanent/181 
+  Calls: 
+MXC_FLC_Init/195 (MXC_FLC_Init) @00000000064c7c08
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_LockDAP_Permanent/181 
+  Calls: 
+SystemCoreClock/194 (SystemCoreClock) @000000000653e180
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_SYS_RiscVClockRate/180 (read) 
+  Availability: not-ready
+  Varpool flags:
+_binary_riscv_bin_start/193 (_binary_riscv_bin_start) @000000000652cf00
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_SYS_RISCVRun/178 (addr) 
+  Availability: not-ready
+  Varpool flags:
+MXC_Delay/192 (MXC_Delay) @00000000064c7af0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_ClockCalibrate/174 
+  Calls: 
+SystemCoreClockUpdate/191 (SystemCoreClockUpdate) @00000000064c79d8
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_SetClockDiv/175 MXC_SYS_Clock_Select/173 
+  Calls: 
+MXC_DelayAsync/190 (MXC_DelayAsync) @00000000064c78c0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_Clock_Timeout/172 
+  Calls: 
+gpio_cfg_extclk/189 (gpio_cfg_extclk) @00000000064d4c00
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_SYS_ClockSourceEnable/170 (addr) 
+  Availability: not-ready
+  Varpool flags: read-only
+MXC_GPIO_Config/188 (MXC_GPIO_Config) @00000000064c77a8
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_ClockSourceEnable/170 
+  Calls: 
+MXC_FLC_LockInfoBlock/187 (MXC_FLC_LockInfoBlock) @00000000064c7690
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_LockDAP_Permanent/181 MXC_SYS_GetUSN/164 MXC_SYS_GetUSN/164 
+  Calls: 
+MXC_CTB_Init/186 (MXC_CTB_Init) @00000000064c7578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_GetUSN/164 
+  Calls: 
+memcpy/185 (memcpy) @00000000064c7460
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_GetUSN/164 
+  Calls: 
+memset/184 (memset) @00000000064c7348
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_GetUSN/164 MXC_SYS_GetUSN/164 MXC_SYS_GetUSN/164 
+  Calls: 
+MXC_FLC_UnlockInfoBlock/183 (MXC_FLC_UnlockInfoBlock) @00000000064c7230
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_SYS_LockDAP_Permanent/181 MXC_SYS_GetUSN/164 
+  Calls: 
+MXC_SYS_SetBypass/182 (MXC_SYS_SetBypass) @00000000064c7118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_LockDAP_Permanent/181 (MXC_SYS_LockDAP_Permanent) @00000000064c7000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_FLC_LockInfoBlock/187 MXC_FLC_Write128/196 MXC_FLC_UnlockInfoBlock/183 MXC_FLC_Init/195 
+MXC_SYS_RiscVClockRate/180 (MXC_SYS_RiscVClockRate) @00000000064aee38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: SystemCoreClock/194 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_RISCVShutdown/179 (MXC_SYS_RISCVShutdown) @00000000064aed20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_RISCVRun/178 (MXC_SYS_RISCVRun) @00000000064aec08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: _binary_riscv_bin_start/193 (addr) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_Reset_Periph/177 (MXC_SYS_Reset_Periph) @00000000064aeaf0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_GetClockDiv/176 (MXC_SYS_GetClockDiv) @00000000064ae9d8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SYS_SetClockDiv/175 
+  Calls: 
+MXC_SYS_SetClockDiv/175 (MXC_SYS_SetClockDiv) @00000000064ae8c0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: SystemCoreClockUpdate/191 MXC_SYS_GetClockDiv/176 
+MXC_SYS_ClockCalibrate/174 (MXC_SYS_ClockCalibrate) @00000000064ae7a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_Delay/192 MXC_SYS_ClockSourceEnable/170 
+MXC_SYS_Clock_Select/173 (MXC_SYS_Clock_Select) @00000000064ae690
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: SystemCoreClockUpdate/191 MXC_SYS_Clock_Timeout/172 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 
+MXC_SYS_Clock_Timeout/172 (MXC_SYS_Clock_Timeout) @00000000064ae578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SYS_Clock_Select/173 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 
+  Calls: MXC_DelayAsync/190 
+MXC_SYS_ClockSourceDisable/171 (MXC_SYS_ClockSourceDisable) @00000000064ae460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_ClockSourceEnable/170 (MXC_SYS_ClockSourceEnable) @00000000064ae348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: gpio_cfg_extclk/189 (addr) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SYS_ClockCalibrate/174 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 
+  Calls: MXC_SYS_Clock_Timeout/172 MXC_SYS_Clock_Timeout/172 MXC_SYS_Clock_Timeout/172 MXC_GPIO_Config/188 MXC_SYS_Clock_Timeout/172 MXC_SYS_Clock_Timeout/172 MXC_SYS_Clock_Timeout/172 
+MXC_SYS_RTCClockDisable/169 (MXC_SYS_RTCClockDisable) @00000000064ae230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_RTCClockEnable/168 (MXC_SYS_RTCClockEnable) @00000000064ae118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_ClockEnable/167 (MXC_SYS_ClockEnable) @00000000064ae000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_ClockDisable/166 (MXC_SYS_ClockDisable) @00000000062dfe38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_IsClockEnabled/165 (MXC_SYS_IsClockEnabled) @00000000062dfd20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_GetUSN/164 (MXC_SYS_GetUSN) @00000000062dfc08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_FLC_LockInfoBlock/187 MXC_FLC_LockInfoBlock/187 MXC_CTB_Init/186 memcpy/185 memset/184 memset/184 memset/184 MXC_FLC_UnlockInfoBlock/183 
+_state/159 (_state) @000000000632b880
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+MXC_FLC_Write128/196 (MXC_FLC_Write128) @00000000064c7d20
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: MXC_SYS_LockDAP_Permanent/181 
+  Calls: 
+MXC_FLC_Init/195 (MXC_FLC_Init) @00000000064c7c08
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: MXC_SYS_LockDAP_Permanent/181 
+  Calls: 
+SystemCoreClock/194 (SystemCoreClock) @000000000653e180
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_SYS_RiscVClockRate/180 (read) 
+  Availability: not_available
+  Varpool flags:
+_binary_riscv_bin_start/193 (_binary_riscv_bin_start) @000000000652cf00
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_SYS_RISCVRun/178 (addr) 
+  Availability: not_available
+  Varpool flags:
+MXC_Delay/192 (MXC_Delay) @00000000064c7af0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: MXC_SYS_ClockCalibrate/174 
+  Calls: 
+SystemCoreClockUpdate/191 (SystemCoreClockUpdate) @00000000064c79d8
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: MXC_SYS_SetClockDiv/175 MXC_SYS_Clock_Select/173 
+  Calls: 
+MXC_DelayAsync/190 (MXC_DelayAsync) @00000000064c78c0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: MXC_SYS_Clock_Timeout/172 
+  Calls: 
+gpio_cfg_extclk/189 (gpio_cfg_extclk) @00000000064d4c00
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_SYS_ClockSourceEnable/170 (addr) 
+  Availability: not_available
+  Varpool flags: read-only
+MXC_GPIO_Config/188 (MXC_GPIO_Config) @00000000064c77a8
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: MXC_SYS_ClockSourceEnable/170 
+  Calls: 
+MXC_FLC_LockInfoBlock/187 (MXC_FLC_LockInfoBlock) @00000000064c7690
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: MXC_SYS_LockDAP_Permanent/181 MXC_SYS_GetUSN/164 MXC_SYS_GetUSN/164 
+  Calls: 
+MXC_CTB_Init/186 (MXC_CTB_Init) @00000000064c7578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: MXC_SYS_GetUSN/164 
+  Calls: 
+memcpy/185 (memcpy) @00000000064c7460
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: MXC_SYS_GetUSN/164 
+  Calls: 
+memset/184 (memset) @00000000064c7348
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: MXC_SYS_GetUSN/164 MXC_SYS_GetUSN/164 MXC_SYS_GetUSN/164 
+  Calls: 
+MXC_FLC_UnlockInfoBlock/183 (MXC_FLC_UnlockInfoBlock) @00000000064c7230
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: MXC_SYS_LockDAP_Permanent/181 MXC_SYS_GetUSN/164 
+  Calls: 
+MXC_SYS_SetBypass/182 (MXC_SYS_SetBypass) @00000000064c7118
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_LockDAP_Permanent/181 (MXC_SYS_LockDAP_Permanent) @00000000064c7000
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: MXC_FLC_LockInfoBlock/187 MXC_FLC_Write128/196 MXC_FLC_UnlockInfoBlock/183 MXC_FLC_Init/195 
+MXC_SYS_RiscVClockRate/180 (MXC_SYS_RiscVClockRate) @00000000064aee38
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: SystemCoreClock/194 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_RISCVShutdown/179 (MXC_SYS_RISCVShutdown) @00000000064aed20
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_RISCVRun/178 (MXC_SYS_RISCVRun) @00000000064aec08
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: _binary_riscv_bin_start/193 (addr) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_Reset_Periph/177 (MXC_SYS_Reset_Periph) @00000000064aeaf0
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_GetClockDiv/176 (MXC_SYS_GetClockDiv) @00000000064ae9d8
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: MXC_SYS_SetClockDiv/175 
+  Calls: 
+MXC_SYS_SetClockDiv/175 (MXC_SYS_SetClockDiv) @00000000064ae8c0
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: SystemCoreClockUpdate/191 MXC_SYS_GetClockDiv/176 
+MXC_SYS_ClockCalibrate/174 (MXC_SYS_ClockCalibrate) @00000000064ae7a8
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: MXC_Delay/192 MXC_SYS_ClockSourceEnable/170 
+MXC_SYS_Clock_Select/173 (MXC_SYS_Clock_Select) @00000000064ae690
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: SystemCoreClockUpdate/191 MXC_SYS_Clock_Timeout/172 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 
+MXC_SYS_Clock_Timeout/172 (MXC_SYS_Clock_Timeout) @00000000064ae578
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: MXC_SYS_Clock_Select/173 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 MXC_SYS_ClockSourceEnable/170 
+  Calls: MXC_DelayAsync/190 
+MXC_SYS_ClockSourceDisable/171 (MXC_SYS_ClockSourceDisable) @00000000064ae460
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_ClockSourceEnable/170 (MXC_SYS_ClockSourceEnable) @00000000064ae348
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: gpio_cfg_extclk/189 (addr) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: MXC_SYS_ClockCalibrate/174 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 MXC_SYS_Clock_Select/173 
+  Calls: MXC_SYS_Clock_Timeout/172 MXC_SYS_Clock_Timeout/172 MXC_SYS_Clock_Timeout/172 MXC_GPIO_Config/188 MXC_SYS_Clock_Timeout/172 MXC_SYS_Clock_Timeout/172 MXC_SYS_Clock_Timeout/172 
+MXC_SYS_RTCClockDisable/169 (MXC_SYS_RTCClockDisable) @00000000064ae230
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_RTCClockEnable/168 (MXC_SYS_RTCClockEnable) @00000000064ae118
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_ClockEnable/167 (MXC_SYS_ClockEnable) @00000000064ae000
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_ClockDisable/166 (MXC_SYS_ClockDisable) @00000000062dfe38
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_IsClockEnabled/165 (MXC_SYS_IsClockEnabled) @00000000062dfd20
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SYS_GetUSN/164 (MXC_SYS_GetUSN) @00000000062dfc08
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: MXC_FLC_LockInfoBlock/187 MXC_FLC_LockInfoBlock/187 MXC_CTB_Init/186 memcpy/185 memset/184 memset/184 memset/184 MXC_FLC_UnlockInfoBlock/183 
+_state/159 (_state) @000000000632b880
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+Trivially needed variables: _state/159
+Removing variables:
+
+Final Symbol table:
+
+MXC_FLC_Write128/196 (MXC_FLC_Write128) @00000000064c7d20
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_FLC_Init/195 (MXC_FLC_Init) @00000000064c7c08
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+SystemCoreClock/194 (SystemCoreClock) @000000000653e180
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Varpool flags:
+_binary_riscv_bin_start/193 (_binary_riscv_bin_start) @000000000652cf00
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Varpool flags:
+MXC_Delay/192 (MXC_Delay) @00000000064c7af0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+SystemCoreClockUpdate/191 (SystemCoreClockUpdate) @00000000064c79d8
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_DelayAsync/190 (MXC_DelayAsync) @00000000064c78c0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+gpio_cfg_extclk/189 (gpio_cfg_extclk) @00000000064d4c00
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Varpool flags: read-only
+MXC_GPIO_Config/188 (MXC_GPIO_Config) @00000000064c77a8
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_FLC_LockInfoBlock/187 (MXC_FLC_LockInfoBlock) @00000000064c7690
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_CTB_Init/186 (MXC_CTB_Init) @00000000064c7578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+memcpy/185 (memcpy) @00000000064c7460
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+memset/184 (memset) @00000000064c7348
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_FLC_UnlockInfoBlock/183 (MXC_FLC_UnlockInfoBlock) @00000000064c7230
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_SetBypass/182 (MXC_SYS_SetBypass) @00000000064c7118
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SYS_SetBypass (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_LockDAP_Permanent/181 (MXC_SYS_LockDAP_Permanent) @00000000064c7000
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SYS_LockDAP_Permanent (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_RiscVClockRate/180 (MXC_SYS_RiscVClockRate) @00000000064aee38
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SYS_RiscVClockRate (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_RISCVShutdown/179 (MXC_SYS_RISCVShutdown) @00000000064aed20
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SYS_RISCVShutdown (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_RISCVRun/178 (MXC_SYS_RISCVRun) @00000000064aec08
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SYS_RISCVRun (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_Reset_Periph/177 (MXC_SYS_Reset_Periph) @00000000064aeaf0
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SYS_Reset_Periph (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_GetClockDiv/176 (MXC_SYS_GetClockDiv) @00000000064ae9d8
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SYS_GetClockDiv (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_SetClockDiv/175 (MXC_SYS_SetClockDiv) @00000000064ae8c0
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SYS_SetClockDiv (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_ClockCalibrate/174 (MXC_SYS_ClockCalibrate) @00000000064ae7a8
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SYS_ClockCalibrate (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_Clock_Select/173 (MXC_SYS_Clock_Select) @00000000064ae690
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SYS_Clock_Select (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_Clock_Timeout/172 (MXC_SYS_Clock_Timeout) @00000000064ae578
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SYS_Clock_Timeout (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_ClockSourceDisable/171 (MXC_SYS_ClockSourceDisable) @00000000064ae460
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SYS_ClockSourceDisable (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_ClockSourceEnable/170 (MXC_SYS_ClockSourceEnable) @00000000064ae348
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SYS_ClockSourceEnable (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_RTCClockDisable/169 (MXC_SYS_RTCClockDisable) @00000000064ae230
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SYS_RTCClockDisable (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_RTCClockEnable/168 (MXC_SYS_RTCClockEnable) @00000000064ae118
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SYS_RTCClockEnable (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_ClockEnable/167 (MXC_SYS_ClockEnable) @00000000064ae000
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SYS_ClockEnable (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_ClockDisable/166 (MXC_SYS_ClockDisable) @00000000062dfe38
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SYS_ClockDisable (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_IsClockEnabled/165 (MXC_SYS_IsClockEnabled) @00000000062dfd20
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SYS_IsClockEnabled (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_GetUSN/164 (MXC_SYS_GetUSN) @00000000062dfc08
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SYS_GetUSN (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+_state/159 (_state) @000000000632b880
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.data._state (implicit_section)
+  Aux: @0000000000000001
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized

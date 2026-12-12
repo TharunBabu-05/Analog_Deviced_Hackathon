@@ -1,0 +1,104 @@
+=cmd-param-changed,param="logging enabled",value="on"
+14^done
+(gdb) 
+&"warning: could not convert 'abort' from the host encoding (CP1252) to UTF-32.\nThis normally should not happen, please file a bug report."
+&"\n"
+~"Temporary breakpoint 1 at 0x10009f20\n"
+=breakpoint-created,bkpt={number="1",type="breakpoint",disp="del",enabled="y",addr="0x10009f20",at="<abort+8>",thread-groups=["i1"],times="0",original-location="abort"}
+~"Note: automatically using hardware breakpoints for read-only addresses.\n"
+15^done
+(gdb) 
+~"Temporary breakpoint 2 at 0x10009fb0\n"
+=breakpoint-created,bkpt={number="2",type="breakpoint",disp="del",enabled="y",addr="0x10009fb0",at="<_exit>",thread-groups=["i1"],times="0",original-location="_exit"}
+16^done
+(gdb) 
+=cmd-param-changed,param="remotetimeout",value="60"
+17^done
+(gdb) 
+@"SWD DPIDR 0x2ba01477\n"
+@"[max32xxx.cpu] halted due to debug-request, current mode: Thread \n"
+@"xPSR: 0x01000000 pc: 0x0000fff4 msp: 0x2000a900\n"
+18^done
+(gdb) 
+19+download,{section=".text",section-size="46984",total-size="657879"}
+19+download,{section=".text",section-sent="16048",section-size="46984",total-sent="16048",total-size="657879"}
+19+download,{section=".ARM.exidx",section-size="8",total-size="657879"}
+19+download,{section=".data",section-size="2284",total-size="657879"}
+=breakpoint-modified,bkpt={number="1",type="breakpoint",disp="del",enabled="y",addr="0x10009f1c",at="<abort+4>",thread-groups=["i1"],times="0",original-location="abort"}
+19^done,address="0x100008ac",load-size="49276",transfer-rate="232016",write-rate="9855"
+(gdb) 
+@"SWD DPIDR 0x2ba01477\n"
+@"[max32xxx.cpu] halted due to breakpoint, current mode: Thread \n"
+@"xPSR: 0x01000000 pc: 0x0000fff4 msp: 0x2000a900\n"
+20^done
+(gdb) 
+21^done,thread-ids={thread-id="1"},current-thread-id="1",number-of-threads="1"
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+22^done
+(gdb) 
+23^done,threads=[{id="1",target-id="Remote target",frame={level="0",addr="0x100008ac",func="Reset_Handler",args=[],arch="armv7e-m"},state="stopped"}]
+(gdb) 
+24^done,stack=[frame={level="0",addr="0x100008ac",func="Reset_Handler",arch="armv7e-m"}]
+(gdb) 
+25^done,bkpt={number="3",type="breakpoint",disp="del",enabled="y",addr="0x100004a0",func="main",file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\loopback_SPI\\m4\\src\\main.c",line="92",thread-groups=["i1"],times="0",original-location="-function main"}
+(gdb) 
+26^running
+*running,thread-id="all"
+(gdb) 
+=thread-created,id="2",group-id="i1"
+~"[New Thread 1]\n"
+=breakpoint-modified,bkpt={number="3",type="breakpoint",disp="del",enabled="y",addr="0x100004a0",func="main",file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\loopback_SPI\\m4\\src\\main.c",line="92",thread-groups=["i1"],times="1",original-location="-function main"}
+~"[Remote target exited]\n"
+=thread-exited,id="1",group-id="i1"
+~"[Switching to Thread 1]\n"
+~"\n"
+~"Thread 2 \"max32xxx.cpu\" hit Temporary breakpoint 3, main () at src/main.c:92\n"
+~"92\t{\n"
+*stopped,reason="breakpoint-hit",disp="del",bkptno="3",frame={addr="0x100004a0",func="main",args=[],file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\loopback_SPI\\m4\\src\\main.c",line="92",arch="armv7e-m"},thread-id="2",stopped-threads="all"
+=breakpoint-deleted,id="3"
+27^done,stack=[frame={level="0",addr="0x100004a0",func="main",file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\loopback_SPI\\m4\\src\\main.c",line="92",arch="armv7e-m"}]
+(gdb) 
+28^done,thread-ids={thread-id="2"},current-thread-id="2",number-of-threads="1"
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+29^done
+(gdb) 
+30^done,threads=[{id="2",target-id="Thread 1",details="Name: max32xxx.cpu, state: breakpoint",name="max32xxx.cpu",frame={level="0",addr="0x100004a0",func="main",args=[],file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\loopback_SPI\\m4\\src\\main.c",line="92",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+31^done,stack=[frame={level="0",addr="0x100004a0",func="main",file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\loopback_SPI\\m4\\src\\main.c",line="92",arch="armv7e-m"}]
+(gdb) 
+32^done,thread-ids={thread-id="2"},current-thread-id="2",number-of-threads="1"
+(gdb) 
+33^done,threads=[{id="2",target-id="Thread 1",details="Name: max32xxx.cpu, state: breakpoint",name="max32xxx.cpu",frame={level="0",addr="0x100004a0",func="main",args=[],file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\loopback_SPI\\m4\\src\\main.c",line="92",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+34^done,frame={level="0",addr="0x100004a0",func="main",file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\loopback_SPI\\m4\\src\\main.c",line="92",arch="armv7e-m"}
+(gdb) 
+35^running
+*running,thread-id="all"
+(gdb) 
+@"[max32xxx.cpu] not halted\n"
+@"[max32xxx.cpu] context restore failed, aborting resume\n"
+@"[max32xxx.cpu] target was not halted when resume was requested\n"
+~"\nThread "
+~"2 \"max32xxx.cpu\" received signal SIGTRAP, Trace/breakpoint trap.\n"
+~"0x00000000 in ?? ()\n"
+*stopped,reason="signal-received",signal-name="SIGTRAP",signal-meaning="Trace/breakpoint trap",frame={addr="0x00000000",func="??",args=[],arch="armv7e-m"},thread-id="2",stopped-threads="all"
+36^done,stack=[frame={level="0",addr="0x00000000",func="??",arch="armv7e-m"}]
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+37^done
+(gdb) 
+38^done,thread-ids={thread-id="2"},current-thread-id="2",number-of-threads="1"
+(gdb) 
+39^done,threads=[{id="2",target-id="Thread 1",details="Name: max32xxx.cpu, state: breakpoint",name="max32xxx.cpu",frame={level="0",addr="0x00000000",func="??",args=[],arch="armv7e-m"},state="stopped"}]
+(gdb) 
+40^done,stack=[frame={level="0",addr="0x00000000",func="??",arch="armv7e-m"}]
+(gdb) 
+41^done
+(gdb) 
+=thread-exited,id="2",group-id="i1"
+=thread-group-exited,id="i1"
+42^done
+(gdb) 
+^exit

@@ -1,0 +1,2100 @@
+Trivially needed symbols: main/143
+
+
+Initial Symbol table:
+
+MXC_GPIO_OutSet/156 (MXC_GPIO_OutSet)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: move_both/142 move_both/142 move_both/142 move_both/142 
+  Calls: 
+atan2/155 (atan2)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: solve_circle_point/141 solve_circle_point/141 solve_circle_point/141 
+  Calls: 
+sqrt/154 (sqrt)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: solve_circle_point/141 
+  Calls: 
+MXC_GPIO_OutClr/153 (MXC_GPIO_OutClr)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: move_both/142 move_both/142 move_both/142 move_both/142 motors_init/140 motors_init/140 
+  Calls: 
+MXC_GPIO_Config/152 (MXC_GPIO_Config)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: motors_init/140 motors_init/140 
+  Calls: 
+*.LC1/151 (*.LC1)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition artificial
+  Aux: @000001a3c0341480
+  References: 
+  Referring: motors_init/140 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+*.LC0/150 (*.LC0)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition artificial
+  Aux: @000001a3c0331000
+  References: 
+  Referring: motors_init/140 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+printf/149 (printf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/143 
+  Calls: 
+MXC_Delay/148 (MXC_Delay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: move_both/142 move_both/142 move_both/142 main/143 
+  Calls: 
+lround/147 (lround)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: move_both/142 move_both/142 main/143 main/143 
+  Calls: 
+puts/146 (__builtin_puts)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/143 main/143 main/143 main/143 
+  Calls: 
+sin/145 (sin)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: solve_circle_point/141 main/143 main/143 
+  Calls: 
+cos/144 (cos)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: solve_circle_point/141 main/143 main/143 
+  Calls: 
+main/143 (main)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @00007ff606790e40
+  References: last_shoulder/139 (write) x_steps/137 (write) z_steps/138 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: puts/146 printf/149 move_both/142 solve_circle_point/141 sin/145 cos/144 MXC_Delay/148 puts/146 lround/147 lround/147 puts/146 motors_init/140 solve_circle_point/141 puts/146 solve_circle_point/141 sin/145 cos/144 
+move_both/142 (move_both)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @00007ff606790e40
+  References: last_shoulder/139 (read) last_shoulder/139 (read) x_steps/137 (read) z_steps/138 (read) x_steps/137 (write) z_steps/138 (write) last_shoulder/139 (write) 
+  Referring: 
+  Function flags: body
+  Called by: main/143 
+  Calls: MXC_Delay/148 MXC_GPIO_OutClr/153 MXC_GPIO_OutClr/153 MXC_Delay/148 MXC_GPIO_OutSet/156 MXC_GPIO_OutSet/156 MXC_Delay/148 MXC_GPIO_OutClr/153 MXC_GPIO_OutSet/156 MXC_GPIO_OutClr/153 MXC_GPIO_OutSet/156 lround/147 lround/147 
+solve_circle_point/141 (solve_circle_point)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001a3c0331118
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/143 main/143 main/143 
+  Calls: atan2/155 cos/144 sin/145 atan2/155 atan2/155 sqrt/154 
+motors_init/140 (motors_init)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001a3c0331000
+  References: *.LC0/150 (read) *.LC1/151 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/143 
+  Calls: MXC_GPIO_OutClr/153 MXC_GPIO_OutClr/153 MXC_GPIO_Config/152 MXC_GPIO_Config/152 
+last_shoulder/139 (last_shoulder)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001a3c0277e38
+  References: 
+  Referring: main/143 (write) move_both/142 (read) move_both/142 (read) move_both/142 (write) 
+  Availability: not-ready
+  Varpool flags:
+z_steps/138 (z_steps)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001a3c02f2a00
+  References: 
+  Referring: main/143 (write) move_both/142 (read) move_both/142 (write) 
+  Availability: not-ready
+  Varpool flags:
+x_steps/137 (x_steps)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001a3c02f2b00
+  References: 
+  Referring: main/143 (write) move_both/142 (read) move_both/142 (write) 
+  Availability: not-ready
+  Varpool flags:
+ITM_CheckChar/136 (ITM_CheckChar)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_ReceiveChar/135 (ITM_ReceiveChar)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_SendChar/134 (ITM_SendChar)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SysTick_Config/133 (SysTick_Config)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SCB_GetFPUType/132 (SCB_GetFPUType)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Load/131 (ARM_MPU_Load)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_OrderedMemcpy/130 (ARM_MPU_OrderedMemcpy)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegionEx/129 (ARM_MPU_SetRegionEx)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegion/128 (ARM_MPU_SetRegion)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_ClrRegion/127 (ARM_MPU_ClrRegion)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Disable/126 (ARM_MPU_Disable)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Enable/125 (ARM_MPU_Enable)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SystemReset/124 (__NVIC_SystemReset)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetVector/123 (__NVIC_GetVector)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetVector/122 (__NVIC_SetVector)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_DecodePriority/121 (NVIC_DecodePriority)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_EncodePriority/120 (NVIC_EncodePriority)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriority/119 (__NVIC_GetPriority)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriority/118 (__NVIC_SetPriority)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetActive/117 (__NVIC_GetActive)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_ClearPendingIRQ/116 (__NVIC_ClearPendingIRQ)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPendingIRQ/115 (__NVIC_SetPendingIRQ)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPendingIRQ/114 (__NVIC_GetPendingIRQ)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_DisableIRQ/113 (__NVIC_DisableIRQ)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetEnableIRQ/112 (__NVIC_GetEnableIRQ)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_EnableIRQ/111 (__NVIC_EnableIRQ)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriorityGrouping/110 (__NVIC_GetPriorityGrouping)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriorityGrouping/109 (__NVIC_SetPriorityGrouping)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMMLA/108 (__SMMLA)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QSUB/107 (__QSUB)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QADD/106 (__QADD)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SEL/105 (__SEL)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLSLDX/104 (__SMLSLDX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLSLD/103 (__SMLSLD)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLSDX/102 (__SMLSDX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLSD/101 (__SMLSD)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMUSDX/100 (__SMUSDX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMUSD/99 (__SMUSD)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLALDX/98 (__SMLALDX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLALD/97 (__SMLALD)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLADX/96 (__SMLADX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLAD/95 (__SMLAD)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMUADX/94 (__SMUADX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMUAD/93 (__SMUAD)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTAB16_RORn/92 (__SXTAB16_RORn)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTAB16/91 (__SXTAB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTB16_RORn/90 (__SXTB16_RORn)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTB16/89 (__SXTB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UXTAB16/88 (__UXTAB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UXTB16/87 (__UXTB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__USADA8/86 (__USADA8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__USAD8/85 (__USAD8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UHSAX/84 (__UHSAX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UQSAX/83 (__UQSAX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__USAX/82 (__USAX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SHSAX/81 (__SHSAX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QSAX/80 (__QSAX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SSAX/79 (__SSAX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UHASX/78 (__UHASX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UQASX/77 (__UQASX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UASX/76 (__UASX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SHASX/75 (__SHASX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QASX/74 (__QASX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SASX/73 (__SASX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UHSUB16/72 (__UHSUB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UQSUB16/71 (__UQSUB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__USUB16/70 (__USUB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SHSUB16/69 (__SHSUB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QSUB16/68 (__QSUB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SSUB16/67 (__SSUB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UHADD16/66 (__UHADD16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UQADD16/65 (__UQADD16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UADD16/64 (__UADD16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SHADD16/63 (__SHADD16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QADD16/62 (__QADD16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SADD16/61 (__SADD16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UHSUB8/60 (__UHSUB8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UQSUB8/59 (__UQSUB8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__USUB8/58 (__USUB8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SHSUB8/57 (__SHSUB8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QSUB8/56 (__QSUB8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SSUB8/55 (__SSUB8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UHADD8/54 (__UHADD8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UQADD8/53 (__UQADD8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UADD8/52 (__UADD8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SHADD8/51 (__SHADD8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QADD8/50 (__QADD8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SADD8/49 (__SADD8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FPSCR/48 (__set_FPSCR)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FPSCR/47 (__get_FPSCR)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FAULTMASK/46 (__set_FAULTMASK)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FAULTMASK/45 (__get_FAULTMASK)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI_MAX/44 (__set_BASEPRI_MAX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI/43 (__set_BASEPRI)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_BASEPRI/42 (__get_BASEPRI)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_fault_irq/41 (__disable_fault_irq)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__enable_fault_irq/40 (__enable_fault_irq)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PRIMASK/39 (__set_PRIMASK)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PRIMASK/38 (__get_PRIMASK)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_MSP/37 (__set_MSP)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_MSP/36 (__get_MSP)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PSP/35 (__set_PSP)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PSP/34 (__get_PSP)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_xPSR/33 (__get_xPSR)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_APSR/32 (__get_APSR)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_IPSR/31 (__get_IPSR)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_CONTROL/30 (__set_CONTROL)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_CONTROL/29 (__get_CONTROL)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_irq/28 (__disable_irq)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__enable_irq/27 (__enable_irq)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRT/26 (__STRT)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRHT/25 (__STRHT)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRBT/24 (__STRBT)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRT/23 (__LDRT)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRHT/22 (__LDRHT)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRBT/21 (__LDRBT)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RRX/20 (__RRX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLREX/19 (__CLREX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXW/18 (__STREXW)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXH/17 (__STREXH)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXB/16 (__STREXB)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXW/15 (__LDREXW)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXH/14 (__LDREXH)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXB/13 (__LDREXB)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLZ/12 (__CLZ)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RBIT/11 (__RBIT)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ROR/10 (__ROR)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REVSH/9 (__REVSH)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV16/8 (__REV16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV/7 (__REV)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DMB/6 (__DMB)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DSB/5 (__DSB)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ISB/4 (__ISB)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__cmsis_start/3 (__cmsis_start)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+_putchar_unlocked/2 (_putchar_unlocked)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+_getchar_unlocked/1 (_getchar_unlocked)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sputc_r/0 (__sputc_r)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+
+Removing unused symbols: ITM_CheckChar/136 ITM_ReceiveChar/135 ITM_SendChar/134 SysTick_Config/133 SCB_GetFPUType/132 ARM_MPU_Load/131 ARM_MPU_OrderedMemcpy/130 ARM_MPU_SetRegionEx/129 ARM_MPU_SetRegion/128 ARM_MPU_ClrRegion/127 ARM_MPU_Disable/126 ARM_MPU_Enable/125 __NVIC_SystemReset/124 __NVIC_GetVector/123 __NVIC_SetVector/122 NVIC_DecodePriority/121 NVIC_EncodePriority/120 __NVIC_GetPriority/119 __NVIC_SetPriority/118 __NVIC_GetActive/117 __NVIC_ClearPendingIRQ/116 __NVIC_SetPendingIRQ/115 __NVIC_GetPendingIRQ/114 __NVIC_DisableIRQ/113 __NVIC_GetEnableIRQ/112 __NVIC_EnableIRQ/111 __NVIC_GetPriorityGrouping/110 __NVIC_SetPriorityGrouping/109 __SMMLA/108 __QSUB/107 __QADD/106 __SEL/105 __SMLSLDX/104 __SMLSLD/103 __SMLSDX/102 __SMLSD/101 __SMUSDX/100 __SMUSD/99 __SMLALDX/98 __SMLALD/97 __SMLADX/96 __SMLAD/95 __SMUADX/94 __SMUAD/93 __SXTAB16_RORn/92 __SXTAB16/91 __SXTB16_RORn/90 __SXTB16/89 __UXTAB16/88 __UXTB16/87 __USADA8/86 __USAD8/85 __UHSAX/84 __UQSAX/83 __USAX/82 __SHSAX/81 __QSAX/80 __SSAX/79 __UHASX/78 __UQASX/77 __UASX/76 __SHASX/75 __QASX/74 __SASX/73 __UHSUB16/72 __UQSUB16/71 __USUB16/70 __SHSUB16/69 __QSUB16/68 __SSUB16/67 __UHADD16/66 __UQADD16/65 __UADD16/64 __SHADD16/63 __QADD16/62 __SADD16/61 __UHSUB8/60 __UQSUB8/59 __USUB8/58 __SHSUB8/57 __QSUB8/56 __SSUB8/55 __UHADD8/54 __UQADD8/53 __UADD8/52 __SHADD8/51 __QADD8/50 __SADD8/49 __set_FPSCR/48 __get_FPSCR/47 __set_FAULTMASK/46 __get_FAULTMASK/45 __set_BASEPRI_MAX/44 __set_BASEPRI/43 __get_BASEPRI/42 __disable_fault_irq/41 __enable_fault_irq/40 __set_PRIMASK/39 __get_PRIMASK/38 __set_MSP/37 __get_MSP/36 __set_PSP/35 __get_PSP/34 __get_xPSR/33 __get_APSR/32 __get_IPSR/31 __set_CONTROL/30 __get_CONTROL/29 __disable_irq/28 __enable_irq/27 __STRT/26 __STRHT/25 __STRBT/24 __LDRT/23 __LDRHT/22 __LDRBT/21 __RRX/20 __CLREX/19 __STREXW/18 __STREXH/17 __STREXB/16 __LDREXW/15 __LDREXH/14 __LDREXB/13 __CLZ/12 __RBIT/11 __ROR/10 __REVSH/9 __REV16/8 __REV/7 __DMB/6 __DSB/5 __ISB/4 __cmsis_start/3 _putchar_unlocked/2 _getchar_unlocked/1 __sputc_r/0
+
+Reclaimed Symbol table:
+
+MXC_GPIO_OutSet/156 (MXC_GPIO_OutSet)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: move_both/142 move_both/142 move_both/142 move_both/142 
+  Calls: 
+atan2/155 (atan2)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: solve_circle_point/141 solve_circle_point/141 solve_circle_point/141 
+  Calls: 
+sqrt/154 (sqrt)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: solve_circle_point/141 
+  Calls: 
+MXC_GPIO_OutClr/153 (MXC_GPIO_OutClr)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: move_both/142 move_both/142 move_both/142 move_both/142 motors_init/140 motors_init/140 
+  Calls: 
+MXC_GPIO_Config/152 (MXC_GPIO_Config)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: motors_init/140 motors_init/140 
+  Calls: 
+*.LC1/151 (*.LC1)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition artificial
+  References: 
+  Referring: motors_init/140 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+*.LC0/150 (*.LC0)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition artificial
+  References: 
+  Referring: motors_init/140 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+printf/149 (printf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/143 
+  Calls: 
+MXC_Delay/148 (MXC_Delay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: move_both/142 move_both/142 move_both/142 main/143 
+  Calls: 
+lround/147 (lround)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: move_both/142 move_both/142 main/143 main/143 
+  Calls: 
+puts/146 (__builtin_puts)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/143 main/143 main/143 main/143 
+  Calls: 
+sin/145 (sin)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: solve_circle_point/141 main/143 main/143 
+  Calls: 
+cos/144 (cos)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: solve_circle_point/141 main/143 main/143 
+  Calls: 
+main/143 (main)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: last_shoulder/139 (write) x_steps/137 (write) z_steps/138 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: puts/146 printf/149 move_both/142 solve_circle_point/141 sin/145 cos/144 MXC_Delay/148 puts/146 lround/147 lround/147 puts/146 motors_init/140 solve_circle_point/141 puts/146 solve_circle_point/141 sin/145 cos/144 
+move_both/142 (move_both)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: last_shoulder/139 (read) last_shoulder/139 (read) x_steps/137 (read) z_steps/138 (read) x_steps/137 (write) z_steps/138 (write) last_shoulder/139 (write) 
+  Referring: 
+  Function flags: body
+  Called by: main/143 
+  Calls: MXC_Delay/148 MXC_GPIO_OutClr/153 MXC_GPIO_OutClr/153 MXC_Delay/148 MXC_GPIO_OutSet/156 MXC_GPIO_OutSet/156 MXC_Delay/148 MXC_GPIO_OutClr/153 MXC_GPIO_OutSet/156 MXC_GPIO_OutClr/153 MXC_GPIO_OutSet/156 lround/147 lround/147 
+solve_circle_point/141 (solve_circle_point)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/143 main/143 main/143 
+  Calls: atan2/155 cos/144 sin/145 atan2/155 atan2/155 sqrt/154 
+motors_init/140 (motors_init)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: *.LC0/150 (read) *.LC1/151 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/143 
+  Calls: MXC_GPIO_OutClr/153 MXC_GPIO_OutClr/153 MXC_GPIO_Config/152 MXC_GPIO_Config/152 
+last_shoulder/139 (last_shoulder)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: main/143 (write) move_both/142 (read) move_both/142 (read) move_both/142 (write) 
+  Availability: not-ready
+  Varpool flags:
+z_steps/138 (z_steps)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: main/143 (write) move_both/142 (read) move_both/142 (write) 
+  Availability: not-ready
+  Varpool flags:
+x_steps/137 (x_steps)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: main/143 (write) move_both/142 (read) move_both/142 (write) 
+  Availability: not-ready
+  Varpool flags:
+
+
+Initial Symbol table:
+
+MXC_GPIO_OutSet/156 (MXC_GPIO_OutSet)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: move_both/142 move_both/142 move_both/142 move_both/142 
+  Calls: 
+atan2/155 (atan2)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: solve_circle_point/141 solve_circle_point/141 solve_circle_point/141 
+  Calls: 
+sqrt/154 (sqrt)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: solve_circle_point/141 
+  Calls: 
+MXC_GPIO_OutClr/153 (MXC_GPIO_OutClr)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: move_both/142 move_both/142 move_both/142 move_both/142 motors_init/140 motors_init/140 
+  Calls: 
+MXC_GPIO_Config/152 (MXC_GPIO_Config)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: motors_init/140 motors_init/140 
+  Calls: 
+*.LC1/151 (*.LC1)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition artificial
+  References: 
+  Referring: motors_init/140 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+*.LC0/150 (*.LC0)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition artificial
+  References: 
+  Referring: motors_init/140 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+printf/149 (printf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/143 
+  Calls: 
+MXC_Delay/148 (MXC_Delay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: move_both/142 move_both/142 move_both/142 main/143 
+  Calls: 
+lround/147 (lround)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: move_both/142 move_both/142 main/143 main/143 
+  Calls: 
+puts/146 (__builtin_puts)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/143 main/143 main/143 main/143 
+  Calls: 
+sin/145 (sin)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: solve_circle_point/141 main/143 main/143 
+  Calls: 
+cos/144 (cos)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: solve_circle_point/141 main/143 main/143 
+  Calls: 
+main/143 (main)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: last_shoulder/139 (write) x_steps/137 (write) z_steps/138 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: puts/146 printf/149 move_both/142 solve_circle_point/141 sin/145 cos/144 MXC_Delay/148 puts/146 lround/147 lround/147 puts/146 motors_init/140 solve_circle_point/141 puts/146 solve_circle_point/141 sin/145 cos/144 
+move_both/142 (move_both)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: last_shoulder/139 (read) last_shoulder/139 (read) x_steps/137 (read) z_steps/138 (read) x_steps/137 (write) z_steps/138 (write) last_shoulder/139 (write) 
+  Referring: 
+  Function flags: body
+  Called by: main/143 
+  Calls: MXC_Delay/148 MXC_GPIO_OutClr/153 MXC_GPIO_OutClr/153 MXC_Delay/148 MXC_GPIO_OutSet/156 MXC_GPIO_OutSet/156 MXC_Delay/148 MXC_GPIO_OutClr/153 MXC_GPIO_OutSet/156 MXC_GPIO_OutClr/153 MXC_GPIO_OutSet/156 lround/147 lround/147 
+solve_circle_point/141 (solve_circle_point)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/143 main/143 main/143 
+  Calls: atan2/155 cos/144 sin/145 atan2/155 atan2/155 sqrt/154 
+motors_init/140 (motors_init)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: *.LC0/150 (read) *.LC1/151 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/143 
+  Calls: MXC_GPIO_OutClr/153 MXC_GPIO_OutClr/153 MXC_GPIO_Config/152 MXC_GPIO_Config/152 
+last_shoulder/139 (last_shoulder)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: main/143 (write) move_both/142 (read) move_both/142 (read) move_both/142 (write) 
+  Availability: not-ready
+  Varpool flags:
+z_steps/138 (z_steps)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: main/143 (write) move_both/142 (read) move_both/142 (write) 
+  Availability: not-ready
+  Varpool flags:
+x_steps/137 (x_steps)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: main/143 (write) move_both/142 (read) move_both/142 (write) 
+  Availability: not-ready
+  Varpool flags:
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+MXC_GPIO_OutSet/156 (MXC_GPIO_OutSet)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: move_both/142 move_both/142 move_both/142 move_both/142 
+  Calls: 
+atan2/155 (atan2)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: solve_circle_point/141 solve_circle_point/141 solve_circle_point/141 
+  Calls: 
+sqrt/154 (sqrt)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: solve_circle_point/141 
+  Calls: 
+MXC_GPIO_OutClr/153 (MXC_GPIO_OutClr)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: move_both/142 move_both/142 move_both/142 move_both/142 motors_init/140 motors_init/140 
+  Calls: 
+MXC_GPIO_Config/152 (MXC_GPIO_Config)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: motors_init/140 motors_init/140 
+  Calls: 
+*.LC1/151 (*.LC1)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition artificial
+  References: 
+  Referring: motors_init/140 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+*.LC0/150 (*.LC0)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition artificial
+  References: 
+  Referring: motors_init/140 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+printf/149 (printf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/143 
+  Calls: 
+MXC_Delay/148 (MXC_Delay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: move_both/142 move_both/142 move_both/142 main/143 
+  Calls: 
+lround/147 (lround)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: move_both/142 move_both/142 main/143 main/143 
+  Calls: 
+puts/146 (__builtin_puts)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/143 main/143 main/143 main/143 
+  Calls: 
+sin/145 (sin)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: solve_circle_point/141 main/143 main/143 
+  Calls: 
+cos/144 (cos)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: solve_circle_point/141 main/143 main/143 
+  Calls: 
+main/143 (main)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: last_shoulder/139 (write) x_steps/137 (write) z_steps/138 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: puts/146 printf/149 move_both/142 solve_circle_point/141 sin/145 cos/144 MXC_Delay/148 puts/146 lround/147 lround/147 puts/146 motors_init/140 solve_circle_point/141 puts/146 solve_circle_point/141 sin/145 cos/144 
+move_both/142 (move_both)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: last_shoulder/139 (read) last_shoulder/139 (read) x_steps/137 (read) z_steps/138 (read) x_steps/137 (write) z_steps/138 (write) last_shoulder/139 (write) 
+  Referring: 
+  Function flags: body
+  Called by: main/143 
+  Calls: MXC_Delay/148 MXC_GPIO_OutClr/153 MXC_GPIO_OutClr/153 MXC_Delay/148 MXC_GPIO_OutSet/156 MXC_GPIO_OutSet/156 MXC_Delay/148 MXC_GPIO_OutClr/153 MXC_GPIO_OutSet/156 MXC_GPIO_OutClr/153 MXC_GPIO_OutSet/156 lround/147 lround/147 
+solve_circle_point/141 (solve_circle_point)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/143 main/143 main/143 
+  Calls: atan2/155 cos/144 sin/145 atan2/155 atan2/155 sqrt/154 
+motors_init/140 (motors_init)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: *.LC0/150 (read) *.LC1/151 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/143 
+  Calls: MXC_GPIO_OutClr/153 MXC_GPIO_OutClr/153 MXC_GPIO_Config/152 MXC_GPIO_Config/152 
+last_shoulder/139 (last_shoulder)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: main/143 (write) move_both/142 (read) move_both/142 (read) move_both/142 (write) 
+  Availability: not-ready
+  Varpool flags:
+z_steps/138 (z_steps)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: main/143 (write) move_both/142 (read) move_both/142 (write) 
+  Availability: not-ready
+  Varpool flags:
+x_steps/137 (x_steps)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: main/143 (write) move_both/142 (read) move_both/142 (write) 
+  Availability: not-ready
+  Varpool flags:
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+MXC_GPIO_OutSet/156 (MXC_GPIO_OutSet)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: move_both/142 (208136261 (estimated locally),1.76 per call) move_both/142 (208136261 (estimated locally),1.76 per call) move_both/142 (45992657 (estimated locally),0.39 per call) move_both/142 (45992657 (estimated locally),0.39 per call) 
+  Calls: 
+atan2/155 (atan2)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: solve_circle_point/141 (315648829 (estimated locally),0.29 per call) solve_circle_point/141 (315648829 (estimated locally),0.29 per call) solve_circle_point/141 (315648829 (estimated locally),0.29 per call) 
+  Calls: 
+sqrt/154 (sqrt)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: solve_circle_point/141 (315648829 (estimated locally),0.29 per call) 
+  Calls: 
+MXC_GPIO_OutClr/153 (MXC_GPIO_OutClr)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: move_both/142 (208136261 (estimated locally),1.76 per call) move_both/142 (208136261 (estimated locally),1.76 per call) move_both/142 (31960999 (estimated locally),0.27 per call) move_both/142 (31960999 (estimated locally),0.27 per call) motors_init/140 (989479999 (estimated locally),0.92 per call) motors_init/140 (989479999 (estimated locally),0.92 per call) 
+  Calls: 
+MXC_GPIO_Config/152 (MXC_GPIO_Config)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: motors_init/140 (1073741824 (estimated locally),1.00 per call) motors_init/140 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+*.LC1/151 (*.LC1)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly artificial
+  References: 
+  Referring: motors_init/140 (read) 
+  Availability: available
+  Varpool flags: initialized used-by-single-function read-only const-value-known
+*.LC0/150 (*.LC0)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly artificial
+  References: 
+  Referring: motors_init/140 (read) 
+  Availability: available
+  Varpool flags: initialized used-by-single-function read-only const-value-known
+printf/149 (printf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: main/143 (282452 (estimated locally),0.02 per call) 
+  Calls: 
+MXC_Delay/148 (MXC_Delay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: main/143 (322155 (estimated locally),0.03 per call) move_both/142 (630715945 (estimated locally),5.34 per call) move_both/142 (630715945 (estimated locally),5.34 per call) move_both/142 (77953656 (estimated locally),0.66 per call) 
+  Calls: 
+lround/147 (lround)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: main/143 (322155 (estimated locally),0.03 per call) main/143 (322155 (estimated locally),0.03 per call) move_both/142 (118111600 (estimated locally),1.00 per call) move_both/142 (118111600 (estimated locally),1.00 per call) 
+  Calls: 
+puts/146 (__builtin_puts)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: main/143 (39703 (estimated locally),0.00 per call) main/143 (322155 (estimated locally),0.03 per call) main/143 (1630298 (estimated locally),0.13 per call) main/143 (10631108 (estimated locally),0.84 per call) 
+  Calls: 
+sin/145 (sin)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: main/143 (3930564 (estimated locally),0.31 per call) main/143 (193292874 (estimated locally),15.36 per call) solve_circle_point/141 (315648829 (estimated locally),0.29 per call) 
+  Calls: 
+cos/144 (cos)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: main/143 (3930564 (estimated locally),0.31 per call) main/143 (193292874 (estimated locally),15.36 per call) solve_circle_point/141 (315648829 (estimated locally),0.29 per call) 
+  Calls: 
+main/143 (main)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: last_shoulder/139 (write) x_steps/137 (write) z_steps/138 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:12583561 (estimated locally) body only_called_at_startup executed_once
+  Called by: 
+  Calls: puts/146 (39703 (estimated locally),0.00 per call) printf/149 (282452 (estimated locally),0.02 per call) move_both/142 (3786705 (estimated locally),0.30 per call) solve_circle_point/141 (3930564 (estimated locally),0.31 per call) sin/145 (3930564 (estimated locally),0.31 per call) cos/144 (3930564 (estimated locally),0.31 per call) MXC_Delay/148 (322155 (estimated locally),0.03 per call) puts/146 (322155 (estimated locally),0.03 per call) lround/147 (322155 (estimated locally),0.03 per call) lround/147 (322155 (estimated locally),0.03 per call) puts/146 (1630298 (estimated locally),0.13 per call) motors_init/140 (976226 (estimated locally),0.08 per call) solve_circle_point/141 (1952453 (estimated locally),0.16 per call) puts/146 (10631108 (estimated locally),0.84 per call) solve_circle_point/141 (193292874 (estimated locally),15.36 per call) sin/145 (193292874 (estimated locally),15.36 per call) cos/144 (193292874 (estimated locally),15.36 per call) 
+move_both/142 (move_both)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: last_shoulder/139 (read) x_steps/137 (read) z_steps/138 (read) x_steps/137 (write) z_steps/138 (write) last_shoulder/139 (write) 
+  Referring: 
+  Availability: local
+  Function flags: count:118111600 (estimated locally) body local
+  Called by: main/143 (3786705 (estimated locally),0.30 per call) 
+  Calls: MXC_Delay/148 (630715945 (estimated locally),5.34 per call) MXC_GPIO_OutClr/153 (208136261 (estimated locally),1.76 per call) MXC_GPIO_OutClr/153 (208136261 (estimated locally),1.76 per call) MXC_Delay/148 (630715945 (estimated locally),5.34 per call) MXC_GPIO_OutSet/156 (208136261 (estimated locally),1.76 per call) MXC_GPIO_OutSet/156 (208136261 (estimated locally),1.76 per call) MXC_Delay/148 (77953656 (estimated locally),0.66 per call) MXC_GPIO_OutClr/153 (31960999 (estimated locally),0.27 per call) MXC_GPIO_OutSet/156 (45992657 (estimated locally),0.39 per call) MXC_GPIO_OutClr/153 (31960999 (estimated locally),0.27 per call) MXC_GPIO_OutSet/156 (45992657 (estimated locally),0.39 per call) lround/147 (118111600 (estimated locally),1.00 per call) lround/147 (118111600 (estimated locally),1.00 per call) 
+solve_circle_point/141 (solve_circle_point)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local
+  Called by: main/143 (3930564 (estimated locally),0.31 per call) main/143 (1952453 (estimated locally),0.16 per call) main/143 (193292874 (estimated locally),15.36 per call) 
+  Calls: atan2/155 (315648829 (estimated locally),0.29 per call) cos/144 (315648829 (estimated locally),0.29 per call) sin/145 (315648829 (estimated locally),0.29 per call) atan2/155 (315648829 (estimated locally),0.29 per call) atan2/155 (315648829 (estimated locally),0.29 per call) sqrt/154 (315648829 (estimated locally),0.29 per call) 
+motors_init/140 (motors_init)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: *.LC0/150 (read) *.LC1/151 (read) 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local executed_once
+  Called by: main/143 (976226 (estimated locally),0.08 per call) 
+  Calls: MXC_GPIO_OutClr/153 (989479999 (estimated locally),0.92 per call) MXC_GPIO_OutClr/153 (989479999 (estimated locally),0.92 per call) MXC_GPIO_Config/152 (1073741824 (estimated locally),1.00 per call) MXC_GPIO_Config/152 (1073741824 (estimated locally),1.00 per call) 
+last_shoulder/139 (last_shoulder)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: move_both/142 (write) move_both/142 (read) main/143 (write) 
+  Availability: available
+  Varpool flags:
+z_steps/138 (z_steps)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: move_both/142 (write) move_both/142 (read) main/143 (write) 
+  Availability: available
+  Varpool flags:
+x_steps/137 (x_steps)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: move_both/142 (write) move_both/142 (read) main/143 (write) 
+  Availability: available
+  Varpool flags:
+Trivially needed variables: *.LC1/151 *.LC0/150 last_shoulder/139 z_steps/138 x_steps/137
+Removing variables:
+
+Final Symbol table:
+
+MXC_GPIO_OutSet/156 (MXC_GPIO_OutSet)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+atan2/155 (atan2)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+sqrt/154 (sqrt)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_GPIO_OutClr/153 (MXC_GPIO_OutClr)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_GPIO_Config/152 (MXC_GPIO_Config)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+*.LC1/151 (*.LC1)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written artificial
+  Aux: @0000000000000001
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized used-by-single-function read-only const-value-known
+*.LC0/150 (*.LC0)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written artificial
+  Aux: @000001a3c0341500
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized used-by-single-function read-only const-value-known
+printf/149 (printf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_Delay/148 (MXC_Delay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+lround/147 (lround)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+puts/146 (__builtin_puts)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+sin/145 (sin)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+cos/144 (cos)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+main/143 (main)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.main (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:12583561 (estimated locally) only_called_at_startup executed_once
+  Called by: 
+  Calls: 
+move_both/142 (move_both)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.move_both (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:118111600 (estimated locally) local
+  Called by: 
+  Calls: 
+solve_circle_point/141 (solve_circle_point)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.solve_circle_point (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) local
+  Called by: 
+  Calls: 
+motors_init/140 (motors_init)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.motors_init (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) local executed_once
+  Called by: 
+  Calls: 
+last_shoulder/139 (last_shoulder)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.bss.last_shoulder (implicit_section)
+  Aux: @000001a3c0341480
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:
+z_steps/138 (z_steps)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.bss.z_steps (implicit_section)
+  Aux: @000001a3c02f2b00
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:
+x_steps/137 (x_steps)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.bss.x_steps (implicit_section)
+  Aux: @000001a3c02f2a80
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:

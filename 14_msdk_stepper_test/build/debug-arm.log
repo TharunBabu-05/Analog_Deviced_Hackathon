@@ -1,0 +1,114 @@
+=cmd-param-changed,param="logging enabled",value="on"
+14^done
+(gdb) 
+&"warning: could not convert 'abort' from the host encoding (CP1252) to UTF-32.\nThis normally should not happen, please file a bug report."
+&"\n"
+~"Temporary breakpoint 1 at 0x1000fcbc\n"
+=breakpoint-created,bkpt={number="1",type="breakpoint",disp="del",enabled="y",addr="0x1000fcbc",at="<abort+4>",thread-groups=["i1"],times="0",original-location="abort"}
+~"Note: automatically using hardware breakpoints for read-only addresses.\n"
+15^done
+(gdb) 
+~"Temporary breakpoint 2 at 0x10011988\n"
+=breakpoint-created,bkpt={number="2",type="breakpoint",disp="del",enabled="y",addr="0x10011988",at="<_exit>",thread-groups=["i1"],times="0",original-location="_exit"}
+16^done
+(gdb) 
+=cmd-param-changed,param="remotetimeout",value="60"
+17^done
+(gdb) 
+@"SWD DPIDR 0x2ba01477\n"
+@"[max32xxx.cpu] halted due to debug-request, current mode: Thread \n"
+@"xPSR: 0x01000000 pc: 0x0000fff4 msp: 0x2000a900\n"
+18^done
+(gdb) 
+19+download,{section=".text",section-size="106584",total-size="617411"}
+19+download,{section=".text",section-sent="16080",section-size="106584",total-sent="16080",total-size="617411"}
+19+download,{section=".ARM.exidx",section-size="8",total-size="617411"}
+19+download,{section=".data",section-size="2284",total-size="617411"}
+19^done,address="0x10001004",load-size="108876",transfer-rate="288696",write-rate="12097"
+(gdb) 
+@"SWD DPIDR 0x2ba01477\n"
+@"[max32xxx.cpu] halted due to breakpoint, current mode: Thread \n"
+@"xPSR: 0x01000000 pc: 0x0000fff4 msp: 0x2000a900\n"
+20^done
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+21^done
+(gdb) 
+22^done,bkpt={number="3",type="breakpoint",disp="del",enabled="y",addr="0x10000d90",func="main",file="main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\14_msdk_stepper_test\\main.c",line="392",thread-groups=["i1"],times="0",original-location="-function main"}
+(gdb) 
+23^running
+*running,thread-id="all"
+(gdb) 
+=thread-created,id="2",group-id="i1"
+~"[New Thread 1]\n"
+=breakpoint-modified,bkpt={number="3",type="breakpoint",disp="del",enabled="y",addr="0x10000d90",func="main",file="main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\14_msdk_stepper_test\\main.c",line="392",thread-groups=["i1"],times="1",original-location="-function main"}
+~"[Remote target exited]\n"
+=thread-exited,id="1",group-id="i1"
+~"[Switching to Thread 1]\n"
+~"\n"
+~"Thread 2 \"max32xxx.cpu\" hit Temporary breakpoint 3, main () at main.c:392\n"
+~"392\t{\n"
+*stopped,reason="breakpoint-hit",disp="del",bkptno="3",frame={addr="0x10000d90",func="main",args=[],file="main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\14_msdk_stepper_test\\main.c",line="392",arch="armv7e-m"},thread-id="2",stopped-threads="all"
+=breakpoint-deleted,id="3"
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+24^done
+(gdb) 
+25^done,thread-ids={thread-id="2"},current-thread-id="2",number-of-threads="1"
+(gdb) 
+26^done,threads=[{id="2",target-id="Thread 1",details="Name: max32xxx.cpu, state: breakpoint",name="max32xxx.cpu",frame={level="0",addr="0x10000d90",func="main",args=[],file="main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\14_msdk_stepper_test\\main.c",line="392",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+27^done,stack=[frame={level="0",addr="0x10000d90",func="main",file="main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\14_msdk_stepper_test\\main.c",line="392",arch="armv7e-m"}]
+(gdb) 
+28^done,frame={level="0",addr="0x10000d90",func="main",file="main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\14_msdk_stepper_test\\main.c",line="392",arch="armv7e-m"}
+(gdb) 
+29^done,thread-ids={thread-id="2"},current-thread-id="2",number-of-threads="1"
+(gdb) 
+30^done,threads=[{id="2",target-id="Thread 1",details="Name: max32xxx.cpu, state: breakpoint",name="max32xxx.cpu",frame={level="0",addr="0x10000d90",func="main",args=[],file="main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\14_msdk_stepper_test\\main.c",line="392",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+31^running
+*running,thread-id="all"
+(gdb) 
+32^done
+(gdb) 
+~"\nThread "
+~"2 \"max32xxx.cpu\" received signal SIGINT, Interrupt.\n"
+~"0x10000928 in poll_uart (moving=moving@entry=0) at main.c:353\n"
+~"353\t    while (MXC_UART_GetRXFIFOAvailable(MXC_UART2)) {\n"
+*stopped,reason="signal-received",signal-name="SIGINT",signal-meaning="Interrupt",frame={addr="0x10000928",func="poll_uart",args=[{name="moving",value="0"},{name="moving@entry",value="0"}],file="main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\14_msdk_stepper_test\\main.c",line="353",arch="armv7e-m"},thread-id="2",stopped-threads="all"
+33^done,thread-ids={thread-id="2"},current-thread-id="2",number-of-threads="1"
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+34^done
+(gdb) 
+35^done,threads=[{id="2",target-id="Thread 1",details="Name: max32xxx.cpu, state: debug-request",name="max32xxx.cpu",frame={level="0",addr="0x10000928",func="poll_uart",args=[{name="moving",value="0"},{name="moving@entry",value="0"}],file="main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\14_msdk_stepper_test\\main.c",line="353",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+36^done,stack=[frame={level="0",addr="0x10000928",func="poll_uart",file="main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\14_msdk_stepper_test\\main.c",line="353",arch="armv7e-m"},frame={level="1",addr="0x10000dbe",func="main",file="main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\14_msdk_stepper_test\\main.c",line="398",arch="armv7e-m"}]
+(gdb) 
+37^done,frame={level="0",addr="0x10000928",func="poll_uart",file="main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\14_msdk_stepper_test\\main.c",line="353",arch="armv7e-m"}
+(gdb) 
+38^done,variables=[{name="moving",arg="1",type="int",value="0"},{name="moving@entry",arg="1",type="int",value="0"}]
+(gdb) 
+39^done,name="var_moving_8192",numchild="0",value="0",type="int",has_more="0"
+(gdb) 
+40^done,name="var_moving@entry_8192",numchild="0",value="0",type="int",has_more="0"
+(gdb) 
+41^running
+*running,thread-id="all"
+(gdb) 
+@"[max32xxx.cpu] not halted\n"
+@"[max32xxx.cpu] context restore failed, aborting resume\n"
+@"[max32xxx.cpu] target was not halted when resume was requested\n"
+42^done
+(gdb) 
+~"\nThread "
+~"2 \"max32xxx.cpu\" received signal SIGINT, Interrupt.\n"
+~"0x10000928 in poll_uart (moving=moving@entry=0) at main.c:353\n"
+~"353\t    while (MXC_UART_GetRXFIFOAvailable(MXC_UART2)) {\n"
+*stopped,reason="signal-received",signal-name="SIGINT",signal-meaning="Interrupt",frame={addr="0x10000928",func="poll_uart",args=[{name="moving",value="0"},{name="moving@entry",value="0"}],file="main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\14_msdk_stepper_test\\main.c",line="353",arch="armv7e-m"},thread-id="2",stopped-threads="all"
+43^done
+(gdb) 
+=thread-exited,id="2",group-id="i1"
+=thread-group-exited,id="i1"
+44^done
+(gdb) 
+^exit

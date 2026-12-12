@@ -1,0 +1,24 @@
+C:/Users/tharu/cfs/2.3.0/12_ble_dino_game/build/wsf_trace.o: \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/wsf/sources/targets/baremetal/wsf_trace.c \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/wsf/include/wsf_types.h \
+ C:/analog/cfs/2.3.0/Tools/gcc/arm-none-eabi/lib/gcc/arm-none-eabi/14.3.1/include/stdint.h \
+ C:/analog/cfs/2.3.0/Tools/gcc/arm-none-eabi/arm-none-eabi/include/stdint.h \
+ C:/analog/cfs/2.3.0/Tools/gcc/arm-none-eabi/arm-none-eabi/include/machine/_default_types.h \
+ C:/analog/cfs/2.3.0/Tools/gcc/arm-none-eabi/arm-none-eabi/include/sys/features.h \
+ C:/analog/cfs/2.3.0/Tools/gcc/arm-none-eabi/arm-none-eabi/include/_newlib_version.h \
+ C:/analog/cfs/2.3.0/Tools/gcc/arm-none-eabi/arm-none-eabi/include/sys/_intsup.h \
+ C:/analog/cfs/2.3.0/Tools/gcc/arm-none-eabi/arm-none-eabi/include/sys/_stdint.h \
+ C:/analog/cfs/2.3.0/Tools/gcc/arm-none-eabi/lib/gcc/arm-none-eabi/14.3.1/include/stddef.h \
+ C:/analog/cfs/2.3.0/Tools/gcc/arm-none-eabi/lib/gcc/arm-none-eabi/14.3.1/include/stdbool.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/platform/include/pal_types.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/wsf/include/wsf_trace.h \
+ C:/analog/cfs/2.3.0/Tools/gcc/arm-none-eabi/lib/gcc/arm-none-eabi/14.3.1/include/stdarg.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/wsf/include/wsf_types.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/wsf/include/wsf_bufio.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/wsf/include/wsf_buf.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/wsf/include/util/print.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/platform/include/pal_sys.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/platform/include/pal_types.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/wsf/include/wsf_assert.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/wsf/include/wsf_trace.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/wsf/include/wsf_cs.h

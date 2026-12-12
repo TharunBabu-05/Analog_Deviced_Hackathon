@@ -1,0 +1,504 @@
+
+;; Function MXC_CTB_Common_Hash_GetBlockSize (MXC_CTB_Common_Hash_GetBlockSize, funcdef_no=0, decl_uid=6372, cgraph_uid=1, symbol_order=0)
+
+(note 1 0 58 NOTE_INSN_DELETED)
+(note 58 1 8 (var_location function (reg:QI 0 r0 [ function ])) NOTE_INSN_VAR_LOCATION)
+(note 8 58 48 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 48 8 2 2 NOTE_INSN_PROLOGUE_END)
+(note 2 48 3 2 NOTE_INSN_DELETED)
+(note 3 2 55 2 NOTE_INSN_FUNCTION_BEG)
+(note 55 3 11 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c:29 NOTE_INSN_BEGIN_STMT)
+(insn 11 55 59 2 (parallel [
+            (set (reg:SI 0 r0 [116])
+                (plus:SI (reg:SI 0 r0 [118])
+                    (const_int -1 [0xffffffffffffffff])))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":29:5 1051 {*thumb2_addsi_short}
+     (nil))
+(note 59 11 12 2 (var_location function (subreg:QI (plus:SI (reg:SI 0 r0 [116])
+        (const_int 1 [0x1])) 0)) NOTE_INSN_VAR_LOCATION)
+(jump_insn 12 59 13 2 (parallel [
+            (set (pc)
+                (if_then_else (leu (reg:SI 0 r0 [116])
+                        (const_int 4 [0x4]))
+                    (mem/u/c:SI (plus:SI (mult:SI (reg:SI 0 r0 [116])
+                                (const_int 4 [0x4]))
+                            (label_ref:SI 13)) [0  S4 A32])
+                    (label_ref:SI 16)))
+            (clobber (reg:CC 100 cc))
+            (clobber (reg:SI 3 r3 [119]))
+            (use (label_ref:SI 13))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":29:5 1041 {*thumb2_casesi_internal}
+     (expr_list:REG_DEAD (reg:SI 0 r0 [116])
+        (expr_list:REG_UNUSED (reg:CC 100 cc)
+            (expr_list:REG_UNUSED (reg:SI 3 r3 [119])
+                (insn_list:REG_LABEL_TARGET 16 (nil)))))
+ -> 13)
+(code_label 13 12 14 4 (nil) [2 uses])
+(jump_table_data 14 13 15 (addr_diff_vec:QI (label_ref:SI 13)
+         [
+            (label_ref:SI 39)
+            (label_ref:SI 39)
+            (label_ref:SI 39)
+            (label_ref:SI 20)
+            (label_ref:SI 25)
+        ]
+        (label_ref:SI 20)
+        (label_ref:SI 39)))
+(barrier 15 14 16)
+(code_label 16 15 17 3 2 (nil) [1 uses])
+(note 17 16 4 3 [bb 3] NOTE_INSN_BASIC_BLOCK)
+(insn 4 17 60 3 (parallel [
+            (set (reg:SI 0 r0 [orig:114 <retval> ] [114])
+                (const_int 0 [0]))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":29:5 1050 {*thumb2_movsi_shortim}
+     (expr_list:REG_EQUAL (const_int 0 [0])
+        (nil)))
+(note 60 4 52 3 (var_location function (subreg:QI (entry_value:DI (reg:DI 0 r0)) 0)) NOTE_INSN_VAR_LOCATION)
+(insn 52 60 41 3 (use (reg/i:SI 0 r0)) -1
+     (nil))
+(jump_insn 41 52 42 3 (simple_return) 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 42 41 20)
+(code_label 20 42 21 4 5 (nil) [1 uses])
+(note 21 20 56 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(note 56 21 7 4 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c:43 NOTE_INSN_BEGIN_STMT)
+(insn 7 56 53 4 (parallel [
+            (set (reg:SI 0 r0 [orig:114 <retval> ] [114])
+                (const_int 128 [0x80]))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":43:16 1050 {*thumb2_movsi_shortim}
+     (expr_list:REG_EQUAL (const_int 128 [0x80])
+        (nil)))
+(insn 53 7 43 4 (use (reg/i:SI 0 r0)) -1
+     (nil))
+(jump_insn 43 53 44 4 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":43:16 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 44 43 25)
+(code_label 25 44 26 5 3 (nil) [1 uses])
+(note 26 25 57 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(note 57 26 6 5 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c:46 NOTE_INSN_BEGIN_STMT)
+(insn 6 57 54 5 (parallel [
+            (set (reg:SI 0 r0 [orig:114 <retval> ] [114])
+                (const_int 128 [0x80]))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":46:16 1050 {*thumb2_movsi_shortim}
+     (nil))
+(insn 54 6 45 5 (use (reg/i:SI 0 r0)) -1
+     (nil))
+(jump_insn 45 54 46 5 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":46:16 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 46 45 39)
+(code_label 39 46 38 6 7 (nil) [3 uses])
+(note 38 39 5 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(insn 5 38 34 6 (parallel [
+            (set (reg:SI 0 r0 [orig:114 <retval> ] [114])
+                (const_int 64 [0x40]))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":34:16 1050 {*thumb2_movsi_shortim}
+     (nil))
+(insn 34 5 49 6 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":51:1 -1
+     (nil))
+(note 49 34 50 6 NOTE_INSN_EPILOGUE_BEG)
+(jump_insn 50 49 51 6 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":51:1 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 51 50 47)
+(note 47 51 0 NOTE_INSN_DELETED)
+
+;; Function MXC_CTB_Common_Hash_GetDigestSize (MXC_CTB_Common_Hash_GetDigestSize, funcdef_no=1, decl_uid=6374, cgraph_uid=2, symbol_order=1)
+
+(note 1 0 78 NOTE_INSN_DELETED)
+(note 78 1 10 (var_location function (reg:QI 0 r0 [ function ])) NOTE_INSN_VAR_LOCATION)
+(note 10 78 64 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 64 10 2 2 NOTE_INSN_PROLOGUE_END)
+(note 2 64 3 2 NOTE_INSN_DELETED)
+(note 3 2 73 2 NOTE_INSN_FUNCTION_BEG)
+(note 73 3 13 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c:56 NOTE_INSN_BEGIN_STMT)
+(insn 13 73 79 2 (parallel [
+            (set (reg:SI 0 r0 [116])
+                (plus:SI (reg:SI 0 r0 [118])
+                    (const_int -1 [0xffffffffffffffff])))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":56:5 1051 {*thumb2_addsi_short}
+     (nil))
+(note 79 13 14 2 (var_location function (subreg:QI (plus:SI (reg:SI 0 r0 [116])
+        (const_int 1 [0x1])) 0)) NOTE_INSN_VAR_LOCATION)
+(jump_insn 14 79 15 2 (parallel [
+            (set (pc)
+                (if_then_else (leu (reg:SI 0 r0 [116])
+                        (const_int 4 [0x4]))
+                    (mem/u/c:SI (plus:SI (mult:SI (reg:SI 0 r0 [116])
+                                (const_int 4 [0x4]))
+                            (label_ref:SI 15)) [0  S4 A32])
+                    (label_ref:SI 18)))
+            (clobber (reg:CC 100 cc))
+            (clobber (reg:SI 3 r3 [119]))
+            (use (label_ref:SI 15))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":56:5 1041 {*thumb2_casesi_internal}
+     (expr_list:REG_DEAD (reg:SI 0 r0 [116])
+        (expr_list:REG_UNUSED (reg:CC 100 cc)
+            (expr_list:REG_UNUSED (reg:SI 3 r3 [119])
+                (insn_list:REG_LABEL_TARGET 18 (nil)))))
+ -> 15)
+(code_label 15 14 16 11 (nil) [2 uses])
+(jump_table_data 16 15 17 (addr_diff_vec:QI (label_ref:SI 15)
+         [
+            (label_ref:SI 51)
+            (label_ref:SI 22)
+            (label_ref:SI 27)
+            (label_ref:SI 32)
+            (label_ref:SI 37)
+        ]
+        (label_ref:SI 22)
+        (label_ref:SI 51)))
+(barrier 17 16 18)
+(code_label 18 17 19 3 9 (nil) [1 uses])
+(note 19 18 4 3 [bb 3] NOTE_INSN_BASIC_BLOCK)
+(insn 4 19 80 3 (parallel [
+            (set (reg:SI 0 r0 [orig:114 <retval> ] [114])
+                (const_int 0 [0]))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":56:5 1050 {*thumb2_movsi_shortim}
+     (expr_list:REG_EQUAL (const_int 0 [0])
+        (nil)))
+(note 80 4 68 3 (var_location function (subreg:QI (entry_value:DI (reg:DI 0 r0)) 0)) NOTE_INSN_VAR_LOCATION)
+(insn 68 80 53 3 (use (reg/i:SI 0 r0)) -1
+     (nil))
+(jump_insn 53 68 54 3 (simple_return) 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 54 53 22)
+(code_label 22 54 23 4 14 (nil) [1 uses])
+(note 23 22 74 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(note 74 23 6 4 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c:64 NOTE_INSN_BEGIN_STMT)
+(insn 6 74 69 4 (parallel [
+            (set (reg:SI 0 r0 [orig:114 <retval> ] [114])
+                (const_int 28 [0x1c]))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":64:16 1050 {*thumb2_movsi_shortim}
+     (expr_list:REG_EQUAL (const_int 28 [0x1c])
+        (nil)))
+(insn 69 6 55 4 (use (reg/i:SI 0 r0)) -1
+     (nil))
+(jump_insn 55 69 56 4 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":64:16 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 56 55 27)
+(code_label 27 56 28 5 13 (nil) [1 uses])
+(note 28 27 75 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(note 75 28 7 5 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c:67 NOTE_INSN_BEGIN_STMT)
+(insn 7 75 70 5 (parallel [
+            (set (reg:SI 0 r0 [orig:114 <retval> ] [114])
+                (const_int 32 [0x20]))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":67:16 1050 {*thumb2_movsi_shortim}
+     (nil))
+(insn 70 7 57 5 (use (reg/i:SI 0 r0)) -1
+     (nil))
+(jump_insn 57 70 58 5 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":67:16 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 58 57 32)
+(code_label 32 58 33 6 12 (nil) [1 uses])
+(note 33 32 76 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(note 76 33 8 6 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c:70 NOTE_INSN_BEGIN_STMT)
+(insn 8 76 71 6 (parallel [
+            (set (reg:SI 0 r0 [orig:114 <retval> ] [114])
+                (const_int 48 [0x30]))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":70:16 1050 {*thumb2_movsi_shortim}
+     (nil))
+(insn 71 8 59 6 (use (reg/i:SI 0 r0)) -1
+     (nil))
+(jump_insn 59 71 60 6 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":70:16 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 60 59 37)
+(code_label 37 60 38 7 10 (nil) [1 uses])
+(note 38 37 77 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(note 77 38 9 7 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c:73 NOTE_INSN_BEGIN_STMT)
+(insn 9 77 72 7 (parallel [
+            (set (reg:SI 0 r0 [orig:114 <retval> ] [114])
+                (const_int 64 [0x40]))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":73:16 1050 {*thumb2_movsi_shortim}
+     (nil))
+(insn 72 9 61 7 (use (reg/i:SI 0 r0)) -1
+     (nil))
+(jump_insn 61 72 62 7 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":73:16 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 62 61 51)
+(code_label 51 62 50 8 16 (nil) [1 uses])
+(note 50 51 5 8 [bb 8] NOTE_INSN_BASIC_BLOCK)
+(insn 5 50 46 8 (parallel [
+            (set (reg:SI 0 r0 [orig:114 <retval> ] [114])
+                (const_int 20 [0x14]))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":61:16 1050 {*thumb2_movsi_shortim}
+     (nil))
+(insn 46 5 65 8 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":78:1 -1
+     (nil))
+(note 65 46 66 8 NOTE_INSN_EPILOGUE_BEG)
+(jump_insn 66 65 67 8 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":78:1 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 67 66 63)
+(note 63 67 0 NOTE_INSN_DELETED)
+
+;; Function MXC_CTB_Common_Cipher_GetKeySize (MXC_CTB_Common_Cipher_GetKeySize, funcdef_no=2, decl_uid=6376, cgraph_uid=3, symbol_order=2)
+
+(note 1 0 78 NOTE_INSN_DELETED)
+(note 78 1 10 (var_location cipher (reg:QI 0 r0 [ cipher ])) NOTE_INSN_VAR_LOCATION)
+(note 10 78 64 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 64 10 2 2 NOTE_INSN_PROLOGUE_END)
+(note 2 64 3 2 NOTE_INSN_DELETED)
+(note 3 2 73 2 NOTE_INSN_FUNCTION_BEG)
+(note 73 3 13 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c:82 NOTE_INSN_BEGIN_STMT)
+(insn 13 73 79 2 (parallel [
+            (set (reg:SI 0 r0 [116])
+                (plus:SI (reg:SI 0 r0 [118])
+                    (const_int -1 [0xffffffffffffffff])))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":82:5 1051 {*thumb2_addsi_short}
+     (nil))
+(note 79 13 14 2 (var_location cipher (subreg:QI (plus:SI (reg:SI 0 r0 [116])
+        (const_int 1 [0x1])) 0)) NOTE_INSN_VAR_LOCATION)
+(jump_insn 14 79 15 2 (parallel [
+            (set (pc)
+                (if_then_else (leu (reg:SI 0 r0 [116])
+                        (const_int 4 [0x4]))
+                    (mem/u/c:SI (plus:SI (mult:SI (reg:SI 0 r0 [116])
+                                (const_int 4 [0x4]))
+                            (label_ref:SI 15)) [0  S4 A32])
+                    (label_ref:SI 18)))
+            (clobber (reg:CC 100 cc))
+            (clobber (reg:SI 3 r3 [119]))
+            (use (label_ref:SI 15))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":82:5 1041 {*thumb2_casesi_internal}
+     (expr_list:REG_DEAD (reg:SI 0 r0 [116])
+        (expr_list:REG_UNUSED (reg:CC 100 cc)
+            (expr_list:REG_UNUSED (reg:SI 3 r3 [119])
+                (insn_list:REG_LABEL_TARGET 18 (nil)))))
+ -> 15)
+(code_label 15 14 16 20 (nil) [2 uses])
+(jump_table_data 16 15 17 (addr_diff_vec:QI (label_ref:SI 15)
+         [
+            (label_ref:SI 51)
+            (label_ref:SI 22)
+            (label_ref:SI 27)
+            (label_ref:SI 32)
+            (label_ref:SI 37)
+        ]
+        (label_ref:SI 22)
+        (label_ref:SI 51)))
+(barrier 17 16 18)
+(code_label 18 17 19 3 18 (nil) [1 uses])
+(note 19 18 4 3 [bb 3] NOTE_INSN_BASIC_BLOCK)
+(insn 4 19 80 3 (parallel [
+            (set (reg:SI 0 r0 [orig:114 <retval> ] [114])
+                (const_int 0 [0]))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":82:5 1050 {*thumb2_movsi_shortim}
+     (expr_list:REG_EQUAL (const_int 0 [0])
+        (nil)))
+(note 80 4 68 3 (var_location cipher (subreg:QI (entry_value:DI (reg:DI 0 r0)) 0)) NOTE_INSN_VAR_LOCATION)
+(insn 68 80 53 3 (use (reg/i:SI 0 r0)) -1
+     (nil))
+(jump_insn 53 68 54 3 (simple_return) 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 54 53 22)
+(code_label 22 54 23 4 23 (nil) [1 uses])
+(note 23 22 74 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(note 74 23 6 4 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c:90 NOTE_INSN_BEGIN_STMT)
+(insn 6 74 69 4 (parallel [
+            (set (reg:SI 0 r0 [orig:114 <retval> ] [114])
+                (const_int 24 [0x18]))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":90:16 1050 {*thumb2_movsi_shortim}
+     (expr_list:REG_EQUAL (const_int 24 [0x18])
+        (nil)))
+(insn 69 6 55 4 (use (reg/i:SI 0 r0)) -1
+     (nil))
+(jump_insn 55 69 56 4 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":90:16 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 56 55 27)
+(code_label 27 56 28 5 22 (nil) [1 uses])
+(note 28 27 75 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(note 75 28 7 5 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c:93 NOTE_INSN_BEGIN_STMT)
+(insn 7 75 70 5 (parallel [
+            (set (reg:SI 0 r0 [orig:114 <retval> ] [114])
+                (const_int 32 [0x20]))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":93:16 1050 {*thumb2_movsi_shortim}
+     (nil))
+(insn 70 7 57 5 (use (reg/i:SI 0 r0)) -1
+     (nil))
+(jump_insn 57 70 58 5 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":93:16 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 58 57 32)
+(code_label 32 58 33 6 21 (nil) [1 uses])
+(note 33 32 76 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(note 76 33 8 6 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c:96 NOTE_INSN_BEGIN_STMT)
+(insn 8 76 71 6 (parallel [
+            (set (reg:SI 0 r0 [orig:114 <retval> ] [114])
+                (const_int 8 [0x8]))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":96:16 1050 {*thumb2_movsi_shortim}
+     (nil))
+(insn 71 8 59 6 (use (reg/i:SI 0 r0)) -1
+     (nil))
+(jump_insn 59 71 60 6 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":96:16 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 60 59 37)
+(code_label 37 60 38 7 19 (nil) [1 uses])
+(note 38 37 77 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(note 77 38 9 7 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c:99 NOTE_INSN_BEGIN_STMT)
+(insn 9 77 72 7 (parallel [
+            (set (reg:SI 0 r0 [orig:114 <retval> ] [114])
+                (const_int 24 [0x18]))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":99:16 1050 {*thumb2_movsi_shortim}
+     (nil))
+(insn 72 9 61 7 (use (reg/i:SI 0 r0)) -1
+     (nil))
+(jump_insn 61 72 62 7 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":99:16 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 62 61 51)
+(code_label 51 62 50 8 25 (nil) [1 uses])
+(note 50 51 5 8 [bb 8] NOTE_INSN_BASIC_BLOCK)
+(insn 5 50 46 8 (parallel [
+            (set (reg:SI 0 r0 [orig:114 <retval> ] [114])
+                (const_int 16 [0x10]))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":87:16 1050 {*thumb2_movsi_shortim}
+     (nil))
+(insn 46 5 65 8 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":104:1 -1
+     (nil))
+(note 65 46 66 8 NOTE_INSN_EPILOGUE_BEG)
+(jump_insn 66 65 67 8 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":104:1 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 67 66 63)
+(note 63 67 0 NOTE_INSN_DELETED)
+
+;; Function MXC_CTB_Common_Cipher_GetBlockSize (MXC_CTB_Common_Cipher_GetBlockSize, funcdef_no=3, decl_uid=6378, cgraph_uid=4, symbol_order=3)
+
+(note 1 0 58 NOTE_INSN_DELETED)
+(note 58 1 8 (var_location cipher (reg:QI 0 r0 [ cipher ])) NOTE_INSN_VAR_LOCATION)
+(note 8 58 48 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 48 8 2 2 NOTE_INSN_PROLOGUE_END)
+(note 2 48 3 2 NOTE_INSN_DELETED)
+(note 3 2 55 2 NOTE_INSN_FUNCTION_BEG)
+(note 55 3 11 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c:108 NOTE_INSN_BEGIN_STMT)
+(insn 11 55 59 2 (parallel [
+            (set (reg:SI 0 r0 [116])
+                (plus:SI (reg:SI 0 r0 [118])
+                    (const_int -1 [0xffffffffffffffff])))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":108:5 1051 {*thumb2_addsi_short}
+     (nil))
+(note 59 11 12 2 (var_location cipher (subreg:QI (plus:SI (reg:SI 0 r0 [116])
+        (const_int 1 [0x1])) 0)) NOTE_INSN_VAR_LOCATION)
+(jump_insn 12 59 13 2 (parallel [
+            (set (pc)
+                (if_then_else (leu (reg:SI 0 r0 [116])
+                        (const_int 4 [0x4]))
+                    (mem/u/c:SI (plus:SI (mult:SI (reg:SI 0 r0 [116])
+                                (const_int 4 [0x4]))
+                            (label_ref:SI 13)) [0  S4 A32])
+                    (label_ref:SI 16)))
+            (clobber (reg:CC 100 cc))
+            (clobber (reg:SI 3 r3 [119]))
+            (use (label_ref:SI 13))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":108:5 1041 {*thumb2_casesi_internal}
+     (expr_list:REG_DEAD (reg:SI 0 r0 [116])
+        (expr_list:REG_UNUSED (reg:CC 100 cc)
+            (expr_list:REG_UNUSED (reg:SI 3 r3 [119])
+                (insn_list:REG_LABEL_TARGET 16 (nil)))))
+ -> 13)
+(code_label 13 12 14 29 (nil) [2 uses])
+(jump_table_data 14 13 15 (addr_diff_vec:QI (label_ref:SI 13)
+         [
+            (label_ref:SI 39)
+            (label_ref:SI 39)
+            (label_ref:SI 39)
+            (label_ref:SI 20)
+            (label_ref:SI 25)
+        ]
+        (label_ref:SI 20)
+        (label_ref:SI 39)))
+(barrier 15 14 16)
+(code_label 16 15 17 3 27 (nil) [1 uses])
+(note 17 16 4 3 [bb 3] NOTE_INSN_BASIC_BLOCK)
+(insn 4 17 60 3 (parallel [
+            (set (reg:SI 0 r0 [orig:114 <retval> ] [114])
+                (const_int 0 [0]))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":108:5 1050 {*thumb2_movsi_shortim}
+     (expr_list:REG_EQUAL (const_int 0 [0])
+        (nil)))
+(note 60 4 52 3 (var_location cipher (subreg:QI (entry_value:DI (reg:DI 0 r0)) 0)) NOTE_INSN_VAR_LOCATION)
+(insn 52 60 41 3 (use (reg/i:SI 0 r0)) -1
+     (nil))
+(jump_insn 41 52 42 3 (simple_return) 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 42 41 20)
+(code_label 20 42 21 4 30 (nil) [1 uses])
+(note 21 20 56 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(note 56 21 7 4 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c:122 NOTE_INSN_BEGIN_STMT)
+(insn 7 56 53 4 (parallel [
+            (set (reg:SI 0 r0 [orig:114 <retval> ] [114])
+                (const_int 8 [0x8]))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":122:16 1050 {*thumb2_movsi_shortim}
+     (expr_list:REG_EQUAL (const_int 8 [0x8])
+        (nil)))
+(insn 53 7 43 4 (use (reg/i:SI 0 r0)) -1
+     (nil))
+(jump_insn 43 53 44 4 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":122:16 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 44 43 25)
+(code_label 25 44 26 5 28 (nil) [1 uses])
+(note 26 25 57 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(note 57 26 6 5 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c:125 NOTE_INSN_BEGIN_STMT)
+(insn 6 57 54 5 (parallel [
+            (set (reg:SI 0 r0 [orig:114 <retval> ] [114])
+                (const_int 8 [0x8]))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":125:16 1050 {*thumb2_movsi_shortim}
+     (nil))
+(insn 54 6 45 5 (use (reg/i:SI 0 r0)) -1
+     (nil))
+(jump_insn 45 54 46 5 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":125:16 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 46 45 39)
+(code_label 39 46 38 6 32 (nil) [3 uses])
+(note 38 39 5 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(insn 5 38 34 6 (parallel [
+            (set (reg:SI 0 r0 [orig:114 <retval> ] [114])
+                (const_int 16 [0x10]))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":113:16 1050 {*thumb2_movsi_shortim}
+     (nil))
+(insn 34 5 49 6 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":130:1 -1
+     (nil))
+(note 49 34 50 6 NOTE_INSN_EPILOGUE_BEG)
+(jump_insn 50 49 51 6 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/CTB/ctb_common.c":130:1 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 51 50 47)
+(note 47 51 0 NOTE_INSN_DELETED)

@@ -1,0 +1,131 @@
+=cmd-param-changed,param="logging enabled",value="on"
+14^done
+(gdb) 
+&"warning: could not convert 'abort' from the host encoding (CP1252) to UTF-32.\nThis normally should not happen, please file a bug report."
+&"\n"
+~"Temporary breakpoint 1 at 0x1000af60\n"
+=breakpoint-created,bkpt={number="1",type="breakpoint",disp="del",enabled="y",addr="0x1000af60",at="<abort+8>",thread-groups=["i1"],times="0",original-location="abort"}
+~"Note: automatically using hardware breakpoints for read-only addresses.\n"
+15^done
+(gdb) 
+~"Temporary breakpoint 2 at 0x1000aff0\n"
+=breakpoint-created,bkpt={number="2",type="breakpoint",disp="del",enabled="y",addr="0x1000aff0",at="<_exit>",thread-groups=["i1"],times="0",original-location="_exit"}
+16^done
+(gdb) 
+=cmd-param-changed,param="remotetimeout",value="60"
+17^done
+(gdb) 
+@"SWD DPIDR 0x2ba01477\n"
+@"[max32xxx.cpu] halted due to breakpoint, current mode: Thread \n"
+@"xPSR: 0x01000000 pc: 0x0000fff4 msp: 0x2000a900\n"
+18^done
+(gdb) 
+19+download,{section=".text",section-size="51008",total-size="550132"}
+19+download,{section=".text",section-sent="16064",section-size="51008",total-sent="16064",total-size="550132"}
+19+download,{section=".ARM.exidx",section-size="8",total-size="550132"}
+19+download,{section=".data",section-size="2284",total-size="550132"}
+=breakpoint-modified,bkpt={number="1",type="breakpoint",disp="del",enabled="y",addr="0x1000af5c",at="<abort+4>",thread-groups=["i1"],times="0",original-location="abort"}
+19^done,address="0x10000c20",load-size="53300",transfer-rate="224536",write-rate="8883"
+(gdb) 
+@"SWD DPIDR 0x2ba01477\n"
+@"[max32xxx.cpu] halted due to breakpoint, current mode: Thread \n"
+@"xPSR: 0x01000000 pc: 0x0000fff4 msp: 0x2000a900\n"
+20^done
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+21^done
+(gdb) 
+22^done,bkpt={number="3",type="breakpoint",disp="del",enabled="y",addr="0x100008f0",func="main",file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\spiral_motor\\CM4\\src\\main.c",line="361",thread-groups=["i1"],times="0",original-location="-function main"}
+(gdb) 
+23^running
+*running,thread-id="all"
+(gdb) 
+=thread-created,id="2",group-id="i1"
+~"[New Thread 1]\n"
+=breakpoint-modified,bkpt={number="3",type="breakpoint",disp="del",enabled="y",addr="0x100008f0",func="main",file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\spiral_motor\\CM4\\src\\main.c",line="361",thread-groups=["i1"],times="1",original-location="-function main"}
+~"[Remote target exited]\n"
+=thread-exited,id="1",group-id="i1"
+~"[Switching to Thread 1]\n"
+~"\n"
+~"Thread 2 \"max32xxx.cpu\" hit Temporary breakpoint 3, main () at src/main.c:361\n"
+~"361\t{\n"
+*stopped,reason="breakpoint-hit",disp="del",bkptno="3",frame={addr="0x100008f0",func="main",args=[],file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\spiral_motor\\CM4\\src\\main.c",line="361",arch="armv7e-m"},thread-id="2",stopped-threads="all"
+=breakpoint-deleted,id="3"
+24^done,thread-ids={thread-id="2"},current-thread-id="2",number-of-threads="1"
+(gdb) 
+25^done,threads=[{id="2",target-id="Thread 1",details="Name: max32xxx.cpu, state: breakpoint",name="max32xxx.cpu",frame={level="0",addr="0x100008f0",func="main",args=[],file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\spiral_motor\\CM4\\src\\main.c",line="361",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+26^done
+(gdb) 
+27^done,stack=[frame={level="0",addr="0x100008f0",func="main",file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\spiral_motor\\CM4\\src\\main.c",line="361",arch="armv7e-m"}]
+(gdb) 
+28^done,thread-ids={thread-id="2"},current-thread-id="2",number-of-threads="1"
+(gdb) 
+29^done,threads=[{id="2",target-id="Thread 1",details="Name: max32xxx.cpu, state: breakpoint",name="max32xxx.cpu",frame={level="0",addr="0x100008f0",func="main",args=[],file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\spiral_motor\\CM4\\src\\main.c",line="361",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+30^done,frame={level="0",addr="0x100008f0",func="main",file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\spiral_motor\\CM4\\src\\main.c",line="361",arch="armv7e-m"}
+(gdb) 
+31^done,variables=[]
+(gdb) 
+32^running
+*running,thread-id="all"
+(gdb) 
+33^done
+(gdb) 
+~"\nThread "
+~"2 \"max32xxx.cpu\" received signal SIGINT, Interrupt.\n"
+~"MXC_Delay (us=us@entry=20000) at C:/analog/cfs/2.3.0/SDK/MAX/Libraries/PeriphDrivers/Source/SYS/mxc_delay.c:243\n"
+~"243\t    while (SysTick->VAL > endtick) {}\n"
+*stopped,reason="signal-received",signal-name="SIGINT",signal-meaning="Interrupt",frame={addr="0x10001f82",func="MXC_Delay",args=[{name="us",value="20000"},{name="us@entry",value="20000"}],file="C:/analog/cfs/2.3.0/SDK/MAX/Libraries/PeriphDrivers/Source/SYS/mxc_delay.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\MAX\\Libraries\\PeriphDrivers\\Source\\SYS\\mxc_delay.c",line="243",arch="armv7e-m"},thread-id="2",stopped-threads="all"
+34^done,thread-ids={thread-id="2"},current-thread-id="2",number-of-threads="1"
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+35^done
+(gdb) 
+36^done,threads=[{id="2",target-id="Thread 1",details="Name: max32xxx.cpu, state: debug-request",name="max32xxx.cpu",frame={level="0",addr="0x10001f82",func="MXC_Delay",args=[{name="us",value="20000"},{name="us@entry",value="20000"}],file="C:/analog/cfs/2.3.0/SDK/MAX/Libraries/PeriphDrivers/Source/SYS/mxc_delay.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\MAX\\Libraries\\PeriphDrivers\\Source\\SYS\\mxc_delay.c",line="243",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+37^done,stack=[frame={level="0",addr="0x10001f82",func="MXC_Delay",file="C:/analog/cfs/2.3.0/SDK/MAX/Libraries/PeriphDrivers/Source/SYS/mxc_delay.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\MAX\\Libraries\\PeriphDrivers\\Source\\SYS\\mxc_delay.c",line="243",arch="armv7e-m"},frame={level="1",addr="0x10000930",func="main",file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\spiral_motor\\CM4\\src\\main.c",line="376",arch="armv7e-m"}]
+(gdb) 
+38^done,frame={level="0",addr="0x10001f82",func="MXC_Delay",file="C:/analog/cfs/2.3.0/SDK/MAX/Libraries/PeriphDrivers/Source/SYS/mxc_delay.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\MAX\\Libraries\\PeriphDrivers\\Source\\SYS\\mxc_delay.c",line="243",arch="armv7e-m"}
+(gdb) 
+39^done,variables=[{name="us",arg="1",type="uint32_t",value="20000"},{name="us@entry",arg="1",type="uint32_t",value="20000"}]
+(gdb) 
+40^done,name="var_us_8192",numchild="0",value="20000",type="uint32_t",has_more="0"
+(gdb) 
+41^done,name="var_us@entry_8192",numchild="0",value="20000",type="uint32_t",has_more="0"
+(gdb) 
+42^running
+*running,thread-id="all"
+(gdb) 
+43^done
+(gdb) 
+~"\nThread "
+~"2 \"max32xxx.cpu\" received signal SIGINT, Interrupt.\n"
+~"MXC_Delay (us=us@entry=20000) at C:/analog/cfs/2.3.0/SDK/MAX/Libraries/PeriphDrivers/Source/SYS/mxc_delay.c:243\n"
+~"243\t    while (SysTick->VAL > endtick) {}\n"
+*stopped,reason="signal-received",signal-name="SIGINT",signal-meaning="Interrupt",frame={addr="0x10001f82",func="MXC_Delay",args=[{name="us",value="20000"},{name="us@entry",value="20000"}],file="C:/analog/cfs/2.3.0/SDK/MAX/Libraries/PeriphDrivers/Source/SYS/mxc_delay.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\MAX\\Libraries\\PeriphDrivers\\Source\\SYS\\mxc_delay.c",line="243",arch="armv7e-m"},thread-id="2",stopped-threads="all"
+44^done,thread-ids={thread-id="2"},current-thread-id="2",number-of-threads="1"
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+45^done
+(gdb) 
+46^done,threads=[{id="2",target-id="Thread 1",details="Name: max32xxx.cpu, state: debug-request",name="max32xxx.cpu",frame={level="0",addr="0x10001f82",func="MXC_Delay",args=[{name="us",value="20000"},{name="us@entry",value="20000"}],file="C:/analog/cfs/2.3.0/SDK/MAX/Libraries/PeriphDrivers/Source/SYS/mxc_delay.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\MAX\\Libraries\\PeriphDrivers\\Source\\SYS\\mxc_delay.c",line="243",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+47^done,stack=[frame={level="0",addr="0x10001f82",func="MXC_Delay",file="C:/analog/cfs/2.3.0/SDK/MAX/Libraries/PeriphDrivers/Source/SYS/mxc_delay.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\MAX\\Libraries\\PeriphDrivers\\Source\\SYS\\mxc_delay.c",line="243",arch="armv7e-m"},frame={level="1",addr="0x10000930",func="main",file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\spiral_motor\\CM4\\src\\main.c",line="376",arch="armv7e-m"}]
+(gdb) 
+48^done,frame={level="0",addr="0x10001f82",func="MXC_Delay",file="C:/analog/cfs/2.3.0/SDK/MAX/Libraries/PeriphDrivers/Source/SYS/mxc_delay.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\MAX\\Libraries\\PeriphDrivers\\Source\\SYS\\mxc_delay.c",line="243",arch="armv7e-m"}
+(gdb) 
+49^done,variables=[{name="us",arg="1",type="uint32_t",value="20000"},{name="us@entry",arg="1",type="uint32_t",value="20000"}]
+(gdb) 
+50^done,changelist=[]
+(gdb) 
+51^done,changelist=[]
+(gdb) 
+52^done
+(gdb) 
+=thread-exited,id="2",group-id="i1"
+=thread-group-exited,id="i1"
+53^done
+(gdb) 
+^exit

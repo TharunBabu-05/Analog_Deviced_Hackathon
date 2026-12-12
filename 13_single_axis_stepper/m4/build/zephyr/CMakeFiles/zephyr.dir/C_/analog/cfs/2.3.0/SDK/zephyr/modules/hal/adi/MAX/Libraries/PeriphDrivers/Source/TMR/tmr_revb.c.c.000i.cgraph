@@ -1,0 +1,3087 @@
+Trivially needed symbols: MXC_TMR_RevB_GetTicks/192 MXC_TMR_RevB_GetTime/191 MXC_TMR_RevB_TO_Start/190 MXC_TMR_RevB_SetCount/189 MXC_TMR_RevB_SetCompare/188 MXC_TMR_RevB_DisableWakeup/187 MXC_TMR_RevB_EnableWakeup/186 MXC_TMR_RevB_DisableInt/185 MXC_TMR_RevB_EnableInt/184 MXC_TMR_RevB_GetFlags/183 MXC_TMR_RevB_ClearFlags/182 MXC_TMR_RevB_GetPeriod/181 MXC_TMR_RevB_GetCount/180 MXC_TMR_RevB_GetCapture/179 MXC_TMR_RevB_GetCompare/178 MXC_TMR_RevB_SetPWM/177 MXC_TMR_RevB_Stop/176 MXC_TMR_RevB_Start/175 MXC_TMR_RevB_Shutdown/174 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_GetClockSourceFreq/172 MXC_TMR_RevB_SetClockSourceFreq/171 MXC_TMR_RevB_SetPrescalar/170 MXC_TMR_RevB_SetClockSource/169 MXC_TMR_RevB_IsClockSourceLocked/168 MXC_TMR_RevB_LockClockSource/167 MXC_TMR_RevB_Init/166 g_is_clock_locked/165 tmr_clksrc/164 _state/159
+
+
+Initial Symbol table:
+
+MXC_TMR_Start/197 (MXC_TMR_Start) @000000000643ae38
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TMR_RevB_TO_Start/190 
+  Calls: 
+MXC_TMR_ClearFlags/196 (MXC_TMR_ClearFlags) @000000000643ad20
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TMR_RevB_TO_Start/190 
+  Calls: 
+MXC_TMR_Init/195 (MXC_TMR_Init) @000000000643ac08
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TMR_RevB_TO_Start/190 
+  Calls: 
+MXC_TMR_Stop/194 (MXC_TMR_Stop) @000000000643aaf0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TMR_RevB_TO_Start/190 
+  Calls: 
+SystemCoreClock/193 (SystemCoreClock) @00000000064e8e80
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_TMR_RevB_TO_Start/190 (read) MXC_TMR_RevB_GetTicks/192 (read) 
+  Availability: not-ready
+  Varpool flags:
+MXC_TMR_RevB_GetTicks/192 (MXC_TMR_RevB_GetTicks) @000000000643a9d8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0000000001d89da0
+  References: SystemCoreClock/193 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetTime/191 (MXC_TMR_RevB_GetTime) @000000000643a8c0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @000000000643a9d8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_RevB_GetClockSourceFreq/172 
+MXC_TMR_RevB_TO_Start/190 (MXC_TMR_RevB_TO_Start) @000000000643a7a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @000000000643a8c0
+  References: SystemCoreClock/193 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_Start/197 MXC_TMR_ClearFlags/196 MXC_TMR_Init/195 MXC_TMR_Stop/194 
+MXC_TMR_RevB_SetCount/189 (MXC_TMR_RevB_SetCount) @000000000643a690
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @000000000643a7a8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_SetPWM/177 
+  Calls: 
+MXC_TMR_RevB_SetCompare/188 (MXC_TMR_RevB_SetCompare) @000000000643a578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @000000000643a690
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_DisableWakeup/187 (MXC_TMR_RevB_DisableWakeup) @000000000643a460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @000000000643a578
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_EnableWakeup/186 (MXC_TMR_RevB_EnableWakeup) @000000000643a348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @000000000643a460
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_DisableInt/185 (MXC_TMR_RevB_DisableInt) @000000000643a230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @000000000643a348
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_EnableInt/184 (MXC_TMR_RevB_EnableInt) @000000000643a118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @000000000643a230
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetFlags/183 (MXC_TMR_RevB_GetFlags) @000000000643a000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @000000000643a118
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_SetPWM/177 
+  Calls: 
+MXC_TMR_RevB_ClearFlags/182 (MXC_TMR_RevB_ClearFlags) @00000000057c8e38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @000000000643a000
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_SetPWM/177 MXC_TMR_RevB_SetPWM/177 
+  Calls: 
+MXC_TMR_RevB_GetPeriod/181 (MXC_TMR_RevB_GetPeriod) @00000000057c8d20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057c8e38
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetCount/180 (MXC_TMR_RevB_GetCount) @00000000057c8c08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057c8d20
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetCapture/179 (MXC_TMR_RevB_GetCapture) @00000000057c8af0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057c8c08
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetCompare/178 (MXC_TMR_RevB_GetCompare) @00000000057c89d8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057c8af0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_SetPWM/177 (MXC_TMR_RevB_SetPWM) @00000000057c88c0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057c89d8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_RevB_ClearFlags/182 MXC_TMR_RevB_SetCount/189 MXC_TMR_RevB_Stop/176 MXC_TMR_RevB_GetFlags/183 MXC_TMR_RevB_ClearFlags/182 
+MXC_TMR_RevB_Stop/176 (MXC_TMR_RevB_Stop) @00000000057c87a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057c88c0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_SetPWM/177 MXC_TMR_RevB_Shutdown/174 
+  Calls: 
+MXC_TMR_RevB_Start/175 (MXC_TMR_RevB_Start) @00000000057c8690
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057c87a8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_Shutdown/174 (MXC_TMR_RevB_Shutdown) @00000000057c8578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057c8690
+  References: tmr_clksrc/164 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_RevB_Stop/176 
+MXC_TMR_RevB_ConfigGeneric/173 (MXC_TMR_RevB_ConfigGeneric) @00000000057c8460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057c8578
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 
+  Calls: 
+MXC_TMR_RevB_GetClockSourceFreq/172 (MXC_TMR_RevB_GetClockSourceFreq) @00000000057c8348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057c8460
+  References: tmr_clksrc/164 (read) tmr_clksrc/164 (read) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_GetTime/191 
+  Calls: 
+MXC_TMR_RevB_SetClockSourceFreq/171 (MXC_TMR_RevB_SetClockSourceFreq) @00000000057c8230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057c8348
+  References: g_is_clock_locked/165 (read) tmr_clksrc/164 (write) tmr_clksrc/164 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_SetPrescalar/170 (MXC_TMR_RevB_SetPrescalar) @00000000057c8118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057c8230
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_Init/166 
+  Calls: 
+MXC_TMR_RevB_SetClockSource/169 (MXC_TMR_RevB_SetClockSource) @00000000057c8000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057c8118
+  References: g_is_clock_locked/165 (read) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_Init/166 
+  Calls: 
+MXC_TMR_RevB_IsClockSourceLocked/168 (MXC_TMR_RevB_IsClockSourceLocked) @0000000005654e38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057c8000
+  References: g_is_clock_locked/165 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_LockClockSource/167 (MXC_TMR_RevB_LockClockSource) @0000000005654d20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0000000005654e38
+  References: g_is_clock_locked/165 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_Init/166 (MXC_TMR_RevB_Init) @0000000005654c08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0000000005654d20
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_SetPrescalar/170 MXC_TMR_RevB_SetClockSource/169 
+g_is_clock_locked/165 (g_is_clock_locked) @00000000057bc080
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0000000005654c08
+  References: 
+  Referring: MXC_TMR_RevB_LockClockSource/167 (write) MXC_TMR_RevB_IsClockSourceLocked/168 (read) MXC_TMR_RevB_SetClockSource/169 (read) MXC_TMR_RevB_SetClockSourceFreq/171 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+tmr_clksrc/164 (tmr_clksrc) @00000000057bc000
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @00000000057bc080
+  References: 
+  Referring: MXC_TMR_RevB_SetClockSourceFreq/171 (write) MXC_TMR_RevB_SetClockSourceFreq/171 (write) MXC_TMR_RevB_GetClockSourceFreq/172 (read) MXC_TMR_RevB_GetClockSourceFreq/172 (read) MXC_TMR_RevB_Shutdown/174 (write) 
+  Availability: not-ready
+  Varpool flags:
+MXC_SYS_In_Crit_Section/163 (MXC_SYS_In_Crit_Section) @0000000005654af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_Crit_Exit/162 (MXC_SYS_Crit_Exit) @00000000056549d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_Crit_Enter/161 (MXC_SYS_Crit_Enter) @00000000056548c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+_mxc_crit_get_state/160 (_mxc_crit_get_state) @00000000056547a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+_state/159 (_state) @00000000056adc80
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @00000000057bc000
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+ITM_CheckChar/158 (ITM_CheckChar) @0000000005654690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_ReceiveChar/157 (ITM_ReceiveChar) @0000000005654578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_SendChar/156 (ITM_SendChar) @0000000005654460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SysTick_Config/155 (SysTick_Config) @0000000005654348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SCB_GetFPUType/154 (SCB_GetFPUType) @0000000005654230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Load/153 (ARM_MPU_Load) @0000000005654118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_OrderedMemcpy/152 (ARM_MPU_OrderedMemcpy) @0000000005654000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegionEx/151 (ARM_MPU_SetRegionEx) @000000000563ee38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegion/150 (ARM_MPU_SetRegion) @000000000563ed20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_ClrRegion/149 (ARM_MPU_ClrRegion) @000000000563ec08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Disable/148 (ARM_MPU_Disable) @000000000563eaf0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Enable/147 (ARM_MPU_Enable) @000000000563e9d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SystemReset/146 (__NVIC_SystemReset) @000000000563e8c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetVector/145 (__NVIC_GetVector) @000000000563e7a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetVector/144 (__NVIC_SetVector) @000000000563e690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_DecodePriority/143 (NVIC_DecodePriority) @000000000563e578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_EncodePriority/142 (NVIC_EncodePriority) @000000000563e460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriority/141 (__NVIC_GetPriority) @000000000563e348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriority/140 (__NVIC_SetPriority) @000000000563e230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetActive/139 (__NVIC_GetActive) @000000000563e118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_ClearPendingIRQ/138 (__NVIC_ClearPendingIRQ) @000000000563e000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPendingIRQ/137 (__NVIC_SetPendingIRQ) @00000000055d0e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPendingIRQ/136 (__NVIC_GetPendingIRQ) @00000000055d0d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_DisableIRQ/135 (__NVIC_DisableIRQ) @00000000055d0c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetEnableIRQ/134 (__NVIC_GetEnableIRQ) @00000000055d0af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_EnableIRQ/133 (__NVIC_EnableIRQ) @00000000055d09d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriorityGrouping/132 (__NVIC_GetPriorityGrouping) @00000000055d08c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriorityGrouping/131 (__NVIC_SetPriorityGrouping) @00000000055d07a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FAULTMASK/130 (__set_FAULTMASK) @00000000055d0690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FAULTMASK/129 (__get_FAULTMASK) @00000000055d0578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI_MAX/128 (__set_BASEPRI_MAX) @00000000055d0460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI/127 (__set_BASEPRI) @00000000055d0348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_BASEPRI/126 (__get_BASEPRI) @00000000055d0230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PRIMASK/125 (__set_PRIMASK) @00000000055d0118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PRIMASK/124 (__get_PRIMASK) @00000000055d0000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_MSP/123 (__set_MSP) @00000000055bce38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_MSP/122 (__get_MSP) @00000000055bcd20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PSP/121 (__set_PSP) @00000000055bcc08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PSP/120 (__get_PSP) @00000000055bcaf0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_xPSR/119 (__get_xPSR) @00000000055bc9d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_APSR/118 (__get_APSR) @00000000055bc8c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_IPSR/117 (__get_IPSR) @00000000055bc7a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_CONTROL/116 (__set_CONTROL) @00000000055bc690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_CONTROL/115 (__get_CONTROL) @00000000055bc578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMMLA/114 (__SMMLA) @00000000055bc460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTAB16_RORn/113 (__SXTAB16_RORn) @00000000055bc348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTB16_RORn/112 (__SXTB16_RORn) @00000000055bc230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FPSCR/111 (__set_FPSCR) @00000000055bc118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FPSCR/110 (__get_FPSCR) @00000000055bc000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_fault_irq/109 (__disable_fault_irq) @00000000055b1e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__enable_fault_irq/108 (__enable_fault_irq) @00000000055b1d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_irq/107 (__disable_irq) @00000000055b1c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__enable_irq/106 (__enable_irq) @00000000055b1af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRT/105 (__STRT) @00000000055b19d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRHT/104 (__STRHT) @00000000055b18c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRBT/103 (__STRBT) @00000000055b17a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRT/102 (__LDRT) @00000000055b1690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRHT/101 (__LDRHT) @00000000055b1578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRBT/100 (__LDRBT) @00000000055b1460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RRX/99 (__RRX) @00000000055b1348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXW/98 (__STREXW) @00000000055b1230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXW/97 (__LDREXW) @00000000055b1118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXH/96 (__STREXH) @00000000055b1000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXH/95 (__LDREXH) @000000000559fe38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXB/94 (__STREXB) @000000000559fd20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXB/93 (__LDREXB) @000000000559fc08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLREX/92 (__CLREX) @000000000559faf0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLZ/91 (__CLZ) @000000000559f9d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RBIT/90 (__RBIT) @000000000559f8c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ROR/89 (__ROR) @000000000559f7a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REVSH/88 (__REVSH) @000000000559f690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV16/87 (__REV16) @000000000559f578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV/86 (__REV) @000000000559f460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DMB/85 (__DMB) @000000000559f348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DSB/84 (__DSB) @000000000559f230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ISB/83 (__ISB) @000000000559f118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlawt/82 (__smlawt) @000000000558ee38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlawb/81 (__smlawb) @000000000558ed20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlatt/80 (__smlatt) @000000000558ec08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlabt/79 (__smlabt) @000000000558eaf0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlatb/78 (__smlatb) @000000000558e9d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlabb/77 (__smlabb) @000000000558e8c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qdbl/76 (__qdbl) @000000000558e7a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsub/75 (__qsub) @000000000558e690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qadd/74 (__qadd) @000000000558e578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ignore_saturation/73 (__ignore_saturation) @000000000558e460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smuadx/72 (__smuadx) @000000000558e348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smuad/71 (__smuad) @000000000558e230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsdx/70 (__smlsdx) @000000000558e118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsd/69 (__smlsd) @000000000558e000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smladx/68 (__smladx) @0000000005586e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlad/67 (__smlad) @0000000005586d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usub16/66 (__usub16) @0000000005586c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usax/65 (__usax) @0000000005586af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uasx/64 (__uasx) @00000000055869d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uadd16/63 (__uadd16) @00000000055868c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ssub16/62 (__ssub16) @00000000055867a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ssax/61 (__ssax) @0000000005586690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sasx/60 (__sasx) @0000000005586578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sadd16/59 (__sadd16) @0000000005586460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usub8/58 (__usub8) @0000000005586348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uadd8/57 (__uadd8) @0000000005586230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ssub8/56 (__ssub8) @0000000005586118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sadd8/55 (__sadd8) @0000000005586000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sel/54 (__sel) @000000000557ce38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsldx/53 (__smlsldx) @000000000557cd20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsld/52 (__smlsld) @000000000557cc08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlaldx/51 (__smlaldx) @000000000557caf0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlald/50 (__smlald) @000000000557c9d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usada8/49 (__usada8) @000000000557c8c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usad8/48 (__usad8) @000000000557c7a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smusdx/47 (__smusdx) @000000000557c690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smusd/46 (__smusd) @000000000557c578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqsub16/45 (__uqsub16) @000000000557c460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqsax/44 (__uqsax) @000000000557c348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqasx/43 (__uqasx) @000000000557c230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqadd16/42 (__uqadd16) @000000000557c118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhsub16/41 (__uhsub16) @000000000557c000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhsax/40 (__uhsax) @0000000005571e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhasx/39 (__uhasx) @0000000005571d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhadd16/38 (__uhadd16) @0000000005571c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shsub16/37 (__shsub16) @0000000005571af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shsax/36 (__shsax) @00000000055719d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shasx/35 (__shasx) @00000000055718c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shadd16/34 (__shadd16) @00000000055717a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsub16/33 (__qsub16) @0000000005571690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsax/32 (__qsax) @0000000005571578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qasx/31 (__qasx) @0000000005571460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qadd16/30 (__qadd16) @0000000005571348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqsub8/29 (__uqsub8) @0000000005571230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqadd8/28 (__uqadd8) @0000000005571118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhsub8/27 (__uhsub8) @0000000005571000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhadd8/26 (__uhadd8) @0000000005568e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shsub8/25 (__shsub8) @0000000005568d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shadd8/24 (__shadd8) @0000000005568c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsub8/23 (__qsub8) @0000000005568af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qadd8/22 (__qadd8) @00000000055689d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uxtb16/21 (__uxtb16) @00000000055688c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uxtab16/20 (__uxtab16) @00000000055687a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sxtb16/19 (__sxtb16) @0000000005568690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sxtab16/18 (__sxtab16) @0000000005568578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrrc2/17 (__arm_mrrc2) @0000000005568460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcrr2/16 (__arm_mcrr2) @0000000005568348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrrc/15 (__arm_mrrc) @0000000005568230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcrr/14 (__arm_mcrr) @0000000005568118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrc2/13 (__arm_mrc2) @0000000005568000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcr2/12 (__arm_mcr2) @0000000005457e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stc2l/11 (__arm_stc2l) @0000000005457d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stc2/10 (__arm_stc2) @0000000005457c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldc2l/9 (__arm_ldc2l) @0000000005457af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldc2/8 (__arm_ldc2) @00000000054579d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_cdp2/7 (__arm_cdp2) @00000000054578c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrc/6 (__arm_mrc) @00000000054577a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcr/5 (__arm_mcr) @0000000005457690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stcl/4 (__arm_stcl) @0000000005457578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stc/3 (__arm_stc) @0000000005457460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldcl/2 (__arm_ldcl) @0000000005457348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldc/1 (__arm_ldc) @0000000005457230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_cdp/0 (__arm_cdp) @0000000005457118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+
+Removing unused symbols: MXC_SYS_In_Crit_Section/163 MXC_SYS_Crit_Exit/162 MXC_SYS_Crit_Enter/161 _mxc_crit_get_state/160 ITM_CheckChar/158 ITM_ReceiveChar/157 ITM_SendChar/156 SysTick_Config/155 SCB_GetFPUType/154 ARM_MPU_Load/153 ARM_MPU_OrderedMemcpy/152 ARM_MPU_SetRegionEx/151 ARM_MPU_SetRegion/150 ARM_MPU_ClrRegion/149 ARM_MPU_Disable/148 ARM_MPU_Enable/147 __NVIC_SystemReset/146 __NVIC_GetVector/145 __NVIC_SetVector/144 NVIC_DecodePriority/143 NVIC_EncodePriority/142 __NVIC_GetPriority/141 __NVIC_SetPriority/140 __NVIC_GetActive/139 __NVIC_ClearPendingIRQ/138 __NVIC_SetPendingIRQ/137 __NVIC_GetPendingIRQ/136 __NVIC_DisableIRQ/135 __NVIC_GetEnableIRQ/134 __NVIC_EnableIRQ/133 __NVIC_GetPriorityGrouping/132 __NVIC_SetPriorityGrouping/131 __set_FAULTMASK/130 __get_FAULTMASK/129 __set_BASEPRI_MAX/128 __set_BASEPRI/127 __get_BASEPRI/126 __set_PRIMASK/125 __get_PRIMASK/124 __set_MSP/123 __get_MSP/122 __set_PSP/121 __get_PSP/120 __get_xPSR/119 __get_APSR/118 __get_IPSR/117 __set_CONTROL/116 __get_CONTROL/115 __SMMLA/114 __SXTAB16_RORn/113 __SXTB16_RORn/112 __set_FPSCR/111 __get_FPSCR/110 __disable_fault_irq/109 __enable_fault_irq/108 __disable_irq/107 __enable_irq/106 __STRT/105 __STRHT/104 __STRBT/103 __LDRT/102 __LDRHT/101 __LDRBT/100 __RRX/99 __STREXW/98 __LDREXW/97 __STREXH/96 __LDREXH/95 __STREXB/94 __LDREXB/93 __CLREX/92 __CLZ/91 __RBIT/90 __ROR/89 __REVSH/88 __REV16/87 __REV/86 __DMB/85 __DSB/84 __ISB/83 __smlawt/82 __smlawb/81 __smlatt/80 __smlabt/79 __smlatb/78 __smlabb/77 __qdbl/76 __qsub/75 __qadd/74 __ignore_saturation/73 __smuadx/72 __smuad/71 __smlsdx/70 __smlsd/69 __smladx/68 __smlad/67 __usub16/66 __usax/65 __uasx/64 __uadd16/63 __ssub16/62 __ssax/61 __sasx/60 __sadd16/59 __usub8/58 __uadd8/57 __ssub8/56 __sadd8/55 __sel/54 __smlsldx/53 __smlsld/52 __smlaldx/51 __smlald/50 __usada8/49 __usad8/48 __smusdx/47 __smusd/46 __uqsub16/45 __uqsax/44 __uqasx/43 __uqadd16/42 __uhsub16/41 __uhsax/40 __uhasx/39 __uhadd16/38 __shsub16/37 __shsax/36 __shasx/35 __shadd16/34 __qsub16/33 __qsax/32 __qasx/31 __qadd16/30 __uqsub8/29 __uqadd8/28 __uhsub8/27 __uhadd8/26 __shsub8/25 __shadd8/24 __qsub8/23 __qadd8/22 __uxtb16/21 __uxtab16/20 __sxtb16/19 __sxtab16/18 __arm_mrrc2/17 __arm_mcrr2/16 __arm_mrrc/15 __arm_mcrr/14 __arm_mrc2/13 __arm_mcr2/12 __arm_stc2l/11 __arm_stc2/10 __arm_ldc2l/9 __arm_ldc2/8 __arm_cdp2/7 __arm_mrc/6 __arm_mcr/5 __arm_stcl/4 __arm_stc/3 __arm_ldcl/2 __arm_ldc/1 __arm_cdp/0
+
+Reclaimed Symbol table:
+
+MXC_TMR_Start/197 (MXC_TMR_Start) @000000000643ae38
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TMR_RevB_TO_Start/190 
+  Calls: 
+MXC_TMR_ClearFlags/196 (MXC_TMR_ClearFlags) @000000000643ad20
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TMR_RevB_TO_Start/190 
+  Calls: 
+MXC_TMR_Init/195 (MXC_TMR_Init) @000000000643ac08
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TMR_RevB_TO_Start/190 
+  Calls: 
+MXC_TMR_Stop/194 (MXC_TMR_Stop) @000000000643aaf0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TMR_RevB_TO_Start/190 
+  Calls: 
+SystemCoreClock/193 (SystemCoreClock) @00000000064e8e80
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_TMR_RevB_TO_Start/190 (read) MXC_TMR_RevB_GetTicks/192 (read) 
+  Availability: not-ready
+  Varpool flags:
+MXC_TMR_RevB_GetTicks/192 (MXC_TMR_RevB_GetTicks) @000000000643a9d8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: SystemCoreClock/193 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetTime/191 (MXC_TMR_RevB_GetTime) @000000000643a8c0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_RevB_GetClockSourceFreq/172 
+MXC_TMR_RevB_TO_Start/190 (MXC_TMR_RevB_TO_Start) @000000000643a7a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: SystemCoreClock/193 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_Start/197 MXC_TMR_ClearFlags/196 MXC_TMR_Init/195 MXC_TMR_Stop/194 
+MXC_TMR_RevB_SetCount/189 (MXC_TMR_RevB_SetCount) @000000000643a690
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_SetPWM/177 
+  Calls: 
+MXC_TMR_RevB_SetCompare/188 (MXC_TMR_RevB_SetCompare) @000000000643a578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_DisableWakeup/187 (MXC_TMR_RevB_DisableWakeup) @000000000643a460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_EnableWakeup/186 (MXC_TMR_RevB_EnableWakeup) @000000000643a348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_DisableInt/185 (MXC_TMR_RevB_DisableInt) @000000000643a230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_EnableInt/184 (MXC_TMR_RevB_EnableInt) @000000000643a118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetFlags/183 (MXC_TMR_RevB_GetFlags) @000000000643a000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_SetPWM/177 
+  Calls: 
+MXC_TMR_RevB_ClearFlags/182 (MXC_TMR_RevB_ClearFlags) @00000000057c8e38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_SetPWM/177 MXC_TMR_RevB_SetPWM/177 
+  Calls: 
+MXC_TMR_RevB_GetPeriod/181 (MXC_TMR_RevB_GetPeriod) @00000000057c8d20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetCount/180 (MXC_TMR_RevB_GetCount) @00000000057c8c08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetCapture/179 (MXC_TMR_RevB_GetCapture) @00000000057c8af0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetCompare/178 (MXC_TMR_RevB_GetCompare) @00000000057c89d8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_SetPWM/177 (MXC_TMR_RevB_SetPWM) @00000000057c88c0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_RevB_ClearFlags/182 MXC_TMR_RevB_SetCount/189 MXC_TMR_RevB_Stop/176 MXC_TMR_RevB_GetFlags/183 MXC_TMR_RevB_ClearFlags/182 
+MXC_TMR_RevB_Stop/176 (MXC_TMR_RevB_Stop) @00000000057c87a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_SetPWM/177 MXC_TMR_RevB_Shutdown/174 
+  Calls: 
+MXC_TMR_RevB_Start/175 (MXC_TMR_RevB_Start) @00000000057c8690
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_Shutdown/174 (MXC_TMR_RevB_Shutdown) @00000000057c8578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: tmr_clksrc/164 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_RevB_Stop/176 
+MXC_TMR_RevB_ConfigGeneric/173 (MXC_TMR_RevB_ConfigGeneric) @00000000057c8460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 
+  Calls: 
+MXC_TMR_RevB_GetClockSourceFreq/172 (MXC_TMR_RevB_GetClockSourceFreq) @00000000057c8348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: tmr_clksrc/164 (read) tmr_clksrc/164 (read) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_GetTime/191 
+  Calls: 
+MXC_TMR_RevB_SetClockSourceFreq/171 (MXC_TMR_RevB_SetClockSourceFreq) @00000000057c8230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: g_is_clock_locked/165 (read) tmr_clksrc/164 (write) tmr_clksrc/164 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_SetPrescalar/170 (MXC_TMR_RevB_SetPrescalar) @00000000057c8118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_Init/166 
+  Calls: 
+MXC_TMR_RevB_SetClockSource/169 (MXC_TMR_RevB_SetClockSource) @00000000057c8000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: g_is_clock_locked/165 (read) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_Init/166 
+  Calls: 
+MXC_TMR_RevB_IsClockSourceLocked/168 (MXC_TMR_RevB_IsClockSourceLocked) @0000000005654e38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: g_is_clock_locked/165 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_LockClockSource/167 (MXC_TMR_RevB_LockClockSource) @0000000005654d20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: g_is_clock_locked/165 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_Init/166 (MXC_TMR_RevB_Init) @0000000005654c08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_SetPrescalar/170 MXC_TMR_RevB_SetClockSource/169 
+g_is_clock_locked/165 (g_is_clock_locked) @00000000057bc080
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: MXC_TMR_RevB_LockClockSource/167 (write) MXC_TMR_RevB_IsClockSourceLocked/168 (read) MXC_TMR_RevB_SetClockSource/169 (read) MXC_TMR_RevB_SetClockSourceFreq/171 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+tmr_clksrc/164 (tmr_clksrc) @00000000057bc000
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: MXC_TMR_RevB_SetClockSourceFreq/171 (write) MXC_TMR_RevB_SetClockSourceFreq/171 (write) MXC_TMR_RevB_GetClockSourceFreq/172 (read) MXC_TMR_RevB_GetClockSourceFreq/172 (read) MXC_TMR_RevB_Shutdown/174 (write) 
+  Availability: not-ready
+  Varpool flags:
+_state/159 (_state) @00000000056adc80
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+
+
+Initial Symbol table:
+
+MXC_TMR_Start/197 (MXC_TMR_Start) @000000000643ae38
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TMR_RevB_TO_Start/190 
+  Calls: 
+MXC_TMR_ClearFlags/196 (MXC_TMR_ClearFlags) @000000000643ad20
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TMR_RevB_TO_Start/190 
+  Calls: 
+MXC_TMR_Init/195 (MXC_TMR_Init) @000000000643ac08
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TMR_RevB_TO_Start/190 
+  Calls: 
+MXC_TMR_Stop/194 (MXC_TMR_Stop) @000000000643aaf0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TMR_RevB_TO_Start/190 
+  Calls: 
+SystemCoreClock/193 (SystemCoreClock) @00000000064e8e80
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_TMR_RevB_TO_Start/190 (read) MXC_TMR_RevB_GetTicks/192 (read) 
+  Availability: not-ready
+  Varpool flags:
+MXC_TMR_RevB_GetTicks/192 (MXC_TMR_RevB_GetTicks) @000000000643a9d8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: SystemCoreClock/193 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetTime/191 (MXC_TMR_RevB_GetTime) @000000000643a8c0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_RevB_GetClockSourceFreq/172 
+MXC_TMR_RevB_TO_Start/190 (MXC_TMR_RevB_TO_Start) @000000000643a7a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: SystemCoreClock/193 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_Start/197 MXC_TMR_ClearFlags/196 MXC_TMR_Init/195 MXC_TMR_Stop/194 
+MXC_TMR_RevB_SetCount/189 (MXC_TMR_RevB_SetCount) @000000000643a690
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_SetPWM/177 
+  Calls: 
+MXC_TMR_RevB_SetCompare/188 (MXC_TMR_RevB_SetCompare) @000000000643a578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_DisableWakeup/187 (MXC_TMR_RevB_DisableWakeup) @000000000643a460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_EnableWakeup/186 (MXC_TMR_RevB_EnableWakeup) @000000000643a348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_DisableInt/185 (MXC_TMR_RevB_DisableInt) @000000000643a230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_EnableInt/184 (MXC_TMR_RevB_EnableInt) @000000000643a118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetFlags/183 (MXC_TMR_RevB_GetFlags) @000000000643a000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_SetPWM/177 
+  Calls: 
+MXC_TMR_RevB_ClearFlags/182 (MXC_TMR_RevB_ClearFlags) @00000000057c8e38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_SetPWM/177 MXC_TMR_RevB_SetPWM/177 
+  Calls: 
+MXC_TMR_RevB_GetPeriod/181 (MXC_TMR_RevB_GetPeriod) @00000000057c8d20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetCount/180 (MXC_TMR_RevB_GetCount) @00000000057c8c08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetCapture/179 (MXC_TMR_RevB_GetCapture) @00000000057c8af0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetCompare/178 (MXC_TMR_RevB_GetCompare) @00000000057c89d8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_SetPWM/177 (MXC_TMR_RevB_SetPWM) @00000000057c88c0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_RevB_ClearFlags/182 MXC_TMR_RevB_SetCount/189 MXC_TMR_RevB_Stop/176 MXC_TMR_RevB_GetFlags/183 MXC_TMR_RevB_ClearFlags/182 
+MXC_TMR_RevB_Stop/176 (MXC_TMR_RevB_Stop) @00000000057c87a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_SetPWM/177 MXC_TMR_RevB_Shutdown/174 
+  Calls: 
+MXC_TMR_RevB_Start/175 (MXC_TMR_RevB_Start) @00000000057c8690
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_Shutdown/174 (MXC_TMR_RevB_Shutdown) @00000000057c8578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: tmr_clksrc/164 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_RevB_Stop/176 
+MXC_TMR_RevB_ConfigGeneric/173 (MXC_TMR_RevB_ConfigGeneric) @00000000057c8460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 
+  Calls: 
+MXC_TMR_RevB_GetClockSourceFreq/172 (MXC_TMR_RevB_GetClockSourceFreq) @00000000057c8348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: tmr_clksrc/164 (read) tmr_clksrc/164 (read) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_GetTime/191 
+  Calls: 
+MXC_TMR_RevB_SetClockSourceFreq/171 (MXC_TMR_RevB_SetClockSourceFreq) @00000000057c8230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: g_is_clock_locked/165 (read) tmr_clksrc/164 (write) tmr_clksrc/164 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_SetPrescalar/170 (MXC_TMR_RevB_SetPrescalar) @00000000057c8118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_Init/166 
+  Calls: 
+MXC_TMR_RevB_SetClockSource/169 (MXC_TMR_RevB_SetClockSource) @00000000057c8000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: g_is_clock_locked/165 (read) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_Init/166 
+  Calls: 
+MXC_TMR_RevB_IsClockSourceLocked/168 (MXC_TMR_RevB_IsClockSourceLocked) @0000000005654e38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: g_is_clock_locked/165 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_LockClockSource/167 (MXC_TMR_RevB_LockClockSource) @0000000005654d20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: g_is_clock_locked/165 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_Init/166 (MXC_TMR_RevB_Init) @0000000005654c08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_SetPrescalar/170 MXC_TMR_RevB_SetClockSource/169 
+g_is_clock_locked/165 (g_is_clock_locked) @00000000057bc080
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: MXC_TMR_RevB_LockClockSource/167 (write) MXC_TMR_RevB_IsClockSourceLocked/168 (read) MXC_TMR_RevB_SetClockSource/169 (read) MXC_TMR_RevB_SetClockSourceFreq/171 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+tmr_clksrc/164 (tmr_clksrc) @00000000057bc000
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: MXC_TMR_RevB_SetClockSourceFreq/171 (write) MXC_TMR_RevB_SetClockSourceFreq/171 (write) MXC_TMR_RevB_GetClockSourceFreq/172 (read) MXC_TMR_RevB_GetClockSourceFreq/172 (read) MXC_TMR_RevB_Shutdown/174 (write) 
+  Availability: not-ready
+  Varpool flags:
+_state/159 (_state) @00000000056adc80
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+MXC_TMR_Start/197 (MXC_TMR_Start) @000000000643ae38
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TMR_RevB_TO_Start/190 
+  Calls: 
+MXC_TMR_ClearFlags/196 (MXC_TMR_ClearFlags) @000000000643ad20
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TMR_RevB_TO_Start/190 
+  Calls: 
+MXC_TMR_Init/195 (MXC_TMR_Init) @000000000643ac08
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TMR_RevB_TO_Start/190 
+  Calls: 
+MXC_TMR_Stop/194 (MXC_TMR_Stop) @000000000643aaf0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TMR_RevB_TO_Start/190 
+  Calls: 
+SystemCoreClock/193 (SystemCoreClock) @00000000064e8e80
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_TMR_RevB_TO_Start/190 (read) MXC_TMR_RevB_GetTicks/192 (read) 
+  Availability: not-ready
+  Varpool flags:
+MXC_TMR_RevB_GetTicks/192 (MXC_TMR_RevB_GetTicks) @000000000643a9d8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: SystemCoreClock/193 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetTime/191 (MXC_TMR_RevB_GetTime) @000000000643a8c0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_RevB_GetClockSourceFreq/172 
+MXC_TMR_RevB_TO_Start/190 (MXC_TMR_RevB_TO_Start) @000000000643a7a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: SystemCoreClock/193 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_Start/197 MXC_TMR_ClearFlags/196 MXC_TMR_Init/195 MXC_TMR_Stop/194 
+MXC_TMR_RevB_SetCount/189 (MXC_TMR_RevB_SetCount) @000000000643a690
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_SetPWM/177 
+  Calls: 
+MXC_TMR_RevB_SetCompare/188 (MXC_TMR_RevB_SetCompare) @000000000643a578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_DisableWakeup/187 (MXC_TMR_RevB_DisableWakeup) @000000000643a460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_EnableWakeup/186 (MXC_TMR_RevB_EnableWakeup) @000000000643a348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_DisableInt/185 (MXC_TMR_RevB_DisableInt) @000000000643a230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_EnableInt/184 (MXC_TMR_RevB_EnableInt) @000000000643a118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetFlags/183 (MXC_TMR_RevB_GetFlags) @000000000643a000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_SetPWM/177 
+  Calls: 
+MXC_TMR_RevB_ClearFlags/182 (MXC_TMR_RevB_ClearFlags) @00000000057c8e38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_SetPWM/177 MXC_TMR_RevB_SetPWM/177 
+  Calls: 
+MXC_TMR_RevB_GetPeriod/181 (MXC_TMR_RevB_GetPeriod) @00000000057c8d20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetCount/180 (MXC_TMR_RevB_GetCount) @00000000057c8c08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetCapture/179 (MXC_TMR_RevB_GetCapture) @00000000057c8af0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetCompare/178 (MXC_TMR_RevB_GetCompare) @00000000057c89d8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_SetPWM/177 (MXC_TMR_RevB_SetPWM) @00000000057c88c0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_RevB_ClearFlags/182 MXC_TMR_RevB_SetCount/189 MXC_TMR_RevB_Stop/176 MXC_TMR_RevB_GetFlags/183 MXC_TMR_RevB_ClearFlags/182 
+MXC_TMR_RevB_Stop/176 (MXC_TMR_RevB_Stop) @00000000057c87a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_SetPWM/177 MXC_TMR_RevB_Shutdown/174 
+  Calls: 
+MXC_TMR_RevB_Start/175 (MXC_TMR_RevB_Start) @00000000057c8690
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_Shutdown/174 (MXC_TMR_RevB_Shutdown) @00000000057c8578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: tmr_clksrc/164 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_RevB_Stop/176 
+MXC_TMR_RevB_ConfigGeneric/173 (MXC_TMR_RevB_ConfigGeneric) @00000000057c8460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 
+  Calls: 
+MXC_TMR_RevB_GetClockSourceFreq/172 (MXC_TMR_RevB_GetClockSourceFreq) @00000000057c8348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: tmr_clksrc/164 (read) tmr_clksrc/164 (read) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_GetTime/191 
+  Calls: 
+MXC_TMR_RevB_SetClockSourceFreq/171 (MXC_TMR_RevB_SetClockSourceFreq) @00000000057c8230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: g_is_clock_locked/165 (read) tmr_clksrc/164 (write) tmr_clksrc/164 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_SetPrescalar/170 (MXC_TMR_RevB_SetPrescalar) @00000000057c8118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_Init/166 
+  Calls: 
+MXC_TMR_RevB_SetClockSource/169 (MXC_TMR_RevB_SetClockSource) @00000000057c8000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: g_is_clock_locked/165 (read) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TMR_RevB_Init/166 
+  Calls: 
+MXC_TMR_RevB_IsClockSourceLocked/168 (MXC_TMR_RevB_IsClockSourceLocked) @0000000005654e38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: g_is_clock_locked/165 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_LockClockSource/167 (MXC_TMR_RevB_LockClockSource) @0000000005654d20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: g_is_clock_locked/165 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_Init/166 (MXC_TMR_RevB_Init) @0000000005654c08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_SetPrescalar/170 MXC_TMR_RevB_SetClockSource/169 
+g_is_clock_locked/165 (g_is_clock_locked) @00000000057bc080
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: MXC_TMR_RevB_LockClockSource/167 (write) MXC_TMR_RevB_IsClockSourceLocked/168 (read) MXC_TMR_RevB_SetClockSource/169 (read) MXC_TMR_RevB_SetClockSourceFreq/171 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+tmr_clksrc/164 (tmr_clksrc) @00000000057bc000
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: MXC_TMR_RevB_SetClockSourceFreq/171 (write) MXC_TMR_RevB_SetClockSourceFreq/171 (write) MXC_TMR_RevB_GetClockSourceFreq/172 (read) MXC_TMR_RevB_GetClockSourceFreq/172 (read) MXC_TMR_RevB_Shutdown/174 (write) 
+  Availability: not-ready
+  Varpool flags:
+_state/159 (_state) @00000000056adc80
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+MXC_TMR_Start/197 (MXC_TMR_Start) @000000000643ae38
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: MXC_TMR_RevB_TO_Start/190 
+  Calls: 
+MXC_TMR_ClearFlags/196 (MXC_TMR_ClearFlags) @000000000643ad20
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: MXC_TMR_RevB_TO_Start/190 
+  Calls: 
+MXC_TMR_Init/195 (MXC_TMR_Init) @000000000643ac08
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: MXC_TMR_RevB_TO_Start/190 
+  Calls: 
+MXC_TMR_Stop/194 (MXC_TMR_Stop) @000000000643aaf0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: MXC_TMR_RevB_TO_Start/190 
+  Calls: 
+SystemCoreClock/193 (SystemCoreClock) @00000000064e8e80
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_TMR_RevB_TO_Start/190 (read) MXC_TMR_RevB_GetTicks/192 (read) 
+  Availability: not_available
+  Varpool flags:
+MXC_TMR_RevB_GetTicks/192 (MXC_TMR_RevB_GetTicks) @000000000643a9d8
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: SystemCoreClock/193 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetTime/191 (MXC_TMR_RevB_GetTime) @000000000643a8c0
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_RevB_GetClockSourceFreq/172 
+MXC_TMR_RevB_TO_Start/190 (MXC_TMR_RevB_TO_Start) @000000000643a7a8
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: SystemCoreClock/193 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_Start/197 MXC_TMR_ClearFlags/196 MXC_TMR_Init/195 MXC_TMR_Stop/194 
+MXC_TMR_RevB_SetCount/189 (MXC_TMR_RevB_SetCount) @000000000643a690
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: MXC_TMR_RevB_SetPWM/177 
+  Calls: 
+MXC_TMR_RevB_SetCompare/188 (MXC_TMR_RevB_SetCompare) @000000000643a578
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_DisableWakeup/187 (MXC_TMR_RevB_DisableWakeup) @000000000643a460
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_EnableWakeup/186 (MXC_TMR_RevB_EnableWakeup) @000000000643a348
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_DisableInt/185 (MXC_TMR_RevB_DisableInt) @000000000643a230
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_EnableInt/184 (MXC_TMR_RevB_EnableInt) @000000000643a118
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetFlags/183 (MXC_TMR_RevB_GetFlags) @000000000643a000
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: MXC_TMR_RevB_SetPWM/177 
+  Calls: 
+MXC_TMR_RevB_ClearFlags/182 (MXC_TMR_RevB_ClearFlags) @00000000057c8e38
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: MXC_TMR_RevB_SetPWM/177 MXC_TMR_RevB_SetPWM/177 
+  Calls: 
+MXC_TMR_RevB_GetPeriod/181 (MXC_TMR_RevB_GetPeriod) @00000000057c8d20
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetCount/180 (MXC_TMR_RevB_GetCount) @00000000057c8c08
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetCapture/179 (MXC_TMR_RevB_GetCapture) @00000000057c8af0
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetCompare/178 (MXC_TMR_RevB_GetCompare) @00000000057c89d8
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_SetPWM/177 (MXC_TMR_RevB_SetPWM) @00000000057c88c0
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_RevB_ClearFlags/182 MXC_TMR_RevB_SetCount/189 MXC_TMR_RevB_Stop/176 MXC_TMR_RevB_GetFlags/183 MXC_TMR_RevB_ClearFlags/182 
+MXC_TMR_RevB_Stop/176 (MXC_TMR_RevB_Stop) @00000000057c87a8
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: MXC_TMR_RevB_SetPWM/177 MXC_TMR_RevB_Shutdown/174 
+  Calls: 
+MXC_TMR_RevB_Start/175 (MXC_TMR_RevB_Start) @00000000057c8690
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_Shutdown/174 (MXC_TMR_RevB_Shutdown) @00000000057c8578
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: tmr_clksrc/164 (write) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_RevB_Stop/176 
+MXC_TMR_RevB_ConfigGeneric/173 (MXC_TMR_RevB_ConfigGeneric) @00000000057c8460
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 MXC_TMR_RevB_Init/166 
+  Calls: 
+MXC_TMR_RevB_GetClockSourceFreq/172 (MXC_TMR_RevB_GetClockSourceFreq) @00000000057c8348
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: tmr_clksrc/164 (read) tmr_clksrc/164 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: MXC_TMR_RevB_GetTime/191 
+  Calls: 
+MXC_TMR_RevB_SetClockSourceFreq/171 (MXC_TMR_RevB_SetClockSourceFreq) @00000000057c8230
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: g_is_clock_locked/165 (read) tmr_clksrc/164 (write) tmr_clksrc/164 (write) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_SetPrescalar/170 (MXC_TMR_RevB_SetPrescalar) @00000000057c8118
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: MXC_TMR_RevB_Init/166 
+  Calls: 
+MXC_TMR_RevB_SetClockSource/169 (MXC_TMR_RevB_SetClockSource) @00000000057c8000
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: g_is_clock_locked/165 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: MXC_TMR_RevB_Init/166 
+  Calls: 
+MXC_TMR_RevB_IsClockSourceLocked/168 (MXC_TMR_RevB_IsClockSourceLocked) @0000000005654e38
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: g_is_clock_locked/165 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_LockClockSource/167 (MXC_TMR_RevB_LockClockSource) @0000000005654d20
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: g_is_clock_locked/165 (write) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_Init/166 (MXC_TMR_RevB_Init) @0000000005654c08
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_ConfigGeneric/173 MXC_TMR_RevB_SetPrescalar/170 MXC_TMR_RevB_SetClockSource/169 
+g_is_clock_locked/165 (g_is_clock_locked) @00000000057bc080
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: MXC_TMR_RevB_IsClockSourceLocked/168 (read) MXC_TMR_RevB_SetClockSource/169 (read) MXC_TMR_RevB_LockClockSource/167 (write) MXC_TMR_RevB_SetClockSourceFreq/171 (read) 
+  Availability: available
+  Varpool flags: initialized
+tmr_clksrc/164 (tmr_clksrc) @00000000057bc000
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: MXC_TMR_RevB_GetClockSourceFreq/172 (read) MXC_TMR_RevB_SetClockSourceFreq/171 (write) MXC_TMR_RevB_SetClockSourceFreq/171 (write) MXC_TMR_RevB_GetClockSourceFreq/172 (read) MXC_TMR_RevB_Shutdown/174 (write) 
+  Availability: available
+  Varpool flags:
+_state/159 (_state) @00000000056adc80
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+Trivially needed variables: g_is_clock_locked/165 tmr_clksrc/164 _state/159
+Removing variables:
+
+Final Symbol table:
+
+MXC_TMR_Start/197 (MXC_TMR_Start) @000000000643ae38
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_ClearFlags/196 (MXC_TMR_ClearFlags) @000000000643ad20
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_Init/195 (MXC_TMR_Init) @000000000643ac08
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_Stop/194 (MXC_TMR_Stop) @000000000643aaf0
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+SystemCoreClock/193 (SystemCoreClock) @00000000064e8e80
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Varpool flags:
+MXC_TMR_RevB_GetTicks/192 (MXC_TMR_RevB_GetTicks) @000000000643a9d8
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_GetTicks (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetTime/191 (MXC_TMR_RevB_GetTime) @000000000643a8c0
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_GetTime (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_TO_Start/190 (MXC_TMR_RevB_TO_Start) @000000000643a7a8
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_TO_Start (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_SetCount/189 (MXC_TMR_RevB_SetCount) @000000000643a690
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_SetCount (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_SetCompare/188 (MXC_TMR_RevB_SetCompare) @000000000643a578
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_SetCompare (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_DisableWakeup/187 (MXC_TMR_RevB_DisableWakeup) @000000000643a460
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_DisableWakeup (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_EnableWakeup/186 (MXC_TMR_RevB_EnableWakeup) @000000000643a348
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_EnableWakeup (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_DisableInt/185 (MXC_TMR_RevB_DisableInt) @000000000643a230
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_DisableInt (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_EnableInt/184 (MXC_TMR_RevB_EnableInt) @000000000643a118
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_EnableInt (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetFlags/183 (MXC_TMR_RevB_GetFlags) @000000000643a000
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_GetFlags (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_ClearFlags/182 (MXC_TMR_RevB_ClearFlags) @00000000057c8e38
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_ClearFlags (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetPeriod/181 (MXC_TMR_RevB_GetPeriod) @00000000057c8d20
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_GetPeriod (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetCount/180 (MXC_TMR_RevB_GetCount) @00000000057c8c08
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_GetCount (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetCapture/179 (MXC_TMR_RevB_GetCapture) @00000000057c8af0
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_GetCapture (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetCompare/178 (MXC_TMR_RevB_GetCompare) @00000000057c89d8
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_GetCompare (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_SetPWM/177 (MXC_TMR_RevB_SetPWM) @00000000057c88c0
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_SetPWM (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_Stop/176 (MXC_TMR_RevB_Stop) @00000000057c87a8
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_Stop (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_Start/175 (MXC_TMR_RevB_Start) @00000000057c8690
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_Start (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_Shutdown/174 (MXC_TMR_RevB_Shutdown) @00000000057c8578
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_Shutdown (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_ConfigGeneric/173 (MXC_TMR_RevB_ConfigGeneric) @00000000057c8460
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_ConfigGeneric (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_GetClockSourceFreq/172 (MXC_TMR_RevB_GetClockSourceFreq) @00000000057c8348
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_GetClockSourceFreq (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_SetClockSourceFreq/171 (MXC_TMR_RevB_SetClockSourceFreq) @00000000057c8230
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_SetClockSourceFreq (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_SetPrescalar/170 (MXC_TMR_RevB_SetPrescalar) @00000000057c8118
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_SetPrescalar (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_SetClockSource/169 (MXC_TMR_RevB_SetClockSource) @00000000057c8000
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_SetClockSource (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_IsClockSourceLocked/168 (MXC_TMR_RevB_IsClockSourceLocked) @0000000005654e38
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_IsClockSourceLocked (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_LockClockSource/167 (MXC_TMR_RevB_LockClockSource) @0000000005654d20
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_LockClockSource (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TMR_RevB_Init/166 (MXC_TMR_RevB_Init) @0000000005654c08
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_TMR_RevB_Init (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+g_is_clock_locked/165 (g_is_clock_locked) @00000000057bc080
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.bss.g_is_clock_locked (implicit_section)
+  Aux: @0000000000000001
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+tmr_clksrc/164 (tmr_clksrc) @00000000057bc000
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.bss.tmr_clksrc (implicit_section)
+  Aux: @00000000057bc080
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:
+_state/159 (_state) @00000000056adc80
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.data._state (implicit_section)
+  Aux: @00000000057bc000
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized

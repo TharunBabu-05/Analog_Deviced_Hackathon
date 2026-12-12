@@ -1,0 +1,35 @@
+C:/Users/tharu/cfs/2.3.0/12_ble_dino_game/build/init.o: \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init.c \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/include/ble/ll_init_api.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/wsf/include/wsf_types.h \
+ C:/analog/cfs/2.3.0/Tools/gcc/arm-none-eabi/lib/gcc/arm-none-eabi/14.3.1/include/stdint.h \
+ C:/analog/cfs/2.3.0/Tools/gcc/arm-none-eabi/arm-none-eabi/include/stdint.h \
+ C:/analog/cfs/2.3.0/Tools/gcc/arm-none-eabi/arm-none-eabi/include/machine/_default_types.h \
+ C:/analog/cfs/2.3.0/Tools/gcc/arm-none-eabi/arm-none-eabi/include/sys/features.h \
+ C:/analog/cfs/2.3.0/Tools/gcc/arm-none-eabi/arm-none-eabi/include/_newlib_version.h \
+ C:/analog/cfs/2.3.0/Tools/gcc/arm-none-eabi/arm-none-eabi/include/sys/_intsup.h \
+ C:/analog/cfs/2.3.0/Tools/gcc/arm-none-eabi/arm-none-eabi/include/sys/_stdint.h \
+ C:/analog/cfs/2.3.0/Tools/gcc/arm-none-eabi/lib/gcc/arm-none-eabi/14.3.1/include/stddef.h \
+ C:/analog/cfs/2.3.0/Tools/gcc/arm-none-eabi/lib/gcc/arm-none-eabi/14.3.1/include/stdbool.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/platform/include/pal_types.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/include/common/bb_api.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/include/common/cfg_mac.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/platform/include/pal_bb.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/platform/include/pal_types.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/platform/include/pal_led.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/include/ble/ll_api.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/wsf/include/wsf_os.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/wsf/include/wsf_types.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/wsf/include/wsf_queue.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/wsf/include/util/bda.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/include/common/cfg_mac_ble.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/wsf/include/ll_defs.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/include/ble/bb_ble_api.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/platform/include/pal_bb_ble.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/platform/include/pal_bb.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/platform/include/pal_crypto.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/platform/include/pal_radio.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/include/common/sch_api.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/include/common/bb_api.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/include/ble/bb_ble_sniffer_api.h \
+ C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/include/ble/bb_ble_api.h

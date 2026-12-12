@@ -1,0 +1,77 @@
+=cmd-param-changed,param="logging enabled",value="on"
+14^done
+(gdb) 
+&"warning: could not convert 'abort' from the host encoding (CP1252) to UTF-32.\nThis normally should not happen, please file a bug report."
+&"\n"
+~"Temporary breakpoint 1 at 0x1000af5c\n"
+=breakpoint-created,bkpt={number="1",type="breakpoint",disp="del",enabled="y",addr="0x1000af5c",at="<abort+4>",thread-groups=["i1"],times="0",original-location="abort"}
+~"Note: automatically using hardware breakpoints for read-only addresses.\n"
+15^done
+(gdb) 
+~"Temporary breakpoint 2 at 0x1000aff0\n"
+=breakpoint-created,bkpt={number="2",type="breakpoint",disp="del",enabled="y",addr="0x1000aff0",at="<_exit>",thread-groups=["i1"],times="0",original-location="_exit"}
+16^done
+(gdb) 
+=cmd-param-changed,param="remotetimeout",value="60"
+17^done
+(gdb) 
+@"SWD DPIDR 0x2ba01477\n"
+@"[max32xxx.cpu] halted due to debug-request, current mode: Thread \n"
+@"xPSR: 0x01000000 pc: 0x0000fff4 msp: 0x2000a900\n"
+18^done
+(gdb) 
+19+download,{section=".text",section-size="51296",total-size="560150"}
+19+download,{section=".text",section-sent="16064",section-size="51296",total-sent="16064",total-size="560150"}
+19+download,{section=".ARM.exidx",section-size="8",total-size="560150"}
+19+download,{section=".data",section-size="2284",total-size="560150"}
+19^done,address="0x10000c20",load-size="53588",transfer-rate="249968",write-rate="8931"
+(gdb) 
+@"SWD DPIDR 0x2ba01477\n"
+@"[max32xxx.cpu] halted due to debug-request, current mode: Thread \n"
+@"xPSR: 0x01000000 pc: 0x0000fff4 msp: 0x2000a900\n"
+20^done
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+21^done
+(gdb) 
+22^done,bkpt={number="3",type="breakpoint",disp="del",enabled="y",addr="0x100008f0",func="main",file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\spiral_motor\\CM4\\src\\main.c",line="361",thread-groups=["i1"],times="0",original-location="-function main"}
+(gdb) 
+23^running
+*running,thread-id="all"
+(gdb) 
+=breakpoint-modified,bkpt={number="3",type="breakpoint",disp="del",enabled="y",addr="0x100008f0",func="main",file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\spiral_motor\\CM4\\src\\main.c",line="361",thread-groups=["i1"],times="1",original-location="-function main"}
+~"\n"
+~"Temporary breakpoint 3, main () at src/main.c:361\n"
+~"361\t{\n"
+*stopped,reason="breakpoint-hit",disp="del",bkptno="3",frame={addr="0x100008f0",func="main",args=[],file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\spiral_motor\\CM4\\src\\main.c",line="361",arch="armv7e-m"},thread-id="1",stopped-threads="all"
+=breakpoint-deleted,id="3"
+24^done,thread-ids={thread-id="1"},current-thread-id="1",number-of-threads="1"
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+25^done
+(gdb) 
+26^done,threads=[{id="1",target-id="Thread 1",details="Name: max32xxx.cpu, state: breakpoint",name="max32xxx.cpu",frame={level="0",addr="0x100008f0",func="main",args=[],file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\spiral_motor\\CM4\\src\\main.c",line="361",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+27^done,stack=[frame={level="0",addr="0x100008f0",func="main",file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\spiral_motor\\CM4\\src\\main.c",line="361",arch="armv7e-m"}]
+(gdb) 
+28^done,frame={level="0",addr="0x100008f0",func="main",file="src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\spiral_motor\\CM4\\src\\main.c",line="361",arch="armv7e-m"}
+(gdb) 
+29^done,variables=[]
+(gdb) 
+30^running
+*running,thread-id="all"
+(gdb) 
+31^done
+(gdb) 
+~"\nProgram"
+~" received signal SIGINT, Interrupt.\n"
+~"MXC_Delay (us=us@entry=20000) at C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/SYS/mxc_delay.c:243\n"
+~"243\t    while (SysTick->VAL > endtick) {}\n"
+*stopped,reason="signal-received",signal-name="SIGINT",signal-meaning="Interrupt",frame={addr="0x10001f82",func="MXC_Delay",args=[{name="us",value="20000"},{name="us@entry",value="20000"}],file="C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/SYS/mxc_delay.c",fullname="C:\\Users\\tharu\\AppData\\Local\\com.analog.cfs\\Data\\packages\\conan\\p\\msdk99aab47a37c88\\p\\Libraries\\PeriphDrivers\\Source\\SYS\\mxc_delay.c",line="243",arch="armv7e-m"},thread-id="1",stopped-threads="all"
+32^done
+(gdb) 
+=thread-exited,id="1",group-id="i1"
+=thread-group-exited,id="i1"
+33^done
+(gdb) 
+^exit

@@ -1,0 +1,408 @@
+
+;; Function LlInitLhciHandler (LlInitLhciHandler, funcdef_no=1, decl_uid=8117, cgraph_uid=2, symbol_order=1)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 3 NOTE_INSN_DELETED)
+(note 3 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 2 3 5 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 5 2 6 2 (debug_marker) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":38:3 -1
+     (nil))
+(debug_insn 6 5 7 2 (debug_marker) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":44:3 -1
+     (nil))
+(insn 7 6 8 2 (set (reg:SI 115)
+        (symbol_ref:SI ("LhciHandler") [flags 0x41]  <function_decl 000002a1c300fd00 LhciHandler>)) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":44:15 -1
+     (nil))
+(insn 8 7 9 2 (set (reg:SI 0 r0)
+        (reg:SI 115)) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":44:15 -1
+     (nil))
+(call_insn 9 8 10 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("WsfOsSetNextHandler") [flags 0x41]  <function_decl 000002a1c2e87e00 WsfOsSetNextHandler>) [0 WsfOsSetNextHandler S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":44:15 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 10 9 11 2 (set (reg:SI 116)
+        (reg:SI 0 r0)) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":44:15 -1
+     (nil))
+(insn 11 10 12 2 (set (reg/v:SI 114 [ handlerId ])
+        (reg:SI 116)) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":44:15 -1
+     (nil))
+(debug_insn 12 11 13 2 (var_location:QI handlerId (subreg:QI (reg/v:SI 114 [ handlerId ]) 0)) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":44:15 -1
+     (nil))
+(debug_insn 13 12 14 2 (debug_marker) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":45:3 -1
+     (nil))
+(insn 14 13 15 2 (set (reg:SI 0 r0)
+        (reg/v:SI 114 [ handlerId ])) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":45:3 -1
+     (nil))
+(call_insn 15 14 0 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("LhciHandlerInit") [flags 0x41]  <function_decl 000002a1c300fc00 LhciHandlerInit>) [0 LhciHandlerInit S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":45:3 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (nil))))
+
+;; Function LlInitChciTrInit (LlInitChciTrInit, funcdef_no=2, decl_uid=8111, cgraph_uid=3, symbol_order=2)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 5 NOTE_INSN_DELETED)
+(note 5 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 5 3 2 (set (reg/v:SI 115 [ maxAclLen ])
+        (reg:SI 0 r0 [ maxAclLen ])) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":58:1 -1
+     (nil))
+(insn 3 2 4 2 (set (reg/v:SI 116 [ maxIsoSduLen ])
+        (reg:SI 1 r1 [ maxIsoSduLen ])) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":58:1 -1
+     (nil))
+(note 4 3 7 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 7 4 8 2 (debug_marker) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":59:3 -1
+     (nil))
+(insn 8 7 9 2 (set (reg:SI 117)
+        (symbol_ref:SI ("ChciTrHandler") [flags 0x41]  <function_decl 000002a1c2e92c00 ChciTrHandler>)) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":59:30 -1
+     (nil))
+(insn 9 8 10 2 (set (reg:SI 0 r0)
+        (reg:SI 117)) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":59:30 -1
+     (nil))
+(call_insn 10 9 11 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("WsfOsSetNextHandler") [flags 0x41]  <function_decl 000002a1c2e87e00 WsfOsSetNextHandler>) [0 WsfOsSetNextHandler S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":59:30 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 11 10 12 2 (set (reg:SI 118)
+        (reg:SI 0 r0)) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":59:30 -1
+     (nil))
+(insn 12 11 13 2 (set (reg/v:SI 114 [ handlerId ])
+        (reg:SI 118)) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":59:30 -1
+     (nil))
+(debug_insn 13 12 14 2 (var_location:QI handlerId (subreg:QI (reg/v:SI 114 [ handlerId ]) 0)) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":59:30 -1
+     (nil))
+(debug_insn 14 13 15 2 (debug_marker) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":60:3 -1
+     (nil))
+(insn 15 14 16 2 (set (reg:SI 2 r2)
+        (reg/v:SI 116 [ maxIsoSduLen ])) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":60:3 -1
+     (nil))
+(insn 16 15 17 2 (set (reg:SI 1 r1)
+        (reg/v:SI 115 [ maxAclLen ])) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":60:3 -1
+     (nil))
+(insn 17 16 18 2 (set (reg:SI 0 r0)
+        (reg/v:SI 114 [ handlerId ])) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":60:3 -1
+     (nil))
+(call_insn 18 17 0 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("ChciTrHandlerInit") [flags 0x41]  <function_decl 000002a1c2e92b00 ChciTrHandlerInit>) [0 ChciTrHandlerInit S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":60:3 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (expr_list:HI (use (reg:SI 1 r1))
+                (expr_list:HI (use (reg:SI 2 r2))
+                    (nil))))))
+
+;; Function LlInitLhciInit (LlInitLhciInit, funcdef_no=3, decl_uid=8113, cgraph_uid=4, symbol_order=3)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 3 NOTE_INSN_DELETED)
+(note 3 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 2 3 5 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 5 2 6 2 (debug_marker) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":83:5 -1
+     (nil))
+(call_insn 6 5 7 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("LhciAdvSlaveInit") [flags 0x41]  <function_decl 000002a1c3009800 LhciAdvSlaveInit>) [0 LhciAdvSlaveInit S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":83:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+(debug_insn 7 6 8 2 (debug_marker) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":85:7 -1
+     (nil))
+(call_insn 8 7 9 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("LhciEncSlaveInit") [flags 0x41]  <function_decl 000002a1c3009b00 LhciEncSlaveInit>) [0 LhciEncSlaveInit S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":85:7 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+(debug_insn 9 8 10 2 (debug_marker) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":87:5 -1
+     (nil))
+(call_insn 10 9 11 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("LhciConnInit") [flags 0x41]  <function_decl 000002a1c3009e00 LhciConnInit>) [0 LhciConnInit S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":87:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+(debug_insn 11 10 12 2 (debug_marker) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":95:5 -1
+     (nil))
+(call_insn 12 11 13 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("LhciPrivAdvInit") [flags 0x41]  <function_decl 000002a1c3009c00 LhciPrivAdvInit>) [0 LhciPrivAdvInit S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":95:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+(debug_insn 13 12 14 2 (debug_marker) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":96:5 -1
+     (nil))
+(call_insn 14 13 15 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("LhciPrivConnInit") [flags 0x41]  <function_decl 000002a1c3009d00 LhciPrivConnInit>) [0 LhciPrivConnInit S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":96:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+(debug_insn 15 14 16 2 (debug_marker) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":97:5 -1
+     (nil))
+(call_insn 16 15 17 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("LhciScInit") [flags 0x41]  <function_decl 000002a1c300f100 LhciScInit>) [0 LhciScInit S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":97:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+(debug_insn 17 16 18 2 (debug_marker) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":111:7 -1
+     (nil))
+(call_insn 18 17 19 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("LhciExtAdvSlaveInit") [flags 0x41]  <function_decl 000002a1c3009900 LhciExtAdvSlaveInit>) [0 LhciExtAdvSlaveInit S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":111:7 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+(debug_insn 19 18 20 2 (debug_marker) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":115:7 -1
+     (nil))
+(call_insn 20 19 21 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("LhciChannelSelection2Init") [flags 0x41]  <function_decl 000002a1c300f400 LhciChannelSelection2Init>) [0 LhciChannelSelection2Init S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":115:7 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+(debug_insn 21 20 22 2 (debug_marker) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":116:7 -1
+     (nil))
+(call_insn 22 21 0 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("LhciPhyInit") [flags 0x41]  <function_decl 000002a1c300f200 LhciPhyInit>) [0 LhciPhyInit S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":116:7 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+
+;; Function LlInitControllerInit (LlInitControllerInit, funcdef_no=4, decl_uid=8089, cgraph_uid=5, symbol_order=4)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 26.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 4 NOTE_INSN_DELETED)
+(note 4 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 4 3 2 (set (reg/v/f:SI 118 [ pCfg ])
+        (reg:SI 0 r0 [ pCfg ])) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":157:1 -1
+     (nil))
+(note 3 2 6 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 6 3 7 2 (debug_marker) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":158:3 -1
+     (nil))
+(debug_insn 7 6 8 2 (debug_marker) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":160:3 -1
+     (nil))
+(insn 8 7 9 2 (set (reg:SI 0 r0)
+        (reg/v/f:SI 118 [ pCfg ])) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":160:18 -1
+     (nil))
+(call_insn 9 8 10 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("LlInit") [flags 0x41]  <function_decl 000002a1c3005a00 LlInit>) [0 LlInit S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":160:18 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 10 9 11 2 (set (reg/v:SI 117 [ <retval> ])
+        (reg:SI 0 r0)) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":160:18 -1
+     (nil))
+(debug_insn 11 10 12 2 (var_location:SI totalMemUsed (reg/v:SI 117 [ <retval> ])) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":160:18 -1
+     (nil))
+(debug_insn 12 11 13 2 (debug_marker) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":162:3 -1
+     (nil))
+(insn 13 12 14 2 (set (reg/f:SI 114 [ _1 ])
+        (mem/f:SI (plus:SI (reg/v/f:SI 118 [ pCfg ])
+                (const_int 8 [0x8])) [1 pCfg_5(D)->pLlRtCfg+0 S4 A32])) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":162:24 -1
+     (nil))
+(insn 14 13 15 2 (set (reg:SI 115 [ _2 ])
+        (zero_extend:SI (mem:HI (plus:SI (reg/f:SI 114 [ _1 ])
+                    (const_int 30 [0x1e])) [6 _1->maxAclLen+0 S2 A16]))) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":162:34 -1
+     (nil))
+(insn 15 14 16 2 (set (reg:SI 116 [ _3 ])
+        (zero_extend:SI (mem:HI (plus:SI (reg/f:SI 114 [ _1 ])
+                    (const_int 36 [0x24])) [6 _1->maxIsoSduLen+0 S2 A32]))) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":162:61 -1
+     (nil))
+(insn 16 15 17 2 (set (reg:SI 1 r1)
+        (reg:SI 116 [ _3 ])) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":162:3 -1
+     (nil))
+(insn 17 16 18 2 (set (reg:SI 0 r0)
+        (reg:SI 115 [ _2 ])) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":162:3 -1
+     (nil))
+(call_insn 18 17 19 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("LlInitChciTrInit") [flags 0x3]  <function_decl 000002a1c3009200 LlInitChciTrInit>) [0 LlInitChciTrInit S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":162:3 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:HI (use (reg:SI 0 r0))
+            (expr_list:HI (use (reg:SI 1 r1))
+                (nil)))))
+(debug_insn 19 18 20 2 (debug_marker) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":163:3 -1
+     (nil))
+(call_insn 20 19 21 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("LlInitLhciInit") [flags 0x3]  <function_decl 000002a1c3009300 LlInitLhciInit>) [0 LlInitLhciInit S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":163:3 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+(debug_insn 21 20 22 2 (debug_marker) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":164:3 -1
+     (nil))
+(call_insn 22 21 23 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("LlInitLhciHandler") [flags 0x3]  <function_decl 000002a1c3009500 LlInitLhciHandler>) [0 LlInitLhciHandler S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":164:3 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+(debug_insn 23 22 24 2 (debug_marker) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":165:3 -1
+     (nil))
+(call_insn 24 23 25 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("LhciInitFinalize") [flags 0x41]  <function_decl 000002a1c2e92000 LhciInitFinalize>) [0 LhciInitFinalize S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":165:3 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+(debug_insn 25 24 29 2 (debug_marker) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":167:3 -1
+     (nil))
+(insn 29 25 30 2 (set (reg/i:SI 0 r0)
+        (reg/v:SI 117 [ <retval> ])) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":168:1 -1
+     (nil))
+(insn 30 29 0 2 (use (reg/i:SI 0 r0)) "C:/analog/cfs/2.3.0/SDK/MAX/Libraries/Cordio/controller/sources/ble/init/init_ctr.c":168:1 -1
+     (nil))

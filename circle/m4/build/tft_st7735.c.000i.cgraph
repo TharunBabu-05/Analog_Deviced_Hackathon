@@ -1,0 +1,4111 @@
+Trivially needed symbols: MXC_TFT_WriteReg/192 MXC_TFT_ClearArea/191 MXC_TFT_Print/190 MXC_TFT_PrintFontColor/189 MXC_TFT_PrintFont/188 MXC_TFT_ConfigPrintf/187 MXC_TFT_Printf/186 MXC_TFT_SetFont/185 MXC_TFT_ResetCursor/184 MXC_TFT_Rectangle/183 MXC_TFT_Line/182 MXC_TFT_FillCircle/181 MXC_TFT_Circle/180 MXC_TFT_PrintPalette/179 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_ShowImageCameraRGB565/177 MXC_TFT_ShowImage/176 MXC_TFT_WritePixel/175 MXC_TFT_FillRect/174 MXC_TFT_ClearScreen/173 MXC_TFT_Backlight/172 MXC_TFT_SetPalette/171 MXC_TFT_SetForeGroundColor/170 MXC_TFT_SetBackGroundColor/169 MXC_TFT_SetRotation/168 MXC_TFT_Init/167 ShowImage/165 set_font/164 tft_printf_character/163 tft_character/162 rows/161 columns/160 locate/159 char_y/158 char_x/157
+
+
+Initial Symbol table:
+
+__builtin_va_end/199 (__builtin_va_end)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TFT_Printf/186 
+  Calls: 
+vsnprintf/198 (vsnprintf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TFT_Printf/186 
+  Calls: 
+__builtin_va_start/197 (__builtin_va_start)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TFT_Printf/186 
+  Calls: 
+*.LC0/196 (*.LC0)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition artificial
+  Aux: @000001f762f88e38
+  References: 
+  Referring: MXC_TFT_PrintPalette/179 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+MXC_Delay/195 (MXC_Delay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: displayInit/166 displayInit/166 
+  Calls: 
+TFT_SPI_Init/194 (TFT_SPI_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TFT_Init/167 
+  Calls: 
+TFT_SPI_Write/193 (TFT_SPI_Write)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: write_data/148 write_command/147 
+  Calls: 
+MXC_TFT_WriteReg/192 (MXC_TFT_WriteReg)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @00007ff7433a0e40
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: write_data/148 write_command/147 
+MXC_TFT_ClearArea/191 (MXC_TFT_ClearArea)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f98c08
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_FillRect/174 
+MXC_TFT_Print/190 (MXC_TFT_Print)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f98af0
+  References: g_font/145 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_PrintFont/188 
+MXC_TFT_PrintFontColor/189 (MXC_TFT_PrintFontColor)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f989d8
+  References: g_background_color/144 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_PrintFont/188 MXC_TFT_SetForeGroundColor/170 
+MXC_TFT_PrintFont/188 (MXC_TFT_PrintFont)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f988c0
+  References: char_x/157 (write) g_font/145 (read) char_y/158 (read) char_y/158 (write) g_font/145 (read) char_y/158 (read) char_y/158 (write) char_x/157 (read) char_y/158 (read) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Print/190 MXC_TFT_PrintFontColor/189 
+  Calls: tft_character/162 height/152 locate/159 MXC_TFT_SetFont/185 
+MXC_TFT_ConfigPrintf/187 (MXC_TFT_ConfigPrintf)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f987a8
+  References: pf_area/146 (write) pf_area/146 (write) pf_area/146 (write) pf_area/146 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: locate/159 
+MXC_TFT_Printf/186 (MXC_TFT_Printf)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f98690
+  References: pf_area/146 (read) char_x/157 (write) g_font/145 (read) char_y/158 (read) char_y/158 (write) pf_area/146 (read) g_font/145 (read) char_y/158 (read) pf_area/146 (read) char_y/158 (write) char_x/157 (read) char_y/158 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: tft_printf_character/163 __builtin_va_end/199 vsnprintf/198 __builtin_va_start/197 
+MXC_TFT_SetFont/185 (MXC_TFT_SetFont)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f98578
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_PrintFont/188 
+  Calls: set_font/164 
+MXC_TFT_ResetCursor/184 (MXC_TFT_ResetCursor)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f98460
+  References: pf_area/146 (read) char_x/157 (write) pf_area/146 (read) char_y/158 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TFT_Rectangle/183 (MXC_TFT_Rectangle)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f98348
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: vline/155 vline/155 hline/154 hline/154 vline/155 vline/155 hline/154 hline/154 
+MXC_TFT_Line/182 (MXC_TFT_Line)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f98230
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: pixel/150 pixel/150 pixel/150 pixel/150 hline/154 hline/154 vline/155 vline/155 
+MXC_TFT_FillCircle/181 (MXC_TFT_FillCircle)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f98118
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: vline/155 vline/155 
+MXC_TFT_Circle/180 (MXC_TFT_Circle)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f98000
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: pixel/150 pixel/150 pixel/150 pixel/150 
+MXC_TFT_PrintPalette/179 (MXC_TFT_PrintPalette)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f88e38
+  References: *.LC0/196 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_FillRect/174 
+MXC_TFT_WriteBufferRGB565/178 (MXC_TFT_WriteBufferRGB565)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f88d20
+  References: tft_rotation/142 (read) tft_rotation/142 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 window/149 
+MXC_TFT_ShowImageCameraRGB565/177 (MXC_TFT_ShowImageCameraRGB565)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f88c08
+  References: tft_rotation/142 (read) tft_rotation/142 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 window/149 
+MXC_TFT_ShowImage/176 (MXC_TFT_ShowImage)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f88af0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ShowImage/165 
+MXC_TFT_WritePixel/175 (MXC_TFT_WritePixel)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f889d8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: __enable_irq/27 fillrect/156 __disable_irq/28 
+MXC_TFT_FillRect/174 (MXC_TFT_FillRect)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f888c0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_ClearArea/191 MXC_TFT_PrintPalette/179 
+  Calls: __enable_irq/27 fillrect/156 __disable_irq/28 
+MXC_TFT_ClearScreen/173 (MXC_TFT_ClearScreen)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f887a8
+  References: g_background_color/144 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_SetBackGroundColor/169 
+MXC_TFT_Backlight/172 (MXC_TFT_Backlight)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f88690
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TFT_SetPalette/171 (MXC_TFT_SetPalette)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f88578
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TFT_SetForeGroundColor/170 (MXC_TFT_SetForeGroundColor)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f88460
+  References: g_foreground_color/143 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_PrintFontColor/189 
+  Calls: 
+MXC_TFT_SetBackGroundColor/169 (MXC_TFT_SetBackGroundColor)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f88348
+  References: g_background_color/144 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_ClearScreen/173 MXC_TFT_Init/167 
+  Calls: __enable_irq/27 fillrect/156 height/152 width/151 __disable_irq/28 
+MXC_TFT_SetRotation/168 (MXC_TFT_SetRotation)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f88230
+  References: tft_rotation/142 (write) tft_rotation/142 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 
+MXC_TFT_Init/167 (MXC_TFT_Init)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f88118
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_SetBackGroundColor/169 displayInit/166 TFT_SPI_Init/194 
+displayInit/166 (displayInit)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001f762f88118
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Init/167 
+  Calls: write_data/148 write_command/147 write_command/147 WindowMax/153 write_command/147 write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 write_data/148 write_command/147 MXC_Delay/195 write_command/147 MXC_Delay/195 write_command/147 
+ShowImage/165 (ShowImage)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f88000
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_ShowImage/176 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 
+set_font/164 (set_font)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f52d20
+  References: g_font/145 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_SetFont/185 
+  Calls: 
+tft_printf_character/163 (tft_printf_character)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f52c08
+  References: g_font/145 (read) char_x/157 (read) pf_area/146 (read) g_font/145 (read) g_font/145 (read) g_font/145 (read) g_font/145 (read) char_x/157 (read) char_y/158 (read) g_font/145 (read) g_background_color/144 (read) g_background_color/144 (read) g_foreground_color/143 (read) g_foreground_color/143 (read) pf_area/146 (read) pf_area/146 (read) pf_area/146 (read) pf_area/146 (read) char_x/157 (read) char_x/157 (write) char_x/157 (read) char_x/157 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Printf/186 
+  Calls: window/149 write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 window/149 
+tft_character/162 (tft_character)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f52af0
+  References: g_font/145 (read) g_font/145 (read) g_font/145 (read) g_font/145 (read) char_x/157 (read) char_x/157 (write) char_y/158 (read) char_y/158 (write) g_font/145 (read) char_y/158 (read) char_y/158 (write) char_x/157 (read) char_y/158 (read) g_font/145 (read) g_background_color/144 (read) g_background_color/144 (read) g_foreground_color/143 (read) g_foreground_color/143 (read) char_x/157 (read) char_x/157 (write) char_x/157 (read) char_x/157 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_PrintFont/188 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 window/149 height/152 width/151 
+rows/161 (rows)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f529d8
+  References: g_font/145 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: height/152 
+columns/160 (columns)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f528c0
+  References: g_font/145 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: width/151 
+locate/159 (locate)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f527a8
+  References: char_x/157 (write) char_y/158 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_PrintFont/188 MXC_TFT_ConfigPrintf/187 
+  Calls: 
+char_y/158 (char_y)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f52690
+  References: 
+  Referring: locate/159 (write) tft_character/162 (read) tft_character/162 (write) tft_character/162 (read) tft_character/162 (write) tft_character/162 (read) tft_printf_character/163 (read) MXC_TFT_ResetCursor/184 (write) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (write) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (write) MXC_TFT_Printf/186 (read) MXC_TFT_PrintFont/188 (read) MXC_TFT_PrintFont/188 (write) MXC_TFT_PrintFont/188 (read) MXC_TFT_PrintFont/188 (write) MXC_TFT_PrintFont/188 (read) 
+  Availability: not-ready
+  Varpool flags:
+char_x/157 (char_x)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001f762f58500
+  References: 
+  Referring: locate/159 (write) tft_character/162 (read) tft_character/162 (write) tft_character/162 (read) tft_character/162 (read) tft_character/162 (write) tft_character/162 (read) tft_character/162 (write) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (write) tft_printf_character/163 (read) tft_printf_character/163 (write) MXC_TFT_ResetCursor/184 (write) MXC_TFT_Printf/186 (write) MXC_TFT_Printf/186 (read) MXC_TFT_PrintFont/188 (write) MXC_TFT_PrintFont/188 (read) 
+  Availability: not-ready
+  Varpool flags:
+fillrect/156 (fillrect)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001f762cf67a8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_WritePixel/175 MXC_TFT_FillRect/174 MXC_TFT_SetBackGroundColor/169 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 
+vline/155 (vline)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001f762f98118
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Line/182 MXC_TFT_Line/182 MXC_TFT_FillCircle/181 MXC_TFT_FillCircle/181 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 
+hline/154 (hline)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001f762f98230
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Line/182 MXC_TFT_Line/182 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 
+WindowMax/153 (WindowMax)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001f762f52af0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: hline/154 vline/155 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_ShowImageCameraRGB565/177 fillrect/156 MXC_TFT_SetRotation/168 displayInit/166 ShowImage/165 tft_character/162 
+  Calls: window/149 height/152 width/151 
+height/152 (height)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001f762f529d8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_PrintFont/188 MXC_TFT_SetBackGroundColor/169 WindowMax/153 tft_character/162 rows/161 
+  Calls: 
+width/151 (width)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001f762f528c0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_SetBackGroundColor/169 WindowMax/153 tft_character/162 columns/160 
+  Calls: 
+pixel/150 (pixel)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001f762f98000
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Line/182 MXC_TFT_Line/182 MXC_TFT_Line/182 MXC_TFT_Line/182 MXC_TFT_Circle/180 MXC_TFT_Circle/180 MXC_TFT_Circle/180 MXC_TFT_Circle/180 
+  Calls: write_data/148 write_data/148 write_command/147 write_data/148 write_data/148 write_command/147 write_data/148 write_data/148 write_command/147 
+window/149 (window)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001f762e03af0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: hline/154 vline/155 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_ShowImageCameraRGB565/177 MXC_TFT_ShowImageCameraRGB565/177 fillrect/156 ShowImage/165 tft_printf_character/163 tft_printf_character/163 WindowMax/153 tft_character/162 
+  Calls: write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 
+write_data/148 (write_data)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001f762f52230
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_WriteReg/192 hline/154 hline/154 vline/155 vline/155 pixel/150 pixel/150 pixel/150 pixel/150 pixel/150 pixel/150 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_ShowImageCameraRGB565/177 MXC_TFT_ShowImageCameraRGB565/177 fillrect/156 fillrect/156 MXC_TFT_SetRotation/168 MXC_TFT_SetRotation/168 MXC_TFT_SetRotation/168 MXC_TFT_SetRotation/168 MXC_TFT_SetRotation/168 displayInit/166 displayInit/166 displayInit/166 displayInit/166 displayInit/166 displayInit/166 ShowImage/165 ShowImage/165 tft_printf_character/163 tft_printf_character/163 tft_printf_character/163 tft_printf_character/163 window/149 window/149 window/149 window/149 window/149 window/149 window/149 window/149 tft_character/162 tft_character/162 tft_character/162 tft_character/162 
+  Calls: TFT_SPI_Write/193 
+write_command/147 (write_command)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001f762e03c08
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_WriteReg/192 hline/154 vline/155 pixel/150 pixel/150 pixel/150 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_ShowImageCameraRGB565/177 fillrect/156 MXC_TFT_SetRotation/168 displayInit/166 displayInit/166 displayInit/166 displayInit/166 displayInit/166 displayInit/166 displayInit/166 ShowImage/165 tft_printf_character/163 window/149 window/149 tft_character/162 
+  Calls: TFT_SPI_Write/193 
+pf_area/146 (pf_area)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001f762f52c08
+  References: 
+  Referring: tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) MXC_TFT_ResetCursor/184 (read) MXC_TFT_ResetCursor/184 (read) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (read) MXC_TFT_ConfigPrintf/187 (write) MXC_TFT_ConfigPrintf/187 (write) MXC_TFT_ConfigPrintf/187 (write) MXC_TFT_ConfigPrintf/187 (write) 
+  Availability: not-ready
+  Varpool flags:
+g_font/145 (g_font)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001f762f52000
+  References: 
+  Referring: columns/160 (read) rows/161 (read) tft_character/162 (read) tft_character/162 (read) tft_character/162 (read) tft_character/162 (read) tft_character/162 (read) tft_character/162 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) set_font/164 (write) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (read) MXC_TFT_PrintFont/188 (read) MXC_TFT_PrintFont/188 (read) MXC_TFT_Print/190 (read) 
+  Availability: not-ready
+  Varpool flags:
+g_background_color/144 (g_background_color)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001f762e03d20
+  References: 
+  Referring: tft_character/162 (read) tft_character/162 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) MXC_TFT_SetBackGroundColor/169 (write) MXC_TFT_ClearScreen/173 (read) MXC_TFT_PrintFontColor/189 (write) 
+  Availability: not-ready
+  Varpool flags:
+g_foreground_color/143 (g_foreground_color)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001f762f4e080
+  References: 
+  Referring: tft_character/162 (read) tft_character/162 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) MXC_TFT_SetForeGroundColor/170 (write) 
+  Availability: not-ready
+  Varpool flags:
+tft_rotation/142 (tft_rotation)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001f762f88230
+  References: 
+  Referring: MXC_TFT_SetRotation/168 (write) MXC_TFT_SetRotation/168 (read) MXC_TFT_ShowImageCameraRGB565/177 (read) MXC_TFT_ShowImageCameraRGB565/177 (read) MXC_TFT_WriteBufferRGB565/178 (read) MXC_TFT_WriteBufferRGB565/178 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+MXC_SYS_In_Crit_Section/141 (MXC_SYS_In_Crit_Section)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_Crit_Exit/140 (MXC_SYS_Crit_Exit)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_Crit_Enter/139 (MXC_SYS_Crit_Enter)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+_mxc_crit_get_state/138 (_mxc_crit_get_state)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+_state/137 (_state)
+  Type: variable definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+ITM_CheckChar/136 (ITM_CheckChar)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_ReceiveChar/135 (ITM_ReceiveChar)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_SendChar/134 (ITM_SendChar)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SysTick_Config/133 (SysTick_Config)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SCB_GetFPUType/132 (SCB_GetFPUType)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Load/131 (ARM_MPU_Load)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_OrderedMemcpy/130 (ARM_MPU_OrderedMemcpy)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegionEx/129 (ARM_MPU_SetRegionEx)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegion/128 (ARM_MPU_SetRegion)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_ClrRegion/127 (ARM_MPU_ClrRegion)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Disable/126 (ARM_MPU_Disable)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Enable/125 (ARM_MPU_Enable)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SystemReset/124 (__NVIC_SystemReset)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetVector/123 (__NVIC_GetVector)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetVector/122 (__NVIC_SetVector)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_DecodePriority/121 (NVIC_DecodePriority)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_EncodePriority/120 (NVIC_EncodePriority)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriority/119 (__NVIC_GetPriority)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriority/118 (__NVIC_SetPriority)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetActive/117 (__NVIC_GetActive)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_ClearPendingIRQ/116 (__NVIC_ClearPendingIRQ)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPendingIRQ/115 (__NVIC_SetPendingIRQ)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPendingIRQ/114 (__NVIC_GetPendingIRQ)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_DisableIRQ/113 (__NVIC_DisableIRQ)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetEnableIRQ/112 (__NVIC_GetEnableIRQ)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_EnableIRQ/111 (__NVIC_EnableIRQ)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriorityGrouping/110 (__NVIC_GetPriorityGrouping)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriorityGrouping/109 (__NVIC_SetPriorityGrouping)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMMLA/108 (__SMMLA)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QSUB/107 (__QSUB)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QADD/106 (__QADD)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SEL/105 (__SEL)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLSLDX/104 (__SMLSLDX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLSLD/103 (__SMLSLD)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLSDX/102 (__SMLSDX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLSD/101 (__SMLSD)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMUSDX/100 (__SMUSDX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMUSD/99 (__SMUSD)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLALDX/98 (__SMLALDX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLALD/97 (__SMLALD)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLADX/96 (__SMLADX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLAD/95 (__SMLAD)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMUADX/94 (__SMUADX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMUAD/93 (__SMUAD)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTAB16_RORn/92 (__SXTAB16_RORn)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTAB16/91 (__SXTAB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTB16_RORn/90 (__SXTB16_RORn)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTB16/89 (__SXTB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UXTAB16/88 (__UXTAB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UXTB16/87 (__UXTB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__USADA8/86 (__USADA8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__USAD8/85 (__USAD8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UHSAX/84 (__UHSAX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UQSAX/83 (__UQSAX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__USAX/82 (__USAX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SHSAX/81 (__SHSAX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QSAX/80 (__QSAX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SSAX/79 (__SSAX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UHASX/78 (__UHASX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UQASX/77 (__UQASX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UASX/76 (__UASX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SHASX/75 (__SHASX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QASX/74 (__QASX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SASX/73 (__SASX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UHSUB16/72 (__UHSUB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UQSUB16/71 (__UQSUB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__USUB16/70 (__USUB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SHSUB16/69 (__SHSUB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QSUB16/68 (__QSUB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SSUB16/67 (__SSUB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UHADD16/66 (__UHADD16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UQADD16/65 (__UQADD16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UADD16/64 (__UADD16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SHADD16/63 (__SHADD16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QADD16/62 (__QADD16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SADD16/61 (__SADD16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UHSUB8/60 (__UHSUB8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UQSUB8/59 (__UQSUB8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__USUB8/58 (__USUB8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SHSUB8/57 (__SHSUB8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QSUB8/56 (__QSUB8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SSUB8/55 (__SSUB8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UHADD8/54 (__UHADD8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UQADD8/53 (__UQADD8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UADD8/52 (__UADD8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SHADD8/51 (__SHADD8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QADD8/50 (__QADD8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SADD8/49 (__SADD8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FPSCR/48 (__set_FPSCR)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FPSCR/47 (__get_FPSCR)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FAULTMASK/46 (__set_FAULTMASK)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FAULTMASK/45 (__get_FAULTMASK)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI_MAX/44 (__set_BASEPRI_MAX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI/43 (__set_BASEPRI)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_BASEPRI/42 (__get_BASEPRI)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_fault_irq/41 (__disable_fault_irq)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__enable_fault_irq/40 (__enable_fault_irq)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PRIMASK/39 (__set_PRIMASK)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PRIMASK/38 (__get_PRIMASK)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_MSP/37 (__set_MSP)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_MSP/36 (__get_MSP)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PSP/35 (__set_PSP)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PSP/34 (__get_PSP)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_xPSR/33 (__get_xPSR)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_APSR/32 (__get_APSR)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_IPSR/31 (__get_IPSR)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_CONTROL/30 (__set_CONTROL)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_CONTROL/29 (__get_CONTROL)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_irq/28 (__disable_irq)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001f762f52578
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_WritePixel/175 MXC_TFT_FillRect/174 MXC_TFT_SetBackGroundColor/169 
+  Calls: 
+__enable_irq/27 (__enable_irq)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001f762f88348
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_WritePixel/175 MXC_TFT_FillRect/174 MXC_TFT_SetBackGroundColor/169 
+  Calls: 
+__STRT/26 (__STRT)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRHT/25 (__STRHT)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRBT/24 (__STRBT)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRT/23 (__LDRT)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRHT/22 (__LDRHT)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRBT/21 (__LDRBT)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RRX/20 (__RRX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLREX/19 (__CLREX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXW/18 (__STREXW)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXH/17 (__STREXH)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXB/16 (__STREXB)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXW/15 (__LDREXW)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXH/14 (__LDREXH)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXB/13 (__LDREXB)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLZ/12 (__CLZ)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RBIT/11 (__RBIT)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ROR/10 (__ROR)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REVSH/9 (__REVSH)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV16/8 (__REV16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV/7 (__REV)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DMB/6 (__DMB)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DSB/5 (__DSB)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ISB/4 (__ISB)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__cmsis_start/3 (__cmsis_start)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+_putchar_unlocked/2 (_putchar_unlocked)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+_getchar_unlocked/1 (_getchar_unlocked)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sputc_r/0 (__sputc_r)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+
+Removing unused symbols: MXC_SYS_In_Crit_Section/141 MXC_SYS_Crit_Exit/140 MXC_SYS_Crit_Enter/139 _mxc_crit_get_state/138 _state/137 ITM_CheckChar/136 ITM_ReceiveChar/135 ITM_SendChar/134 SysTick_Config/133 SCB_GetFPUType/132 ARM_MPU_Load/131 ARM_MPU_OrderedMemcpy/130 ARM_MPU_SetRegionEx/129 ARM_MPU_SetRegion/128 ARM_MPU_ClrRegion/127 ARM_MPU_Disable/126 ARM_MPU_Enable/125 __NVIC_SystemReset/124 __NVIC_GetVector/123 __NVIC_SetVector/122 NVIC_DecodePriority/121 NVIC_EncodePriority/120 __NVIC_GetPriority/119 __NVIC_SetPriority/118 __NVIC_GetActive/117 __NVIC_ClearPendingIRQ/116 __NVIC_SetPendingIRQ/115 __NVIC_GetPendingIRQ/114 __NVIC_DisableIRQ/113 __NVIC_GetEnableIRQ/112 __NVIC_EnableIRQ/111 __NVIC_GetPriorityGrouping/110 __NVIC_SetPriorityGrouping/109 __SMMLA/108 __QSUB/107 __QADD/106 __SEL/105 __SMLSLDX/104 __SMLSLD/103 __SMLSDX/102 __SMLSD/101 __SMUSDX/100 __SMUSD/99 __SMLALDX/98 __SMLALD/97 __SMLADX/96 __SMLAD/95 __SMUADX/94 __SMUAD/93 __SXTAB16_RORn/92 __SXTAB16/91 __SXTB16_RORn/90 __SXTB16/89 __UXTAB16/88 __UXTB16/87 __USADA8/86 __USAD8/85 __UHSAX/84 __UQSAX/83 __USAX/82 __SHSAX/81 __QSAX/80 __SSAX/79 __UHASX/78 __UQASX/77 __UASX/76 __SHASX/75 __QASX/74 __SASX/73 __UHSUB16/72 __UQSUB16/71 __USUB16/70 __SHSUB16/69 __QSUB16/68 __SSUB16/67 __UHADD16/66 __UQADD16/65 __UADD16/64 __SHADD16/63 __QADD16/62 __SADD16/61 __UHSUB8/60 __UQSUB8/59 __USUB8/58 __SHSUB8/57 __QSUB8/56 __SSUB8/55 __UHADD8/54 __UQADD8/53 __UADD8/52 __SHADD8/51 __QADD8/50 __SADD8/49 __set_FPSCR/48 __get_FPSCR/47 __set_FAULTMASK/46 __get_FAULTMASK/45 __set_BASEPRI_MAX/44 __set_BASEPRI/43 __get_BASEPRI/42 __disable_fault_irq/41 __enable_fault_irq/40 __set_PRIMASK/39 __get_PRIMASK/38 __set_MSP/37 __get_MSP/36 __set_PSP/35 __get_PSP/34 __get_xPSR/33 __get_APSR/32 __get_IPSR/31 __set_CONTROL/30 __get_CONTROL/29 __STRT/26 __STRHT/25 __STRBT/24 __LDRT/23 __LDRHT/22 __LDRBT/21 __RRX/20 __CLREX/19 __STREXW/18 __STREXH/17 __STREXB/16 __LDREXW/15 __LDREXH/14 __LDREXB/13 __CLZ/12 __RBIT/11 __ROR/10 __REVSH/9 __REV16/8 __REV/7 __DMB/6 __DSB/5 __ISB/4 __cmsis_start/3 _putchar_unlocked/2 _getchar_unlocked/1 __sputc_r/0
+
+Reclaimed Symbol table:
+
+__builtin_va_end/199 (__builtin_va_end)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TFT_Printf/186 
+  Calls: 
+vsnprintf/198 (vsnprintf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TFT_Printf/186 
+  Calls: 
+__builtin_va_start/197 (__builtin_va_start)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TFT_Printf/186 
+  Calls: 
+*.LC0/196 (*.LC0)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition artificial
+  References: 
+  Referring: MXC_TFT_PrintPalette/179 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+MXC_Delay/195 (MXC_Delay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: displayInit/166 displayInit/166 
+  Calls: 
+TFT_SPI_Init/194 (TFT_SPI_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TFT_Init/167 
+  Calls: 
+TFT_SPI_Write/193 (TFT_SPI_Write)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: write_data/148 write_command/147 
+  Calls: 
+MXC_TFT_WriteReg/192 (MXC_TFT_WriteReg)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: write_data/148 write_command/147 
+MXC_TFT_ClearArea/191 (MXC_TFT_ClearArea)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_FillRect/174 
+MXC_TFT_Print/190 (MXC_TFT_Print)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_font/145 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_PrintFont/188 
+MXC_TFT_PrintFontColor/189 (MXC_TFT_PrintFontColor)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_background_color/144 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_PrintFont/188 MXC_TFT_SetForeGroundColor/170 
+MXC_TFT_PrintFont/188 (MXC_TFT_PrintFont)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: char_x/157 (write) g_font/145 (read) char_y/158 (read) char_y/158 (write) g_font/145 (read) char_y/158 (read) char_y/158 (write) char_x/157 (read) char_y/158 (read) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Print/190 MXC_TFT_PrintFontColor/189 
+  Calls: tft_character/162 height/152 locate/159 MXC_TFT_SetFont/185 
+MXC_TFT_ConfigPrintf/187 (MXC_TFT_ConfigPrintf)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: pf_area/146 (write) pf_area/146 (write) pf_area/146 (write) pf_area/146 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: locate/159 
+MXC_TFT_Printf/186 (MXC_TFT_Printf)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: pf_area/146 (read) char_x/157 (write) g_font/145 (read) char_y/158 (read) char_y/158 (write) pf_area/146 (read) g_font/145 (read) char_y/158 (read) pf_area/146 (read) char_y/158 (write) char_x/157 (read) char_y/158 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: tft_printf_character/163 __builtin_va_end/199 vsnprintf/198 __builtin_va_start/197 
+MXC_TFT_SetFont/185 (MXC_TFT_SetFont)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_PrintFont/188 
+  Calls: set_font/164 
+MXC_TFT_ResetCursor/184 (MXC_TFT_ResetCursor)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: pf_area/146 (read) char_x/157 (write) pf_area/146 (read) char_y/158 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TFT_Rectangle/183 (MXC_TFT_Rectangle)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: vline/155 vline/155 hline/154 hline/154 vline/155 vline/155 hline/154 hline/154 
+MXC_TFT_Line/182 (MXC_TFT_Line)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: pixel/150 pixel/150 pixel/150 pixel/150 hline/154 hline/154 vline/155 vline/155 
+MXC_TFT_FillCircle/181 (MXC_TFT_FillCircle)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: vline/155 vline/155 
+MXC_TFT_Circle/180 (MXC_TFT_Circle)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: pixel/150 pixel/150 pixel/150 pixel/150 
+MXC_TFT_PrintPalette/179 (MXC_TFT_PrintPalette)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: *.LC0/196 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_FillRect/174 
+MXC_TFT_WriteBufferRGB565/178 (MXC_TFT_WriteBufferRGB565)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: tft_rotation/142 (read) tft_rotation/142 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 window/149 
+MXC_TFT_ShowImageCameraRGB565/177 (MXC_TFT_ShowImageCameraRGB565)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: tft_rotation/142 (read) tft_rotation/142 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 window/149 
+MXC_TFT_ShowImage/176 (MXC_TFT_ShowImage)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ShowImage/165 
+MXC_TFT_WritePixel/175 (MXC_TFT_WritePixel)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: __enable_irq/27 fillrect/156 __disable_irq/28 
+MXC_TFT_FillRect/174 (MXC_TFT_FillRect)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_ClearArea/191 MXC_TFT_PrintPalette/179 
+  Calls: __enable_irq/27 fillrect/156 __disable_irq/28 
+MXC_TFT_ClearScreen/173 (MXC_TFT_ClearScreen)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_background_color/144 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_SetBackGroundColor/169 
+MXC_TFT_Backlight/172 (MXC_TFT_Backlight)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TFT_SetPalette/171 (MXC_TFT_SetPalette)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TFT_SetForeGroundColor/170 (MXC_TFT_SetForeGroundColor)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_foreground_color/143 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_PrintFontColor/189 
+  Calls: 
+MXC_TFT_SetBackGroundColor/169 (MXC_TFT_SetBackGroundColor)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_background_color/144 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_ClearScreen/173 MXC_TFT_Init/167 
+  Calls: __enable_irq/27 fillrect/156 height/152 width/151 __disable_irq/28 
+MXC_TFT_SetRotation/168 (MXC_TFT_SetRotation)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: tft_rotation/142 (write) tft_rotation/142 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 
+MXC_TFT_Init/167 (MXC_TFT_Init)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_SetBackGroundColor/169 displayInit/166 TFT_SPI_Init/194 
+displayInit/166 (displayInit)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Init/167 
+  Calls: write_data/148 write_command/147 write_command/147 WindowMax/153 write_command/147 write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 write_data/148 write_command/147 MXC_Delay/195 write_command/147 MXC_Delay/195 write_command/147 
+ShowImage/165 (ShowImage)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_ShowImage/176 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 
+set_font/164 (set_font)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_font/145 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_SetFont/185 
+  Calls: 
+tft_printf_character/163 (tft_printf_character)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_font/145 (read) char_x/157 (read) pf_area/146 (read) g_font/145 (read) g_font/145 (read) g_font/145 (read) g_font/145 (read) char_x/157 (read) char_y/158 (read) g_font/145 (read) g_background_color/144 (read) g_background_color/144 (read) g_foreground_color/143 (read) g_foreground_color/143 (read) pf_area/146 (read) pf_area/146 (read) pf_area/146 (read) pf_area/146 (read) char_x/157 (read) char_x/157 (write) char_x/157 (read) char_x/157 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Printf/186 
+  Calls: window/149 write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 window/149 
+tft_character/162 (tft_character)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_font/145 (read) g_font/145 (read) g_font/145 (read) g_font/145 (read) char_x/157 (read) char_x/157 (write) char_y/158 (read) char_y/158 (write) g_font/145 (read) char_y/158 (read) char_y/158 (write) char_x/157 (read) char_y/158 (read) g_font/145 (read) g_background_color/144 (read) g_background_color/144 (read) g_foreground_color/143 (read) g_foreground_color/143 (read) char_x/157 (read) char_x/157 (write) char_x/157 (read) char_x/157 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_PrintFont/188 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 window/149 height/152 width/151 
+rows/161 (rows)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_font/145 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: height/152 
+columns/160 (columns)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_font/145 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: width/151 
+locate/159 (locate)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: char_x/157 (write) char_y/158 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_PrintFont/188 MXC_TFT_ConfigPrintf/187 
+  Calls: 
+char_y/158 (char_y)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: locate/159 (write) tft_character/162 (read) tft_character/162 (write) tft_character/162 (read) tft_character/162 (write) tft_character/162 (read) tft_printf_character/163 (read) MXC_TFT_ResetCursor/184 (write) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (write) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (write) MXC_TFT_Printf/186 (read) MXC_TFT_PrintFont/188 (read) MXC_TFT_PrintFont/188 (write) MXC_TFT_PrintFont/188 (read) MXC_TFT_PrintFont/188 (write) MXC_TFT_PrintFont/188 (read) 
+  Availability: not-ready
+  Varpool flags:
+char_x/157 (char_x)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: locate/159 (write) tft_character/162 (read) tft_character/162 (write) tft_character/162 (read) tft_character/162 (read) tft_character/162 (write) tft_character/162 (read) tft_character/162 (write) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (write) tft_printf_character/163 (read) tft_printf_character/163 (write) MXC_TFT_ResetCursor/184 (write) MXC_TFT_Printf/186 (write) MXC_TFT_Printf/186 (read) MXC_TFT_PrintFont/188 (write) MXC_TFT_PrintFont/188 (read) 
+  Availability: not-ready
+  Varpool flags:
+fillrect/156 (fillrect)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_WritePixel/175 MXC_TFT_FillRect/174 MXC_TFT_SetBackGroundColor/169 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 
+vline/155 (vline)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Line/182 MXC_TFT_Line/182 MXC_TFT_FillCircle/181 MXC_TFT_FillCircle/181 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 
+hline/154 (hline)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Line/182 MXC_TFT_Line/182 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 
+WindowMax/153 (WindowMax)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: hline/154 vline/155 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_ShowImageCameraRGB565/177 fillrect/156 MXC_TFT_SetRotation/168 displayInit/166 ShowImage/165 tft_character/162 
+  Calls: window/149 height/152 width/151 
+height/152 (height)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_PrintFont/188 MXC_TFT_SetBackGroundColor/169 WindowMax/153 tft_character/162 rows/161 
+  Calls: 
+width/151 (width)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_SetBackGroundColor/169 WindowMax/153 tft_character/162 columns/160 
+  Calls: 
+pixel/150 (pixel)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Line/182 MXC_TFT_Line/182 MXC_TFT_Line/182 MXC_TFT_Line/182 MXC_TFT_Circle/180 MXC_TFT_Circle/180 MXC_TFT_Circle/180 MXC_TFT_Circle/180 
+  Calls: write_data/148 write_data/148 write_command/147 write_data/148 write_data/148 write_command/147 write_data/148 write_data/148 write_command/147 
+window/149 (window)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: hline/154 vline/155 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_ShowImageCameraRGB565/177 MXC_TFT_ShowImageCameraRGB565/177 fillrect/156 ShowImage/165 tft_printf_character/163 tft_printf_character/163 WindowMax/153 tft_character/162 
+  Calls: write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 
+write_data/148 (write_data)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_WriteReg/192 hline/154 hline/154 vline/155 vline/155 pixel/150 pixel/150 pixel/150 pixel/150 pixel/150 pixel/150 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_ShowImageCameraRGB565/177 MXC_TFT_ShowImageCameraRGB565/177 fillrect/156 fillrect/156 MXC_TFT_SetRotation/168 MXC_TFT_SetRotation/168 MXC_TFT_SetRotation/168 MXC_TFT_SetRotation/168 MXC_TFT_SetRotation/168 displayInit/166 displayInit/166 displayInit/166 displayInit/166 displayInit/166 displayInit/166 ShowImage/165 ShowImage/165 tft_printf_character/163 tft_printf_character/163 tft_printf_character/163 tft_printf_character/163 window/149 window/149 window/149 window/149 window/149 window/149 window/149 window/149 tft_character/162 tft_character/162 tft_character/162 tft_character/162 
+  Calls: TFT_SPI_Write/193 
+write_command/147 (write_command)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_WriteReg/192 hline/154 vline/155 pixel/150 pixel/150 pixel/150 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_ShowImageCameraRGB565/177 fillrect/156 MXC_TFT_SetRotation/168 displayInit/166 displayInit/166 displayInit/166 displayInit/166 displayInit/166 displayInit/166 displayInit/166 ShowImage/165 tft_printf_character/163 window/149 window/149 tft_character/162 
+  Calls: TFT_SPI_Write/193 
+pf_area/146 (pf_area)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) MXC_TFT_ResetCursor/184 (read) MXC_TFT_ResetCursor/184 (read) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (read) MXC_TFT_ConfigPrintf/187 (write) MXC_TFT_ConfigPrintf/187 (write) MXC_TFT_ConfigPrintf/187 (write) MXC_TFT_ConfigPrintf/187 (write) 
+  Availability: not-ready
+  Varpool flags:
+g_font/145 (g_font)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: columns/160 (read) rows/161 (read) tft_character/162 (read) tft_character/162 (read) tft_character/162 (read) tft_character/162 (read) tft_character/162 (read) tft_character/162 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) set_font/164 (write) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (read) MXC_TFT_PrintFont/188 (read) MXC_TFT_PrintFont/188 (read) MXC_TFT_Print/190 (read) 
+  Availability: not-ready
+  Varpool flags:
+g_background_color/144 (g_background_color)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: tft_character/162 (read) tft_character/162 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) MXC_TFT_SetBackGroundColor/169 (write) MXC_TFT_ClearScreen/173 (read) MXC_TFT_PrintFontColor/189 (write) 
+  Availability: not-ready
+  Varpool flags:
+g_foreground_color/143 (g_foreground_color)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: tft_character/162 (read) tft_character/162 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) MXC_TFT_SetForeGroundColor/170 (write) 
+  Availability: not-ready
+  Varpool flags:
+tft_rotation/142 (tft_rotation)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: MXC_TFT_SetRotation/168 (write) MXC_TFT_SetRotation/168 (read) MXC_TFT_ShowImageCameraRGB565/177 (read) MXC_TFT_ShowImageCameraRGB565/177 (read) MXC_TFT_WriteBufferRGB565/178 (read) MXC_TFT_WriteBufferRGB565/178 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+__disable_irq/28 (__disable_irq)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_WritePixel/175 MXC_TFT_FillRect/174 MXC_TFT_SetBackGroundColor/169 
+  Calls: 
+__enable_irq/27 (__enable_irq)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_WritePixel/175 MXC_TFT_FillRect/174 MXC_TFT_SetBackGroundColor/169 
+  Calls: 
+
+
+Initial Symbol table:
+
+__builtin_va_end/199 (__builtin_va_end)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TFT_Printf/186 
+  Calls: 
+vsnprintf/198 (vsnprintf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TFT_Printf/186 
+  Calls: 
+__builtin_va_start/197 (__builtin_va_start)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TFT_Printf/186 
+  Calls: 
+*.LC0/196 (*.LC0)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition artificial
+  References: 
+  Referring: MXC_TFT_PrintPalette/179 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+MXC_Delay/195 (MXC_Delay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: displayInit/166 displayInit/166 
+  Calls: 
+TFT_SPI_Init/194 (TFT_SPI_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TFT_Init/167 
+  Calls: 
+TFT_SPI_Write/193 (TFT_SPI_Write)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: write_data/148 write_command/147 
+  Calls: 
+MXC_TFT_WriteReg/192 (MXC_TFT_WriteReg)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: write_data/148 write_command/147 
+MXC_TFT_ClearArea/191 (MXC_TFT_ClearArea)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_FillRect/174 
+MXC_TFT_Print/190 (MXC_TFT_Print)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_font/145 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_PrintFont/188 
+MXC_TFT_PrintFontColor/189 (MXC_TFT_PrintFontColor)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_background_color/144 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_PrintFont/188 MXC_TFT_SetForeGroundColor/170 
+MXC_TFT_PrintFont/188 (MXC_TFT_PrintFont)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: char_x/157 (write) g_font/145 (read) char_y/158 (read) char_y/158 (write) g_font/145 (read) char_y/158 (read) char_y/158 (write) char_x/157 (read) char_y/158 (read) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Print/190 MXC_TFT_PrintFontColor/189 
+  Calls: tft_character/162 height/152 locate/159 MXC_TFT_SetFont/185 
+MXC_TFT_ConfigPrintf/187 (MXC_TFT_ConfigPrintf)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: pf_area/146 (write) pf_area/146 (write) pf_area/146 (write) pf_area/146 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: locate/159 
+MXC_TFT_Printf/186 (MXC_TFT_Printf)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: pf_area/146 (read) char_x/157 (write) g_font/145 (read) char_y/158 (read) char_y/158 (write) pf_area/146 (read) g_font/145 (read) char_y/158 (read) pf_area/146 (read) char_y/158 (write) char_x/157 (read) char_y/158 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: tft_printf_character/163 __builtin_va_end/199 vsnprintf/198 __builtin_va_start/197 
+MXC_TFT_SetFont/185 (MXC_TFT_SetFont)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_PrintFont/188 
+  Calls: set_font/164 
+MXC_TFT_ResetCursor/184 (MXC_TFT_ResetCursor)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: pf_area/146 (read) char_x/157 (write) pf_area/146 (read) char_y/158 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TFT_Rectangle/183 (MXC_TFT_Rectangle)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: vline/155 vline/155 hline/154 hline/154 vline/155 vline/155 hline/154 hline/154 
+MXC_TFT_Line/182 (MXC_TFT_Line)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: pixel/150 pixel/150 pixel/150 pixel/150 hline/154 hline/154 vline/155 vline/155 
+MXC_TFT_FillCircle/181 (MXC_TFT_FillCircle)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: vline/155 vline/155 
+MXC_TFT_Circle/180 (MXC_TFT_Circle)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: pixel/150 pixel/150 pixel/150 pixel/150 
+MXC_TFT_PrintPalette/179 (MXC_TFT_PrintPalette)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: *.LC0/196 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_FillRect/174 
+MXC_TFT_WriteBufferRGB565/178 (MXC_TFT_WriteBufferRGB565)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: tft_rotation/142 (read) tft_rotation/142 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 window/149 
+MXC_TFT_ShowImageCameraRGB565/177 (MXC_TFT_ShowImageCameraRGB565)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: tft_rotation/142 (read) tft_rotation/142 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 window/149 
+MXC_TFT_ShowImage/176 (MXC_TFT_ShowImage)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ShowImage/165 
+MXC_TFT_WritePixel/175 (MXC_TFT_WritePixel)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: __enable_irq/27 fillrect/156 __disable_irq/28 
+MXC_TFT_FillRect/174 (MXC_TFT_FillRect)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_ClearArea/191 MXC_TFT_PrintPalette/179 
+  Calls: __enable_irq/27 fillrect/156 __disable_irq/28 
+MXC_TFT_ClearScreen/173 (MXC_TFT_ClearScreen)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_background_color/144 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_SetBackGroundColor/169 
+MXC_TFT_Backlight/172 (MXC_TFT_Backlight)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TFT_SetPalette/171 (MXC_TFT_SetPalette)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TFT_SetForeGroundColor/170 (MXC_TFT_SetForeGroundColor)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_foreground_color/143 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_PrintFontColor/189 
+  Calls: 
+MXC_TFT_SetBackGroundColor/169 (MXC_TFT_SetBackGroundColor)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_background_color/144 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_ClearScreen/173 MXC_TFT_Init/167 
+  Calls: __enable_irq/27 fillrect/156 height/152 width/151 __disable_irq/28 
+MXC_TFT_SetRotation/168 (MXC_TFT_SetRotation)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: tft_rotation/142 (write) tft_rotation/142 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 
+MXC_TFT_Init/167 (MXC_TFT_Init)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_SetBackGroundColor/169 displayInit/166 TFT_SPI_Init/194 
+displayInit/166 (displayInit)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Init/167 
+  Calls: write_data/148 write_command/147 write_command/147 WindowMax/153 write_command/147 write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 write_data/148 write_command/147 MXC_Delay/195 write_command/147 MXC_Delay/195 write_command/147 
+ShowImage/165 (ShowImage)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_ShowImage/176 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 
+set_font/164 (set_font)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_font/145 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_SetFont/185 
+  Calls: 
+tft_printf_character/163 (tft_printf_character)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_font/145 (read) char_x/157 (read) pf_area/146 (read) g_font/145 (read) g_font/145 (read) g_font/145 (read) g_font/145 (read) char_x/157 (read) char_y/158 (read) g_font/145 (read) g_background_color/144 (read) g_background_color/144 (read) g_foreground_color/143 (read) g_foreground_color/143 (read) pf_area/146 (read) pf_area/146 (read) pf_area/146 (read) pf_area/146 (read) char_x/157 (read) char_x/157 (write) char_x/157 (read) char_x/157 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Printf/186 
+  Calls: window/149 write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 window/149 
+tft_character/162 (tft_character)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_font/145 (read) g_font/145 (read) g_font/145 (read) g_font/145 (read) char_x/157 (read) char_x/157 (write) char_y/158 (read) char_y/158 (write) g_font/145 (read) char_y/158 (read) char_y/158 (write) char_x/157 (read) char_y/158 (read) g_font/145 (read) g_background_color/144 (read) g_background_color/144 (read) g_foreground_color/143 (read) g_foreground_color/143 (read) char_x/157 (read) char_x/157 (write) char_x/157 (read) char_x/157 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_PrintFont/188 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 window/149 height/152 width/151 
+rows/161 (rows)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_font/145 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: height/152 
+columns/160 (columns)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_font/145 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: width/151 
+locate/159 (locate)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: char_x/157 (write) char_y/158 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_PrintFont/188 MXC_TFT_ConfigPrintf/187 
+  Calls: 
+char_y/158 (char_y)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: locate/159 (write) tft_character/162 (read) tft_character/162 (write) tft_character/162 (read) tft_character/162 (write) tft_character/162 (read) tft_printf_character/163 (read) MXC_TFT_ResetCursor/184 (write) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (write) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (write) MXC_TFT_Printf/186 (read) MXC_TFT_PrintFont/188 (read) MXC_TFT_PrintFont/188 (write) MXC_TFT_PrintFont/188 (read) MXC_TFT_PrintFont/188 (write) MXC_TFT_PrintFont/188 (read) 
+  Availability: not-ready
+  Varpool flags:
+char_x/157 (char_x)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: locate/159 (write) tft_character/162 (read) tft_character/162 (write) tft_character/162 (read) tft_character/162 (read) tft_character/162 (write) tft_character/162 (read) tft_character/162 (write) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (write) tft_printf_character/163 (read) tft_printf_character/163 (write) MXC_TFT_ResetCursor/184 (write) MXC_TFT_Printf/186 (write) MXC_TFT_Printf/186 (read) MXC_TFT_PrintFont/188 (write) MXC_TFT_PrintFont/188 (read) 
+  Availability: not-ready
+  Varpool flags:
+fillrect/156 (fillrect)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_WritePixel/175 MXC_TFT_FillRect/174 MXC_TFT_SetBackGroundColor/169 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 
+vline/155 (vline)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Line/182 MXC_TFT_Line/182 MXC_TFT_FillCircle/181 MXC_TFT_FillCircle/181 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 
+hline/154 (hline)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Line/182 MXC_TFT_Line/182 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 
+WindowMax/153 (WindowMax)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: hline/154 vline/155 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_ShowImageCameraRGB565/177 fillrect/156 MXC_TFT_SetRotation/168 displayInit/166 ShowImage/165 tft_character/162 
+  Calls: window/149 height/152 width/151 
+height/152 (height)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_PrintFont/188 MXC_TFT_SetBackGroundColor/169 WindowMax/153 tft_character/162 rows/161 
+  Calls: 
+width/151 (width)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_SetBackGroundColor/169 WindowMax/153 tft_character/162 columns/160 
+  Calls: 
+pixel/150 (pixel)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Line/182 MXC_TFT_Line/182 MXC_TFT_Line/182 MXC_TFT_Line/182 MXC_TFT_Circle/180 MXC_TFT_Circle/180 MXC_TFT_Circle/180 MXC_TFT_Circle/180 
+  Calls: write_data/148 write_data/148 write_command/147 write_data/148 write_data/148 write_command/147 write_data/148 write_data/148 write_command/147 
+window/149 (window)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: hline/154 vline/155 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_ShowImageCameraRGB565/177 MXC_TFT_ShowImageCameraRGB565/177 fillrect/156 ShowImage/165 tft_printf_character/163 tft_printf_character/163 WindowMax/153 tft_character/162 
+  Calls: write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 
+write_data/148 (write_data)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_WriteReg/192 hline/154 hline/154 vline/155 vline/155 pixel/150 pixel/150 pixel/150 pixel/150 pixel/150 pixel/150 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_ShowImageCameraRGB565/177 MXC_TFT_ShowImageCameraRGB565/177 fillrect/156 fillrect/156 MXC_TFT_SetRotation/168 MXC_TFT_SetRotation/168 MXC_TFT_SetRotation/168 MXC_TFT_SetRotation/168 MXC_TFT_SetRotation/168 displayInit/166 displayInit/166 displayInit/166 displayInit/166 displayInit/166 displayInit/166 ShowImage/165 ShowImage/165 tft_printf_character/163 tft_printf_character/163 tft_printf_character/163 tft_printf_character/163 window/149 window/149 window/149 window/149 window/149 window/149 window/149 window/149 tft_character/162 tft_character/162 tft_character/162 tft_character/162 
+  Calls: TFT_SPI_Write/193 
+write_command/147 (write_command)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_WriteReg/192 hline/154 vline/155 pixel/150 pixel/150 pixel/150 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_ShowImageCameraRGB565/177 fillrect/156 MXC_TFT_SetRotation/168 displayInit/166 displayInit/166 displayInit/166 displayInit/166 displayInit/166 displayInit/166 displayInit/166 ShowImage/165 tft_printf_character/163 window/149 window/149 tft_character/162 
+  Calls: TFT_SPI_Write/193 
+pf_area/146 (pf_area)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) MXC_TFT_ResetCursor/184 (read) MXC_TFT_ResetCursor/184 (read) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (read) MXC_TFT_ConfigPrintf/187 (write) MXC_TFT_ConfigPrintf/187 (write) MXC_TFT_ConfigPrintf/187 (write) MXC_TFT_ConfigPrintf/187 (write) 
+  Availability: not-ready
+  Varpool flags:
+g_font/145 (g_font)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: columns/160 (read) rows/161 (read) tft_character/162 (read) tft_character/162 (read) tft_character/162 (read) tft_character/162 (read) tft_character/162 (read) tft_character/162 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) set_font/164 (write) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (read) MXC_TFT_PrintFont/188 (read) MXC_TFT_PrintFont/188 (read) MXC_TFT_Print/190 (read) 
+  Availability: not-ready
+  Varpool flags:
+g_background_color/144 (g_background_color)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: tft_character/162 (read) tft_character/162 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) MXC_TFT_SetBackGroundColor/169 (write) MXC_TFT_ClearScreen/173 (read) MXC_TFT_PrintFontColor/189 (write) 
+  Availability: not-ready
+  Varpool flags:
+g_foreground_color/143 (g_foreground_color)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: tft_character/162 (read) tft_character/162 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) MXC_TFT_SetForeGroundColor/170 (write) 
+  Availability: not-ready
+  Varpool flags:
+tft_rotation/142 (tft_rotation)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: MXC_TFT_SetRotation/168 (write) MXC_TFT_SetRotation/168 (read) MXC_TFT_ShowImageCameraRGB565/177 (read) MXC_TFT_ShowImageCameraRGB565/177 (read) MXC_TFT_WriteBufferRGB565/178 (read) MXC_TFT_WriteBufferRGB565/178 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+__disable_irq/28 (__disable_irq)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_WritePixel/175 MXC_TFT_FillRect/174 MXC_TFT_SetBackGroundColor/169 
+  Calls: 
+__enable_irq/27 (__enable_irq)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_WritePixel/175 MXC_TFT_FillRect/174 MXC_TFT_SetBackGroundColor/169 
+  Calls: 
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+__builtin_va_end/199 (__builtin_va_end)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TFT_Printf/186 
+  Calls: 
+vsnprintf/198 (vsnprintf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TFT_Printf/186 
+  Calls: 
+__builtin_va_start/197 (__builtin_va_start)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TFT_Printf/186 
+  Calls: 
+*.LC0/196 (*.LC0)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition artificial
+  References: 
+  Referring: MXC_TFT_PrintPalette/179 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+MXC_Delay/195 (MXC_Delay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: displayInit/166 displayInit/166 
+  Calls: 
+TFT_SPI_Init/194 (TFT_SPI_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_TFT_Init/167 
+  Calls: 
+TFT_SPI_Write/193 (TFT_SPI_Write)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: write_data/148 write_command/147 
+  Calls: 
+MXC_TFT_WriteReg/192 (MXC_TFT_WriteReg)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: write_data/148 write_command/147 
+MXC_TFT_ClearArea/191 (MXC_TFT_ClearArea)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_FillRect/174 
+MXC_TFT_Print/190 (MXC_TFT_Print)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_font/145 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_PrintFont/188 
+MXC_TFT_PrintFontColor/189 (MXC_TFT_PrintFontColor)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_background_color/144 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_PrintFont/188 MXC_TFT_SetForeGroundColor/170 
+MXC_TFT_PrintFont/188 (MXC_TFT_PrintFont)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: char_x/157 (write) g_font/145 (read) char_y/158 (read) char_y/158 (write) g_font/145 (read) char_y/158 (read) char_y/158 (write) char_x/157 (read) char_y/158 (read) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Print/190 MXC_TFT_PrintFontColor/189 
+  Calls: tft_character/162 height/152 locate/159 MXC_TFT_SetFont/185 
+MXC_TFT_ConfigPrintf/187 (MXC_TFT_ConfigPrintf)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: pf_area/146 (write) pf_area/146 (write) pf_area/146 (write) pf_area/146 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: locate/159 
+MXC_TFT_Printf/186 (MXC_TFT_Printf)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: pf_area/146 (read) char_x/157 (write) g_font/145 (read) char_y/158 (read) char_y/158 (write) pf_area/146 (read) g_font/145 (read) char_y/158 (read) pf_area/146 (read) char_y/158 (write) char_x/157 (read) char_y/158 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: tft_printf_character/163 __builtin_va_end/199 vsnprintf/198 __builtin_va_start/197 
+MXC_TFT_SetFont/185 (MXC_TFT_SetFont)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_PrintFont/188 
+  Calls: set_font/164 
+MXC_TFT_ResetCursor/184 (MXC_TFT_ResetCursor)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: pf_area/146 (read) char_x/157 (write) pf_area/146 (read) char_y/158 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TFT_Rectangle/183 (MXC_TFT_Rectangle)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: vline/155 vline/155 hline/154 hline/154 vline/155 vline/155 hline/154 hline/154 
+MXC_TFT_Line/182 (MXC_TFT_Line)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: pixel/150 pixel/150 pixel/150 pixel/150 hline/154 hline/154 vline/155 vline/155 
+MXC_TFT_FillCircle/181 (MXC_TFT_FillCircle)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: vline/155 vline/155 
+MXC_TFT_Circle/180 (MXC_TFT_Circle)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: pixel/150 pixel/150 pixel/150 pixel/150 
+MXC_TFT_PrintPalette/179 (MXC_TFT_PrintPalette)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: *.LC0/196 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_FillRect/174 
+MXC_TFT_WriteBufferRGB565/178 (MXC_TFT_WriteBufferRGB565)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: tft_rotation/142 (read) tft_rotation/142 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 window/149 
+MXC_TFT_ShowImageCameraRGB565/177 (MXC_TFT_ShowImageCameraRGB565)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: tft_rotation/142 (read) tft_rotation/142 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 window/149 
+MXC_TFT_ShowImage/176 (MXC_TFT_ShowImage)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ShowImage/165 
+MXC_TFT_WritePixel/175 (MXC_TFT_WritePixel)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: __enable_irq/27 fillrect/156 __disable_irq/28 
+MXC_TFT_FillRect/174 (MXC_TFT_FillRect)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_ClearArea/191 MXC_TFT_PrintPalette/179 
+  Calls: __enable_irq/27 fillrect/156 __disable_irq/28 
+MXC_TFT_ClearScreen/173 (MXC_TFT_ClearScreen)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_background_color/144 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_SetBackGroundColor/169 
+MXC_TFT_Backlight/172 (MXC_TFT_Backlight)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TFT_SetPalette/171 (MXC_TFT_SetPalette)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_TFT_SetForeGroundColor/170 (MXC_TFT_SetForeGroundColor)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_foreground_color/143 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_PrintFontColor/189 
+  Calls: 
+MXC_TFT_SetBackGroundColor/169 (MXC_TFT_SetBackGroundColor)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_background_color/144 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_ClearScreen/173 MXC_TFT_Init/167 
+  Calls: __enable_irq/27 fillrect/156 height/152 width/151 __disable_irq/28 
+MXC_TFT_SetRotation/168 (MXC_TFT_SetRotation)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: tft_rotation/142 (write) tft_rotation/142 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 
+MXC_TFT_Init/167 (MXC_TFT_Init)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_TFT_SetBackGroundColor/169 displayInit/166 TFT_SPI_Init/194 
+displayInit/166 (displayInit)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Init/167 
+  Calls: write_data/148 write_command/147 write_command/147 WindowMax/153 write_command/147 write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 write_data/148 write_command/147 MXC_Delay/195 write_command/147 MXC_Delay/195 write_command/147 
+ShowImage/165 (ShowImage)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_ShowImage/176 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 
+set_font/164 (set_font)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_font/145 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_SetFont/185 
+  Calls: 
+tft_printf_character/163 (tft_printf_character)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_font/145 (read) char_x/157 (read) pf_area/146 (read) g_font/145 (read) g_font/145 (read) g_font/145 (read) g_font/145 (read) char_x/157 (read) char_y/158 (read) g_font/145 (read) g_background_color/144 (read) g_background_color/144 (read) g_foreground_color/143 (read) g_foreground_color/143 (read) pf_area/146 (read) pf_area/146 (read) pf_area/146 (read) pf_area/146 (read) char_x/157 (read) char_x/157 (write) char_x/157 (read) char_x/157 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Printf/186 
+  Calls: window/149 write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 window/149 
+tft_character/162 (tft_character)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_font/145 (read) g_font/145 (read) g_font/145 (read) g_font/145 (read) char_x/157 (read) char_x/157 (write) char_y/158 (read) char_y/158 (write) g_font/145 (read) char_y/158 (read) char_y/158 (write) char_x/157 (read) char_y/158 (read) g_font/145 (read) g_background_color/144 (read) g_background_color/144 (read) g_foreground_color/143 (read) g_foreground_color/143 (read) char_x/157 (read) char_x/157 (write) char_x/157 (read) char_x/157 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_PrintFont/188 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 window/149 height/152 width/151 
+rows/161 (rows)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_font/145 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: height/152 
+columns/160 (columns)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_font/145 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: width/151 
+locate/159 (locate)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: char_x/157 (write) char_y/158 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_PrintFont/188 MXC_TFT_ConfigPrintf/187 
+  Calls: 
+char_y/158 (char_y)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: locate/159 (write) tft_character/162 (read) tft_character/162 (write) tft_character/162 (read) tft_character/162 (write) tft_character/162 (read) tft_printf_character/163 (read) MXC_TFT_ResetCursor/184 (write) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (write) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (write) MXC_TFT_Printf/186 (read) MXC_TFT_PrintFont/188 (read) MXC_TFT_PrintFont/188 (write) MXC_TFT_PrintFont/188 (read) MXC_TFT_PrintFont/188 (write) MXC_TFT_PrintFont/188 (read) 
+  Availability: not-ready
+  Varpool flags:
+char_x/157 (char_x)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: locate/159 (write) tft_character/162 (read) tft_character/162 (write) tft_character/162 (read) tft_character/162 (read) tft_character/162 (write) tft_character/162 (read) tft_character/162 (write) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (write) tft_printf_character/163 (read) tft_printf_character/163 (write) MXC_TFT_ResetCursor/184 (write) MXC_TFT_Printf/186 (write) MXC_TFT_Printf/186 (read) MXC_TFT_PrintFont/188 (write) MXC_TFT_PrintFont/188 (read) 
+  Availability: not-ready
+  Varpool flags:
+fillrect/156 (fillrect)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_WritePixel/175 MXC_TFT_FillRect/174 MXC_TFT_SetBackGroundColor/169 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 
+vline/155 (vline)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Line/182 MXC_TFT_Line/182 MXC_TFT_FillCircle/181 MXC_TFT_FillCircle/181 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 
+hline/154 (hline)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Rectangle/183 MXC_TFT_Line/182 MXC_TFT_Line/182 
+  Calls: WindowMax/153 write_data/148 write_data/148 write_command/147 window/149 
+WindowMax/153 (WindowMax)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: hline/154 vline/155 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_ShowImageCameraRGB565/177 fillrect/156 MXC_TFT_SetRotation/168 displayInit/166 ShowImage/165 tft_character/162 
+  Calls: window/149 height/152 width/151 
+height/152 (height)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_PrintFont/188 MXC_TFT_SetBackGroundColor/169 WindowMax/153 tft_character/162 rows/161 
+  Calls: 
+width/151 (width)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_SetBackGroundColor/169 WindowMax/153 tft_character/162 columns/160 
+  Calls: 
+pixel/150 (pixel)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_Line/182 MXC_TFT_Line/182 MXC_TFT_Line/182 MXC_TFT_Line/182 MXC_TFT_Circle/180 MXC_TFT_Circle/180 MXC_TFT_Circle/180 MXC_TFT_Circle/180 
+  Calls: write_data/148 write_data/148 write_command/147 write_data/148 write_data/148 write_command/147 write_data/148 write_data/148 write_command/147 
+window/149 (window)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: hline/154 vline/155 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_ShowImageCameraRGB565/177 MXC_TFT_ShowImageCameraRGB565/177 fillrect/156 ShowImage/165 tft_printf_character/163 tft_printf_character/163 WindowMax/153 tft_character/162 
+  Calls: write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 write_data/148 write_data/148 write_data/148 write_data/148 write_command/147 
+write_data/148 (write_data)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_WriteReg/192 hline/154 hline/154 vline/155 vline/155 pixel/150 pixel/150 pixel/150 pixel/150 pixel/150 pixel/150 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_ShowImageCameraRGB565/177 MXC_TFT_ShowImageCameraRGB565/177 fillrect/156 fillrect/156 MXC_TFT_SetRotation/168 MXC_TFT_SetRotation/168 MXC_TFT_SetRotation/168 MXC_TFT_SetRotation/168 MXC_TFT_SetRotation/168 displayInit/166 displayInit/166 displayInit/166 displayInit/166 displayInit/166 displayInit/166 ShowImage/165 ShowImage/165 tft_printf_character/163 tft_printf_character/163 tft_printf_character/163 tft_printf_character/163 window/149 window/149 window/149 window/149 window/149 window/149 window/149 window/149 tft_character/162 tft_character/162 tft_character/162 tft_character/162 
+  Calls: TFT_SPI_Write/193 
+write_command/147 (write_command)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_WriteReg/192 hline/154 vline/155 pixel/150 pixel/150 pixel/150 MXC_TFT_WriteBufferRGB565/178 MXC_TFT_ShowImageCameraRGB565/177 fillrect/156 MXC_TFT_SetRotation/168 displayInit/166 displayInit/166 displayInit/166 displayInit/166 displayInit/166 displayInit/166 displayInit/166 ShowImage/165 tft_printf_character/163 window/149 window/149 tft_character/162 
+  Calls: TFT_SPI_Write/193 
+pf_area/146 (pf_area)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) MXC_TFT_ResetCursor/184 (read) MXC_TFT_ResetCursor/184 (read) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (read) MXC_TFT_ConfigPrintf/187 (write) MXC_TFT_ConfigPrintf/187 (write) MXC_TFT_ConfigPrintf/187 (write) MXC_TFT_ConfigPrintf/187 (write) 
+  Availability: not-ready
+  Varpool flags:
+g_font/145 (g_font)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: columns/160 (read) rows/161 (read) tft_character/162 (read) tft_character/162 (read) tft_character/162 (read) tft_character/162 (read) tft_character/162 (read) tft_character/162 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) set_font/164 (write) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (read) MXC_TFT_PrintFont/188 (read) MXC_TFT_PrintFont/188 (read) MXC_TFT_Print/190 (read) 
+  Availability: not-ready
+  Varpool flags:
+g_background_color/144 (g_background_color)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: tft_character/162 (read) tft_character/162 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) MXC_TFT_SetBackGroundColor/169 (write) MXC_TFT_ClearScreen/173 (read) MXC_TFT_PrintFontColor/189 (write) 
+  Availability: not-ready
+  Varpool flags:
+g_foreground_color/143 (g_foreground_color)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: tft_character/162 (read) tft_character/162 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) MXC_TFT_SetForeGroundColor/170 (write) 
+  Availability: not-ready
+  Varpool flags:
+tft_rotation/142 (tft_rotation)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: MXC_TFT_SetRotation/168 (write) MXC_TFT_SetRotation/168 (read) MXC_TFT_ShowImageCameraRGB565/177 (read) MXC_TFT_ShowImageCameraRGB565/177 (read) MXC_TFT_WriteBufferRGB565/178 (read) MXC_TFT_WriteBufferRGB565/178 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+__disable_irq/28 (__disable_irq)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_WritePixel/175 MXC_TFT_FillRect/174 MXC_TFT_SetBackGroundColor/169 
+  Calls: 
+__enable_irq/27 (__enable_irq)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_TFT_WritePixel/175 MXC_TFT_FillRect/174 MXC_TFT_SetBackGroundColor/169 
+  Calls: 
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+__builtin_va_end/199 (__builtin_va_end)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: MXC_TFT_Printf/186 (69202656 (estimated locally),1.00 per call) 
+  Calls: 
+vsnprintf/198 (vsnprintf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: MXC_TFT_Printf/186 (69202656 (estimated locally),1.00 per call) 
+  Calls: 
+__builtin_va_start/197 (__builtin_va_start)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: MXC_TFT_Printf/186 (69202656 (estimated locally),1.00 per call) 
+  Calls: 
+*.LC0/196 (*.LC0)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly artificial
+  References: 
+  Referring: MXC_TFT_PrintPalette/179 (read) 
+  Availability: available
+  Varpool flags: initialized used-by-single-function read-only const-value-known
+MXC_Delay/195 (MXC_Delay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: displayInit/166 (1073741824 (estimated locally),1.00 per call) displayInit/166 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+TFT_SPI_Init/194 (TFT_SPI_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: MXC_TFT_Init/167 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+TFT_SPI_Write/193 (TFT_SPI_Write)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: write_data/148 (1073741824 (estimated locally),1.00 per call) write_command/147 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+MXC_TFT_WriteReg/192 (MXC_TFT_WriteReg)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: write_data/148 (1073741824 (estimated locally),1.00 per call) write_command/147 (1073741824 (estimated locally),1.00 per call) 
+MXC_TFT_ClearArea/191 (MXC_TFT_ClearArea)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_TFT_FillRect/174 (1073741824 (estimated locally),1.00 per call) 
+MXC_TFT_Print/190 (MXC_TFT_Print)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: g_font/145 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_TFT_PrintFont/188 (1073741824 (estimated locally),1.00 per call) 
+MXC_TFT_PrintFontColor/189 (MXC_TFT_PrintFontColor)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: g_background_color/144 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_TFT_PrintFont/188 (1073741824 (estimated locally),1.00 per call) MXC_TFT_SetForeGroundColor/170 (1073741824 (estimated locally),1.00 per call) 
+MXC_TFT_PrintFont/188 (MXC_TFT_PrintFont)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: char_x/157 (write) g_font/145 (read) char_y/158 (read) char_y/158 (write) char_y/158 (write) char_x/157 (read) char_y/158 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:118111598 (estimated locally) body
+  Called by: MXC_TFT_Print/190 (1073741824 (estimated locally),1.00 per call) MXC_TFT_PrintFontColor/189 (1073741824 (estimated locally),1.00 per call) 
+  Calls: tft_character/162 (467112051 (estimated locally),3.95 per call) height/152 (488518174 (estimated locally),4.14 per call) locate/159 (118111598 (estimated locally),1.00 per call) MXC_TFT_SetFont/185 (38976827 (estimated locally),0.33 per call) 
+MXC_TFT_ConfigPrintf/187 (MXC_TFT_ConfigPrintf)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: pf_area/146 (write) pf_area/146 (write) pf_area/146 (write) pf_area/146 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn
+  Called by: 
+  Calls: locate/159 (1073741824 (estimated locally),1.00 per call) 
+MXC_TFT_Printf/186 (MXC_TFT_Printf)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: pf_area/146 (read) char_x/157 (write) g_font/145 (read) char_y/158 (read) char_y/158 (write) pf_area/146 (read) pf_area/146 (read) char_y/158 (write) char_x/157 (read) char_y/158 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:69202656 (estimated locally) body
+  Called by: 
+  Calls: tft_printf_character/163 (491018742 (estimated locally),7.10 per call) __builtin_va_end/199 (69202656 (estimated locally),1.00 per call) vsnprintf/198 (69202656 (estimated locally),1.00 per call) __builtin_va_start/197 (69202656 (estimated locally),1.00 per call) 
+MXC_TFT_SetFont/185 (MXC_TFT_SetFont)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn
+  Called by: MXC_TFT_PrintFont/188 (38976827 (estimated locally),0.33 per call) 
+  Calls: set_font/164 (354334800 (estimated locally),0.33 per call) 
+MXC_TFT_ResetCursor/184 (MXC_TFT_ResetCursor)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: pf_area/146 (read) char_x/157 (write) pf_area/146 (read) char_y/158 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn
+  Called by: 
+  Calls: 
+MXC_TFT_Rectangle/183 (MXC_TFT_Rectangle)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: vline/155 (536870912 (estimated locally),0.50 per call) vline/155 (536870912 (estimated locally),0.50 per call) hline/154 (536870912 (estimated locally),0.50 per call) hline/154 (536870912 (estimated locally),0.50 per call) vline/155 (536870912 (estimated locally),0.50 per call) vline/155 (536870912 (estimated locally),0.50 per call) hline/154 (536870912 (estimated locally),0.50 per call) hline/154 (536870912 (estimated locally),0.50 per call) 
+MXC_TFT_Line/182 (MXC_TFT_Line)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:542293844 (estimated locally) body
+  Called by: 
+  Calls: pixel/150 (118111600 (estimated locally),0.22 per call) pixel/150 (955630224 (estimated locally),1.76 per call) pixel/150 (118111600 (estimated locally),0.22 per call) pixel/150 (955630224 (estimated locally),1.76 per call) hline/154 (60845370 (estimated locally),0.11 per call) hline/154 (60845370 (estimated locally),0.11 per call) vline/155 (92189955 (estimated locally),0.17 per call) vline/155 (92189955 (estimated locally),0.17 per call) 
+MXC_TFT_FillCircle/181 (MXC_TFT_FillCircle)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:118111600 (estimated locally) body
+  Called by: 
+  Calls: vline/155 (1073741824 (estimated locally),9.09 per call) vline/155 (1073741824 (estimated locally),9.09 per call) 
+MXC_TFT_Circle/180 (MXC_TFT_Circle)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:118111600 (estimated locally) body
+  Called by: 
+  Calls: pixel/150 (1073741824 (estimated locally),9.09 per call) pixel/150 (1073741824 (estimated locally),9.09 per call) pixel/150 (1073741824 (estimated locally),9.09 per call) pixel/150 (1073741824 (estimated locally),9.09 per call) 
+MXC_TFT_PrintPalette/179 (MXC_TFT_PrintPalette)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: *.LC0/196 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:10737416 (estimated locally) body
+  Called by: 
+  Calls: MXC_TFT_FillRect/174 (1063004408 (estimated locally),99.00 per call) 
+MXC_TFT_WriteBufferRGB565/178 (MXC_TFT_WriteBufferRGB565)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: tft_rotation/142 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:14598063 (estimated locally) body
+  Called by: 
+  Calls: WindowMax/153 (14598063 (estimated locally),1.00 per call) write_data/148 (955630224 (estimated locally),65.46 per call) write_data/148 (955630224 (estimated locally),65.46 per call) write_command/147 (14598063 (estimated locally),1.00 per call) window/149 (4780807 (estimated locally),0.33 per call) window/149 (9817256 (estimated locally),0.67 per call) 
+MXC_TFT_ShowImageCameraRGB565/177 (MXC_TFT_ShowImageCameraRGB565)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: tft_rotation/142 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:14598063 (estimated locally) body
+  Called by: 
+  Calls: WindowMax/153 (14598063 (estimated locally),1.00 per call) write_data/148 (955630224 (estimated locally),65.46 per call) write_data/148 (955630224 (estimated locally),65.46 per call) write_command/147 (14598063 (estimated locally),1.00 per call) window/149 (4780807 (estimated locally),0.33 per call) window/149 (9817256 (estimated locally),0.67 per call) 
+MXC_TFT_ShowImage/176 (MXC_TFT_ShowImage)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: ShowImage/165 (1073741824 (estimated locally),1.00 per call) 
+MXC_TFT_WritePixel/175 (MXC_TFT_WritePixel)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: fillrect/156 (1073741824 (estimated locally),1.00 per call) 
+MXC_TFT_FillRect/174 (MXC_TFT_FillRect)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: MXC_TFT_ClearArea/191 (1073741824 (estimated locally),1.00 per call) MXC_TFT_PrintPalette/179 (1063004408 (estimated locally),99.00 per call) 
+  Calls: fillrect/156 (1073741824 (estimated locally),1.00 per call) 
+MXC_TFT_ClearScreen/173 (MXC_TFT_ClearScreen)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: g_background_color/144 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_TFT_SetBackGroundColor/169 (1073741824 (estimated locally),1.00 per call) 
+MXC_TFT_Backlight/172 (MXC_TFT_Backlight)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn
+  Called by: 
+  Calls: 
+MXC_TFT_SetPalette/171 (MXC_TFT_SetPalette)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn
+  Called by: 
+  Calls: 
+MXC_TFT_SetForeGroundColor/170 (MXC_TFT_SetForeGroundColor)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: g_foreground_color/143 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn
+  Called by: MXC_TFT_PrintFontColor/189 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+MXC_TFT_SetBackGroundColor/169 (MXC_TFT_SetBackGroundColor)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: g_background_color/144 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: MXC_TFT_ClearScreen/173 (1073741824 (estimated locally),1.00 per call) MXC_TFT_Init/167 (1073741824 (estimated locally),1.00 per call) 
+  Calls: fillrect/156 (1073741824 (estimated locally),1.00 per call) height/152 (1073741824 (estimated locally),1.00 per call) width/151 (1073741824 (estimated locally),1.00 per call) 
+MXC_TFT_SetRotation/168 (MXC_TFT_SetRotation)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: tft_rotation/142 (write) tft_rotation/142 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741808 (estimated locally) body
+  Called by: 
+  Calls: WindowMax/153 (1073741824 (estimated locally),1.00 per call) write_data/148 (214748365 (estimated locally),0.20 per call) write_data/148 (214748365 (estimated locally),0.20 per call) write_data/148 (214748365 (estimated locally),0.20 per call) write_data/148 (214748365 (estimated locally),0.20 per call) write_data/148 (214748365 (estimated locally),0.20 per call) write_command/147 (1073741808 (estimated locally),1.00 per call) 
+MXC_TFT_Init/167 (MXC_TFT_Init)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_TFT_SetBackGroundColor/169 (1073741824 (estimated locally),1.00 per call) displayInit/166 (1073741824 (estimated locally),1.00 per call) TFT_SPI_Init/194 (1073741824 (estimated locally),1.00 per call) 
+displayInit/166 (displayInit)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local
+  Called by: MXC_TFT_Init/167 (1073741824 (estimated locally),1.00 per call) 
+  Calls: write_data/148 (1073741824 (estimated locally),1.00 per call) write_command/147 (1073741824 (estimated locally),1.00 per call) write_command/147 (1073741824 (estimated locally),1.00 per call) WindowMax/153 (1073741824 (estimated locally),1.00 per call) write_command/147 (1073741824 (estimated locally),1.00 per call) write_data/148 (1073741824 (estimated locally),1.00 per call) write_data/148 (1073741824 (estimated locally),1.00 per call) write_data/148 (1073741824 (estimated locally),1.00 per call) write_data/148 (1073741824 (estimated locally),1.00 per call) write_command/147 (1073741824 (estimated locally),1.00 per call) write_data/148 (1073741824 (estimated locally),1.00 per call) write_command/147 (1073741824 (estimated locally),1.00 per call) MXC_Delay/195 (1073741824 (estimated locally),1.00 per call) write_command/147 (1073741824 (estimated locally),1.00 per call) MXC_Delay/195 (1073741824 (estimated locally),1.00 per call) write_command/147 (1073741824 (estimated locally),1.00 per call) 
+ShowImage/165 (ShowImage)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:14598063 (estimated locally) body
+  Called by: MXC_TFT_ShowImage/176 (1073741824 (estimated locally),1.00 per call) 
+  Calls: WindowMax/153 (14598063 (estimated locally),1.00 per call) write_data/148 (955630224 (estimated locally),65.46 per call) write_data/148 (955630224 (estimated locally),65.46 per call) write_command/147 (14598063 (estimated locally),1.00 per call) window/149 (14598063 (estimated locally),1.00 per call) 
+set_font/164 (set_font)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: g_font/145 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn
+  Called by: MXC_TFT_SetFont/185 (354334800 (estimated locally),0.33 per call) 
+  Calls: 
+tft_printf_character/163 (tft_printf_character)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: g_font/145 (read) char_x/157 (read) pf_area/146 (read) char_y/158 (read) g_font/145 (read) g_background_color/144 (read) g_background_color/144 (read) g_foreground_color/143 (read) g_foreground_color/143 (read) pf_area/146 (read) pf_area/146 (read) pf_area/146 (read) pf_area/146 (read) char_x/157 (read) char_x/157 (write) char_x/157 (read) char_x/157 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:45250158 (estimated locally) body
+  Called by: MXC_TFT_Printf/186 (491018742 (estimated locally),7.10 per call) 
+  Calls: window/149 (14598063 (estimated locally),0.32 per call) write_data/148 (477815112 (estimated locally),10.56 per call) write_data/148 (477815112 (estimated locally),10.56 per call) write_data/148 (477815112 (estimated locally),10.56 per call) write_data/148 (477815112 (estimated locally),10.56 per call) write_command/147 (14598063 (estimated locally),0.32 per call) window/149 (14598063 (estimated locally),0.32 per call) 
+tft_character/162 (tft_character)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: g_font/145 (read) char_x/157 (read) char_x/157 (write) char_y/158 (read) char_y/158 (write) char_y/158 (write) char_x/157 (read) char_y/158 (read) g_font/145 (read) g_background_color/144 (read) g_background_color/144 (read) g_foreground_color/143 (read) g_foreground_color/143 (read) char_x/157 (read) char_x/157 (write) char_x/157 (read) char_x/157 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:22118277 (estimated locally) body
+  Called by: MXC_TFT_PrintFont/188 (467112051 (estimated locally),3.95 per call) 
+  Calls: WindowMax/153 (14598063 (estimated locally),0.66 per call) write_data/148 (477815112 (estimated locally),21.60 per call) write_data/148 (477815112 (estimated locally),21.60 per call) write_data/148 (477815112 (estimated locally),21.60 per call) write_data/148 (477815112 (estimated locally),21.60 per call) write_command/147 (14598063 (estimated locally),0.66 per call) window/149 (14598063 (estimated locally),0.66 per call) height/152 (7299031 (estimated locally),0.33 per call) width/151 (14598063 (estimated locally),0.66 per call) 
+rows/161 (rows)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: g_font/145 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn
+  Called by: 
+  Calls: height/152 (1073741824 (estimated locally),1.00 per call) 
+columns/160 (columns)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: g_font/145 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn
+  Called by: 
+  Calls: width/151 (1073741824 (estimated locally),1.00 per call) 
+locate/159 (locate)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: char_x/157 (write) char_y/158 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn
+  Called by: MXC_TFT_PrintFont/188 (118111598 (estimated locally),1.00 per call) MXC_TFT_ConfigPrintf/187 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+char_y/158 (char_y)
+  Type: variable definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: MXC_TFT_ResetCursor/184 (write) tft_printf_character/163 (read) tft_character/162 (read) tft_character/162 (write) tft_character/162 (write) MXC_TFT_Printf/186 (read) locate/159 (write) tft_character/162 (read) MXC_TFT_Printf/186 (write) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (write) MXC_TFT_PrintFont/188 (read) MXC_TFT_PrintFont/188 (write) MXC_TFT_PrintFont/188 (write) MXC_TFT_PrintFont/188 (read) 
+  Availability: available
+  Varpool flags:
+char_x/157 (char_x)
+  Type: variable definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: MXC_TFT_ResetCursor/184 (write) MXC_TFT_Printf/186 (write) locate/159 (write) tft_character/162 (write) tft_character/162 (read) tft_printf_character/163 (write) tft_printf_character/163 (read) MXC_TFT_Printf/186 (read) tft_character/162 (write) tft_character/162 (read) tft_character/162 (read) tft_character/162 (write) tft_character/162 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (write) MXC_TFT_PrintFont/188 (write) MXC_TFT_PrintFont/188 (read) 
+  Availability: available
+  Varpool flags:
+fillrect/156 (fillrect)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:118111600 (estimated locally) body local
+  Called by: MXC_TFT_WritePixel/175 (1073741824 (estimated locally),1.00 per call) MXC_TFT_FillRect/174 (1073741824 (estimated locally),1.00 per call) MXC_TFT_SetBackGroundColor/169 (1073741824 (estimated locally),1.00 per call) 
+  Calls: WindowMax/153 (118111600 (estimated locally),1.00 per call) write_data/148 (955630224 (estimated locally),8.09 per call) write_data/148 (955630224 (estimated locally),8.09 per call) write_command/147 (118111600 (estimated locally),1.00 per call) window/149 (118111600 (estimated locally),1.00 per call) 
+vline/155 (vline)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:118111600 (estimated locally) body local
+  Called by: MXC_TFT_Rectangle/183 (536870912 (estimated locally),0.50 per call) MXC_TFT_Rectangle/183 (536870912 (estimated locally),0.50 per call) MXC_TFT_Rectangle/183 (536870912 (estimated locally),0.50 per call) MXC_TFT_Rectangle/183 (536870912 (estimated locally),0.50 per call) MXC_TFT_Line/182 (92189955 (estimated locally),0.17 per call) MXC_TFT_Line/182 (92189955 (estimated locally),0.17 per call) MXC_TFT_FillCircle/181 (1073741824 (estimated locally),9.09 per call) MXC_TFT_FillCircle/181 (1073741824 (estimated locally),9.09 per call) 
+  Calls: WindowMax/153 (118111600 (estimated locally),1.00 per call) write_data/148 (955630224 (estimated locally),8.09 per call) write_data/148 (955630224 (estimated locally),8.09 per call) write_command/147 (118111600 (estimated locally),1.00 per call) window/149 (118111600 (estimated locally),1.00 per call) 
+hline/154 (hline)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:118111600 (estimated locally) body local
+  Called by: MXC_TFT_Rectangle/183 (536870912 (estimated locally),0.50 per call) MXC_TFT_Rectangle/183 (536870912 (estimated locally),0.50 per call) MXC_TFT_Rectangle/183 (536870912 (estimated locally),0.50 per call) MXC_TFT_Rectangle/183 (536870912 (estimated locally),0.50 per call) MXC_TFT_Line/182 (60845370 (estimated locally),0.11 per call) MXC_TFT_Line/182 (60845370 (estimated locally),0.11 per call) 
+  Calls: WindowMax/153 (118111600 (estimated locally),1.00 per call) write_data/148 (955630224 (estimated locally),8.09 per call) write_data/148 (955630224 (estimated locally),8.09 per call) write_command/147 (118111600 (estimated locally),1.00 per call) window/149 (118111600 (estimated locally),1.00 per call) 
+WindowMax/153 (WindowMax)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local
+  Called by: MXC_TFT_WriteBufferRGB565/178 (14598063 (estimated locally),1.00 per call) MXC_TFT_ShowImageCameraRGB565/177 (14598063 (estimated locally),1.00 per call) MXC_TFT_SetRotation/168 (1073741824 (estimated locally),1.00 per call) ShowImage/165 (14598063 (estimated locally),1.00 per call) tft_character/162 (14598063 (estimated locally),0.66 per call) displayInit/166 (1073741824 (estimated locally),1.00 per call) hline/154 (118111600 (estimated locally),1.00 per call) vline/155 (118111600 (estimated locally),1.00 per call) fillrect/156 (118111600 (estimated locally),1.00 per call) 
+  Calls: window/149 (1073741824 (estimated locally),1.00 per call) height/152 (1073741824 (estimated locally),1.00 per call) width/151 (1073741824 (estimated locally),1.00 per call) 
+height/152 (height)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local nonfreeing_fn
+  Called by: MXC_TFT_PrintFont/188 (488518174 (estimated locally),4.14 per call) MXC_TFT_SetBackGroundColor/169 (1073741824 (estimated locally),1.00 per call) tft_character/162 (7299031 (estimated locally),0.33 per call) rows/161 (1073741824 (estimated locally),1.00 per call) WindowMax/153 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+width/151 (width)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local nonfreeing_fn
+  Called by: MXC_TFT_SetBackGroundColor/169 (1073741824 (estimated locally),1.00 per call) tft_character/162 (14598063 (estimated locally),0.66 per call) columns/160 (1073741824 (estimated locally),1.00 per call) WindowMax/153 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+pixel/150 (pixel)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local
+  Called by: MXC_TFT_Line/182 (118111600 (estimated locally),0.22 per call) MXC_TFT_Line/182 (955630224 (estimated locally),1.76 per call) MXC_TFT_Line/182 (118111600 (estimated locally),0.22 per call) MXC_TFT_Line/182 (955630224 (estimated locally),1.76 per call) MXC_TFT_Circle/180 (1073741824 (estimated locally),9.09 per call) MXC_TFT_Circle/180 (1073741824 (estimated locally),9.09 per call) MXC_TFT_Circle/180 (1073741824 (estimated locally),9.09 per call) MXC_TFT_Circle/180 (1073741824 (estimated locally),9.09 per call) 
+  Calls: write_data/148 (1073741824 (estimated locally),1.00 per call) write_data/148 (1073741824 (estimated locally),1.00 per call) write_command/147 (1073741824 (estimated locally),1.00 per call) write_data/148 (1073741824 (estimated locally),1.00 per call) write_data/148 (1073741824 (estimated locally),1.00 per call) write_command/147 (1073741824 (estimated locally),1.00 per call) write_data/148 (1073741824 (estimated locally),1.00 per call) write_data/148 (1073741824 (estimated locally),1.00 per call) write_command/147 (1073741824 (estimated locally),1.00 per call) 
+window/149 (window)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local
+  Called by: MXC_TFT_WriteBufferRGB565/178 (4780807 (estimated locally),0.33 per call) MXC_TFT_WriteBufferRGB565/178 (9817256 (estimated locally),0.67 per call) MXC_TFT_ShowImageCameraRGB565/177 (4780807 (estimated locally),0.33 per call) MXC_TFT_ShowImageCameraRGB565/177 (9817256 (estimated locally),0.67 per call) ShowImage/165 (14598063 (estimated locally),1.00 per call) tft_printf_character/163 (14598063 (estimated locally),0.32 per call) tft_printf_character/163 (14598063 (estimated locally),0.32 per call) tft_character/162 (14598063 (estimated locally),0.66 per call) hline/154 (118111600 (estimated locally),1.00 per call) vline/155 (118111600 (estimated locally),1.00 per call) fillrect/156 (118111600 (estimated locally),1.00 per call) WindowMax/153 (1073741824 (estimated locally),1.00 per call) 
+  Calls: write_data/148 (1073741824 (estimated locally),1.00 per call) write_data/148 (1073741824 (estimated locally),1.00 per call) write_data/148 (1073741824 (estimated locally),1.00 per call) write_data/148 (1073741824 (estimated locally),1.00 per call) write_command/147 (1073741824 (estimated locally),1.00 per call) write_data/148 (1073741824 (estimated locally),1.00 per call) write_data/148 (1073741824 (estimated locally),1.00 per call) write_data/148 (1073741824 (estimated locally),1.00 per call) write_data/148 (1073741824 (estimated locally),1.00 per call) write_command/147 (1073741824 (estimated locally),1.00 per call) 
+write_data/148 (write_data)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local
+  Called by: MXC_TFT_WriteReg/192 (1073741824 (estimated locally),1.00 per call) MXC_TFT_WriteBufferRGB565/178 (955630224 (estimated locally),65.46 per call) MXC_TFT_WriteBufferRGB565/178 (955630224 (estimated locally),65.46 per call) MXC_TFT_ShowImageCameraRGB565/177 (955630224 (estimated locally),65.46 per call) MXC_TFT_ShowImageCameraRGB565/177 (955630224 (estimated locally),65.46 per call) MXC_TFT_SetRotation/168 (214748365 (estimated locally),0.20 per call) MXC_TFT_SetRotation/168 (214748365 (estimated locally),0.20 per call) MXC_TFT_SetRotation/168 (214748365 (estimated locally),0.20 per call) MXC_TFT_SetRotation/168 (214748365 (estimated locally),0.20 per call) MXC_TFT_SetRotation/168 (214748365 (estimated locally),0.20 per call) ShowImage/165 (955630224 (estimated locally),65.46 per call) ShowImage/165 (955630224 (estimated locally),65.46 per call) tft_printf_character/163 (477815112 (estimated locally),10.56 per call) tft_printf_character/163 (477815112 (estimated locally),10.56 per call) tft_printf_character/163 (477815112 (estimated locally),10.56 per call) tft_printf_character/163 (477815112 (estimated locally),10.56 per call) tft_character/162 (477815112 (estimated locally),21.60 per call) tft_character/162 (477815112 (estimated locally),21.60 per call) tft_character/162 (477815112 (estimated locally),21.60 per call) tft_character/162 (477815112 (estimated locally),21.60 per call) displayInit/166 (1073741824 (estimated locally),1.00 per call) displayInit/166 (1073741824 (estimated locally),1.00 per call) displayInit/166 (1073741824 (estimated locally),1.00 per call) displayInit/166 (1073741824 (estimated locally),1.00 per call) displayInit/166 (1073741824 (estimated locally),1.00 per call) displayInit/166 (1073741824 (estimated locally),1.00 per call) hline/154 (955630224 (estimated locally),8.09 per call) hline/154 (955630224 (estimated locally),8.09 per call) vline/155 (955630224 (estimated locally),8.09 per call) vline/155 (955630224 (estimated locally),8.09 per call) pixel/150 (1073741824 (estimated locally),1.00 per call) pixel/150 (1073741824 (estimated locally),1.00 per call) pixel/150 (1073741824 (estimated locally),1.00 per call) pixel/150 (1073741824 (estimated locally),1.00 per call) pixel/150 (1073741824 (estimated locally),1.00 per call) pixel/150 (1073741824 (estimated locally),1.00 per call) fillrect/156 (955630224 (estimated locally),8.09 per call) fillrect/156 (955630224 (estimated locally),8.09 per call) window/149 (1073741824 (estimated locally),1.00 per call) window/149 (1073741824 (estimated locally),1.00 per call) window/149 (1073741824 (estimated locally),1.00 per call) window/149 (1073741824 (estimated locally),1.00 per call) window/149 (1073741824 (estimated locally),1.00 per call) window/149 (1073741824 (estimated locally),1.00 per call) window/149 (1073741824 (estimated locally),1.00 per call) window/149 (1073741824 (estimated locally),1.00 per call) 
+  Calls: TFT_SPI_Write/193 (1073741824 (estimated locally),1.00 per call) 
+write_command/147 (write_command)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local
+  Called by: MXC_TFT_WriteReg/192 (1073741824 (estimated locally),1.00 per call) MXC_TFT_WriteBufferRGB565/178 (14598063 (estimated locally),1.00 per call) MXC_TFT_ShowImageCameraRGB565/177 (14598063 (estimated locally),1.00 per call) MXC_TFT_SetRotation/168 (1073741808 (estimated locally),1.00 per call) ShowImage/165 (14598063 (estimated locally),1.00 per call) tft_printf_character/163 (14598063 (estimated locally),0.32 per call) tft_character/162 (14598063 (estimated locally),0.66 per call) displayInit/166 (1073741824 (estimated locally),1.00 per call) displayInit/166 (1073741824 (estimated locally),1.00 per call) displayInit/166 (1073741824 (estimated locally),1.00 per call) displayInit/166 (1073741824 (estimated locally),1.00 per call) displayInit/166 (1073741824 (estimated locally),1.00 per call) displayInit/166 (1073741824 (estimated locally),1.00 per call) displayInit/166 (1073741824 (estimated locally),1.00 per call) hline/154 (118111600 (estimated locally),1.00 per call) vline/155 (118111600 (estimated locally),1.00 per call) pixel/150 (1073741824 (estimated locally),1.00 per call) pixel/150 (1073741824 (estimated locally),1.00 per call) pixel/150 (1073741824 (estimated locally),1.00 per call) fillrect/156 (118111600 (estimated locally),1.00 per call) window/149 (1073741824 (estimated locally),1.00 per call) window/149 (1073741824 (estimated locally),1.00 per call) 
+  Calls: TFT_SPI_Write/193 (1073741824 (estimated locally),1.00 per call) 
+pf_area/146 (pf_area)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: tft_printf_character/163 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) MXC_TFT_ResetCursor/184 (read) MXC_TFT_ResetCursor/184 (read) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (read) MXC_TFT_Printf/186 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) MXC_TFT_ConfigPrintf/187 (write) MXC_TFT_ConfigPrintf/187 (write) MXC_TFT_ConfigPrintf/187 (write) MXC_TFT_ConfigPrintf/187 (write) 
+  Availability: available
+  Varpool flags:
+g_font/145 (g_font)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: MXC_TFT_Printf/186 (read) MXC_TFT_PrintFont/188 (read) tft_character/162 (read) tft_character/162 (read) tft_printf_character/163 (read) tft_printf_character/163 (read) set_font/164 (write) columns/160 (read) rows/161 (read) MXC_TFT_Print/190 (read) 
+  Availability: available
+  Varpool flags:
+g_background_color/144 (g_background_color)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: tft_printf_character/163 (read) MXC_TFT_SetBackGroundColor/169 (write) tft_character/162 (read) MXC_TFT_ClearScreen/173 (read) tft_character/162 (read) tft_printf_character/163 (read) MXC_TFT_PrintFontColor/189 (write) 
+  Availability: available
+  Varpool flags:
+g_foreground_color/143 (g_foreground_color)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: tft_printf_character/163 (read) tft_character/162 (read) tft_character/162 (read) tft_printf_character/163 (read) MXC_TFT_SetForeGroundColor/170 (write) 
+  Availability: available
+  Varpool flags:
+tft_rotation/142 (tft_rotation)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: MXC_TFT_SetRotation/168 (write) MXC_TFT_SetRotation/168 (read) MXC_TFT_ShowImageCameraRGB565/177 (read) MXC_TFT_WriteBufferRGB565/178 (read) 
+  Availability: available
+  Varpool flags: initialized
+Trivially needed variables: *.LC0/196 char_y/158 char_x/157 pf_area/146 g_font/145 g_background_color/144 g_foreground_color/143 tft_rotation/142
+Removing variables:
+
+Final Symbol table:
+
+__builtin_va_end/199 (__builtin_va_end)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+vsnprintf/198 (vsnprintf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+__builtin_va_start/197 (__builtin_va_start)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+*.LC0/196 (*.LC0)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written artificial
+  Aux: @0000000000000001
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized used-by-single-function read-only const-value-known
+MXC_Delay/195 (MXC_Delay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+TFT_SPI_Init/194 (TFT_SPI_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+TFT_SPI_Write/193 (TFT_SPI_Write)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_TFT_WriteReg/192 (MXC_TFT_WriteReg)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_WriteReg (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+MXC_TFT_ClearArea/191 (MXC_TFT_ClearArea)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_ClearArea (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+MXC_TFT_Print/190 (MXC_TFT_Print)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_Print (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+MXC_TFT_PrintFontColor/189 (MXC_TFT_PrintFontColor)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_PrintFontColor (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+MXC_TFT_PrintFont/188 (MXC_TFT_PrintFont)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_PrintFont (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:118111598 (estimated locally)
+  Called by: 
+  Calls: 
+MXC_TFT_ConfigPrintf/187 (MXC_TFT_ConfigPrintf)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_ConfigPrintf (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn
+  Called by: 
+  Calls: 
+MXC_TFT_Printf/186 (MXC_TFT_Printf)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_Printf (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:69202656 (estimated locally)
+  Called by: 
+  Calls: 
+MXC_TFT_SetFont/185 (MXC_TFT_SetFont)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_SetFont (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn
+  Called by: 
+  Calls: 
+MXC_TFT_ResetCursor/184 (MXC_TFT_ResetCursor)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_ResetCursor (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn
+  Called by: 
+  Calls: 
+MXC_TFT_Rectangle/183 (MXC_TFT_Rectangle)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_Rectangle (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+MXC_TFT_Line/182 (MXC_TFT_Line)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_Line (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:542293844 (estimated locally)
+  Called by: 
+  Calls: 
+MXC_TFT_FillCircle/181 (MXC_TFT_FillCircle)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_FillCircle (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:118111600 (estimated locally)
+  Called by: 
+  Calls: 
+MXC_TFT_Circle/180 (MXC_TFT_Circle)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_Circle (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:118111600 (estimated locally)
+  Called by: 
+  Calls: 
+MXC_TFT_PrintPalette/179 (MXC_TFT_PrintPalette)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_PrintPalette (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:10737416 (estimated locally)
+  Called by: 
+  Calls: 
+MXC_TFT_WriteBufferRGB565/178 (MXC_TFT_WriteBufferRGB565)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_WriteBufferRGB565 (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:14598063 (estimated locally)
+  Called by: 
+  Calls: 
+MXC_TFT_ShowImageCameraRGB565/177 (MXC_TFT_ShowImageCameraRGB565)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_ShowImageCameraRGB565 (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:14598063 (estimated locally)
+  Called by: 
+  Calls: 
+MXC_TFT_ShowImage/176 (MXC_TFT_ShowImage)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_ShowImage (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+MXC_TFT_WritePixel/175 (MXC_TFT_WritePixel)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_WritePixel (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+MXC_TFT_FillRect/174 (MXC_TFT_FillRect)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_FillRect (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+MXC_TFT_ClearScreen/173 (MXC_TFT_ClearScreen)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_ClearScreen (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+MXC_TFT_Backlight/172 (MXC_TFT_Backlight)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_Backlight (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn
+  Called by: 
+  Calls: 
+MXC_TFT_SetPalette/171 (MXC_TFT_SetPalette)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_SetPalette (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn
+  Called by: 
+  Calls: 
+MXC_TFT_SetForeGroundColor/170 (MXC_TFT_SetForeGroundColor)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_SetForeGroundColor (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn
+  Called by: 
+  Calls: 
+MXC_TFT_SetBackGroundColor/169 (MXC_TFT_SetBackGroundColor)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_SetBackGroundColor (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+MXC_TFT_SetRotation/168 (MXC_TFT_SetRotation)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_SetRotation (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741808 (estimated locally)
+  Called by: 
+  Calls: 
+MXC_TFT_Init/167 (MXC_TFT_Init)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_TFT_Init (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+displayInit/166 (displayInit)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.displayInit (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) local
+  Called by: 
+  Calls: 
+ShowImage/165 (ShowImage)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.ShowImage (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:14598063 (estimated locally)
+  Called by: 
+  Calls: 
+set_font/164 (set_font)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.set_font (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn
+  Called by: 
+  Calls: 
+tft_printf_character/163 (tft_printf_character)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.tft_printf_character (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:45250158 (estimated locally)
+  Called by: 
+  Calls: 
+tft_character/162 (tft_character)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.tft_character (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:22118277 (estimated locally)
+  Called by: 
+  Calls: 
+rows/161 (rows)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.rows (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn
+  Called by: 
+  Calls: 
+columns/160 (columns)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.columns (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn
+  Called by: 
+  Calls: 
+locate/159 (locate)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.locate (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn
+  Called by: 
+  Calls: 
+char_y/158 (char_y)
+  Type: variable definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.bss.char_y (implicit_section)
+  Aux: @000001f763028480
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:
+char_x/157 (char_x)
+  Type: variable definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.bss.char_x (implicit_section)
+  Aux: @000001f762f58500
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:
+fillrect/156 (fillrect)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.fillrect (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:118111600 (estimated locally) local
+  Called by: 
+  Calls: 
+vline/155 (vline)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.vline (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:118111600 (estimated locally) local
+  Called by: 
+  Calls: 
+hline/154 (hline)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.hline (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:118111600 (estimated locally) local
+  Called by: 
+  Calls: 
+WindowMax/153 (WindowMax)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.WindowMax (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) local
+  Called by: 
+  Calls: 
+height/152 (height)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.height (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) local nonfreeing_fn
+  Called by: 
+  Calls: 
+width/151 (width)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.width (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) local nonfreeing_fn
+  Called by: 
+  Calls: 
+pixel/150 (pixel)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.pixel (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) local
+  Called by: 
+  Calls: 
+window/149 (window)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.window (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) local
+  Called by: 
+  Calls: 
+write_data/148 (write_data)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.write_data (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) local
+  Called by: 
+  Calls: 
+write_command/147 (write_command)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.write_command (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) local
+  Called by: 
+  Calls: 
+pf_area/146 (pf_area)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.bss.pf_area (implicit_section)
+  Aux: @000001f762f58480
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:
+g_font/145 (g_font)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.bss.g_font (implicit_section)
+  Aux: @000001f762f4e180
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:
+g_background_color/144 (g_background_color)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.bss.g_background_color (implicit_section)
+  Aux: @000001f762f4e100
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:
+g_foreground_color/143 (g_foreground_color)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.bss.g_foreground_color (implicit_section)
+  Aux: @000001f762f4e080
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:
+tft_rotation/142 (tft_rotation)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.bss.tft_rotation (implicit_section)
+  Aux: @000001f762f4e000
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized

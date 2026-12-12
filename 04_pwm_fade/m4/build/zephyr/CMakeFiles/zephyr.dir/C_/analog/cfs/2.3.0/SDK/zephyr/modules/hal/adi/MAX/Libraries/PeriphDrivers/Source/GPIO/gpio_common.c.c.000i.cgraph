@@ -1,0 +1,1838 @@
+Trivially needed symbols: MXC_GPIO_Common_GetConfigLock/167 MXC_GPIO_Common_SetConfigLock/166 MXC_GPIO_Common_Handler/165 MXC_GPIO_Common_RegisterCallback/164 MXC_GPIO_Common_Init/163 cfg_lock/162 initialized/161 cbparam/160 callback/159
+
+
+Initial Symbol table:
+
+MXC_GPIO_ClearFlags/169 (MXC_GPIO_ClearFlags) @00000000056b1e38
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_GPIO_Common_Handler/165 
+  Calls: 
+MXC_GPIO_GetFlags/168 (MXC_GPIO_GetFlags) @00000000056b1d20
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_GPIO_Common_Handler/165 
+  Calls: 
+MXC_GPIO_Common_GetConfigLock/167 (MXC_GPIO_Common_GetConfigLock) @00000000056b1c08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0000000001d89da0
+  References: cfg_lock/162 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_GPIO_Common_SetConfigLock/166 (MXC_GPIO_Common_SetConfigLock) @00000000056b1af0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000056b1c08
+  References: cfg_lock/162 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_GPIO_Common_Handler/165 (MXC_GPIO_Common_Handler) @00000000056b19d8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000056b1af0
+  References: callback/159 (read) callback/159 (read) cbparam/160 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_GPIO_ClearFlags/169 MXC_GPIO_GetFlags/168 
+   Indirect callnum speculative call targets: 0
+MXC_GPIO_Common_RegisterCallback/164 (MXC_GPIO_Common_RegisterCallback) @00000000056b18c0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000056b19d8
+  References: callback/159 (write) cbparam/160 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_GPIO_Common_Init/163 (MXC_GPIO_Common_Init) @00000000056b17a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000056b18c0
+  References: initialized/161 (read) callback/159 (write) initialized/161 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+cfg_lock/162 (cfg_lock) @0000000005705200
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @00000000056b17a8
+  References: 
+  Referring: MXC_GPIO_Common_SetConfigLock/166 (write) MXC_GPIO_Common_GetConfigLock/167 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+initialized/161 (initialized) @0000000005705180
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0000000005705200
+  References: 
+  Referring: MXC_GPIO_Common_Init/163 (read) MXC_GPIO_Common_Init/163 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+cbparam/160 (cbparam) @0000000005705100
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0000000005705180
+  References: 
+  Referring: MXC_GPIO_Common_RegisterCallback/164 (write) MXC_GPIO_Common_Handler/165 (read) 
+  Availability: not-ready
+  Varpool flags:
+callback/159 (callback) @0000000005705080
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0000000005705100
+  References: 
+  Referring: MXC_GPIO_Common_Init/163 (write) MXC_GPIO_Common_RegisterCallback/164 (write) MXC_GPIO_Common_Handler/165 (read) MXC_GPIO_Common_Handler/165 (read) 
+  Availability: not-ready
+  Varpool flags:
+ITM_CheckChar/158 (ITM_CheckChar) @00000000056b1690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_ReceiveChar/157 (ITM_ReceiveChar) @00000000056b1578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_SendChar/156 (ITM_SendChar) @00000000056b1460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SysTick_Config/155 (SysTick_Config) @00000000056b1348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SCB_GetFPUType/154 (SCB_GetFPUType) @00000000056b1230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Load/153 (ARM_MPU_Load) @00000000056b1118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_OrderedMemcpy/152 (ARM_MPU_OrderedMemcpy) @00000000056b1000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegionEx/151 (ARM_MPU_SetRegionEx) @0000000005698e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegion/150 (ARM_MPU_SetRegion) @0000000005698d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_ClrRegion/149 (ARM_MPU_ClrRegion) @0000000005698c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Disable/148 (ARM_MPU_Disable) @0000000005698af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Enable/147 (ARM_MPU_Enable) @00000000056989d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SystemReset/146 (__NVIC_SystemReset) @00000000056988c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetVector/145 (__NVIC_GetVector) @00000000056987a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetVector/144 (__NVIC_SetVector) @0000000005698690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_DecodePriority/143 (NVIC_DecodePriority) @0000000005698578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_EncodePriority/142 (NVIC_EncodePriority) @0000000005698460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriority/141 (__NVIC_GetPriority) @0000000005698348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriority/140 (__NVIC_SetPriority) @0000000005698230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetActive/139 (__NVIC_GetActive) @0000000005698118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_ClearPendingIRQ/138 (__NVIC_ClearPendingIRQ) @0000000005698000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPendingIRQ/137 (__NVIC_SetPendingIRQ) @0000000005630e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPendingIRQ/136 (__NVIC_GetPendingIRQ) @0000000005630d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_DisableIRQ/135 (__NVIC_DisableIRQ) @0000000005630c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetEnableIRQ/134 (__NVIC_GetEnableIRQ) @0000000005630af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_EnableIRQ/133 (__NVIC_EnableIRQ) @00000000056309d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriorityGrouping/132 (__NVIC_GetPriorityGrouping) @00000000056308c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriorityGrouping/131 (__NVIC_SetPriorityGrouping) @00000000056307a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FAULTMASK/130 (__set_FAULTMASK) @0000000005630690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FAULTMASK/129 (__get_FAULTMASK) @0000000005630578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI_MAX/128 (__set_BASEPRI_MAX) @0000000005630460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI/127 (__set_BASEPRI) @0000000005630348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_BASEPRI/126 (__get_BASEPRI) @0000000005630230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PRIMASK/125 (__set_PRIMASK) @0000000005630118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PRIMASK/124 (__get_PRIMASK) @0000000005630000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_MSP/123 (__set_MSP) @0000000005620e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_MSP/122 (__get_MSP) @0000000005620d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PSP/121 (__set_PSP) @0000000005620c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PSP/120 (__get_PSP) @0000000005620af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_xPSR/119 (__get_xPSR) @00000000056209d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_APSR/118 (__get_APSR) @00000000056208c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_IPSR/117 (__get_IPSR) @00000000056207a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_CONTROL/116 (__set_CONTROL) @0000000005620690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_CONTROL/115 (__get_CONTROL) @0000000005620578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMMLA/114 (__SMMLA) @0000000005620460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTAB16_RORn/113 (__SXTAB16_RORn) @0000000005620348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTB16_RORn/112 (__SXTB16_RORn) @0000000005620230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FPSCR/111 (__set_FPSCR) @0000000005620118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FPSCR/110 (__get_FPSCR) @0000000005620000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_fault_irq/109 (__disable_fault_irq) @0000000005611e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__enable_fault_irq/108 (__enable_fault_irq) @0000000005611d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_irq/107 (__disable_irq) @0000000005611c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__enable_irq/106 (__enable_irq) @0000000005611af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRT/105 (__STRT) @00000000056119d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRHT/104 (__STRHT) @00000000056118c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRBT/103 (__STRBT) @00000000056117a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRT/102 (__LDRT) @0000000005611690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRHT/101 (__LDRHT) @0000000005611578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRBT/100 (__LDRBT) @0000000005611460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RRX/99 (__RRX) @0000000005611348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXW/98 (__STREXW) @0000000005611230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXW/97 (__LDREXW) @0000000005611118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXH/96 (__STREXH) @0000000005611000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXH/95 (__LDREXH) @0000000005600e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXB/94 (__STREXB) @0000000005600d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXB/93 (__LDREXB) @0000000005600c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLREX/92 (__CLREX) @0000000005600af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLZ/91 (__CLZ) @00000000056009d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RBIT/90 (__RBIT) @00000000056008c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ROR/89 (__ROR) @00000000056007a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REVSH/88 (__REVSH) @0000000005600690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV16/87 (__REV16) @0000000005600578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV/86 (__REV) @0000000005600460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DMB/85 (__DMB) @0000000005600348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DSB/84 (__DSB) @0000000005600230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ISB/83 (__ISB) @0000000005600118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlawt/82 (__smlawt) @00000000055e9e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlawb/81 (__smlawb) @00000000055e9d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlatt/80 (__smlatt) @00000000055e9c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlabt/79 (__smlabt) @00000000055e9af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlatb/78 (__smlatb) @00000000055e99d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlabb/77 (__smlabb) @00000000055e98c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qdbl/76 (__qdbl) @00000000055e97a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsub/75 (__qsub) @00000000055e9690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qadd/74 (__qadd) @00000000055e9578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ignore_saturation/73 (__ignore_saturation) @00000000055e9460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smuadx/72 (__smuadx) @00000000055e9348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smuad/71 (__smuad) @00000000055e9230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsdx/70 (__smlsdx) @00000000055e9118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsd/69 (__smlsd) @00000000055e9000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smladx/68 (__smladx) @00000000055dee38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlad/67 (__smlad) @00000000055ded20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usub16/66 (__usub16) @00000000055dec08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usax/65 (__usax) @00000000055deaf0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uasx/64 (__uasx) @00000000055de9d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uadd16/63 (__uadd16) @00000000055de8c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ssub16/62 (__ssub16) @00000000055de7a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ssax/61 (__ssax) @00000000055de690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sasx/60 (__sasx) @00000000055de578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sadd16/59 (__sadd16) @00000000055de460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usub8/58 (__usub8) @00000000055de348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uadd8/57 (__uadd8) @00000000055de230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ssub8/56 (__ssub8) @00000000055de118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sadd8/55 (__sadd8) @00000000055de000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sel/54 (__sel) @00000000055d6e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsldx/53 (__smlsldx) @00000000055d6d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsld/52 (__smlsld) @00000000055d6c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlaldx/51 (__smlaldx) @00000000055d6af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlald/50 (__smlald) @00000000055d69d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usada8/49 (__usada8) @00000000055d68c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usad8/48 (__usad8) @00000000055d67a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smusdx/47 (__smusdx) @00000000055d6690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smusd/46 (__smusd) @00000000055d6578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqsub16/45 (__uqsub16) @00000000055d6460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqsax/44 (__uqsax) @00000000055d6348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqasx/43 (__uqasx) @00000000055d6230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqadd16/42 (__uqadd16) @00000000055d6118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhsub16/41 (__uhsub16) @00000000055d6000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhsax/40 (__uhsax) @00000000055c9e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhasx/39 (__uhasx) @00000000055c9d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhadd16/38 (__uhadd16) @00000000055c9c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shsub16/37 (__shsub16) @00000000055c9af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shsax/36 (__shsax) @00000000055c99d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shasx/35 (__shasx) @00000000055c98c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shadd16/34 (__shadd16) @00000000055c97a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsub16/33 (__qsub16) @00000000055c9690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsax/32 (__qsax) @00000000055c9578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qasx/31 (__qasx) @00000000055c9460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qadd16/30 (__qadd16) @00000000055c9348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqsub8/29 (__uqsub8) @00000000055c9230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqadd8/28 (__uqadd8) @00000000055c9118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhsub8/27 (__uhsub8) @00000000055c9000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhadd8/26 (__uhadd8) @00000000055c1e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shsub8/25 (__shsub8) @00000000055c1d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shadd8/24 (__shadd8) @00000000055c1c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsub8/23 (__qsub8) @00000000055c1af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qadd8/22 (__qadd8) @00000000055c19d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uxtb16/21 (__uxtb16) @00000000055c18c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uxtab16/20 (__uxtab16) @00000000055c17a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sxtb16/19 (__sxtb16) @00000000055c1690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sxtab16/18 (__sxtab16) @00000000055c1578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrrc2/17 (__arm_mrrc2) @00000000055c1460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcrr2/16 (__arm_mcrr2) @00000000055c1348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrrc/15 (__arm_mrrc) @00000000055c1230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcrr/14 (__arm_mcrr) @00000000055c1118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrc2/13 (__arm_mrc2) @00000000055c1000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcr2/12 (__arm_mcr2) @0000000005497e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stc2l/11 (__arm_stc2l) @0000000005497d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stc2/10 (__arm_stc2) @0000000005497c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldc2l/9 (__arm_ldc2l) @0000000005497af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldc2/8 (__arm_ldc2) @00000000054979d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_cdp2/7 (__arm_cdp2) @00000000054978c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrc/6 (__arm_mrc) @00000000054977a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcr/5 (__arm_mcr) @0000000005497690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stcl/4 (__arm_stcl) @0000000005497578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stc/3 (__arm_stc) @0000000005497460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldcl/2 (__arm_ldcl) @0000000005497348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldc/1 (__arm_ldc) @0000000005497230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_cdp/0 (__arm_cdp) @0000000005497118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+
+Removing unused symbols: ITM_CheckChar/158 ITM_ReceiveChar/157 ITM_SendChar/156 SysTick_Config/155 SCB_GetFPUType/154 ARM_MPU_Load/153 ARM_MPU_OrderedMemcpy/152 ARM_MPU_SetRegionEx/151 ARM_MPU_SetRegion/150 ARM_MPU_ClrRegion/149 ARM_MPU_Disable/148 ARM_MPU_Enable/147 __NVIC_SystemReset/146 __NVIC_GetVector/145 __NVIC_SetVector/144 NVIC_DecodePriority/143 NVIC_EncodePriority/142 __NVIC_GetPriority/141 __NVIC_SetPriority/140 __NVIC_GetActive/139 __NVIC_ClearPendingIRQ/138 __NVIC_SetPendingIRQ/137 __NVIC_GetPendingIRQ/136 __NVIC_DisableIRQ/135 __NVIC_GetEnableIRQ/134 __NVIC_EnableIRQ/133 __NVIC_GetPriorityGrouping/132 __NVIC_SetPriorityGrouping/131 __set_FAULTMASK/130 __get_FAULTMASK/129 __set_BASEPRI_MAX/128 __set_BASEPRI/127 __get_BASEPRI/126 __set_PRIMASK/125 __get_PRIMASK/124 __set_MSP/123 __get_MSP/122 __set_PSP/121 __get_PSP/120 __get_xPSR/119 __get_APSR/118 __get_IPSR/117 __set_CONTROL/116 __get_CONTROL/115 __SMMLA/114 __SXTAB16_RORn/113 __SXTB16_RORn/112 __set_FPSCR/111 __get_FPSCR/110 __disable_fault_irq/109 __enable_fault_irq/108 __disable_irq/107 __enable_irq/106 __STRT/105 __STRHT/104 __STRBT/103 __LDRT/102 __LDRHT/101 __LDRBT/100 __RRX/99 __STREXW/98 __LDREXW/97 __STREXH/96 __LDREXH/95 __STREXB/94 __LDREXB/93 __CLREX/92 __CLZ/91 __RBIT/90 __ROR/89 __REVSH/88 __REV16/87 __REV/86 __DMB/85 __DSB/84 __ISB/83 __smlawt/82 __smlawb/81 __smlatt/80 __smlabt/79 __smlatb/78 __smlabb/77 __qdbl/76 __qsub/75 __qadd/74 __ignore_saturation/73 __smuadx/72 __smuad/71 __smlsdx/70 __smlsd/69 __smladx/68 __smlad/67 __usub16/66 __usax/65 __uasx/64 __uadd16/63 __ssub16/62 __ssax/61 __sasx/60 __sadd16/59 __usub8/58 __uadd8/57 __ssub8/56 __sadd8/55 __sel/54 __smlsldx/53 __smlsld/52 __smlaldx/51 __smlald/50 __usada8/49 __usad8/48 __smusdx/47 __smusd/46 __uqsub16/45 __uqsax/44 __uqasx/43 __uqadd16/42 __uhsub16/41 __uhsax/40 __uhasx/39 __uhadd16/38 __shsub16/37 __shsax/36 __shasx/35 __shadd16/34 __qsub16/33 __qsax/32 __qasx/31 __qadd16/30 __uqsub8/29 __uqadd8/28 __uhsub8/27 __uhadd8/26 __shsub8/25 __shadd8/24 __qsub8/23 __qadd8/22 __uxtb16/21 __uxtab16/20 __sxtb16/19 __sxtab16/18 __arm_mrrc2/17 __arm_mcrr2/16 __arm_mrrc/15 __arm_mcrr/14 __arm_mrc2/13 __arm_mcr2/12 __arm_stc2l/11 __arm_stc2/10 __arm_ldc2l/9 __arm_ldc2/8 __arm_cdp2/7 __arm_mrc/6 __arm_mcr/5 __arm_stcl/4 __arm_stc/3 __arm_ldcl/2 __arm_ldc/1 __arm_cdp/0
+
+Reclaimed Symbol table:
+
+MXC_GPIO_ClearFlags/169 (MXC_GPIO_ClearFlags) @00000000056b1e38
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_GPIO_Common_Handler/165 
+  Calls: 
+MXC_GPIO_GetFlags/168 (MXC_GPIO_GetFlags) @00000000056b1d20
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_GPIO_Common_Handler/165 
+  Calls: 
+MXC_GPIO_Common_GetConfigLock/167 (MXC_GPIO_Common_GetConfigLock) @00000000056b1c08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: cfg_lock/162 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_GPIO_Common_SetConfigLock/166 (MXC_GPIO_Common_SetConfigLock) @00000000056b1af0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: cfg_lock/162 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_GPIO_Common_Handler/165 (MXC_GPIO_Common_Handler) @00000000056b19d8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: callback/159 (read) callback/159 (read) cbparam/160 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_GPIO_ClearFlags/169 MXC_GPIO_GetFlags/168 
+   Indirect callnum speculative call targets: 0
+MXC_GPIO_Common_RegisterCallback/164 (MXC_GPIO_Common_RegisterCallback) @00000000056b18c0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: callback/159 (write) cbparam/160 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_GPIO_Common_Init/163 (MXC_GPIO_Common_Init) @00000000056b17a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: initialized/161 (read) callback/159 (write) initialized/161 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+cfg_lock/162 (cfg_lock) @0000000005705200
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: MXC_GPIO_Common_SetConfigLock/166 (write) MXC_GPIO_Common_GetConfigLock/167 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+initialized/161 (initialized) @0000000005705180
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: MXC_GPIO_Common_Init/163 (read) MXC_GPIO_Common_Init/163 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+cbparam/160 (cbparam) @0000000005705100
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: MXC_GPIO_Common_RegisterCallback/164 (write) MXC_GPIO_Common_Handler/165 (read) 
+  Availability: not-ready
+  Varpool flags:
+callback/159 (callback) @0000000005705080
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: MXC_GPIO_Common_Init/163 (write) MXC_GPIO_Common_RegisterCallback/164 (write) MXC_GPIO_Common_Handler/165 (read) MXC_GPIO_Common_Handler/165 (read) 
+  Availability: not-ready
+  Varpool flags:
+
+
+Initial Symbol table:
+
+MXC_GPIO_ClearFlags/169 (MXC_GPIO_ClearFlags) @00000000056b1e38
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_GPIO_Common_Handler/165 
+  Calls: 
+MXC_GPIO_GetFlags/168 (MXC_GPIO_GetFlags) @00000000056b1d20
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_GPIO_Common_Handler/165 
+  Calls: 
+MXC_GPIO_Common_GetConfigLock/167 (MXC_GPIO_Common_GetConfigLock) @00000000056b1c08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: cfg_lock/162 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_GPIO_Common_SetConfigLock/166 (MXC_GPIO_Common_SetConfigLock) @00000000056b1af0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: cfg_lock/162 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_GPIO_Common_Handler/165 (MXC_GPIO_Common_Handler) @00000000056b19d8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: callback/159 (read) callback/159 (read) cbparam/160 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_GPIO_ClearFlags/169 MXC_GPIO_GetFlags/168 
+   Indirect callnum speculative call targets: 0
+MXC_GPIO_Common_RegisterCallback/164 (MXC_GPIO_Common_RegisterCallback) @00000000056b18c0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: callback/159 (write) cbparam/160 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_GPIO_Common_Init/163 (MXC_GPIO_Common_Init) @00000000056b17a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: initialized/161 (read) callback/159 (write) initialized/161 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+cfg_lock/162 (cfg_lock) @0000000005705200
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: MXC_GPIO_Common_SetConfigLock/166 (write) MXC_GPIO_Common_GetConfigLock/167 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+initialized/161 (initialized) @0000000005705180
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: MXC_GPIO_Common_Init/163 (read) MXC_GPIO_Common_Init/163 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+cbparam/160 (cbparam) @0000000005705100
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: MXC_GPIO_Common_RegisterCallback/164 (write) MXC_GPIO_Common_Handler/165 (read) 
+  Availability: not-ready
+  Varpool flags:
+callback/159 (callback) @0000000005705080
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: MXC_GPIO_Common_Init/163 (write) MXC_GPIO_Common_RegisterCallback/164 (write) MXC_GPIO_Common_Handler/165 (read) MXC_GPIO_Common_Handler/165 (read) 
+  Availability: not-ready
+  Varpool flags:
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+MXC_GPIO_ClearFlags/169 (MXC_GPIO_ClearFlags) @00000000056b1e38
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_GPIO_Common_Handler/165 
+  Calls: 
+MXC_GPIO_GetFlags/168 (MXC_GPIO_GetFlags) @00000000056b1d20
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: MXC_GPIO_Common_Handler/165 
+  Calls: 
+MXC_GPIO_Common_GetConfigLock/167 (MXC_GPIO_Common_GetConfigLock) @00000000056b1c08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: cfg_lock/162 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_GPIO_Common_SetConfigLock/166 (MXC_GPIO_Common_SetConfigLock) @00000000056b1af0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: cfg_lock/162 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_GPIO_Common_Handler/165 (MXC_GPIO_Common_Handler) @00000000056b19d8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: callback/159 (read) callback/159 (read) cbparam/160 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_GPIO_ClearFlags/169 MXC_GPIO_GetFlags/168 
+   Indirect callnum speculative call targets: 0
+MXC_GPIO_Common_RegisterCallback/164 (MXC_GPIO_Common_RegisterCallback) @00000000056b18c0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: callback/159 (write) cbparam/160 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_GPIO_Common_Init/163 (MXC_GPIO_Common_Init) @00000000056b17a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: initialized/161 (read) callback/159 (write) initialized/161 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+cfg_lock/162 (cfg_lock) @0000000005705200
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: MXC_GPIO_Common_SetConfigLock/166 (write) MXC_GPIO_Common_GetConfigLock/167 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+initialized/161 (initialized) @0000000005705180
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: MXC_GPIO_Common_Init/163 (read) MXC_GPIO_Common_Init/163 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+cbparam/160 (cbparam) @0000000005705100
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: MXC_GPIO_Common_RegisterCallback/164 (write) MXC_GPIO_Common_Handler/165 (read) 
+  Availability: not-ready
+  Varpool flags:
+callback/159 (callback) @0000000005705080
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: MXC_GPIO_Common_Init/163 (write) MXC_GPIO_Common_RegisterCallback/164 (write) MXC_GPIO_Common_Handler/165 (read) MXC_GPIO_Common_Handler/165 (read) 
+  Availability: not-ready
+  Varpool flags:
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+MXC_GPIO_ClearFlags/169 (MXC_GPIO_ClearFlags) @00000000056b1e38
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: MXC_GPIO_Common_Handler/165 
+  Calls: 
+MXC_GPIO_GetFlags/168 (MXC_GPIO_GetFlags) @00000000056b1d20
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: MXC_GPIO_Common_Handler/165 
+  Calls: 
+MXC_GPIO_Common_GetConfigLock/167 (MXC_GPIO_Common_GetConfigLock) @00000000056b1c08
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: cfg_lock/162 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_GPIO_Common_SetConfigLock/166 (MXC_GPIO_Common_SetConfigLock) @00000000056b1af0
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: cfg_lock/162 (write) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_GPIO_Common_Handler/165 (MXC_GPIO_Common_Handler) @00000000056b19d8
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: callback/159 (read) callback/159 (read) cbparam/160 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: MXC_GPIO_ClearFlags/169 MXC_GPIO_GetFlags/168 
+   Indirect callnum speculative call targets: 0
+MXC_GPIO_Common_RegisterCallback/164 (MXC_GPIO_Common_RegisterCallback) @00000000056b18c0
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: callback/159 (write) cbparam/160 (write) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_GPIO_Common_Init/163 (MXC_GPIO_Common_Init) @00000000056b17a8
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: initialized/161 (read) callback/159 (write) initialized/161 (write) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+cfg_lock/162 (cfg_lock) @0000000005705200
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: MXC_GPIO_Common_SetConfigLock/166 (write) MXC_GPIO_Common_GetConfigLock/167 (read) 
+  Availability: available
+  Varpool flags: initialized
+initialized/161 (initialized) @0000000005705180
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: MXC_GPIO_Common_Init/163 (read) MXC_GPIO_Common_Init/163 (write) 
+  Availability: available
+  Varpool flags: initialized
+cbparam/160 (cbparam) @0000000005705100
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: MXC_GPIO_Common_RegisterCallback/164 (write) MXC_GPIO_Common_Handler/165 (read) 
+  Availability: available
+  Varpool flags:
+callback/159 (callback) @0000000005705080
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: MXC_GPIO_Common_Init/163 (write) MXC_GPIO_Common_RegisterCallback/164 (write) MXC_GPIO_Common_Handler/165 (read) MXC_GPIO_Common_Handler/165 (read) 
+  Availability: available
+  Varpool flags:
+Trivially needed variables: cfg_lock/162 initialized/161 cbparam/160 callback/159
+Removing variables:
+
+Final Symbol table:
+
+MXC_GPIO_ClearFlags/169 (MXC_GPIO_ClearFlags) @00000000056b1e38
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_GPIO_GetFlags/168 (MXC_GPIO_GetFlags) @00000000056b1d20
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_GPIO_Common_GetConfigLock/167 (MXC_GPIO_Common_GetConfigLock) @00000000056b1c08
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_GPIO_Common_GetConfigLock (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_GPIO_Common_SetConfigLock/166 (MXC_GPIO_Common_SetConfigLock) @00000000056b1af0
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_GPIO_Common_SetConfigLock (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_GPIO_Common_Handler/165 (MXC_GPIO_Common_Handler) @00000000056b19d8
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_GPIO_Common_Handler (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_GPIO_Common_RegisterCallback/164 (MXC_GPIO_Common_RegisterCallback) @00000000056b18c0
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_GPIO_Common_RegisterCallback (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_GPIO_Common_Init/163 (MXC_GPIO_Common_Init) @00000000056b17a8
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_GPIO_Common_Init (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+cfg_lock/162 (cfg_lock) @0000000005705200
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.bss.cfg_lock (implicit_section)
+  Aux: @0000000000000001
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+initialized/161 (initialized) @0000000005705180
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.bss.initialized (implicit_section)
+  Aux: @0000000005705200
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+cbparam/160 (cbparam) @0000000005705100
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.bss.cbparam (implicit_section)
+  Aux: @0000000005705180
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:
+callback/159 (callback) @0000000005705080
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.bss.callback (implicit_section)
+  Aux: @0000000005705100
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:

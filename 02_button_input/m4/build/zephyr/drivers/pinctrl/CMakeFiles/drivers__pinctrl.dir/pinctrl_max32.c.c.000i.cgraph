@@ -1,0 +1,605 @@
+Trivially needed symbols: pinctrl_configure_pins/37 pinctrl_configure_pin/36 gpios/35
+
+
+Initial Symbol table:
+
+MXC_GPIO_OutClr/40 (MXC_GPIO_OutClr) @0000000007e44578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: pinctrl_configure_pin/36 
+  Calls: 
+MXC_GPIO_OutSet/39 (MXC_GPIO_OutSet) @0000000007e44460
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: pinctrl_configure_pin/36 
+  Calls: 
+MXC_GPIO_Config/38 (MXC_GPIO_Config) @0000000007e44348
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: pinctrl_configure_pin/36 
+  Calls: 
+pinctrl_configure_pins/37 (pinctrl_configure_pins) @0000000007e44230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0000000001d89da0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: pinctrl_configure_pin/36 
+pinctrl_configure_pin/36 (pinctrl_configure_pin) @0000000007e44118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0000000007e44230
+  References: gpios/35 (read) gpios/35 (read) 
+  Referring: 
+  Function flags: body
+  Called by: pinctrl_configure_pins/37 
+  Calls: MXC_GPIO_OutClr/40 MXC_GPIO_OutSet/39 MXC_GPIO_Config/38 
+gpios/35 (gpios) @0000000007e75400
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0000000007e44118
+  References: 
+  Referring: pinctrl_configure_pin/36 (read) pinctrl_configure_pin/36 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+pinctrl_update_states/34 (pinctrl_update_states) @0000000007e44000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pinctrl_apply_state/33 (pinctrl_apply_state) @0000000007e0ee38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pinctrl_apply_state_direct/32 (pinctrl_apply_state_direct) @0000000007e0ed20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+device_get_by_dt_nodelabel/31 (device_get_by_dt_nodelabel) @0000000007e0ec08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+device_deinit/30 (device_deinit) @0000000007e0eaf0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+device_init/29 (device_init) @0000000007e0e9d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+device_is_ready/28 (device_is_ready) @0000000007e0e8c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+device_get_binding/27 (device_get_binding) @0000000007e0e7a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_is_user_context/26 (k_is_user_context) @0000000007e0e690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+z_syscall_trap/25 (z_syscall_trap) @0000000007e0e578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+device_from_handle/24 (device_from_handle) @0000000007d46460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+device_handle_get/23 (device_handle_get) @0000000007d46348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_mem_unmap/22 (k_mem_unmap) @0000000007d309d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_mem_map/21 (k_mem_map) @0000000007d308c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_mem_virt_addr/20 (k_mem_virt_addr) @0000000007d30690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+k_mem_phys_addr/19 (k_mem_phys_addr) @0000000007d30578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_state_in_constraints/18 (pm_state_in_constraints) @0000000007d30460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_state_get/17 (pm_state_get) @0000000007d30348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+pm_state_cpu_get_all/16 (pm_state_cpu_get_all) @0000000007d30230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_count_bits/15 (sys_count_bits) @000000000790d000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+util_eq/14 (util_eq) @00000000078e8e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+util_memeq/13 (util_memeq) @00000000078e8d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+mem_xor_128/12 (mem_xor_128) @00000000078e8c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+mem_xor_32/11 (mem_xor_32) @00000000078e8af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+mem_xor_n/10 (mem_xor_n) @00000000078e89d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sign_extend_64/9 (sign_extend_64) @00000000078e88c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sign_extend/8 (sign_extend) @00000000078e87a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+bin2bcd/7 (bin2bcd) @00000000078e8690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+bcd2bin/6 (bcd2bin) @00000000078e8578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+byteswp/5 (byteswp) @00000000078e8460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+bytecpy/4 (bytecpy) @00000000078e8348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+arithmetic_shift_right/3 (arithmetic_shift_right) @00000000078e8230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+is_null_no_warn/2 (is_null_no_warn) @00000000078e8118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+is_power_of_two/1 (is_power_of_two) @00000000078e8000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+errno/0 (errno) @0000000006958080
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: tls-local-exec
+
+Removing unused symbols: pinctrl_update_states/34 pinctrl_apply_state/33 pinctrl_apply_state_direct/32 device_get_by_dt_nodelabel/31 device_deinit/30 device_init/29 device_is_ready/28 device_get_binding/27 k_is_user_context/26 z_syscall_trap/25 device_from_handle/24 device_handle_get/23 k_mem_unmap/22 k_mem_map/21 k_mem_virt_addr/20 k_mem_phys_addr/19 pm_state_in_constraints/18 pm_state_get/17 pm_state_cpu_get_all/16 sys_count_bits/15 util_eq/14 util_memeq/13 mem_xor_128/12 mem_xor_32/11 mem_xor_n/10 sign_extend_64/9 sign_extend/8 bin2bcd/7 bcd2bin/6 byteswp/5 bytecpy/4 arithmetic_shift_right/3 is_null_no_warn/2 is_power_of_two/1 errno/0
+
+Reclaimed Symbol table:
+
+MXC_GPIO_OutClr/40 (MXC_GPIO_OutClr) @0000000007e44578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: pinctrl_configure_pin/36 
+  Calls: 
+MXC_GPIO_OutSet/39 (MXC_GPIO_OutSet) @0000000007e44460
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: pinctrl_configure_pin/36 
+  Calls: 
+MXC_GPIO_Config/38 (MXC_GPIO_Config) @0000000007e44348
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: pinctrl_configure_pin/36 
+  Calls: 
+pinctrl_configure_pins/37 (pinctrl_configure_pins) @0000000007e44230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: pinctrl_configure_pin/36 
+pinctrl_configure_pin/36 (pinctrl_configure_pin) @0000000007e44118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: gpios/35 (read) gpios/35 (read) 
+  Referring: 
+  Function flags: body
+  Called by: pinctrl_configure_pins/37 
+  Calls: MXC_GPIO_OutClr/40 MXC_GPIO_OutSet/39 MXC_GPIO_Config/38 
+gpios/35 (gpios) @0000000007e75400
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: pinctrl_configure_pin/36 (read) pinctrl_configure_pin/36 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+
+
+Initial Symbol table:
+
+MXC_GPIO_OutClr/40 (MXC_GPIO_OutClr) @0000000007e44578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: pinctrl_configure_pin/36 
+  Calls: 
+MXC_GPIO_OutSet/39 (MXC_GPIO_OutSet) @0000000007e44460
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: pinctrl_configure_pin/36 
+  Calls: 
+MXC_GPIO_Config/38 (MXC_GPIO_Config) @0000000007e44348
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: pinctrl_configure_pin/36 
+  Calls: 
+pinctrl_configure_pins/37 (pinctrl_configure_pins) @0000000007e44230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: pinctrl_configure_pin/36 
+pinctrl_configure_pin/36 (pinctrl_configure_pin) @0000000007e44118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: gpios/35 (read) gpios/35 (read) 
+  Referring: 
+  Function flags: body
+  Called by: pinctrl_configure_pins/37 
+  Calls: MXC_GPIO_OutClr/40 MXC_GPIO_OutSet/39 MXC_GPIO_Config/38 
+gpios/35 (gpios) @0000000007e75400
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: pinctrl_configure_pin/36 (read) pinctrl_configure_pin/36 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+MXC_GPIO_OutClr/40 (MXC_GPIO_OutClr) @0000000007e44578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: pinctrl_configure_pin/36 
+  Calls: 
+MXC_GPIO_OutSet/39 (MXC_GPIO_OutSet) @0000000007e44460
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: pinctrl_configure_pin/36 
+  Calls: 
+MXC_GPIO_Config/38 (MXC_GPIO_Config) @0000000007e44348
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: pinctrl_configure_pin/36 
+  Calls: 
+pinctrl_configure_pins/37 (pinctrl_configure_pins) @0000000007e44230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: pinctrl_configure_pin/36 
+pinctrl_configure_pin/36 (pinctrl_configure_pin) @0000000007e44118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: gpios/35 (read) gpios/35 (read) 
+  Referring: 
+  Function flags: body
+  Called by: pinctrl_configure_pins/37 
+  Calls: MXC_GPIO_OutClr/40 MXC_GPIO_OutSet/39 MXC_GPIO_Config/38 
+gpios/35 (gpios) @0000000007e75400
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: pinctrl_configure_pin/36 (read) pinctrl_configure_pin/36 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+MXC_GPIO_OutClr/40 (MXC_GPIO_OutClr) @0000000007e44578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: pinctrl_configure_pin/36 
+  Calls: 
+MXC_GPIO_OutSet/39 (MXC_GPIO_OutSet) @0000000007e44460
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: pinctrl_configure_pin/36 
+  Calls: 
+MXC_GPIO_Config/38 (MXC_GPIO_Config) @0000000007e44348
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: pinctrl_configure_pin/36 
+  Calls: 
+pinctrl_configure_pins/37 (pinctrl_configure_pins) @0000000007e44230
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: pinctrl_configure_pin/36 
+pinctrl_configure_pin/36 (pinctrl_configure_pin) @0000000007e44118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: gpios/35 (read) gpios/35 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: pinctrl_configure_pins/37 
+  Calls: MXC_GPIO_OutClr/40 MXC_GPIO_OutSet/39 MXC_GPIO_Config/38 
+gpios/35 (gpios) @0000000007e75400
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: pinctrl_configure_pin/36 (read) pinctrl_configure_pin/36 (read) 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+Trivially needed variables: gpios/35
+Removing variables:
+
+Final Symbol table:
+
+MXC_GPIO_OutClr/40 (MXC_GPIO_OutClr) @0000000007e44578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_GPIO_OutSet/39 (MXC_GPIO_OutSet) @0000000007e44460
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_GPIO_Config/38 (MXC_GPIO_Config) @0000000007e44348
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+pinctrl_configure_pins/37 (pinctrl_configure_pins) @0000000007e44230
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.pinctrl_configure_pins (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+pinctrl_configure_pin/36 (pinctrl_configure_pin) @0000000007e44118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.pinctrl_configure_pin (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+gpios/35 (gpios) @0000000007e75400
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.gpios (implicit_section)
+  Aux: @0000000000000001
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known

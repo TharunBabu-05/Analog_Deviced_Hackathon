@@ -1,0 +1,491 @@
+Trivially needed symbols: arch_bss_zero/17 arch_early_memcpy/16 arch_early_memset/15
+
+
+Initial Symbol table:
+
+__bss_start/21 (__bss_start) @0000000006da2b00
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: arch_bss_zero/17 (addr) arch_bss_zero/17 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__bss_end/20 (__bss_end) @0000000006da2a80
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: arch_bss_zero/17 (addr) 
+  Availability: not-ready
+  Varpool flags:
+memcpy/19 (memcpy) @0000000006e38690
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: arch_early_memcpy/16 
+  Calls: 
+memset/18 (memset) @0000000006e38578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: arch_early_memset/15 
+  Calls: 
+arch_bss_zero/17 (arch_bss_zero) @0000000006e38460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0000000001d89da0
+  References: __bss_end/20 (addr) __bss_start/21 (addr) __bss_start/21 (addr) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: arch_early_memset/15 
+arch_early_memcpy/16 (arch_early_memcpy) @0000000006e38348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  Aux: @0000000006e38460
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: memcpy/19 
+arch_early_memset/15 (arch_early_memset) @0000000006e38230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  Aux: @0000000006e38348
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: arch_bss_zero/17 
+  Calls: memset/18 
+sys_count_bits/14 (sys_count_bits) @0000000006d839d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+util_eq/13 (util_eq) @0000000006d838c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+util_memeq/12 (util_memeq) @0000000006d837a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+mem_xor_128/11 (mem_xor_128) @0000000006d83690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+mem_xor_32/10 (mem_xor_32) @0000000006d83578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+mem_xor_n/9 (mem_xor_n) @0000000006d83460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sign_extend_64/8 (sign_extend_64) @0000000006d83348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sign_extend/7 (sign_extend) @0000000006d83230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+bin2bcd/6 (bin2bcd) @0000000006d83118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+bcd2bin/5 (bcd2bin) @0000000006d83000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+byteswp/4 (byteswp) @0000000006d1ee38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+bytecpy/3 (bytecpy) @0000000006d1ed20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+arithmetic_shift_right/2 (arithmetic_shift_right) @0000000006d1ec08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+is_null_no_warn/1 (is_null_no_warn) @0000000006d1eaf0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+is_power_of_two/0 (is_power_of_two) @0000000006d1e9d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+
+Removing unused symbols: sys_count_bits/14 util_eq/13 util_memeq/12 mem_xor_128/11 mem_xor_32/10 mem_xor_n/9 sign_extend_64/8 sign_extend/7 bin2bcd/6 bcd2bin/5 byteswp/4 bytecpy/3 arithmetic_shift_right/2 is_null_no_warn/1 is_power_of_two/0
+
+Reclaimed Symbol table:
+
+__bss_start/21 (__bss_start) @0000000006da2b00
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: arch_bss_zero/17 (addr) arch_bss_zero/17 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__bss_end/20 (__bss_end) @0000000006da2a80
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: arch_bss_zero/17 (addr) 
+  Availability: not-ready
+  Varpool flags:
+memcpy/19 (memcpy) @0000000006e38690
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: arch_early_memcpy/16 
+  Calls: 
+memset/18 (memset) @0000000006e38578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: arch_early_memset/15 
+  Calls: 
+arch_bss_zero/17 (arch_bss_zero) @0000000006e38460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: __bss_end/20 (addr) __bss_start/21 (addr) __bss_start/21 (addr) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: arch_early_memset/15 
+arch_early_memcpy/16 (arch_early_memcpy) @0000000006e38348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: memcpy/19 
+arch_early_memset/15 (arch_early_memset) @0000000006e38230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: arch_bss_zero/17 
+  Calls: memset/18 
+
+
+Initial Symbol table:
+
+__bss_start/21 (__bss_start) @0000000006da2b00
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: arch_bss_zero/17 (addr) arch_bss_zero/17 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__bss_end/20 (__bss_end) @0000000006da2a80
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: arch_bss_zero/17 (addr) 
+  Availability: not-ready
+  Varpool flags:
+memcpy/19 (memcpy) @0000000006e38690
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: arch_early_memcpy/16 
+  Calls: 
+memset/18 (memset) @0000000006e38578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: arch_early_memset/15 
+  Calls: 
+arch_bss_zero/17 (arch_bss_zero) @0000000006e38460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: __bss_end/20 (addr) __bss_start/21 (addr) __bss_start/21 (addr) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: arch_early_memset/15 
+arch_early_memcpy/16 (arch_early_memcpy) @0000000006e38348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: memcpy/19 
+arch_early_memset/15 (arch_early_memset) @0000000006e38230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: arch_bss_zero/17 
+  Calls: memset/18 
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+__bss_start/21 (__bss_start) @0000000006da2b00
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: arch_bss_zero/17 (addr) arch_bss_zero/17 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__bss_end/20 (__bss_end) @0000000006da2a80
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: arch_bss_zero/17 (addr) 
+  Availability: not-ready
+  Varpool flags:
+memcpy/19 (memcpy) @0000000006e38690
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: arch_early_memcpy/16 
+  Calls: 
+memset/18 (memset) @0000000006e38578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: arch_early_memset/15 
+  Calls: 
+arch_bss_zero/17 (arch_bss_zero) @0000000006e38460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: __bss_end/20 (addr) __bss_start/21 (addr) __bss_start/21 (addr) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: arch_early_memset/15 
+arch_early_memcpy/16 (arch_early_memcpy) @0000000006e38348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: memcpy/19 
+arch_early_memset/15 (arch_early_memset) @0000000006e38230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: arch_bss_zero/17 
+  Calls: memset/18 
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+__bss_start/21 (__bss_start) @0000000006da2b00
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: arch_bss_zero/17 (addr) arch_bss_zero/17 (addr) 
+  Availability: not_available
+  Varpool flags:
+__bss_end/20 (__bss_end) @0000000006da2a80
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: arch_bss_zero/17 (addr) 
+  Availability: not_available
+  Varpool flags:
+memcpy/19 (memcpy) @0000000006e38690
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: arch_early_memcpy/16 
+  Calls: 
+memset/18 (memset) @0000000006e38578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: arch_early_memset/15 
+  Calls: 
+arch_bss_zero/17 (arch_bss_zero) @0000000006e38460
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: __bss_end/20 (addr) __bss_start/21 (addr) __bss_start/21 (addr) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: arch_early_memset/15 
+arch_early_memcpy/16 (arch_early_memcpy) @0000000006e38348
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public weak
+  References: 
+  Referring: 
+  Availability: overwritable
+  Function flags: body
+  Called by: 
+  Calls: memcpy/19 
+arch_early_memset/15 (arch_early_memset) @0000000006e38230
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public weak
+  References: 
+  Referring: 
+  Availability: overwritable
+  Function flags: body
+  Called by: arch_bss_zero/17 
+  Calls: memset/18 
+Trivially needed variables:
+Removing variables:
+
+Final Symbol table:
+
+__bss_start/21 (__bss_start) @0000000006da2b00
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Varpool flags:
+__bss_end/20 (__bss_end) @0000000006da2a80
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Varpool flags:
+memcpy/19 (memcpy) @0000000006e38690
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+memset/18 (memset) @0000000006e38578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+arch_bss_zero/17 (arch_bss_zero) @0000000006e38460
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.arch_bss_zero (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+arch_early_memcpy/16 (arch_early_memcpy) @0000000006e38348
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public weak section:.text.arch_early_memcpy (implicit_section)
+  References: 
+  Referring: 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+arch_early_memset/15 (arch_early_memset) @0000000006e38230
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public weak section:.text.arch_early_memset (implicit_section)
+  References: 
+  Referring: 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 

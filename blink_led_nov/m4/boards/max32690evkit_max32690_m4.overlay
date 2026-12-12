@@ -1,0 +1,259 @@
+/**
+ * Configuration for MAX32690-TQFN.
+ *
+ * This file was generated using Analog Devices CodeFusion Studio.
+ * https://github.com/analogdevicesinc/codefusion-studio
+ *
+ * Generated at: 2026-11-12T06:17:29.505Z *
+ * SPDX-License-Identifier: Apache-2.0
+ * Copyright (c) 2026 Analog Devices, Inc.
+ */
+
+
+/* Memory Configuration
+*/
+
+/ {
+	chosen {
+		zephyr,code-partition = &m4_flash;
+		zephyr,flash = &flash0;
+		zephyr,coredump-partition = &coredump_partition;
+		zephyr,sram = &m4_sram;
+	};
+
+	reserved-memory {
+		#address-cells = <1>;
+ 		#size-cells = <1>;
+ 		ranges;
+
+		m4_sram: memory@20000000 {
+			/* This partition is chosen for sram. */
+			compatible = "mmio-sram";
+			reg = <0x20000000 DT_SIZE_K(768)>;
+		};
+	};
+};
+
+&flash0 {
+	/* First remove partitions from base devicetree to avoid conflicts. */
+	/delete-node/ partitions;
+	partitions {
+		compatible = "fixed-partitions";
+		#address-cells = <1>;
+		#size-cells = <1>;
+
+		m4_flash: partition@0 {
+			/* This partition is chosen for code-partition. */
+			reg = <0x0 DT_SIZE_K(3008)>;
+		};
+		coredump_partition: partition@2f0000 {
+			/* This partition is chosen for coredump-partition. */
+			label = "coredump";
+			reg = <0x2f0000 DT_SIZE_K(64)>;
+		};
+	};
+};
+
+
+/* GPIO Configuration
+*/
+
+/ {
+	buttons {
+		compatible = "gpio-keys";
+
+		pb0: pb0 {
+			gpios = <&gpio4 0 (GPIO_ACTIVE_LOW | MAX32_GPIO_VSEL_VDDIOH | GPIO_PULL_UP)>;
+			zephyr,code = <INPUT_KEY_0>;
+		};
+	};
+
+	leds {
+		compatible = "gpio-leds";
+
+		red_led: led_0 {
+			/* This pin is used for Blink LED. */
+			gpios = <&gpio0 14 (GPIO_ACTIVE_LOW | MAX32_GPIO_VSEL_VDDIO | MAX32_GPIO_DRV_STRENGTH_0)>;
+		};
+		green_led: led_1 {
+			gpios = <&gpio2 12 (GPIO_ACTIVE_LOW | MAX32_GPIO_VSEL_VDDIO | MAX32_GPIO_DRV_STRENGTH_0)>;
+		};
+	};
+
+	aliases {
+		led0 = &red_led;
+	};
+};
+
+/* Peripheral Configuration
+*/
+
+/ {
+	chosen {
+		zephyr,console = &uart2;
+		zephyr,shell-uart = &uart2;
+	};
+};
+
+&adc {
+	status = "disabled";
+};
+
+
+&can0 {
+	status = "disabled";
+};
+
+
+&can1 {
+	status = "disabled";
+};
+
+
+&dma0 {
+	status = "disabled";
+};
+
+
+&i2c0 {
+	status = "disabled";
+};
+
+
+&i2c2 {
+	status = "disabled";
+};
+
+
+&w1 {
+	status = "disabled";
+};
+
+
+&rtc_counter {
+	/* The RTC peripheral is always clocked on, even though
+	 * it is not assigned to any project.
+	 */
+	status = "disabled";
+};
+
+
+&spi0 {
+	status = "disabled";
+};
+
+
+&timer0 {
+	status = "disabled";
+};
+
+
+&timer1 {
+	status = "disabled";
+};
+
+
+&timer2 {
+	status = "disabled";
+};
+
+
+&timer3 {
+	status = "disabled";
+};
+
+
+&lptimer0 {
+	status = "disabled";
+};
+
+
+&lptimer1 {
+	status = "disabled";
+};
+
+
+&trng {
+	status = "disabled";
+};
+
+
+&uart0 {
+	status = "disabled";
+};
+
+
+&uart2a_rx_p1_9 {
+	power-source = <MAX32_VSEL_VDDIO>;
+	bias-pull-up;
+};
+
+&uart2a_tx_p1_10 {
+	power-source = <MAX32_VSEL_VDDIO>;
+};
+
+&uart2 {
+	pinctrl-0 = <&uart2a_rx_p1_9 &uart2a_tx_p1_10>;
+	pinctrl-names = "default";
+	clock-source = <ADI_MAX32_PRPH_CLK_SRC_IBRO>;
+	current-speed = <115200>;
+	parity = "none";
+	stop-bits = "1";
+	data-bits = <8>;
+	status = "okay";
+};
+
+
+&uart3 {
+	status = "disabled";
+};
+
+
+&usbhs {
+	status = "disabled";
+};
+
+
+&wdt0 {
+	status = "disabled";
+};
+
+
+&wdt1 {
+	status = "disabled";
+};
+
+
+&wut0 {
+	/* The WUT0 peripheral is always clocked on, even though
+	 * it is not assigned to any project.
+	 */
+	status = "disabled";
+};
+
+
+&wut1 {
+	/* The WUT1 peripheral is always clocked on, even though
+	 * it is not assigned to any project.
+	 */
+	status = "disabled";
+};
+
+
+/* Clock Configuration and Initialization
+*/
+
+/* System clock configuration */
+&gcr {
+	clocks = <&clk_ipo>;
+	sysclk-prescaler = <1>;
+};
+
+&clk_ibro {
+	status = "okay";
+};
+
+&clk_ipo {
+	status = "okay";
+};
+

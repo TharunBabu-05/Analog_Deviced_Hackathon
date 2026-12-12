@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>2-Link Planar Robot IK</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            background-color: #0f172a; /* Tailwind slate-900 */
+            color: #f8fafc;
+            font-family: 'Inter', sans-serif;
+            touch-action: none; /* Prevent scrolling on touch devices */
+        }
+        canvas {
+            display: block;
+            width: 100vw;
+            height: 100vh;
+        }
+        .data-font {
+            font-family: 'JetBrains Mono', monospace;
+        }
+        /* Custom toggle switch styling */
+        .toggle-checkbox:checked {
+            right: 0;
+            border-color: #3b82f6;
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            background-color: #3b82f6;
+        }
+    </style>
+</head>
+<body class="relative w-full h-full">
+
+    <!-- UI Overlay / Dashboard -->
+    <div class="absolute top-4 left-4 md:top-8 md:left-8 bg-slate-800 bg-opacity-90 p-5 rounded-xl shadow-2xl border border-slate-700 pointer-events-auto z-10 w-80 max-w-[90vw] backdrop-blur-sm">
+        <h1 class="text-xl font-bold mb-1 text-blue-400">IK Visualizer</h1>
+        <p class="text-xs text-slate-400 mb-5">Archimedean Spiral Simulation</p>
+        
+        <div class="space-y-4 text-sm">
+            <!-- Coordinates -->
+            <div class="flex justify-between items-center bg-slate-900 p-3 rounded-lg border border-slate-700">
+                <span class="text-slate-400">Target (X, Y)</span>
+                <span class="data-font text-green-400" id="coord-display">0.0, 0.0</span>
+            </div>
+
+            <!-- Joint 1 Angle -->
+            <div class="flex justify-between items-center bg-slate-900 p-3 rounded-lg border border-slate-700">
+                <span class="text-slate-400">&theta;<sub>1</sub> (Shoulder)</span>
+                <span class="data-font text-yellow-400" id="theta1-display">0.0&deg;</span>
+            </div>
+
+            <!-- Joint 2 Angle -->
+            <div class="flex justify-between items-center bg-slate-900 p-3 rounded-lg border border-slate-700">
+                <span class="text-slate-400">&theta;<sub>2</sub> (Elbow)</span>
+                <span class="data-font text-yellow-400" id="theta2-display">0.0&deg;</span>
+            </div>
+
+            <div class="mt-4 pt-4 border-t border-slate-700 text-xs text-slate-400 flex flex-col gap-1">
+                <span>L1: <span class="data-font text-slate-300">228 mm</span></span>
+                <span>L2: <span class="data-font text-slate-300">144 mm</span></span>
+                <span>IK Mode: <span class="data-font text-slate-300">Strict Elbow Down (+acos)</span></span>
+            </div>
+            
+            <!-- Spiral Controls -->
+            <div class="mt-4 pt-4 border-t border-slate-700 space-y-3">
+                <div class="flex justify-between items-center">
+                    <span class="text-slate-300 font-medium text-sm">Simulation</span>
+                    <div class="flex gap-2">
+                        <button id="reset-btn" class="bg-slate-600 hover:bg-slate-500 text-white px-3 py-1 rounded shadow text-xs font-bold transition-colors">RESET</button>
+                        <button id="play-btn" class="bg-blue-600 hover:bg-blue-500 text-white px-4 py-1 rounded shadow text-xs font-bold transition-colors">PAUSE</button>
+                    </div>
+                </div>
+                <div>
+                    <label class="text-xs text-slate-400 flex justify-between">
+                        Spiral Turns 
+                        <span id="turns-val">5</span>
+                    </label>
+                    <input type="range" id="turns-slider" min="2" max="15" step="1" value="5" class="w-full h-2 bg-slate-700 rounded-lg appearance-none cursor-pointer mt-1">
+                </div>
+                <!-- Added Pitch Factor Slider -->
+                <div class="mt-2">
+                    <label class="text-xs text-slate-400 flex justify-between">
+                        Pitch Factor (Center Density)
+                        <span id="pitch-val">1.5</span>
+                    </label>
+                    <input type="range" id="pitch-slider" min="0.5" max="3.0" step="0.1" value="1.5" class="w-full h-2 bg-slate-700 rounded-lg appearance-none cursor-pointer mt-1">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Canvas -->
+    <canvas id="ikCanvas"></canvas>
+
+    <script>
+        const canvas = document.getElementById('ikCanvas');
+        const ctx = canvas.getContext('2d');
+
+        // UI Elements
+        const coordDisplay = document.getElementById('coord-display');
+        const theta1Display = document.getElementById('theta1-display');
+        const theta2Display = document.getElementById('theta2-display');
+        const playBtn = document.getElementById('play-btn');
+        const resetBtn = document.getElementById('reset-btn');
+        const turnsSlider = document.getElementById('turns-slider');
+        const turnsVal = document.getElementById('turns-val');
+        const pitchSlider = document.getElementById('pitch-slider');
+        const pitchVal = document.getElementById('pitch-val');
+
+        // Mechanism Parameters
+        const L1 = 228;
+        const L2 = 144;
+        const MAX_REACH = L1 + L2;
+        const MIN_REACH = Math.abs(L1 - L2);
+
+        // Dosa Parameters
+        const DOSA_CX = 161.22;
+        const DOSA_CY = 161.22;
+        const DOSA_RADIUS = 144;
+
+        // State variables
+        let width, height, cx, cy, scale;
+        let targetX = DOSA_CX; // Starting pos at center
+        let targetY = DOSA_CY;
+
+        // Animation State
+        let isPlaying = true;
+        let spiralTurns = 5;
+        let pitchFactor = 1.5;
+        let simAngle = 0; 
+        let trail = [];
+
+        // Resize Canvas and Calculate Responsive Scale
+        function resize() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            width = canvas.width;
+            height = canvas.height;
+            cx = width / 2;
+            cy = height / 2;
+            
+            // Scale: Fit (MAX_REACH * 2) plus padding into the smallest dimension
+            scale = Math.min(width, height) / (MAX_REACH * 2.4);
+            if(!isPlaying) draw();
+        }
+
+        window.addEventListener('resize', resize);
+        resize();
+
+        // Controls
+        playBtn.addEventListener('click', () => {
+            isPlaying = !isPlaying;
+            playBtn.innerText = isPlaying ? "PAUSE" : "PLAY";
+            playBtn.classList.toggle('bg-blue-600', isPlaying);
+            playBtn.classList.toggle('bg-green-600', !isPlaying);
+            if(isPlaying) animateLoop();
+        });
+
+        resetBtn.addEventListener('click', () => {
+            simAngle = 0;
+            trail = [];
+            targetX = DOSA_CX;
+            targetY = DOSA_CY;
+            if(!isPlaying) draw();
+        });
+        
+        turnsSlider.addEventListener('input', (e) => {
+            spiralTurns = parseInt(e.target.value);
+            turnsVal.innerText = spiralTurns;
+            
+            // Reset drawing when turns change
+            simAngle = 0;
+            trail = [];
+            targetX = DOSA_CX;
+            targetY = DOSA_CY;
+            if(!isPlaying) draw();
+        });
+
+        pitchSlider.addEventListener('input', (e) => {
+            pitchFactor = parseFloat(e.target.value);
+            pitchVal.innerText = pitchFactor.toFixed(1);
+            
+            // Reset drawing when pitch changes
+            simAngle = 0;
+            trail = [];
+            targetX = DOSA_CX;
+            targetY = DOSA_CY;
+            if(!isPlaying) draw();
+        });
+
+        // Main Animation Loop
+        function animateLoop() {
+            if (!isPlaying) return;
+            
+            let maxAngle = spiralTurns * Math.PI * 2;
+
+            if (simAngle < maxAngle) {
+                // Non-linear spiral: radius = maxRadius * (progress ^ pitchFactor)
+                let progress = simAngle / maxAngle;
+                let r = DOSA_RADIUS * Math.pow(progress, pitchFactor);
+                
+                // Angular speed slows down as it moves outwards
+                // Inverse to radius to maintain consistent linear speed, plus extra slowdown factor at the edges
+                let baseSpeed = 3.5;
+                let speedMultiplier = 1.0 - (progress * 0.65); // Slows down significantly by the edge
+                let angularStep = (baseSpeed / Math.max(r, 5)) * speedMultiplier;
+                
+                simAngle += angularStep;
+                
+                if (simAngle > maxAngle) {
+                    simAngle = maxAngle;
+                    r = DOSA_RADIUS; // Ensure we finish exactly at the edge limit
+                }
+
+                // Calculate Cartesian X, Y points for the spiral path
+                targetX = DOSA_CX + r * Math.cos(simAngle);
+                targetY = DOSA_CY + r * Math.sin(simAngle);
+
+                // Store trail points 
+                trail.push({x: targetX, y: targetY});
+            }
+
+            draw();
+            requestAnimationFrame(animateLoop);
+        }
+
+        // Start animation
+        animateLoop();
+
+        // Main Draw Loop
+        function draw() {
+            // Clear Screen
+            ctx.clearRect(0, 0, width, height);
+
+            // Draw Background Grid & Quadrants
+            drawGrid();
+
+            // Calculate Inverse Kinematics
+            let D = (targetX*targetX + targetY*targetY - L1*L1 - L2*L2) / (2 * L1 * L2);
+            D = Math.max(-1, Math.min(1, D)); // Clamp to avoid NaN
+
+            // Strict Elbow Down configuration (Positive acos value)
+            let theta2 = Math.acos(D);
+
+            let theta1 = Math.atan2(targetY, targetX) - Math.atan2(L2 * Math.sin(theta2), L1 + L2 * Math.cos(theta2));
+
+            // Forward Kinematics for drawing line endpoints
+            let elbowX = L1 * Math.cos(theta1);
+            let elbowY = L1 * Math.sin(theta1);
+            
+            let endX = elbowX + L2 * Math.cos(theta1 + theta2);
+            let endY = elbowY + L2 * Math.sin(theta1 + theta2);
+
+            // Convert raw mm coordinates into scaled canvas coordinates
+            let p0 = { x: cx, y: cy };
+            let p1 = { x: cx + elbowX * scale, y: cy - elbowY * scale }; // Invert Y for cartesian
+            let p2 = { x: cx + endX * scale, y: cy - endY * scale };     
+
+            drawWorkEnvelope();
+            drawDosaTarget();
+            drawTrail();
+            drawArm(p0, p1, p2);
+
+            // Update UI Data Panel
+            coordDisplay.innerText = `${targetX.toFixed(1)}, ${targetY.toFixed(1)}`;
+            theta1Display.innerHTML = `${(theta1 * 180 / Math.PI).toFixed(2)}&deg;`;
+            theta2Display.innerHTML = `${(theta2 * 180 / Math.PI).toFixed(2)}&deg;`;
+        }
+
+        function drawGrid() {
+            ctx.strokeStyle = '#1e293b'; 
+            ctx.lineWidth = 1;
+            const step = 50 * scale; 
+            
+            ctx.beginPath();
+            for (let x = cx % step; x < width; x += step) {
+                ctx.moveTo(x, 0); ctx.lineTo(x, height);
+            }
+            for (let y = cy % step; y < height; y += step) {
+                ctx.moveTo(0, y); ctx.lineTo(width, y);
+            }
+            ctx.stroke();
+
+            // Main Cartesian Axes
+            ctx.strokeStyle = '#334155'; 
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.moveTo(0, cy); ctx.lineTo(width, cy); // X axis
+            ctx.moveTo(cx, 0); ctx.lineTo(cx, height); // Y axis
+            ctx.stroke();
+            
+            // Quadrant 1 Highlight
+            ctx.fillStyle = 'rgba(255, 255, 255, 0.02)';
+            ctx.fillRect(cx, 0, width-cx, cy);
+        }
+
+        function drawWorkEnvelope() {
+            ctx.beginPath();
+            ctx.arc(cx, cy, MAX_REACH * scale, 0, Math.PI * 2, false); 
+            ctx.arc(cx, cy, MIN_REACH * scale, 0, Math.PI * 2, true);  
+            ctx.fillStyle = 'rgba(56, 189, 248, 0.04)'; 
+            ctx.fill();
+            
+            ctx.strokeStyle = 'rgba(56, 189, 248, 0.15)'; 
+            ctx.lineWidth = 1;
+            ctx.stroke();
+        }
+        
+        function drawDosaTarget() {
+            ctx.beginPath();
+            ctx.arc(cx + DOSA_CX * scale, cy - DOSA_CY * scale, DOSA_RADIUS * scale, 0, Math.PI * 2);
+            ctx.strokeStyle = 'rgba(234, 179, 8, 0.2)'; 
+            ctx.setLineDash([5, 5]);
+            ctx.lineWidth = 2;
+            ctx.stroke();
+            ctx.setLineDash([]); 
+        }
+        
+        function drawTrail() {
+            if(trail.length < 2) return;
+            
+            ctx.beginPath();
+            ctx.moveTo(cx + trail[0].x * scale, cy - trail[0].y * scale);
+            for(let i=1; i<trail.length; i++) {
+                ctx.lineTo(cx + trail[i].x * scale, cy - trail[i].y * scale);
+            }
+            ctx.strokeStyle = '#fef08a'; // Golden batter color
+            ctx.lineWidth = 14; // Thicker batter simulation
+            ctx.lineCap = 'round';
+            ctx.lineJoin = 'round';
+            ctx.shadowBlur = 12;
+            ctx.shadowColor = 'rgba(254, 240, 138, 0.6)';
+            ctx.stroke();
+            
+            ctx.shadowBlur = 0; // Reset shadow
+            
+            // Draw end effector nozzle point
+            let canvasTargetX = cx + targetX * scale;
+            let canvasTargetY = cy - targetY * scale;
+            ctx.beginPath();
+            ctx.arc(canvasTargetX, canvasTargetY, 6, 0, Math.PI * 2);
+            ctx.fillStyle = '#ef4444'; 
+            ctx.fill();
+        }
+
+        function drawArm(p0, p1, p2) {
+            ctx.strokeStyle = '#cbd5e1'; 
+            ctx.lineCap = 'round';
+            ctx.lineJoin = 'round';
+            
+            // Link 1
+            ctx.beginPath();
+            ctx.lineWidth = 16;
+            ctx.moveTo(p0.x, p0.y);
+            ctx.lineTo(p1.x, p1.y);
+            ctx.stroke();
+            
+            // Link 2
+            ctx.beginPath();
+            ctx.lineWidth = 10;
+            ctx.moveTo(p1.x, p1.y);
+            ctx.lineTo(p2.x, p2.y);
+            ctx.stroke();
+
+            drawJoint(p0.x, p0.y, 12, '#1e293b', '#38bdf8'); // Base
+            drawJoint(p1.x, p1.y, 9, '#1e293b', '#facc15'); // Elbow
+            drawJoint(p2.x, p2.y, 7, '#1e293b', '#4ade80');  // End Effector
+        }
+
+        function drawJoint(x, y, radius, fill, stroke) {
+            ctx.beginPath();
+            ctx.arc(x, y, radius, 0, Math.PI * 2);
+            ctx.fillStyle = fill;
+            ctx.fill();
+            ctx.lineWidth = 4;
+            ctx.strokeStyle = stroke;
+            ctx.stroke();
+            
+            ctx.beginPath();
+            ctx.arc(x, y, radius * 0.3, 0, Math.PI * 2);
+            ctx.fillStyle = stroke;
+            ctx.fill();
+        }
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+=cmd-param-changed,param="logging enabled",value="on"
+14^done
+(gdb) 
+&"Function \"abort\" not defined.\n"
+~"Make breakpoint pending on future shared library load? (y or [n]) [answered N; input not from terminal]\n"
+15^done
+(gdb) 
+&"Function \"_exit\" not defined.\n"
+~"Make breakpoint pending on future shared library load? (y or [n]) [answered N; input not from terminal]\n"
+16^done
+(gdb) 
+=cmd-param-changed,param="remotetimeout",value="60"
+17^done
+(gdb) 
+@"SWD DPIDR 0x2ba01477\n"
+@"[max32xxx.cpu] halted due to debug-request, current mode: Thread \n"
+@"xPSR: 0x01000000 pc: 0x0000fff4 msp: 0x2000a900\n"
+18^done
+(gdb) 
+19+download,{section="rom_start",section-size="512",total-size="780970"}
+19+download,{section="rom_start",section-sent="512",section-size="512",total-sent="512",total-size="780970"}
+19+download,{section="text",section-size="73608",total-size="780970"}
+19+download,{section=".ARM.exidx",section-size="8",total-size="780970"}
+19+download,{section="initlevel",section-size="120",total-size="780970"}
+19+download,{section="device_area",section-size="320",total-size="780970"}
+19+download,{section="sw_isr_table",section-size="896",total-size="780970"}
+19+download,{section="counter_driver_api_area",section-size="52",total-size="780970"}
+19+download,{section="flash_driver_api_area",section-size="24",total-size="780970"}
+19+download,{section="gpio_driver_api_area",section-size="36",total-size="780970"}
+19+download,{section="clock_control_driver_api_area",section-size="28",total-size="780970"}
+19+download,{section="uart_driver_api_area",section-size="76",total-size="780970"}
+19+download,{section="log_const_area",section-size="104",total-size="780970"}
+19+download,{section="log_backend_area",section-size="16",total-size="780970"}
+19+download,{section="zephyr_dbg_info",section-size="65",total-size="780970"}
+19+download,{section="rodata",section-size="5412",total-size="780970"}
+19+download,{section=".ramfunc",section-size="4096",total-size="780970"}
+19+download,{section="datas",section-size="148",total-size="780970"}
+19+download,{section="device_states",section-size="20",total-size="780970"}
+19+download,{section="log_mpsc_pbuf_area",section-size="56",total-size="780970"}
+19+download,{section="log_msg_ptr_area",section-size="4",total-size="780970"}
+19+download,{section="k_heap_area",section-size="20",total-size="780970"}
+19+download,{section="k_sem_area",section-size="32",total-size="780970"}
+19+download,{section=".last_section",section-size="4",total-size="780970"}
+19^done,address="0x10005f40",load-size="85657",transfer-rate="288768",write-rate="3172"
+(gdb) 
+@"SWD DPIDR 0x2ba01477\n"
+@"[max32xxx.cpu] halted due to breakpoint, current mode: Thread \n"
+@"xPSR: 0x01000000 pc: 0x0000fff4 msp: 0x2000a900\n"
+20^done
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+21^done
+(gdb) 
+22^done,thread-ids={thread-id="1"},current-thread-id="1",number-of-threads="1"
+(gdb) 
+23^done,threads=[{id="1",target-id="Remote target",frame={level="0",addr="0x10005f40",func="z_arm_reset",args=[],file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/arch/arm/core/cortex_m\\reset.S",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\arch\\arm\\core\\cortex_m\\reset.S",line="147",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+24^done,stack=[frame={level="0",addr="0x10005f40",func="z_arm_reset",file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/arch/arm/core/cortex_m\\reset.S",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\arch\\arm\\core\\cortex_m\\reset.S",line="147",arch="armv7e-m"}]
+(gdb) 
+~"Note: automatically using hardware breakpoints for read-only addresses.\n"
+25^done,bkpt={number="1",type="breakpoint",disp="del",enabled="y",addr="0x10000740",func="main",file="C:/Users/tharu/cfs/2.3.0/04_pwm_fade/m4/src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\04_pwm_fade\\m4\\src\\main.c",line="112",thread-groups=["i1"],times="0",original-location="-function main"}
+(gdb) 
+26^running
+*running,thread-id="all"
+(gdb) 
+=thread-created,id="2",group-id="i1"
+~"[New Thread 536876728]\n"
+=breakpoint-modified,bkpt={number="1",type="breakpoint",disp="del",enabled="y",addr="0x10000740",func="main",file="C:/Users/tharu/cfs/2.3.0/04_pwm_fade/m4/src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\04_pwm_fade\\m4\\src\\main.c",line="112",thread-groups=["i1"],times="1",original-location="-function main"}
+=thread-exited,id="1",group-id="i1"
+=thread-created,id="3",group-id="i1"
+~"[New Thread 536876376]\n"
+=thread-created,id="4",group-id="i1"
+~"[New Thread 536876920]\n"
+~"[Switching to Thread 536876728]\n"
+~"\n"
+~"Thread 2 \"main\" hit Temporary breakpoint 1, main () at C:/Users/tharu/cfs/2.3.0/04_pwm_fade/m4/src/main.c:112\n"
+~"112\t    bool red_rising = true;\n"
+*stopped,reason="breakpoint-hit",disp="del",bkptno="1",frame={addr="0x10000740",func="main",args=[],file="C:/Users/tharu/cfs/2.3.0/04_pwm_fade/m4/src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\04_pwm_fade\\m4\\src\\main.c",line="112",arch="armv7e-m"},thread-id="2",stopped-threads="all"
+=breakpoint-deleted,id="1"
+27^done,stack=[frame={level="0",addr="0x10000740",func="main",file="C:/Users/tharu/cfs/2.3.0/04_pwm_fade/m4/src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\04_pwm_fade\\m4\\src\\main.c",line="112",arch="armv7e-m"}]
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+28^done
+(gdb) 
+29^done,thread-ids={thread-id="2",thread-id="3",thread-id="4"},current-thread-id="2",number-of-threads="3"
+(gdb) 
+30^done,threads=[{id="2",target-id="Thread 536876728",details="Name: main, prio:0,useropts:1",name="main",frame={level="0",addr="0x10000740",func="main",args=[],file="C:/Users/tharu/cfs/2.3.0/04_pwm_fade/m4/src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\04_pwm_fade\\m4\\src\\main.c",line="112",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+31^done,threads=[{id="3",target-id="Thread 536876376",details="Name: logging, prio:14,useropts:0",name="logging",frame={level="0",addr="0x100010bc",func="z_thread_entry",args=[{name="entry",value="0xaaaaaaaa"},{name="p1",value="0xaaaaaaaa"},{name="p2",value="0x0"},{name="p3",value="0x0"}],file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/lib/os/thread_entry.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\lib\\os\\thread_entry.c",line="37",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+32^done,threads=[{id="4",target-id="Thread 536876920",details="Name: idle, prio:15,useropts:1",name="idle",frame={level="0",addr="0x100010bc",func="z_thread_entry",args=[{name="entry",value="0xaaaaaaaa"},{name="p1",value="0xaaaaaaaa"},{name="p2",value="0x0"},{name="p3",value="0x0"}],file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/lib/os/thread_entry.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\lib\\os\\thread_entry.c",line="37",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+33^done,thread-ids={thread-id="2",thread-id="3",thread-id="4"},current-thread-id="2",number-of-threads="3"
+(gdb) 
+34^done,threads=[{id="2",target-id="Thread 536876728",details="Name: main, prio:0,useropts:1",name="main",frame={level="0",addr="0x10000740",func="main",args=[],file="C:/Users/tharu/cfs/2.3.0/04_pwm_fade/m4/src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\04_pwm_fade\\m4\\src\\main.c",line="112",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+35^done,threads=[{id="3",target-id="Thread 536876376",details="Name: logging, prio:14,useropts:0",name="logging",frame={level="0",addr="0x100010bc",func="z_thread_entry",args=[{name="entry",value="0xaaaaaaaa"},{name="p1",value="0xaaaaaaaa"},{name="p2",value="0x0"},{name="p3",value="0x0"}],file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/lib/os/thread_entry.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\lib\\os\\thread_entry.c",line="37",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+36^done,threads=[{id="4",target-id="Thread 536876920",details="Name: idle, prio:15,useropts:1",name="idle",frame={level="0",addr="0x100010bc",func="z_thread_entry",args=[{name="entry",value="0xaaaaaaaa"},{name="p1",value="0xaaaaaaaa"},{name="p2",value="0x0"},{name="p3",value="0x0"}],file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/lib/os/thread_entry.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\lib\\os\\thread_entry.c",line="37",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+37^done,stack=[frame={level="0",addr="0x10000740",func="main",file="C:/Users/tharu/cfs/2.3.0/04_pwm_fade/m4/src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\04_pwm_fade\\m4\\src\\main.c",line="112",arch="armv7e-m"}]
+(gdb) 
+38^done,frame={level="0",addr="0x10000740",func="main",file="C:/Users/tharu/cfs/2.3.0/04_pwm_fade/m4/src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\04_pwm_fade\\m4\\src\\main.c",line="112",arch="armv7e-m"}
+(gdb) 
+39^done,variables=[{name="red_rising",type="_Bool",value="32"},{name="level",type="int",value="536898992"},{name="last_ticks",type="uint32_t",value="268484425"},{name="last_ms",type="int64_t",value="1153241634826120608"}]
+(gdb) 
+40^done,name="var_red_rising_8192",numchild="0",value="32",type="_Bool",has_more="0"
+(gdb) 
+41^done,name="var_level_8192",numchild="0",value="536898992",type="int",has_more="0"
+(gdb) 
+42^done,name="var_last_ticks_8192",numchild="0",value="268484425",type="uint32_t",has_more="0"
+(gdb) 
+43^done,name="var_last_ms_8192",numchild="0",value="1153241634826120608",type="int64_t",has_more="0"
+(gdb) 
+44^running
+*running,thread-id="all"
+(gdb) 
+45^done
+(gdb) 
+~"\nThread "
+~"4 \"idle\" received signal SIGINT, Interrupt.\n"
+~"[Switching to Thread 536876920]\n"
+~"0x10010d20 in arch_irq_lock () at C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/include/zephyr/arch/arm/asm_inline_gcc.h:56\n"
+~"56\t\tkey = __get_BASEPRI();\n"
+*stopped,reason="signal-received",signal-name="SIGINT",signal-meaning="Interrupt",frame={addr="0x10010d20",func="arch_irq_lock",args=[],file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/include/zephyr/arch/arm/asm_inline_gcc.h",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\include\\zephyr\\arch\\arm\\asm_inline_gcc.h",line="56",arch="armv7e-m"},thread-id="4",stopped-threads="all"
+46^done
+(gdb) 
+=thread-exited,id="2",group-id="i1"
+=thread-exited,id="3",group-id="i1"
+=thread-exited,id="4",group-id="i1"
+=thread-group-exited,id="i1"
+47^done
+(gdb) 
+^exit

@@ -1,0 +1,167 @@
+=cmd-param-changed,param="logging enabled",value="on"
+14^done
+(gdb) 
+&"Function \"abort\" not defined.\n"
+~"Make breakpoint pending on future shared library load? (y or [n]) [answered N; input not from terminal]\n"
+15^done
+(gdb) 
+&"Function \"_exit\" not defined.\n"
+~"Make breakpoint pending on future shared library load? (y or [n]) [answered N; input not from terminal]\n"
+16^done
+(gdb) 
+=cmd-param-changed,param="remotetimeout",value="60"
+17^done
+(gdb) 
+@"SWD DPIDR 0x2ba01477\n"
+@"[max32xxx.cpu] halted due to debug-request, current mode: Thread \n"
+@"xPSR: 0x01000000 pc: 0x0000fff4 msp: 0x2000a900\n"
+18^done
+(gdb) 
+19+download,{section="rom_start",section-size="512",total-size="1157593"}
+19+download,{section="rom_start",section-sent="512",section-size="512",total-sent="512",total-size="1157593"}
+19+download,{section="text",section-size="119360",total-size="1157593"}
+19+download,{section=".ARM.exidx",section-size="8",total-size="1157593"}
+19+download,{section="initlevel",section-size="120",total-size="1157593"}
+19+download,{section="device_area",section-size="324",total-size="1157593"}
+19+download,{section="sw_isr_table",section-size="896",total-size="1157593"}
+19+download,{section="flash_driver_api_area",section-size="24",total-size="1157593"}
+19+download,{section="gpio_driver_api_area",section-size="36",total-size="1157593"}
+19+download,{section="clock_control_driver_api_area",section-size="28",total-size="1157593"}
+19+download,{section="uart_driver_api_area",section-size="76",total-size="1157593"}
+19+download,{section="log_const_area",section-size="112",total-size="1157593"}
+19+download,{section="log_backend_area",section-size="16",total-size="1157593"}
+19+download,{section="zephyr_dbg_info",section-size="65",total-size="1157593"}
+19+download,{section="shell_area",section-size="48",total-size="1157593"}
+19+download,{section="shell_root_cmds_area",section-size="56",total-size="1157593"}
+19+download,{section="shell_subcmds_area",section-size="280",total-size="1157593"}
+19+download,{section="shell_dynamic_subcmds_area",section-size="8",total-size="1157593"}
+19+download,{section="rodata",section-size="13228",total-size="1157593"}
+19+download,{section=".ramfunc",section-size="4096",total-size="1157593"}
+19+download,{section="datas",section-size="216",total-size="1157593"}
+19+download,{section="device_states",section-size="20",total-size="1157593"}
+19+download,{section="log_mpsc_pbuf_area",section-size="56",total-size="1157593"}
+19+download,{section="log_msg_ptr_area",section-size="4",total-size="1157593"}
+19+download,{section="log_dynamic_area",section-size="56",total-size="1157593"}
+19+download,{section="k_timer_area",section-size="56",total-size="1157593"}
+19+download,{section="k_heap_area",section-size="40",total-size="1157593"}
+19+download,{section="k_sem_area",section-size="32",total-size="1157593"}
+19+download,{section=".last_section",section-size="4",total-size="1157593"}
+19^done,address="0x1000a320",load-size="139777",transfer-rate="313048",write-rate="3993"
+(gdb) 
+@"SWD DPIDR 0x2ba01477\n"
+@"[max32xxx.cpu] halted due to breakpoint, current mode: Thread \n"
+@"xPSR: 0x01000000 pc: 0x0000fff4 msp: 0x2000a900\n"
+20^done
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+21^done
+(gdb) 
+=thread-created,id="2",group-id="i1"
+~"[New Thread 536876592]\n"
+=thread-created,id="3",group-id="i1"
+~"[New Thread 536878080]\n"
+22^done,thread-ids={thread-id="1",thread-id="2",thread-id="3"},current-thread-id="1",number-of-threads="3"
+(gdb) 
+23^done,thread-ids={thread-id="1",thread-id="2",thread-id="3"},current-thread-id="1",number-of-threads="3"
+(gdb) 
+24^done,threads=[{id="1",target-id="Thread 536877504",details="Name: shell_uart, prio:14,useropts:0",name="shell_uart",frame={level="0",addr="0x1000a320",func="z_arm_reset",args=[],file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/arch/arm/core/cortex_m\\reset.S",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\arch\\arm\\core\\cortex_m\\reset.S",line="147",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+25^done,threads=[{id="2",target-id="Thread 536876592",details="Name: logging, prio:14,useropts:0",name="logging",frame={level="0",addr="0x1000d4f6",func="__ISB",args=[],file="C:/analog/cfs/2.3.0/SDK/zephyr/modules/hal/cmsis_6/CMSIS/Core/Include/cmsis_gcc.h",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\modules\\hal\\cmsis_6\\CMSIS\\Core\\Include\\cmsis_gcc.h",line="176",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+26^done,threads=[{id="3",target-id="Thread 536878080",details="Name: idle, prio:15,useropts:1",name="idle",frame={level="0",addr="0x0000fff4",func="??",args=[],arch="armv7e-m"},state="stopped"}]
+(gdb) 
+27^done,threads=[{id="1",target-id="Thread 536877504",details="Name: shell_uart, prio:14,useropts:0",name="shell_uart",frame={level="0",addr="0x1000a320",func="z_arm_reset",args=[],file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/arch/arm/core/cortex_m\\reset.S",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\arch\\arm\\core\\cortex_m\\reset.S",line="147",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+28^done,threads=[{id="2",target-id="Thread 536876592",details="Name: logging, prio:14,useropts:0",name="logging",frame={level="0",addr="0x1000d4f6",func="__ISB",args=[],file="C:/analog/cfs/2.3.0/SDK/zephyr/modules/hal/cmsis_6/CMSIS/Core/Include/cmsis_gcc.h",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\modules\\hal\\cmsis_6\\CMSIS\\Core\\Include\\cmsis_gcc.h",line="176",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+29^done,threads=[{id="3",target-id="Thread 536878080",details="Name: idle, prio:15,useropts:1",name="idle",frame={level="0",addr="0x0000fff4",func="??",args=[],arch="armv7e-m"},state="stopped"}]
+(gdb) 
+~"Note: automatically using hardware breakpoints for read-only addresses.\n"
+30^done,bkpt={number="1",type="breakpoint",disp="del",enabled="y",addr="0x10000d54",func="main",file="C:/Users/tharu/cfs/2.3.0/03_uart_shell/m4/src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\03_uart_shell\\m4\\src\\main.c",line="253",thread-groups=["i1"],times="0",original-location="-function main"}
+(gdb) 
+31^done,thread-ids={thread-id="1",thread-id="2",thread-id="3"},current-thread-id="1",number-of-threads="3"
+(gdb) 
+32^done,stack=[frame={level="0",addr="0x1000a320",func="z_arm_reset",file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/arch/arm/core/cortex_m\\reset.S",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\arch\\arm\\core\\cortex_m\\reset.S",line="147",arch="armv7e-m"}]
+(gdb) 
+33^running
+*running,thread-id="all"
+(gdb) 
+34^error,msg="Cannot execute this command while the target is running.\nUse the \"interrupt\" command to stop the target\nand then try again."
+(gdb) 
+35^error,msg="Cannot execute this command while the target is running.\nUse the \"interrupt\" command to stop the target\nand then try again."
+(gdb) 
+36^error,msg="Cannot execute this command while the target is running.\nUse the \"interrupt\" command to stop the target\nand then try again."
+(gdb) 
+=thread-created,id="4",group-id="i1"
+~"[New Thread 536877872]\n"
+=breakpoint-modified,bkpt={number="1",type="breakpoint",disp="del",enabled="y",addr="0x10000d54",func="main",file="C:/Users/tharu/cfs/2.3.0/03_uart_shell/m4/src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\03_uart_shell\\m4\\src\\main.c",line="253",thread-groups=["i1"],times="1",original-location="-function main"}
+~"[Switching to Thread 536877872]\n"
+~"\n"
+~"Thread 4 \"main\" hit Temporary breakpoint 1, main () at C:/Users/tharu/cfs/2.3.0/03_uart_shell/m4/src/main.c:253\n"
+~"253\t    if (gpio_init() < 0) {\n"
+*stopped,reason="breakpoint-hit",disp="del",bkptno="1",frame={addr="0x10000d54",func="main",args=[],file="C:/Users/tharu/cfs/2.3.0/03_uart_shell/m4/src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\03_uart_shell\\m4\\src\\main.c",line="253",arch="armv7e-m"},thread-id="4",stopped-threads="all"
+=breakpoint-deleted,id="1"
+37^done,stack=[frame={level="0",addr="0x10000d54",func="main",file="C:/Users/tharu/cfs/2.3.0/03_uart_shell/m4/src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\03_uart_shell\\m4\\src\\main.c",line="253",arch="armv7e-m"}]
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+38^done
+(gdb) 
+39^done,thread-ids={thread-id="1",thread-id="2",thread-id="3",thread-id="4"},current-thread-id="4",number-of-threads="4"
+(gdb) 
+40^done,threads=[{id="1",target-id="Thread 536877504",details="Name: shell_uart, prio:14,useropts:0",name="shell_uart",frame={level="0",addr="0x1000182c",func="z_thread_entry",args=[{name="entry",value="0xaaaaaaaa"},{name="p1",value="0xaaaaaaaa"},{name="p2",value="0x4"},{name="p3",value="0x1"}],file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/lib/os/thread_entry.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\lib\\os\\thread_entry.c",line="37",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+41^done,threads=[{id="2",target-id="Thread 536876592",details="Name: logging, prio:14,useropts:0",name="logging",frame={level="0",addr="0x1000182c",func="z_thread_entry",args=[{name="entry",value="0xaaaaaaaa"},{name="p1",value="0xaaaaaaaa"},{name="p2",value="0x0"},{name="p3",value="0x0"}],file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/lib/os/thread_entry.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\lib\\os\\thread_entry.c",line="37",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+42^done,threads=[{id="3",target-id="Thread 536878080",details="Name: idle, prio:15,useropts:1",name="idle",frame={level="0",addr="0x1000182c",func="z_thread_entry",args=[{name="entry",value="0xaaaaaaaa"},{name="p1",value="0xaaaaaaaa"},{name="p2",value="0x0"},{name="p3",value="0x0"}],file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/lib/os/thread_entry.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\lib\\os\\thread_entry.c",line="37",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+43^done,threads=[{id="4",target-id="Thread 536877872",details="Name: main, prio:0,useropts:1",name="main",frame={level="0",addr="0x10000d54",func="main",args=[],file="C:/Users/tharu/cfs/2.3.0/03_uart_shell/m4/src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\03_uart_shell\\m4\\src\\main.c",line="253",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+44^done,thread-ids={thread-id="1",thread-id="2",thread-id="3",thread-id="4"},current-thread-id="4",number-of-threads="4"
+(gdb) 
+45^done,stack=[frame={level="0",addr="0x10000d54",func="main",file="C:/Users/tharu/cfs/2.3.0/03_uart_shell/m4/src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\03_uart_shell\\m4\\src\\main.c",line="253",arch="armv7e-m"}]
+(gdb) 
+46^done,threads=[{id="1",target-id="Thread 536877504",details="Name: shell_uart, prio:14,useropts:0",name="shell_uart",frame={level="0",addr="0x1000182c",func="z_thread_entry",args=[{name="entry",value="0xaaaaaaaa"},{name="p1",value="0xaaaaaaaa"},{name="p2",value="0x4"},{name="p3",value="0x1"}],file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/lib/os/thread_entry.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\lib\\os\\thread_entry.c",line="37",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+47^done,threads=[{id="2",target-id="Thread 536876592",details="Name: logging, prio:14,useropts:0",name="logging",frame={level="0",addr="0x1000182c",func="z_thread_entry",args=[{name="entry",value="0xaaaaaaaa"},{name="p1",value="0xaaaaaaaa"},{name="p2",value="0x0"},{name="p3",value="0x0"}],file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/lib/os/thread_entry.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\lib\\os\\thread_entry.c",line="37",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+48^done,threads=[{id="3",target-id="Thread 536878080",details="Name: idle, prio:15,useropts:1",name="idle",frame={level="0",addr="0x1000182c",func="z_thread_entry",args=[{name="entry",value="0xaaaaaaaa"},{name="p1",value="0xaaaaaaaa"},{name="p2",value="0x0"},{name="p3",value="0x0"}],file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/lib/os/thread_entry.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\lib\\os\\thread_entry.c",line="37",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+49^done,threads=[{id="4",target-id="Thread 536877872",details="Name: main, prio:0,useropts:1",name="main",frame={level="0",addr="0x10000d54",func="main",args=[],file="C:/Users/tharu/cfs/2.3.0/03_uart_shell/m4/src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\03_uart_shell\\m4\\src\\main.c",line="253",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+50^done,frame={level="0",addr="0x10000d54",func="main",file="C:/Users/tharu/cfs/2.3.0/03_uart_shell/m4/src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\03_uart_shell\\m4\\src\\main.c",line="253",arch="armv7e-m"}
+(gdb) 
+51^done,variables=[]
+(gdb) 
+52^running
+*running,thread-id="all"
+(gdb) 
+=thread-exited,id="4",group-id="i1"
+~"\nThread "
+~"3 \"idle\" stopped.\n"
+~"[Switching to Thread 536878080]\n"
+~"0x00000000 in ?? ()\n"
+*stopped,reason="signal-received",signal-name="0",signal-meaning="Signal 0",frame={addr="0x00000000",func="??",args=[],arch="armv7e-m"},thread-id="3",stopped-threads="all"
+53^done,stack=[frame={level="0",addr="0x00000000",func="??",arch="armv7e-m"}]
+(gdb) 
+54^done,thread-ids={thread-id="1",thread-id="2",thread-id="3"},current-thread-id="3",number-of-threads="3"
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+55^done
+(gdb) 
+56^done,threads=[{id="1",target-id="Thread 536877504",details="Name: shell_uart, prio:14,useropts:0",name="shell_uart",frame={level="0",addr="0x1000d4f6",func="__ISB",args=[],file="C:/analog/cfs/2.3.0/SDK/zephyr/modules/hal/cmsis_6/CMSIS/Core/Include/cmsis_gcc.h",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\modules\\hal\\cmsis_6\\CMSIS\\Core\\Include\\cmsis_gcc.h",line="176",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+57^done,threads=[{id="2",target-id="Thread 536876592",details="Name: logging, prio:14,useropts:0",name="logging",frame={level="0",addr="0x1000d4f6",func="__ISB",args=[],file="C:/analog/cfs/2.3.0/SDK/zephyr/modules/hal/cmsis_6/CMSIS/Core/Include/cmsis_gcc.h",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\modules\\hal\\cmsis_6\\CMSIS\\Core\\Include\\cmsis_gcc.h",line="176",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+58^done,threads=[{id="3",target-id="Thread 536878080",details="Name: idle, prio:15,useropts:1",name="idle",frame={level="0",addr="0x00000000",func="??",args=[],arch="armv7e-m"},state="stopped"}]
+(gdb) 
+59^done,stack=[frame={level="0",addr="0x00000000",func="??",arch="armv7e-m"}]
+(gdb) 
+60^done
+(gdb) 
+=thread-exited,id="1",group-id="i1"
+=thread-exited,id="2",group-id="i1"
+=thread-exited,id="3",group-id="i1"
+=thread-group-exited,id="i1"
+61^done
+(gdb) 
+^exit

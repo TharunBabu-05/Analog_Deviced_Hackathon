@@ -1,0 +1,922 @@
+
+;; Function MXC_TMR_Common_Delay (MXC_TMR_Common_Delay, funcdef_no=138, decl_uid=7831, cgraph_uid=139, symbol_order=139)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Edge 2->6 redirected to 7
+Forwarding edge 5->6 to 7 failed.
+Deleted label in block 6.
+
+
+try_optimize_cfg iteration 2
+
+Forwarding edge 5->6 to 7 failed.
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 5 NOTE_INSN_DELETED)
+(note 5 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 5 3 2 (set (reg/v/f:SI 115 [ tmr ])
+        (reg:SI 0 r0 [ tmr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":30:1 -1
+     (nil))
+(insn 3 2 4 2 (set (reg/v:SI 116 [ us ])
+        (reg:SI 1 r1 [ us ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":30:1 -1
+     (nil))
+(note 4 3 7 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 7 4 8 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":32:5 -1
+     (nil))
+(insn 8 7 9 2 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 116 [ us ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":32:8 -1
+     (nil))
+(jump_insn 9 8 10 2 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 27)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":32:8 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 548896828 (nil))
+ -> 27)
+(note 10 9 11 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 11 10 12 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":36:5 -1
+     (nil))
+(insn 12 11 13 4 (set (reg:SI 1 r1)
+        (reg/v:SI 116 [ us ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":36:5 -1
+     (nil))
+(insn 13 12 14 4 (set (reg:SI 0 r0)
+        (reg/v/f:SI 115 [ tmr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":36:5 -1
+     (nil))
+(call_insn 14 13 15 4 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_TMR_TO_Start") [flags 0x41]  <function_decl 000002449314a900 MXC_TMR_TO_Start>) [0 MXC_TMR_TO_Start S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":36:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(debug_insn 15 14 22 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":38:5 -1
+     (nil))
+(code_label 22 15 16 5 3 (nil) [1 uses])
+(note 16 22 17 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 17 16 18 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":38:50 discrim 1 -1
+     (nil))
+(debug_insn 18 17 19 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":38:34 discrim 1 -1
+     (nil))
+(insn 19 18 20 5 (set (reg:SI 0 r0)
+        (reg/v/f:SI 115 [ tmr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":38:12 discrim 1 -1
+     (nil))
+(call_insn 20 19 21 5 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_TMR_TO_Check") [flags 0x41]  <function_decl 000002449314aa00 MXC_TMR_TO_Check>) [0 MXC_TMR_TO_Check S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":38:12 discrim 1 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 21 20 23 5 (set (reg:SI 114 [ _1 ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":38:12 discrim 1 -1
+     (nil))
+(insn 23 21 24 5 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 114 [ _1 ])
+            (const_int -10 [0xfffffffffffffff6]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":38:34 discrim 1 -1
+     (nil))
+(jump_insn 24 23 26 5 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 22)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":38:34 discrim 1 -1
+     (int_list:REG_BR_PROB 955630228 (nil))
+ -> 22)
+(note 26 24 27 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(code_label 27 26 28 7 1 (nil) [1 uses])
+(note 28 27 0 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+
+;; Function MXC_TMR_Common_TO_Check (MXC_TMR_Common_TO_Check, funcdef_no=139, decl_uid=7836, cgraph_uid=140, symbol_order=140)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+Edge 2->4 redirected to 7
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Redirecting jump 23 from 6 to 7.
+Merging block 6 into block 5...
+Merged blocks 5 and 6.
+Merged 5 and 6 without moving.
+Removing jump 17.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 6 NOTE_INSN_DELETED)
+(note 6 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 6 3 2 (set (reg/v/f:SI 116 [ tmr ])
+        (reg:SI 0 r0 [ tmr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":42:1 -1
+     (nil))
+(note 3 2 8 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 8 3 9 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":43:5 -1
+     (nil))
+(insn 9 8 10 2 (set (reg:SI 0 r0)
+        (reg/v/f:SI 116 [ tmr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":43:9 -1
+     (nil))
+(call_insn 10 9 11 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_TMR_GetFlags") [flags 0x41]  <function_decl 000002449314a100 MXC_TMR_GetFlags>) [0 MXC_TMR_GetFlags S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":43:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 11 10 12 2 (set (reg:SI 114 [ _1 ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":43:9 -1
+     (nil))
+(insn 12 11 13 2 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 114 [ _1 ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":43:8 discrim 1 -1
+     (nil))
+(jump_insn 13 12 14 2 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 26)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":43:8 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 11166916 (nil))
+ -> 26)
+(note 14 13 5 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(insn 5 14 23 4 (set (reg:SI 115 [ <retval> ])
+        (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":47:12 -1
+     (nil))
+(jump_insn 23 5 24 4 (set (pc)
+        (label_ref:SI 19)) 288 {*arm_jump}
+     (nil)
+ -> 19)
+(barrier 24 23 26)
+(code_label 26 24 25 5 11 (nil) [1 uses])
+(note 25 26 4 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(insn 4 25 19 5 (set (reg:SI 115 [ <retval> ])
+        (const_int -10 [0xfffffffffffffff6])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":44:16 -1
+     (nil))
+(code_label 19 4 22 7 9 (nil) [1 uses])
+(note 22 19 20 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(insn 20 22 21 7 (set (reg/i:SI 0 r0)
+        (reg:SI 115 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":48:1 -1
+     (nil))
+(insn 21 20 0 7 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":48:1 -1
+     (nil))
+
+;; Function MXC_TMR_Common_TO_Stop (MXC_TMR_Common_TO_Stop, funcdef_no=140, decl_uid=7838, cgraph_uid=141, symbol_order=141)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 4 NOTE_INSN_DELETED)
+(note 4 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 4 3 2 (set (reg/v/f:SI 114 [ tmr ])
+        (reg:SI 0 r0 [ tmr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":51:1 -1
+     (nil))
+(note 3 2 6 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 6 3 7 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":52:5 -1
+     (nil))
+(insn 7 6 8 2 (set (reg:SI 0 r0)
+        (reg/v/f:SI 114 [ tmr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":52:5 -1
+     (nil))
+(call_insn 8 7 9 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_TMR_Stop") [flags 0x41]  <function_decl 000002449312fa00 MXC_TMR_Stop>) [0 MXC_TMR_Stop S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":52:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 9 8 10 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":53:5 -1
+     (nil))
+(insn 10 9 11 2 (set (reg:SI 1 r1)
+        (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":53:5 -1
+     (nil))
+(insn 11 10 12 2 (set (reg:SI 0 r0)
+        (reg/v/f:SI 114 [ tmr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":53:5 -1
+     (nil))
+(call_insn 12 11 0 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_TMR_SetCount") [flags 0x41]  <function_decl 000002449314a700 MXC_TMR_SetCount>) [0 MXC_TMR_SetCount S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":53:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+
+;; Function MXC_TMR_Common_TO_Clear (MXC_TMR_Common_TO_Clear, funcdef_no=141, decl_uid=7840, cgraph_uid=142, symbol_order=142)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 4 NOTE_INSN_DELETED)
+(note 4 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 4 3 2 (set (reg/v/f:SI 114 [ tmr ])
+        (reg:SI 0 r0 [ tmr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":57:1 -1
+     (nil))
+(note 3 2 6 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 6 3 7 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":58:5 -1
+     (nil))
+(insn 7 6 8 2 (set (reg:SI 0 r0)
+        (reg/v/f:SI 114 [ tmr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":58:5 -1
+     (nil))
+(call_insn 8 7 9 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_TMR_ClearFlags") [flags 0x41]  <function_decl 000002449314a000 MXC_TMR_ClearFlags>) [0 MXC_TMR_ClearFlags S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":58:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 9 8 10 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":59:5 -1
+     (nil))
+(insn 10 9 11 2 (set (reg:SI 1 r1)
+        (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":59:5 -1
+     (nil))
+(insn 11 10 12 2 (set (reg:SI 0 r0)
+        (reg/v/f:SI 114 [ tmr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":59:5 -1
+     (nil))
+(call_insn 12 11 0 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_TMR_SetCount") [flags 0x41]  <function_decl 000002449314a700 MXC_TMR_SetCount>) [0 MXC_TMR_SetCount S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":59:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+
+;; Function MXC_TMR_Common_TO_Remaining (MXC_TMR_Common_TO_Remaining, funcdef_no=142, decl_uid=7844, cgraph_uid=143, symbol_order=143)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+;; Generating RTL for gimple basic block 6
+
+;; Generating RTL for gimple basic block 7
+
+;; Generating RTL for gimple basic block 8
+
+;; Generating RTL for gimple basic block 9
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Redirecting jump 41 from 10 to 11.
+Redirecting jump 47 from 10 to 11.
+Redirecting jump 55 from 10 to 11.
+Merging block 10 into block 9...
+Merged blocks 9 and 10.
+Merged 9 and 10 without moving.
+Removing jump 65.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 4 NOTE_INSN_DELETED)
+(note 4 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 4 3 2 (set (reg/v/f:SI 122 [ tmr ])
+        (reg:SI 0 r0 [ tmr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":63:1 -1
+     (nil))
+(note 3 2 6 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 6 3 7 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":64:5 -1
+     (nil))
+(debug_insn 7 6 8 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":65:5 -1
+     (nil))
+(debug_insn 8 7 9 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":67:5 -1
+     (nil))
+(insn 9 8 10 2 (set (reg:SI 0 r0)
+        (reg/v/f:SI 122 [ tmr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":67:23 -1
+     (nil))
+(call_insn 10 9 11 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_TMR_GetCompare") [flags 0x41]  <function_decl 000002449312fc00 MXC_TMR_GetCompare>) [0 MXC_TMR_GetCompare S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":67:23 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 11 10 12 2 (set (reg:SI 114 [ _1 ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":67:23 -1
+     (nil))
+(insn 12 11 13 2 (set (reg:SI 0 r0)
+        (reg/v/f:SI 122 [ tmr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":67:49 discrim 1 -1
+     (nil))
+(call_insn 13 12 14 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_TMR_GetCount") [flags 0x41]  <function_decl 000002449312fe00 MXC_TMR_GetCount>) [0 MXC_TMR_GetCount S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":67:49 discrim 1 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 14 13 15 2 (set (reg:SI 115 [ _2 ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":67:49 discrim 1 -1
+     (nil))
+(insn 15 14 16 2 (set (reg/v:SI 120 [ remaining_ticks ])
+        (minus:SI (reg:SI 114 [ _1 ])
+            (reg:SI 115 [ _2 ]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":67:21 discrim 2 -1
+     (nil))
+(debug_insn 16 15 17 2 (var_location:SI remaining_ticks (reg/v:SI 120 [ remaining_ticks ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":67:21 discrim 2 -1
+     (nil))
+(debug_insn 17 16 18 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":68:5 -1
+     (nil))
+(insn 18 17 19 2 (set (reg:SI 123)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -5 [0xfffffffffffffffb]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":68:5 -1
+     (nil))
+(insn 19 18 20 2 (set (reg:SI 124)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -4 [0xfffffffffffffffc]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":68:5 -1
+     (nil))
+(insn 20 19 21 2 (set (reg:SI 3 r3)
+        (reg:SI 123)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":68:5 -1
+     (nil))
+(insn 21 20 22 2 (set (reg:SI 2 r2)
+        (reg:SI 124)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":68:5 -1
+     (nil))
+(insn 22 21 23 2 (set (reg:SI 1 r1)
+        (reg/v:SI 120 [ remaining_ticks ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":68:5 -1
+     (nil))
+(insn 23 22 24 2 (set (reg:SI 0 r0)
+        (reg/v/f:SI 122 [ tmr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":68:5 -1
+     (nil))
+(call_insn 24 23 25 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_TMR_GetTime") [flags 0x41]  <function_decl 000002449314f100 MXC_TMR_GetTime>) [0 MXC_TMR_GetTime S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":68:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (expr_list:SI (use (reg:SI 2 r2))
+                    (expr_list:SI (use (reg:SI 3 r3))
+                        (nil)))))))
+(debug_insn 25 24 26 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":70:5 -1
+     (nil))
+(insn 26 25 27 2 (set (reg:SI 116 [ units.0_3 ])
+        (zero_extend:SI (mem/c:QI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                    (const_int -5 [0xfffffffffffffffb])) [0 units+0 S1 A8]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":70:5 -1
+     (nil))
+(insn 27 26 28 2 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 116 [ units.0_3 ])
+            (const_int 2 [0x2]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":70:5 -1
+     (nil))
+(jump_insn 28 27 29 2 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 49)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":70:5 -1
+     (int_list:REG_BR_PROB 268435462 (nil))
+ -> 49)
+(note 29 28 30 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(insn 30 29 31 4 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 116 [ units.0_3 ])
+            (const_int 3 [0x3]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":70:5 -1
+     (nil))
+(jump_insn 31 30 32 4 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 57)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":70:5 -1
+     (int_list:REG_BR_PROB 357913950 (nil))
+ -> 57)
+(note 32 31 33 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(insn 33 32 34 5 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 116 [ units.0_3 ])
+            (const_int 1 [0x1]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":70:5 -1
+     (nil))
+(jump_insn 34 33 35 5 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 43)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":70:5 -1
+     (int_list:REG_BR_PROB 536870918 (nil))
+ -> 43)
+(note 35 34 36 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 36 35 37 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":73:9 -1
+     (nil))
+(insn 37 36 38 6 (set (reg:SI 125)
+        (mem/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [1 remaining_time+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":73:32 -1
+     (nil))
+(insn 38 37 39 6 (set (reg:SI 127)
+        (const_int 274877907 [0x10624dd3])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":73:32 -1
+     (nil))
+(insn 39 38 40 6 (parallel [
+            (set (reg:SI 126)
+                (truncate:SI (lshiftrt:DI (mult:DI (zero_extend:DI (reg:SI 125))
+                            (zero_extend:DI (reg:SI 127)))
+                        (const_int 32 [0x20]))))
+            (clobber (scratch:SI))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":73:32 -1
+     (nil))
+(insn 40 39 41 6 (set (reg:SI 121 [ <retval> ])
+        (lshiftrt:SI (reg:SI 126)
+            (const_int 6 [0x6]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":73:32 -1
+     (expr_list:REG_EQUAL (udiv:SI (reg:SI 125)
+            (const_int 1000 [0x3e8]))
+        (nil)))
+(jump_insn 41 40 42 6 (set (pc)
+        (label_ref:SI 67)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":73:32 288 {*arm_jump}
+     (nil)
+ -> 67)
+(barrier 42 41 43)
+(code_label 43 42 44 7 21 (nil) [1 uses])
+(note 44 43 45 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 45 44 46 7 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":76:9 -1
+     (nil))
+(insn 46 45 47 7 (set (reg:SI 121 [ <retval> ])
+        (mem/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [1 remaining_time+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":76:16 -1
+     (nil))
+(jump_insn 47 46 48 7 (set (pc)
+        (label_ref:SI 67)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":76:16 288 {*arm_jump}
+     (nil)
+ -> 67)
+(barrier 48 47 49)
+(code_label 49 48 50 8 19 (nil) [1 uses])
+(note 50 49 51 8 [bb 8] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 51 50 52 8 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":79:9 -1
+     (nil))
+(insn 52 51 53 8 (set (reg:SI 128)
+        (mem/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [1 remaining_time+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":79:32 -1
+     (nil))
+(insn 53 52 54 8 (set (reg:SI 129)
+        (const_int 1000 [0x3e8])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":79:32 -1
+     (nil))
+(insn 54 53 55 8 (set (reg:SI 121 [ <retval> ])
+        (mult:SI (reg:SI 129)
+            (reg:SI 128))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":79:32 -1
+     (nil))
+(jump_insn 55 54 56 8 (set (pc)
+        (label_ref:SI 67)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":79:32 288 {*arm_jump}
+     (nil)
+ -> 67)
+(barrier 56 55 57)
+(code_label 57 56 58 9 20 (nil) [1 uses])
+(note 58 57 59 9 [bb 9] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 59 58 60 9 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":82:9 -1
+     (nil))
+(insn 60 59 61 9 (set (reg:SI 130)
+        (mem/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [1 remaining_time+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":82:32 -1
+     (nil))
+(insn 61 60 62 9 (set (reg:SI 131)
+        (const_int 1000000 [0xf4240])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":82:32 -1
+     (nil))
+(insn 62 61 67 9 (set (reg:SI 121 [ <retval> ])
+        (mult:SI (reg:SI 131)
+            (reg:SI 130))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":82:32 -1
+     (nil))
+(code_label 67 62 70 11 18 (nil) [3 uses])
+(note 70 67 68 11 [bb 11] NOTE_INSN_BASIC_BLOCK)
+(insn 68 70 69 11 (set (reg/i:SI 0 r0)
+        (reg:SI 121 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":84:1 -1
+     (nil))
+(insn 69 68 0 11 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":84:1 -1
+     (nil))
+
+;; Function MXC_TMR_Common_SW_Start (MXC_TMR_Common_SW_Start, funcdef_no=143, decl_uid=7846, cgraph_uid=144, symbol_order=144)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 4 NOTE_INSN_DELETED)
+(note 4 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 4 3 2 (set (reg/v/f:SI 114 [ tmr ])
+        (reg:SI 0 r0 [ tmr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":87:1 -1
+     (nil))
+(note 3 2 6 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 6 3 7 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":88:5 -1
+     (nil))
+(insn 7 6 8 2 (set (reg:SI 1 r1)
+        (const_int -1 [0xffffffffffffffff])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":88:5 -1
+     (nil))
+(insn 8 7 9 2 (set (reg:SI 0 r0)
+        (reg/v/f:SI 114 [ tmr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":88:5 -1
+     (nil))
+(call_insn 9 8 0 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_TMR_TO_Start") [flags 0x41]  <function_decl 000002449314a900 MXC_TMR_TO_Start>) [0 MXC_TMR_TO_Start S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":88:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+
+;; Function MXC_TMR_Common_SW_Stop (MXC_TMR_Common_SW_Stop, funcdef_no=144, decl_uid=7848, cgraph_uid=145, symbol_order=145)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 15.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 4 NOTE_INSN_DELETED)
+(note 4 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 4 3 2 (set (reg/v/f:SI 115 [ tmr ])
+        (reg:SI 0 r0 [ tmr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":92:1 -1
+     (nil))
+(note 3 2 6 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 6 3 7 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":93:5 -1
+     (nil))
+(insn 7 6 8 2 (set (reg:SI 0 r0)
+        (reg/v/f:SI 115 [ tmr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":93:28 -1
+     (nil))
+(call_insn 8 7 9 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_TMR_TO_Elapsed") [flags 0x41]  <function_decl 000002449314ad00 MXC_TMR_TO_Elapsed>) [0 MXC_TMR_TO_Elapsed S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":93:28 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 9 8 10 2 (set (reg/v:SI 114 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":93:28 -1
+     (nil))
+(debug_insn 10 9 11 2 (var_location:SI elapsed (reg/v:SI 114 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":93:28 -1
+     (nil))
+(debug_insn 11 10 12 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":94:5 -1
+     (nil))
+(insn 12 11 13 2 (set (reg:SI 0 r0)
+        (reg/v/f:SI 115 [ tmr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":94:5 -1
+     (nil))
+(call_insn 13 12 14 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_TMR_TO_Stop") [flags 0x41]  <function_decl 000002449314ab00 MXC_TMR_TO_Stop>) [0 MXC_TMR_TO_Stop S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":94:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 14 13 18 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":95:5 -1
+     (nil))
+(insn 18 14 19 2 (set (reg/i:SI 0 r0)
+        (reg/v:SI 114 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":96:1 -1
+     (nil))
+(insn 19 18 0 2 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":96:1 -1
+     (nil))
+
+;; Function MXC_TMR_Common_TO_Elapsed (MXC_TMR_Common_TO_Elapsed, funcdef_no=145, decl_uid=7842, cgraph_uid=146, symbol_order=146)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+;; Generating RTL for gimple basic block 6
+
+;; Generating RTL for gimple basic block 7
+
+;; Generating RTL for gimple basic block 8
+
+;; Generating RTL for gimple basic block 9
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Redirecting jump 33 from 10 to 11.
+Redirecting jump 39 from 10 to 11.
+Redirecting jump 47 from 10 to 11.
+Merging block 10 into block 9...
+Merged blocks 9 and 10.
+Merged 9 and 10 without moving.
+Removing jump 57.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 4 NOTE_INSN_DELETED)
+(note 4 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 4 3 2 (set (reg/v/f:SI 120 [ tmr ])
+        (reg:SI 0 r0 [ tmr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":99:1 -1
+     (nil))
+(note 3 2 6 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 6 3 7 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":100:5 -1
+     (nil))
+(debug_insn 7 6 8 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":101:5 -1
+     (nil))
+(debug_insn 8 7 9 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":102:5 -1
+     (nil))
+(insn 9 8 10 2 (set (reg:SI 114 [ _1 ])
+        (mem/v:SI (reg/v/f:SI 120 [ tmr ]) [1 tmr_8(D)->cnt+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":102:29 -1
+     (nil))
+(insn 10 9 11 2 (set (reg:SI 121)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -5 [0xfffffffffffffffb]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":102:5 -1
+     (nil))
+(insn 11 10 12 2 (set (reg:SI 122)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -4 [0xfffffffffffffffc]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":102:5 -1
+     (nil))
+(insn 12 11 13 2 (set (reg:SI 3 r3)
+        (reg:SI 121)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":102:5 -1
+     (nil))
+(insn 13 12 14 2 (set (reg:SI 2 r2)
+        (reg:SI 122)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":102:5 -1
+     (nil))
+(insn 14 13 15 2 (set (reg:SI 1 r1)
+        (reg:SI 114 [ _1 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":102:5 -1
+     (nil))
+(insn 15 14 16 2 (set (reg:SI 0 r0)
+        (reg/v/f:SI 120 [ tmr ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":102:5 -1
+     (nil))
+(call_insn 16 15 17 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_TMR_GetTime") [flags 0x41]  <function_decl 000002449314f100 MXC_TMR_GetTime>) [0 MXC_TMR_GetTime S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":102:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (expr_list:SI (use (reg:SI 2 r2))
+                    (expr_list:SI (use (reg:SI 3 r3))
+                        (nil)))))))
+(debug_insn 17 16 18 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":104:5 -1
+     (nil))
+(insn 18 17 19 2 (set (reg:SI 115 [ units.4_2 ])
+        (zero_extend:SI (mem/c:QI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                    (const_int -5 [0xfffffffffffffffb])) [0 units+0 S1 A8]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":104:5 -1
+     (nil))
+(insn 19 18 20 2 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 115 [ units.4_2 ])
+            (const_int 2 [0x2]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":104:5 -1
+     (nil))
+(jump_insn 20 19 21 2 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 41)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":104:5 -1
+     (int_list:REG_BR_PROB 268435462 (nil))
+ -> 41)
+(note 21 20 22 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(insn 22 21 23 4 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 115 [ units.4_2 ])
+            (const_int 3 [0x3]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":104:5 -1
+     (nil))
+(jump_insn 23 22 24 4 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 49)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":104:5 -1
+     (int_list:REG_BR_PROB 357913950 (nil))
+ -> 49)
+(note 24 23 25 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(insn 25 24 26 5 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 115 [ units.4_2 ])
+            (const_int 1 [0x1]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":104:5 -1
+     (nil))
+(jump_insn 26 25 27 5 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 35)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":104:5 -1
+     (int_list:REG_BR_PROB 536870918 (nil))
+ -> 35)
+(note 27 26 28 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 28 27 29 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":107:9 -1
+     (nil))
+(insn 29 28 30 6 (set (reg:SI 123)
+        (mem/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [1 elapsed+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":107:25 -1
+     (nil))
+(insn 30 29 31 6 (set (reg:SI 125)
+        (const_int 274877907 [0x10624dd3])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":107:25 -1
+     (nil))
+(insn 31 30 32 6 (parallel [
+            (set (reg:SI 124)
+                (truncate:SI (lshiftrt:DI (mult:DI (zero_extend:DI (reg:SI 123))
+                            (zero_extend:DI (reg:SI 125)))
+                        (const_int 32 [0x20]))))
+            (clobber (scratch:SI))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":107:25 -1
+     (nil))
+(insn 32 31 33 6 (set (reg:SI 119 [ <retval> ])
+        (lshiftrt:SI (reg:SI 124)
+            (const_int 6 [0x6]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":107:25 -1
+     (expr_list:REG_EQUAL (udiv:SI (reg:SI 123)
+            (const_int 1000 [0x3e8]))
+        (nil)))
+(jump_insn 33 32 34 6 (set (pc)
+        (label_ref:SI 59)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":107:25 288 {*arm_jump}
+     (nil)
+ -> 59)
+(barrier 34 33 35)
+(code_label 35 34 36 7 33 (nil) [1 uses])
+(note 36 35 37 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 37 36 38 7 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":110:9 -1
+     (nil))
+(insn 38 37 39 7 (set (reg:SI 119 [ <retval> ])
+        (mem/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [1 elapsed+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":110:16 -1
+     (nil))
+(jump_insn 39 38 40 7 (set (pc)
+        (label_ref:SI 59)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":110:16 288 {*arm_jump}
+     (nil)
+ -> 59)
+(barrier 40 39 41)
+(code_label 41 40 42 8 31 (nil) [1 uses])
+(note 42 41 43 8 [bb 8] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 43 42 44 8 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":113:9 -1
+     (nil))
+(insn 44 43 45 8 (set (reg:SI 126)
+        (mem/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [1 elapsed+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":113:25 -1
+     (nil))
+(insn 45 44 46 8 (set (reg:SI 127)
+        (const_int 1000 [0x3e8])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":113:25 -1
+     (nil))
+(insn 46 45 47 8 (set (reg:SI 119 [ <retval> ])
+        (mult:SI (reg:SI 127)
+            (reg:SI 126))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":113:25 -1
+     (nil))
+(jump_insn 47 46 48 8 (set (pc)
+        (label_ref:SI 59)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":113:25 288 {*arm_jump}
+     (nil)
+ -> 59)
+(barrier 48 47 49)
+(code_label 49 48 50 9 32 (nil) [1 uses])
+(note 50 49 51 9 [bb 9] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 51 50 52 9 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":116:9 -1
+     (nil))
+(insn 52 51 53 9 (set (reg:SI 128)
+        (mem/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [1 elapsed+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":116:25 -1
+     (nil))
+(insn 53 52 54 9 (set (reg:SI 129)
+        (const_int 1000000 [0xf4240])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":116:25 -1
+     (nil))
+(insn 54 53 59 9 (set (reg:SI 119 [ <retval> ])
+        (mult:SI (reg:SI 129)
+            (reg:SI 128))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":116:25 -1
+     (nil))
+(code_label 59 54 62 11 30 (nil) [3 uses])
+(note 62 59 60 11 [bb 11] NOTE_INSN_BASIC_BLOCK)
+(insn 60 62 61 11 (set (reg/i:SI 0 r0)
+        (reg:SI 119 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":118:1 -1
+     (nil))
+(insn 61 60 0 11 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/TMR/tmr_common.c":118:1 -1
+     (nil))

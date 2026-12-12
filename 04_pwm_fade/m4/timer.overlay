@@ -1,0 +1,17 @@
+/*
+ * Timer 1 as a Zephyr counter. Its interrupt is the time base for the
+ * software PWM that fades D1 and D2.
+ *
+ * (Hardware timer PWM can't be used for the LEDs: P0.14 only connects to
+ * Timer 0's B half, which has no PWM mode, and P2.12 has no timer output.)
+ *
+ * Applied after the generated board overlay via EXTRA_DTC_OVERLAY_FILE.
+ */
+
+&timer1 {
+	status = "okay";
+
+	pwm_timer: counter {
+		status = "okay";
+	};
+};

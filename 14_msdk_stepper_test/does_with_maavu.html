@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>SCARA Dosa Robot — Dual-Center IK & State Machine</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            background-color: #0f172a;
+            color: #f8fafc;
+            font-family: 'Inter', sans-serif;
+            touch-action: none;
+        }
+        canvas {
+            display: block;
+            width: 100vw;
+            height: 100vh;
+        }
+        .mono {
+            font-family: 'JetBrains Mono', monospace;
+        }
+        /* Custom subtle scrollbar for dashboard */
+        .dashboard-scroll::-webkit-scrollbar {
+            width: 5px;
+        }
+        .dashboard-scroll::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .dashboard-scroll::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 9999px;
+        }
+        input[type="range"] {
+            accent-color: #38bdf8;
+        }
+    </style>
+</head>
+<body class="relative w-full h-full select-none">
+
+    <!-- Engineering Dashboard Overlay -->
+    <div class="dashboard-scroll absolute top-3 left-3 md:top-5 md:left-5 w-80 max-w-[calc(100vw-1.5rem)] max-h-[calc(100vh-1.5rem)] md:max-h-[calc(100vh-2.5rem)] overflow-y-auto bg-slate-900/90 backdrop-blur-md border border-slate-700/80 rounded-2xl p-4 md:p-5 shadow-2xl z-10">
+        
+        <!-- Header -->
+        <div class="flex items-start justify-between gap-2 mb-3">
+            <div>
+                <h1 class="text-lg font-bold text-sky-400 leading-tight">SCARA Dosa IK</h1>
+                <p class="text-[11px] text-slate-400">L1: 228mm &bull; L2: 144mm &bull; Offset: +50.4mm</p>
+            </div>
+            <span class="mono text-[11px] px-2 py-1 rounded-md bg-slate-800 border border-slate-700 text-slate-300" id="timer-display">0.00s</span>
+        </div>
+
+        <!-- Live Status Badge -->
+        <div class="flex items-center justify-between bg-slate-800/90 border border-slate-700 rounded-xl px-3 py-2 mb-3">
+            <div class="flex items-center gap-2">
+                <span id="status-dot" class="w-2.5 h-2.5 rounded-full bg-amber-400 animate-pulse"></span>
+                <span id="status-text" class="mono text-xs font-semibold text-amber-300">INITIAL_WAIT</span>
+            </div>
+            <span id="active-center-badge" class="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Centre 1</span>
+        </div>
+
+        <!-- Live Telemetry -->
+        <div class="grid grid-cols-1 gap-1.5 bg-slate-950/70 border border-slate-800 rounded-xl p-3 mb-4 text-xs">
+            <div class="flex justify-between items-center">
+                <span class="text-slate-400">Active Target (X, Y)</span>
+                <span class="mono font-semibold text-emerald-400" id="coord-display">161.2, 161.2</span>
+            </div>
+            <div class="flex justify-between items-center">
+                <span class="text-slate-400">&theta;<sub>1</sub> (Shoulder)</span>
+                <span class="mono font-semibold text-amber-400" id="theta1-display">0.00&deg;</span>
+            </div>
+            <div class="flex justify-between items-center">
+                <span class="text-slate-400">&theta;<sub>2</sub> (Elbow &bull; +acos)</span>
+                <span class="mono font-semibold text-amber-400" id="theta2-display">0.00&deg;</span>
+            </div>
+        </div>
+
+        <!-- Playback Controls -->
+        <div class="grid grid-cols-2 gap-2 mb-4">
+            <button id="play-btn" class="bg-sky-600 hover:bg-sky-500 active:bg-sky-700 text-white font-semibold text-xs py-2.5 px-3 rounded-xl shadow transition-colors">
+                PLAY
+            </button>
+            <button id="reset-btn" class="bg-slate-700 hover:bg-slate-600 active:bg-slate-800 text-slate-100 font-semibold text-xs py-2.5 px-3 rounded-xl shadow transition-colors">
+                RESET
+            </button>
+        </div>
+
+        <!-- Sequence Timing Controls -->
+        <div class="border-t border-slate-800 pt-3 mb-4 space-y-2.5">
+            <h2 class="text-[11px] font-bold uppercase tracking-wider text-cyan-400">Sequence Timing</h2>
+            
+            <div>
+                <div class="flex justify-between text-xs text-slate-300 mb-1">
+                    <span>Initial Wait (s)</span>
+                    <span class="mono text-cyan-300" id="init-wait-val">1.5s</span>
+                </div>
+                <input type="range" id="init-wait-slider" min="0.0" max="5.0" step="0.1" value="1.5" class="w-full h-1.5 bg-slate-700 rounded-lg cursor-pointer">
+            </div>
+
+            <div>
+                <div class="flex justify-between text-xs text-slate-300 mb-1">
+                    <span>Dispense Time (s)</span>
+                    <span class="mono text-cyan-300" id="dispense-val">2.5s</span>
+                </div>
+                <input type="range" id="dispense-slider" min="0.5" max="8.0" step="0.1" value="2.5" class="w-full h-1.5 bg-slate-700 rounded-lg cursor-pointer">
+            </div>
+
+            <div>
+                <div class="flex justify-between text-xs text-slate-300 mb-1">
+                    <span>Transition Time (s)</span>
+                    <span class="mono text-cyan-300" id="trans-val">0.6s</span>
+                </div>
+                <input type="range" id="trans-slider" min="0.2" max="2.0" step="0.1" value="0.6" class="w-full h-1.5 bg-slate-700 rounded-lg cursor-pointer">
+            </div>
+        </div>
+
+        <!-- Spreading Controls -->
+        <div class="border-t border-slate-800 pt-3 space-y-2.5">
+            <h2 class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Spreading Parameters</h2>
+
+            <div>
+                <div class="flex justify-between text-xs text-slate-300 mb-1">
+                    <span>Max Radius (mm)</span>
+                    <span class="mono text-amber-300" id="rad-val">144</span>
+                </div>
+                <input type="range" id="rad-slider" min="50" max="144" step="1" value="144" class="w-full h-1.5 bg-slate-700 rounded-lg cursor-pointer">
+            </div>
+
+            <div>
+                <div class="flex justify-between text-xs text-slate-300 mb-1">
+                    <span>Spiral Turns</span>
+                    <span class="mono text-amber-300" id="turns-val">15</span>
+                </div>
+                <input type="range" id="turns-slider" min="3" max="25" step="1" value="15" class="w-full h-1.5 bg-slate-700 rounded-lg cursor-pointer">
+            </div>
+
+            <div>
+                <div class="flex justify-between text-xs text-slate-300 mb-1">
+                    <span>Pitch Factor (Spatial)</span>
+                    <span class="mono text-amber-300" id="pitch-val">2.5</span>
+                </div>
+                <input type="range" id="pitch-slider" min="1.0" max="4.0" step="0.1" value="2.5" class="w-full h-1.5 bg-slate-700 rounded-lg cursor-pointer">
+            </div>
+
+            <div>
+                <div class="flex justify-between text-xs text-slate-300 mb-1">
+                    <span>Base Speed</span>
+                    <span class="mono text-rose-300" id="speed-val">0.90</span>
+                </div>
+                <input type="range" id="speed-slider" min="0.10" max="1.50" step="0.05" value="0.90" class="w-full h-1.5 bg-slate-700 rounded-lg cursor-pointer">
+            </div>
+
+            <div>
+                <div class="flex justify-between text-xs text-slate-300 mb-1">
+                    <span>Speed Decel Factor</span>
+                    <span class="mono text-rose-300" id="decel-val">2.0</span>
+                </div>
+                <input type="range" id="decel-slider" min="0.0" max="5.0" step="0.1" value="2.0" class="w-full h-1.5 bg-slate-700 rounded-lg cursor-pointer">
+            </div>
+        </div>
+
+        <!-- Legend -->
+        <div class="border-t border-slate-800 mt-4 pt-3 flex flex-wrap gap-3 text-[11px] text-slate-400">
+            <div class="flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                <span>Axis3 (Katori)</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-cyan-400"></span>
+                <span>Axis4 (Nozzle)</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Visualization Canvas -->
+    <canvas id="ikCanvas"></canvas>
+
+    <script>
+        const canvas = document.getElementById('ikCanvas');
+        const ctx = canvas.getContext('2d');
+
+        // Mechanical Constants (mm)
+        const L1 = 228.0;
+        const L2 = 144.0;
+        const NOZZLE_OFFSET = 50.40;
+        const L2_NOZZLE = L2 + NOZZLE_OFFSET; // 194.40 mm
+        const MAX_REACH = L1 + L2;            // 372.0 mm
+        const MIN_REACH = Math.abs(L1 - L2);  // 84.0 mm
+
+        // Pan Center in Quadrant 1 (mm)
+        const PAN_CX = 161.22;
+        const PAN_CY = 161.22;
+
+        // State Machine Phases
+        const PHASE = {
+            INITIAL_WAIT: 'INITIAL_WAIT',
+            MOVE_TO_NOZZLE: 'MOVE_TO_NOZZLE',
+            DISPENSE_WAIT: 'DISPENSE_WAIT',
+            MOVE_TO_SPREADER: 'MOVE_TO_SPREADER',
+            SPIRAL_SPREAD: 'SPIRAL_SPREAD',
+            CLOSING_SWEEP: 'CLOSING_SWEEP',
+            COMPLETE: 'COMPLETE'
+        };
+
+        // UI References
+        const statusDot = document.getElementById('status-dot');
+        const statusText = document.getElementById('status-text');
+        const activeCenterBadge = document.getElementById('active-center-badge');
+        const timerDisplay = document.getElementById('timer-display');
+        const coordDisplay = document.getElementById('coord-display');
+        const theta1Display = document.getElementById('theta1-display');
+        const theta2Display = document.getElementById('theta2-display');
+        const playBtn = document.getElementById('play-btn');
+        const resetBtn = document.getElementById('reset-btn');
+
+        // Sliders
+        const initWaitSlider = document.getElementById('init-wait-slider');
+        const dispenseSlider = document.getElementById('dispense-slider');
+        const transSlider = document.getElementById('trans-slider');
+        const radSlider = document.getElementById('rad-slider');
+        const turnsSlider = document.getElementById('turns-slider');
+        const pitchSlider = document.getElementById('pitch-slider');
+        const speedSlider = document.getElementById('speed-slider');
+        const decelSlider = document.getElementById('decel-slider');
+
+        // Value Labels
+        const initWaitVal = document.getElementById('init-wait-val');
+        const dispenseVal = document.getElementById('dispense-val');
+        const transVal = document.getElementById('trans-val');
+        const radVal = document.getElementById('rad-val');
+        const turnsVal = document.getElementById('turns-val');
+        const pitchVal = document.getElementById('pitch-val');
+        const speedVal = document.getElementById('speed-val');
+        const decelVal = document.getElementById('decel-val');
+
+        // Viewport State
+        let width = 0, height = 0, originX = 0, originY = 0, scale = 1;
+
+        /**
+         * Strict Elbow Down (+acos) Inverse Kinematics
+         * @param {number} x - Target X in mm
+         * @param {number} y - Target Y in mm
+         * @param {number} l2Eff - Effective second link length (L2 for spreader, L2_NOZZLE for nozzle)
+         */
+        function solveIK(x, y, l2Eff = L2) {
+            const dSq = x * x + y * y;
+            let cosTh2 = (dSq - L1 * L1 - l2Eff * l2Eff) / (2 * L1 * l2Eff);
+            cosTh2 = Math.max(-1, Math.min(1, cosTh2));
+            const th2 = Math.acos(cosTh2); // Strict Elbow Down
+            const th1 = Math.atan2(y, x) - Math.atan2(l2Eff * Math.sin(th2), L1 + l2Eff * Math.cos(th2));
+            return { th1, th2 };
+        }
+
+        // Pre-compute the two key anchor poses at the Pan Center
+        const ikSpreaderCenter = solveIK(PAN_CX, PAN_CY, L2);
+        const ikNozzleCenter = solveIK(PAN_CX, PAN_CY, L2_NOZZLE);
+
+        // Simulation State
+        let isPlaying = false;
+        let currentPhase = PHASE.INITIAL_WAIT;
+        let phaseTimer = 0;
+        let totalElapsed = 0;
+        let lastTimestamp = null;
+
+        let currentTh1 = ikSpreaderCenter.th1;
+        let currentTh2 = ikSpreaderCenter.th2;
+        let activeTargetX = PAN_CX;
+        let activeTargetY = PAN_CY;
+
+        // Batter & Path State
+        let puddleProgress = 0; // 0 to 1 during dispense
+        let currentSpiralTheta = 0;
+        let closingSweepTheta = 0;
+        let trail = [];
+
+        // Smoothstep easing for clean joint interpolation
+        function smoothstep(t) {
+            const c = Math.max(0, Math.min(1, t));
+            return c * c * (3 - 2 * c);
+        }
+
+        // Resize Canvas Responsively
+        function resize() {
+            const dpr = window.devicePixelRatio || 1;
+            width = window.innerWidth;
+            height = window.innerHeight;
+            canvas.width = width * dpr;
+            canvas.height = height * dpr;
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+            // Shift origin slightly right on desktop to clear the left dashboard
+            const isDesktop = width >= 768;
+            originX = isDesktop ? width * 0.56 : width * 0.50;
+            originY = height * 0.62;
+            scale = Math.min(width * (isDesktop ? 0.68 : 0.92), height * 0.85) / (MAX_REACH * 2.15);
+            draw();
+        }
+
+        window.addEventListener('resize', resize);
+
+        function toScreen(x, y) {
+            return {
+                x: originX + x * scale,
+                y: originY - y * scale
+            };
+        }
+
+        function resetSimulation() {
+            isPlaying = false;
+            currentPhase = PHASE.INITIAL_WAIT;
+            phaseTimer = 0;
+            totalElapsed = 0;
+            lastTimestamp = null;
+
+            currentTh1 = ikSpreaderCenter.th1;
+            currentTh2 = ikSpreaderCenter.th2;
+            activeTargetX = PAN_CX;
+            activeTargetY = PAN_CY;
+
+            puddleProgress = 0;
+            currentSpiralTheta = 0;
+            closingSweepTheta = 0;
+            trail = [];
+
+            playBtn.innerText = 'PLAY';
+            playBtn.className = 'bg-sky-600 hover:bg-sky-500 active:bg-sky-700 text-white font-semibold text-xs py-2.5 px-3 rounded-xl shadow transition-colors';
+            updateUI();
+            draw();
+        }
+
+        function updateUI() {
+            statusText.innerText = currentPhase;
+            timerDisplay.innerText = `${totalElapsed.toFixed(2)}s`;
+            coordDisplay.innerText = `${activeTargetX.toFixed(1)}, ${activeTargetY.toFixed(1)}`;
+            theta1Display.innerHTML = `${(currentTh1 * 180 / Math.PI).toFixed(2)}&deg;`;
+            theta2Display.innerHTML = `${(currentTh2 * 180 / Math.PI).toFixed(2)}&deg;`;
+
+            // Status Dot & Active Center Badge Styling
+            const isNozzleActive = currentPhase === PHASE.MOVE_TO_NOZZLE || currentPhase === PHASE.DISPENSE_WAIT;
+            if (isNozzleActive) {
+                activeCenterBadge.innerText = 'Centre 2 (Nozzle)';
+                activeCenterBadge.className = 'text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-cyan-500/20 text-cyan-300 border border-cyan-500/30';
+            } else {
+                activeCenterBadge.innerText = 'Centre 1 (Katori)';
+                activeCenterBadge.className = 'text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30';
+            }
+
+            if (currentPhase === PHASE.COMPLETE) {
+                statusDot.className = 'w-2.5 h-2.5 rounded-full bg-emerald-400';
+                statusText.className = 'mono text-xs font-semibold text-emerald-300';
+            } else if (currentPhase === PHASE.DISPENSE_WAIT) {
+                statusDot.className = 'w-2.5 h-2.5 rounded-full bg-cyan-400 animate-ping';
+                statusText.className = 'mono text-xs font-semibold text-cyan-300';
+            } else if (currentPhase === PHASE.SPIRAL_SPREAD || currentPhase === PHASE.CLOSING_SWEEP) {
+                statusDot.className = 'w-2.5 h-2.5 rounded-full bg-amber-400 animate-pulse';
+                statusText.className = 'mono text-xs font-semibold text-amber-300';
+            } else {
+                statusDot.className = 'w-2.5 h-2.5 rounded-full bg-sky-400';
+                statusText.className = 'mono text-xs font-semibold text-sky-300';
+            }
+        }
+
+        // State Machine Step (dt in seconds)
+        function stepStateMachine(dt) {
+            const initWait = parseFloat(initWaitSlider.value);
+            const dispenseTime = parseFloat(dispenseSlider.value);
+            const transTime = parseFloat(transSlider.value);
+            const maxRad = parseFloat(radSlider.value);
+            const turns = parseInt(turnsSlider.value, 10);
+            const pitchFactor = parseFloat(pitchSlider.value);
+            const baseSpeed = parseFloat(speedSlider.value);
+            const decelFactor = parseFloat(decelSlider.value);
+
+            totalElapsed += dt;
+            phaseTimer += dt;
+
+            // Normalize angular step to 60 FPS baseline so speed is refresh-rate independent
+            const frameScale = dt * 60;
+
+            switch (currentPhase) {
+                case PHASE.INITIAL_WAIT: {
+                    currentTh1 = ikSpreaderCenter.th1;
+                    currentTh2 = ikSpreaderCenter.th2;
+                    activeTargetX = PAN_CX;
+                    activeTargetY = PAN_CY;
+                    if (phaseTimer >= initWait) {
+                        currentPhase = PHASE.MOVE_TO_NOZZLE;
+                        phaseTimer = 0;
+                    }
+                    break;
+                }
+
+                case PHASE.MOVE_TO_NOZZLE: {
+                    const t = smoothstep(phaseTimer / Math.max(0.01, transTime));
+                    currentTh1 = ikSpreaderCenter.th1 + (ikNozzleCenter.th1 - ikSpreaderCenter.th1) * t;
+                    currentTh2 = ikSpreaderCenter.th2 + (ikNozzleCenter.th2 - ikSpreaderCenter.th2) * t;
+
+                    // Compute current nozzle position for live telemetry
+                    activeTargetX = L1 * Math.cos(currentTh1) + L2_NOZZLE * Math.cos(currentTh1 + currentTh2);
+                    activeTargetY = L1 * Math.sin(currentTh1) + L2_NOZZLE * Math.sin(currentTh1 + currentTh2);
+
+                    if (phaseTimer >= transTime) {
+                        currentTh1 = ikNozzleCenter.th1;
+                        currentTh2 = ikNozzleCenter.th2;
+                        activeTargetX = PAN_CX;
+                        activeTargetY = PAN_CY;
+                        currentPhase = PHASE.DISPENSE_WAIT;
+                        phaseTimer = 0;
+                    }
+                    break;
+                }
+
+                case PHASE.DISPENSE_WAIT: {
+                    currentTh1 = ikNozzleCenter.th1;
+                    currentTh2 = ikNozzleCenter.th2;
+                    activeTargetX = PAN_CX;
+                    activeTargetY = PAN_CY;
+                    puddleProgress = Math.min(1, phaseTimer / Math.max(0.01, dispenseTime));
+
+                    if (phaseTimer >= dispenseTime) {
+                        puddleProgress = 1;
+                        currentPhase = PHASE.MOVE_TO_SPREADER;
+                        phaseTimer = 0;
+                    }
+                    break;
+                }
+
+                case PHASE.MOVE_TO_SPREADER: {
+                    const t = smoothstep(phaseTimer / Math.max(0.01, transTime));
+                    currentTh1 = ikNozzleCenter.th1 + (ikSpreaderCenter.th1 - ikNozzleCenter.th1) * t;
+                    currentTh2 = ikNozzleCenter.th2 + (ikSpreaderCenter.th2 - ikNozzleCenter.th2) * t;
+
+                    // Compute current spreader position for live telemetry
+                    activeTargetX = L1 * Math.cos(currentTh1) + L2 * Math.cos(currentTh1 + currentTh2);
+                    activeTargetY = L1 * Math.sin(currentTh1) + L2 * Math.sin(currentTh1 + currentTh2);
+
+                    if (phaseTimer >= transTime) {
+                        currentTh1 = ikSpreaderCenter.th1;
+                        currentTh2 = ikSpreaderCenter.th2;
+                        activeTargetX = PAN_CX;
+                        activeTargetY = PAN_CY;
+                        currentPhase = PHASE.SPIRAL_SPREAD;
+                        phaseTimer = 0;
+                        currentSpiralTheta = 0;
+                        trail = [{ x: PAN_CX, y: PAN_CY }];
+                    }
+                    break;
+                }
+
+                case PHASE.SPIRAL_SPREAD: {
+                    const maxTheta = turns * 2 * Math.PI;
+                    const progress = Math.min(1, currentSpiralTheta / maxTheta);
+                    const minSpeedRatio = 0.15;
+                    const speedMultiplier = minSpeedRatio + (1.0 - minSpeedRatio) * Math.pow(1.0 - progress, decelFactor);
+
+                    currentSpiralTheta += baseSpeed * speedMultiplier * frameScale;
+
+                    if (currentSpiralTheta >= maxTheta) {
+                        currentSpiralTheta = maxTheta;
+                        currentPhase = PHASE.CLOSING_SWEEP;
+                        closingSweepTheta = 0;
+                        phaseTimer = 0;
+                    }
+
+                    const clampedProgress = Math.min(1, currentSpiralTheta / maxTheta);
+                    const r = maxRad * Math.pow(clampedProgress, pitchFactor);
+                    activeTargetX = PAN_CX + r * Math.cos(currentSpiralTheta);
+                    activeTargetY = PAN_CY + r * Math.sin(currentSpiralTheta);
+
+                    const ik = solveIK(activeTargetX, activeTargetY, L2);
+                    currentTh1 = ik.th1;
+                    currentTh2 = ik.th2;
+                    trail.push({ x: activeTargetX, y: activeTargetY });
+                    break;
+                }
+
+                case PHASE.CLOSING_SWEEP: {
+                    const maxTheta = turns * 2 * Math.PI;
+                    const finalSlowSpeed = baseSpeed * 0.15;
+                    closingSweepTheta += finalSlowSpeed * frameScale;
+
+                    if (closingSweepTheta >= 2 * Math.PI) {
+                        closingSweepTheta = 2 * Math.PI;
+                        currentPhase = PHASE.COMPLETE;
+                        isPlaying = false;
+                        playBtn.innerText = 'REPLAY';
+                        playBtn.className = 'bg-emerald-600 hover:bg-emerald-500 active:bg-emerald-700 text-white font-semibold text-xs py-2.5 px-3 rounded-xl shadow transition-colors';
+                    }
+
+                    const totalAngle = maxTheta + closingSweepTheta;
+                    activeTargetX = PAN_CX + maxRad * Math.cos(totalAngle);
+                    activeTargetY = PAN_CY + maxRad * Math.sin(totalAngle);
+
+                    const ik = solveIK(activeTargetX, activeTargetY, L2);
+                    currentTh1 = ik.th1;
+                    currentTh2 = ik.th2;
+                    trail.push({ x: activeTargetX, y: activeTargetY });
+                    break;
+                }
+
+                case PHASE.COMPLETE:
+                    break;
+            }
+        }
+
+        // Drawing Routines
+        function drawGrid() {
+            const stepMm = 50;
+            const stepPx = stepMm * scale;
+
+            ctx.strokeStyle = '#1e293b';
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            for (let x = originX % stepPx; x < width; x += stepPx) {
+                ctx.moveTo(x, 0);
+                ctx.lineTo(x, height);
+            }
+            for (let y = originY % stepPx; y < height; y += stepPx) {
+                ctx.moveTo(0, y);
+                ctx.lineTo(width, y);
+            }
+            ctx.stroke();
+
+            // Quadrant 1 subtle highlight
+            ctx.fillStyle = 'rgba(56, 189, 248, 0.025)';
+            ctx.fillRect(originX, 0, width - originX, originY);
+
+            // Main X and Y Axes
+            ctx.strokeStyle = '#334155';
+            ctx.lineWidth = 1.5;
+            ctx.beginPath();
+            ctx.moveTo(0, originY);
+            ctx.lineTo(width, originY);
+            ctx.moveTo(originX, 0);
+            ctx.lineTo(originX, height);
+            ctx.stroke();
+        }
+
+        function drawWorkEnvelope() {
+            // Reachable Annulus (R = 372mm outer, R = 84mm inner)
+            ctx.beginPath();
+            ctx.arc(originX, originY, MAX_REACH * scale, 0, Math.PI * 2, false);
+            ctx.arc(originX, originY, MIN_REACH * scale, 0, Math.PI * 2, true);
+            ctx.fillStyle = 'rgba(56, 189, 248, 0.045)';
+            ctx.fill();
+
+            ctx.strokeStyle = 'rgba(56, 189, 248, 0.2)';
+            ctx.lineWidth = 1.5;
+            ctx.beginPath();
+            ctx.arc(originX, originY, MAX_REACH * scale, 0, Math.PI * 2);
+            ctx.stroke();
+
+            ctx.strokeStyle = 'rgba(248, 113, 113, 0.25)';
+            ctx.beginPath();
+            ctx.arc(originX, originY, MIN_REACH * scale, 0, Math.PI * 2);
+            ctx.stroke();
+        }
+
+        function drawPanAndBatter() {
+            const pan = toScreen(PAN_CX, PAN_CY);
+            const maxRad = parseFloat(radSlider.value);
+
+            // Pan Boundary Dashed Circle
+            ctx.beginPath();
+            ctx.arc(pan.x, pan.y, maxRad * scale, 0, Math.PI * 2);
+            ctx.strokeStyle = 'rgba(250, 204, 21, 0.28)';
+            ctx.lineWidth = 2;
+            ctx.setLineDash([6, 6]);
+            ctx.stroke();
+            ctx.setLineDash([]);
+
+            // Pan Center Crosshair
+            ctx.strokeStyle = 'rgba(148, 163, 184, 0.5)';
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(pan.x - 8, pan.y);
+            ctx.lineTo(pan.x + 8, pan.y);
+            ctx.moveTo(pan.x, pan.y - 8);
+            ctx.lineTo(pan.x, pan.y + 8);
+            ctx.stroke();
+
+            // Growing Batter Puddle at Pan Center
+            if (puddleProgress > 0) {
+                const puddleRadiusMm = 36 * Math.sqrt(puddleProgress);
+                ctx.beginPath();
+                ctx.arc(pan.x, pan.y, puddleRadiusMm * scale, 0, Math.PI * 2);
+                ctx.fillStyle = 'rgba(254, 240, 138, 0.88)';
+                ctx.shadowBlur = 16;
+                ctx.shadowColor = 'rgba(250, 204, 21, 0.45)';
+                ctx.fill();
+                ctx.shadowBlur = 0;
+            }
+
+            // Spiral Batter Trail
+            if (trail.length > 1) {
+                ctx.beginPath();
+                const start = toScreen(trail[0].x, trail[0].y);
+                ctx.moveTo(start.x, start.y);
+                for (let i = 1; i < trail.length; i++) {
+                    const pt = toScreen(trail[i].x, trail[i].y);
+                    ctx.lineTo(pt.x, pt.y);
+                }
+                ctx.strokeStyle = 'rgba(254, 240, 138, 0.88)';
+                ctx.lineWidth = Math.max(4, 18 * scale);
+                ctx.lineCap = 'round';
+                ctx.lineJoin = 'round';
+                ctx.shadowBlur = 12;
+                ctx.shadowColor = 'rgba(250, 204, 21, 0.4)';
+                ctx.stroke();
+                ctx.shadowBlur = 0;
+            }
+        }
+
+        function drawRobotArm() {
+            // Forward Kinematics
+            const elbowX = L1 * Math.cos(currentTh1);
+            const elbowY = L1 * Math.sin(currentTh1);
+
+            const axis3X = elbowX + L2 * Math.cos(currentTh1 + currentTh2);
+            const axis3Y = elbowY + L2 * Math.sin(currentTh1 + currentTh2);
+
+            const axis4X = elbowX + L2_NOZZLE * Math.cos(currentTh1 + currentTh2);
+            const axis4Y = elbowY + L2_NOZZLE * Math.sin(currentTh1 + currentTh2);
+
+            const p0 = toScreen(0, 0);
+            const p1 = toScreen(elbowX, elbowY);
+            const p3 = toScreen(axis3X, axis3Y);
+            const p4 = toScreen(axis4X, axis4Y);
+
+            // Rigid Nozzle Mounting Tab (Axis3 -> Axis4, 50.40 mm)
+            ctx.beginPath();
+            ctx.moveTo(p3.x, p3.y);
+            ctx.lineTo(p4.x, p4.y);
+            ctx.strokeStyle = '#38bdf8';
+            ctx.lineWidth = Math.max(4, 9 * scale);
+            ctx.lineCap = 'round';
+            ctx.stroke();
+
+            // Semi-transparent Katori / Spreader Ring around Axis3
+            ctx.beginPath();
+            ctx.arc(p3.x, p3.y, 32 * scale, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(16, 185, 129, 0.14)';
+            ctx.fill();
+            ctx.strokeStyle = 'rgba(52, 211, 153, 0.75)';
+            ctx.lineWidth = 2;
+            ctx.stroke();
+
+            // Link 1 (Shoulder -> Elbow)
+            ctx.beginPath();
+            ctx.moveTo(p0.x, p0.y);
+            ctx.lineTo(p1.x, p1.y);
+            ctx.strokeStyle = '#94a3b8';
+            ctx.lineWidth = Math.max(6, 15 * scale);
+            ctx.lineCap = 'round';
+            ctx.stroke();
+
+            // Link 2 (Elbow -> Axis3)
+            ctx.beginPath();
+            ctx.moveTo(p1.x, p1.y);
+            ctx.lineTo(p3.x, p3.y);
+            ctx.strokeStyle = '#e2e8f0';
+            ctx.lineWidth = Math.max(5, 11 * scale);
+            ctx.lineCap = 'round';
+            ctx.stroke();
+
+            // Base Joint (Origin)
+            drawJoint(p0.x, p0.y, Math.max(6, 10 * scale), '#0f172a', '#38bdf8');
+
+            // Elbow Joint
+            drawJoint(p1.x, p1.y, Math.max(5, 8 * scale), '#0f172a', '#facc15');
+
+            // Centre 1: Axis3 (Spreader / Katori Center)
+            drawJoint(p3.x, p3.y, Math.max(4.5, 6.5 * scale), '#0f172a', '#34d399');
+
+            // Centre 2: Axis4 (Batter Nozzle)
+            ctx.beginPath();
+            ctx.arc(p4.x, p4.y, Math.max(4.5, 6 * scale), 0, Math.PI * 2);
+            ctx.fillStyle = '#06b6d4';
+            ctx.fill();
+            ctx.lineWidth = 2;
+            ctx.strokeStyle = '#e0f2fe';
+            ctx.stroke();
+
+            // Active dispensing pulse ring on Nozzle
+            if (currentPhase === PHASE.DISPENSE_WAIT) {
+                ctx.beginPath();
+                ctx.arc(p4.x, p4.y, Math.max(9, 14 * scale), 0, Math.PI * 2);
+                ctx.strokeStyle = 'rgba(34, 211, 238, 0.75)';
+                ctx.lineWidth = 2;
+                ctx.stroke();
+            }
+        }
+
+        function drawJoint(x, y, radius, fill, stroke) {
+            ctx.beginPath();
+            ctx.arc(x, y, radius, 0, Math.PI * 2);
+            ctx.fillStyle = fill;
+            ctx.fill();
+            ctx.lineWidth = 3;
+            ctx.strokeStyle = stroke;
+            ctx.stroke();
+        }
+
+        function draw() {
+            ctx.clearRect(0, 0, width, height);
+            drawGrid();
+            drawWorkEnvelope();
+            drawPanAndBatter();
+            drawRobotArm();
+        }
+
+        // Main Animation Loop
+        function animate(timestamp) {
+            if (isPlaying) {
+                if (lastTimestamp === null) lastTimestamp = timestamp;
+                const dt = Math.min(0.05, (timestamp - lastTimestamp) / 1000); // Cap dt for tab switches
+                lastTimestamp = timestamp;
+
+                stepStateMachine(dt);
+                updateUI();
+            } else {
+                lastTimestamp = null;
+            }
+
+            draw();
+            requestAnimationFrame(animate);
+        }
+
+        // Event Listeners
+        playBtn.addEventListener('click', () => {
+            if (currentPhase === PHASE.COMPLETE) {
+                resetSimulation();
+            }
+            isPlaying = !isPlaying;
+            if (isPlaying) {
+                lastTimestamp = null;
+                playBtn.innerText = 'PAUSE';
+                playBtn.className = 'bg-amber-600 hover:bg-amber-500 active:bg-amber-700 text-white font-semibold text-xs py-2.5 px-3 rounded-xl shadow transition-colors';
+            } else {
+                playBtn.innerText = 'RESUME';
+                playBtn.className = 'bg-emerald-600 hover:bg-emerald-500 active:bg-emerald-700 text-white font-semibold text-xs py-2.5 px-3 rounded-xl shadow transition-colors';
+            }
+        });
+
+        resetBtn.addEventListener('click', resetSimulation);
+
+        // Slider Label Bindings
+        initWaitSlider.addEventListener('input', e => initWaitVal.innerText = `${parseFloat(e.target.value).toFixed(1)}s`);
+        dispenseSlider.addEventListener('input', e => dispenseVal.innerText = `${parseFloat(e.target.value).toFixed(1)}s`);
+        transSlider.addEventListener('input', e => transVal.innerText = `${parseFloat(e.target.value).toFixed(1)}s`);
+        radSlider.addEventListener('input', e => {
+            radVal.innerText = e.target.value;
+            if (!isPlaying) draw();
+        });
+        turnsSlider.addEventListener('input', e => turnsVal.innerText = e.target.value);
+        pitchSlider.addEventListener('input', e => pitchVal.innerText = parseFloat(e.target.value).toFixed(1));
+        speedSlider.addEventListener('input', e => speedVal.innerText = parseFloat(e.target.value).toFixed(2));
+        decelSlider.addEventListener('input', e => decelVal.innerText = parseFloat(e.target.value).toFixed(1));
+
+        // Initialize on Load
+        window.onload = function () {
+            resize();
+            updateUI();
+            requestAnimationFrame(animate);
+        };
+    </script>
+</body>
+</html>

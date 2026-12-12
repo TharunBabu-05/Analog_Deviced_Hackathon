@@ -1,0 +1,42 @@
+{
+  "Soc": "MAX32690",
+  "Package": "TQFN",
+  "WorkspaceName": "blink-2",
+  "Location": "C:/Users/tharu/cfs/2.3.0",
+  "Board": "EvKit_V1",
+  "Projects": [
+    {
+      "Id": "corepart_01jrdgezrce69rsqvja125h3v2",
+      "CoreId": "CM4",
+      "PluginId": "com.analog.project.zephyr.plugin",
+      "PluginVersion": "1.3.0",
+      "Name": "Arm Cortex-M4F",
+      "IsPrimary": true,
+      "IsTrustZoneSupported": false,
+      "IsEnabled": true,
+      "PlatformConfig": {
+        "ProjectName": "CM4",
+        "ZephyrVersion": "4.3.0",
+        "BuildSystem": "ninja",
+        "ZephyrBoardName": "max32690evkit/max32690/m4",
+        "KConfigFlags": "# Build for debug (no optimizations) by default\nCONFIG_DEBUG=y\nCONFIG_NO_OPTIMIZATIONS=y\n\n# Enable thread awareness when debugging\nCONFIG_THREAD_NAME=y\nCONFIG_DEBUG_THREAD_INFO=y\nCONFIG_THREAD_ANALYZER=y\n",
+        "EnableCoreDump": true,
+        "CMakeArgs": "# Include compiler flags to enable source navigation with ELF File Explorer\nzephyr_cc_option(-fstack-usage)\nzephyr_cc_option(-fdump-ipa-cgraph)\nzephyr_cc_option(-gdwarf-4)\n"
+      },
+      "FirmwarePlatform": "zephyr"
+    },
+    {
+      "Id": "corepart_01jrdgezrce6a8zq3xaqac6wkg",
+      "CoreId": "RV",
+      "PluginId": "",
+      "PluginVersion": "",
+      "Name": "RISC-V",
+      "IsPrimary": false,
+      "IsTrustZoneSupported": false,
+      "IsEnabled": false,
+      "PlatformConfig": {}
+    }
+  ],
+  "DataModelVersion": "1.3.893",
+  "DataModelSchemaVersion": "1.5.0"
+}

@@ -1,0 +1,353 @@
+
+;; Function MXC_EMCC_RevA_ID (MXC_EMCC_RevA_ID, funcdef_no=134, decl_uid=7454, cgraph_uid=135, symbol_order=134)
+
+(note 1 0 66 NOTE_INSN_DELETED)
+(note 66 1 67 (var_location emcc (reg:SI 0 r0 [ emcc ])) NOTE_INSN_VAR_LOCATION)
+(note 67 66 5 (var_location id (reg:QI 1 r1 [ id ])) NOTE_INSN_VAR_LOCATION)
+(note 5 67 56 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 56 5 3 2 NOTE_INSN_PROLOGUE_END)
+(note 3 56 4 2 NOTE_INSN_DELETED)
+(note 4 3 62 2 NOTE_INSN_FUNCTION_BEG)
+(note 62 4 9 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c:27 NOTE_INSN_BEGIN_STMT)
+(jump_insn 9 62 10 2 (parallel [
+            (set (pc)
+                (if_then_else (eq (reg:SI 1 r1 [126])
+                        (const_int 0 [0]))
+                    (label_ref 16)
+                    (pc)))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":27:5 1058 {*thumb2_cbz}
+     (expr_list:REG_UNUSED (reg:CC 100 cc)
+        (int_list:REG_BR_PROB 357913950 (nil)))
+ -> 16)
+(note 10 9 11 3 [bb 3] NOTE_INSN_BASIC_BLOCK)
+(insn 11 10 12 3 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 1 r1 [orig:121 id ] [121])
+            (const_int 1 [0x1]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":27:5 272 {*arm_cmpsi_insn}
+     (expr_list:REG_DEAD (reg:SI 1 r1 [orig:121 id ] [121])
+        (nil)))
+(jump_insn 12 11 32 3 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 23)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":27:5 277 {arm_cond_branch}
+     (expr_list:REG_DEAD (reg:CC 100 cc)
+        (int_list:REG_BR_PROB 536870918 (nil)))
+ -> 23)
+(note 32 12 63 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(note 63 32 34 4 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c:36 NOTE_INSN_BEGIN_STMT)
+(insn 34 63 68 4 (set (reg:SI 0 r0 [orig:117 _4 ] [117])
+        (mem/v:SI (reg/v/f:SI 0 r0 [orig:120 emcc ] [120]) [2 emcc_9(D)->info+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":36:23 760 {*thumb2_movsi_vfp}
+     (nil))
+(note 68 34 35 4 (var_location emcc (subreg:SI (entry_value:DI (reg:DI 0 r0)) 0)) NOTE_INSN_VAR_LOCATION)
+(note 35 68 36 4 NOTE_INSN_DELETED)
+(insn 36 35 43 4 (set (reg:SI 0 r0 [orig:119 <retval> ] [119])
+        (zero_extract:SI (reg:SI 0 r0 [orig:117 _4 ] [117])
+            (const_int 6 [0x6])
+            (const_int 10 [0xa]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":36:59 165 {extzv_t2}
+     (nil))
+(insn 43 36 57 4 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":38:1 -1
+     (nil))
+(note 57 43 58 4 NOTE_INSN_EPILOGUE_BEG)
+(jump_insn 58 57 59 4 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":38:1 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 59 58 69)
+(note 69 59 16 (var_location emcc (reg:SI 0 r0 [ emcc ])) NOTE_INSN_VAR_LOCATION)
+(code_label 16 69 17 5 2 (nil) [1 uses])
+(note 17 16 64 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(note 64 17 19 5 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c:29 NOTE_INSN_BEGIN_STMT)
+(insn 19 64 70 5 (set (reg:SI 0 r0 [orig:114 _1 ] [114])
+        (mem/v:SI (reg/v/f:SI 0 r0 [orig:120 emcc ] [120]) [2 emcc_9(D)->info+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":29:23 760 {*thumb2_movsi_vfp}
+     (nil))
+(note 70 19 20 5 (var_location emcc (subreg:SI (entry_value:DI (reg:DI 0 r0)) 0)) NOTE_INSN_VAR_LOCATION)
+(insn 20 70 60 5 (set (reg:SI 0 r0 [orig:119 <retval> ] [119])
+        (and:SI (reg:SI 0 r0 [orig:114 _1 ] [114])
+            (const_int 63 [0x3f]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":29:63 90 {*arm_andsi3_insn}
+     (nil))
+(insn 60 20 51 5 (use (reg/i:SI 0 r0)) -1
+     (nil))
+(jump_insn 51 60 52 5 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":29:63 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 52 51 71)
+(note 71 52 23 (var_location emcc (reg:SI 0 r0 [ emcc ])) NOTE_INSN_VAR_LOCATION)
+(code_label 23 71 24 6 3 (nil) [1 uses])
+(note 24 23 65 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(note 65 24 26 6 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c:32 NOTE_INSN_BEGIN_STMT)
+(insn 26 65 72 6 (set (reg:SI 0 r0 [orig:115 _2 ] [115])
+        (mem/v:SI (reg/v/f:SI 0 r0 [orig:120 emcc ] [120]) [2 emcc_9(D)->info+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":32:23 760 {*thumb2_movsi_vfp}
+     (nil))
+(note 72 26 27 6 (var_location emcc (subreg:SI (entry_value:DI (reg:DI 0 r0)) 0)) NOTE_INSN_VAR_LOCATION)
+(note 27 72 28 6 NOTE_INSN_DELETED)
+(insn 28 27 61 6 (set (reg:SI 0 r0 [orig:119 <retval> ] [119])
+        (zero_extract:SI (reg:SI 0 r0 [orig:115 _2 ] [115])
+            (const_int 4 [0x4])
+            (const_int 6 [0x6]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":32:64 165 {extzv_t2}
+     (nil))
+(insn 61 28 53 6 (use (reg/i:SI 0 r0)) -1
+     (nil))
+(jump_insn 53 61 54 6 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":32:64 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 54 53 55)
+(note 55 54 0 NOTE_INSN_DELETED)
+
+;; Function MXC_EMCC_RevA_CacheSize (MXC_EMCC_RevA_CacheSize, funcdef_no=135, decl_uid=7456, cgraph_uid=136, symbol_order=135)
+
+(note 1 0 23 NOTE_INSN_DELETED)
+(note 23 1 4 (var_location emcc (reg:SI 0 r0 [ emcc ])) NOTE_INSN_VAR_LOCATION)
+(note 4 23 18 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 18 4 3 2 NOTE_INSN_PROLOGUE_END)
+(note 3 18 22 2 NOTE_INSN_FUNCTION_BEG)
+(note 22 3 7 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c:43 NOTE_INSN_BEGIN_STMT)
+(insn 7 22 24 2 (set (reg:SI 0 r0 [orig:114 _1 ] [114])
+        (mem/v:SI (plus:SI (reg/v/f:SI 0 r0 [orig:116 emcc ] [116])
+                (const_int 4 [0x4])) [2 emcc_3(D)->sz+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":43:19 760 {*thumb2_movsi_vfp}
+     (nil))
+(note 24 7 8 2 (var_location emcc (subreg:SI (entry_value:DI (reg:DI 0 r0)) 0)) NOTE_INSN_VAR_LOCATION)
+(note 8 24 13 2 NOTE_INSN_DELETED)
+(insn 13 8 14 2 (set (reg/i:SI 0 r0)
+        (zero_extend:SI (reg:HI 0 r0 [orig:114 _1 ] [114]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":44:1 1039 {*thumb2_zero_extendhisi2_v6}
+     (nil))
+(insn 14 13 19 2 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":44:1 -1
+     (nil))
+(note 19 14 20 2 NOTE_INSN_EPILOGUE_BEG)
+(jump_insn 20 19 21 2 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":44:1 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 21 20 17)
+(note 17 21 0 NOTE_INSN_DELETED)
+
+;; Function MXC_EMCC_RevA_MemSize (MXC_EMCC_RevA_MemSize, funcdef_no=136, decl_uid=7458, cgraph_uid=137, symbol_order=136)
+
+(note 1 0 23 NOTE_INSN_DELETED)
+(note 23 1 4 (var_location emcc (reg:SI 0 r0 [ emcc ])) NOTE_INSN_VAR_LOCATION)
+(note 4 23 18 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 18 4 3 2 NOTE_INSN_PROLOGUE_END)
+(note 3 18 22 2 NOTE_INSN_FUNCTION_BEG)
+(note 22 3 7 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c:48 NOTE_INSN_BEGIN_STMT)
+(insn 7 22 24 2 (set (reg:SI 0 r0 [orig:114 _1 ] [114])
+        (mem/v:SI (plus:SI (reg/v/f:SI 0 r0 [orig:116 emcc ] [116])
+                (const_int 4 [0x4])) [2 emcc_4(D)->sz+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":48:17 760 {*thumb2_movsi_vfp}
+     (nil))
+(note 24 7 8 2 (var_location emcc (subreg:SI (entry_value:DI (reg:DI 0 r0)) 0)) NOTE_INSN_VAR_LOCATION)
+(note 8 24 13 2 NOTE_INSN_DELETED)
+(insn 13 8 14 2 (parallel [
+            (set (reg/i:SI 0 r0)
+                (lshiftrt:SI (reg:SI 0 r0 [orig:114 _1 ] [114])
+                    (const_int 16 [0x10])))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":49:1 1047 {*thumb2_shiftsi3_short}
+     (nil))
+(insn 14 13 19 2 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":49:1 -1
+     (nil))
+(note 19 14 20 2 NOTE_INSN_EPILOGUE_BEG)
+(jump_insn 20 19 21 2 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":49:1 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 21 20 17)
+(note 17 21 0 NOTE_INSN_DELETED)
+
+;; Function MXC_EMCC_RevA_Enable (MXC_EMCC_RevA_Enable, funcdef_no=137, decl_uid=7460, cgraph_uid=138, symbol_order=137)
+
+(note 1 0 19 NOTE_INSN_DELETED)
+(note 19 1 4 (var_location emcc (reg:SI 0 r0 [ emcc ])) NOTE_INSN_VAR_LOCATION)
+(note 4 19 14 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 14 4 3 2 NOTE_INSN_PROLOGUE_END)
+(note 3 14 18 2 NOTE_INSN_FUNCTION_BEG)
+(note 18 3 7 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c:53 NOTE_INSN_BEGIN_STMT)
+(insn 7 18 8 2 (set (reg:SI 3 r3 [orig:114 _1 ] [114])
+        (mem/v:SI (plus:SI (reg/v/f:SI 0 r0 [orig:116 emcc ] [116])
+                (const_int 256 [0x100])) [2 emcc_4(D)->ctrl+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":53:9 760 {*thumb2_movsi_vfp}
+     (nil))
+(insn 8 7 9 2 (set (reg:SI 3 r3 [orig:115 _2 ] [115])
+        (ior:SI (reg:SI 3 r3 [orig:114 _1 ] [114])
+            (const_int 1 [0x1]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":53:16 110 {*iorsi3_insn}
+     (nil))
+(insn 9 8 15 2 (set (mem/v:SI (plus:SI (reg/v/f:SI 0 r0 [orig:116 emcc ] [116])
+                (const_int 256 [0x100])) [2 emcc_4(D)->ctrl+0 S4 A32])
+        (reg:SI 3 r3 [orig:115 _2 ] [115])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":53:16 760 {*thumb2_movsi_vfp}
+     (expr_list:REG_DEAD (reg:SI 3 r3 [orig:115 _2 ] [115])
+        (expr_list:REG_DEAD (reg/v/f:SI 0 r0 [orig:116 emcc ] [116])
+            (nil))))
+(note 15 9 16 2 NOTE_INSN_EPILOGUE_BEG)
+(jump_insn 16 15 17 2 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":54:1 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 17 16 13)
+(note 13 17 0 NOTE_INSN_DELETED)
+
+;; Function MXC_EMCC_RevA_Disable (MXC_EMCC_RevA_Disable, funcdef_no=138, decl_uid=7462, cgraph_uid=139, symbol_order=138)
+
+(note 1 0 19 NOTE_INSN_DELETED)
+(note 19 1 4 (var_location emcc (reg:SI 0 r0 [ emcc ])) NOTE_INSN_VAR_LOCATION)
+(note 4 19 14 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 14 4 3 2 NOTE_INSN_PROLOGUE_END)
+(note 3 14 18 2 NOTE_INSN_FUNCTION_BEG)
+(note 18 3 7 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c:58 NOTE_INSN_BEGIN_STMT)
+(insn 7 18 8 2 (set (reg:SI 3 r3 [orig:114 _1 ] [114])
+        (mem/v:SI (plus:SI (reg/v/f:SI 0 r0 [orig:116 emcc ] [116])
+                (const_int 256 [0x100])) [2 emcc_4(D)->ctrl+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":58:9 760 {*thumb2_movsi_vfp}
+     (nil))
+(insn 8 7 9 2 (set (reg:SI 3 r3 [orig:115 _2 ] [115])
+        (and:SI (reg:SI 3 r3 [orig:114 _1 ] [114])
+            (const_int -2 [0xfffffffffffffffe]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":58:16 90 {*arm_andsi3_insn}
+     (nil))
+(insn 9 8 15 2 (set (mem/v:SI (plus:SI (reg/v/f:SI 0 r0 [orig:116 emcc ] [116])
+                (const_int 256 [0x100])) [2 emcc_4(D)->ctrl+0 S4 A32])
+        (reg:SI 3 r3 [orig:115 _2 ] [115])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":58:16 760 {*thumb2_movsi_vfp}
+     (expr_list:REG_DEAD (reg:SI 3 r3 [orig:115 _2 ] [115])
+        (expr_list:REG_DEAD (reg/v/f:SI 0 r0 [orig:116 emcc ] [116])
+            (nil))))
+(note 15 9 16 2 NOTE_INSN_EPILOGUE_BEG)
+(jump_insn 16 15 17 2 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":59:1 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 17 16 13)
+(note 13 17 0 NOTE_INSN_DELETED)
+
+;; Function MXC_EMCC_RevA_WriteAllocateEnable (MXC_EMCC_RevA_WriteAllocateEnable, funcdef_no=139, decl_uid=7464, cgraph_uid=140, symbol_order=139)
+
+(note 1 0 19 NOTE_INSN_DELETED)
+(note 19 1 4 (var_location emcc (reg:SI 0 r0 [ emcc ])) NOTE_INSN_VAR_LOCATION)
+(note 4 19 14 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 14 4 3 2 NOTE_INSN_PROLOGUE_END)
+(note 3 14 18 2 NOTE_INSN_FUNCTION_BEG)
+(note 18 3 7 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c:63 NOTE_INSN_BEGIN_STMT)
+(insn 7 18 8 2 (set (reg:SI 3 r3 [orig:114 _1 ] [114])
+        (mem/v:SI (plus:SI (reg/v/f:SI 0 r0 [orig:116 emcc ] [116])
+                (const_int 256 [0x100])) [2 emcc_4(D)->ctrl+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":63:9 760 {*thumb2_movsi_vfp}
+     (nil))
+(insn 8 7 9 2 (set (reg:SI 3 r3 [orig:115 _2 ] [115])
+        (ior:SI (reg:SI 3 r3 [orig:114 _1 ] [114])
+            (const_int 2 [0x2]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":63:16 110 {*iorsi3_insn}
+     (nil))
+(insn 9 8 15 2 (set (mem/v:SI (plus:SI (reg/v/f:SI 0 r0 [orig:116 emcc ] [116])
+                (const_int 256 [0x100])) [2 emcc_4(D)->ctrl+0 S4 A32])
+        (reg:SI 3 r3 [orig:115 _2 ] [115])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":63:16 760 {*thumb2_movsi_vfp}
+     (expr_list:REG_DEAD (reg:SI 3 r3 [orig:115 _2 ] [115])
+        (expr_list:REG_DEAD (reg/v/f:SI 0 r0 [orig:116 emcc ] [116])
+            (nil))))
+(note 15 9 16 2 NOTE_INSN_EPILOGUE_BEG)
+(jump_insn 16 15 17 2 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":64:1 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 17 16 13)
+(note 13 17 0 NOTE_INSN_DELETED)
+
+;; Function MXC_EMCC_RevA_WriteAllocateDisable (MXC_EMCC_RevA_WriteAllocateDisable, funcdef_no=140, decl_uid=7466, cgraph_uid=141, symbol_order=140)
+
+(note 1 0 19 NOTE_INSN_DELETED)
+(note 19 1 4 (var_location emcc (reg:SI 0 r0 [ emcc ])) NOTE_INSN_VAR_LOCATION)
+(note 4 19 14 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 14 4 3 2 NOTE_INSN_PROLOGUE_END)
+(note 3 14 18 2 NOTE_INSN_FUNCTION_BEG)
+(note 18 3 7 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c:68 NOTE_INSN_BEGIN_STMT)
+(insn 7 18 8 2 (set (reg:SI 3 r3 [orig:114 _1 ] [114])
+        (mem/v:SI (plus:SI (reg/v/f:SI 0 r0 [orig:116 emcc ] [116])
+                (const_int 256 [0x100])) [2 emcc_4(D)->ctrl+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":68:9 760 {*thumb2_movsi_vfp}
+     (nil))
+(insn 8 7 9 2 (set (reg:SI 3 r3 [orig:115 _2 ] [115])
+        (and:SI (reg:SI 3 r3 [orig:114 _1 ] [114])
+            (const_int -3 [0xfffffffffffffffd]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":68:16 90 {*arm_andsi3_insn}
+     (nil))
+(insn 9 8 15 2 (set (mem/v:SI (plus:SI (reg/v/f:SI 0 r0 [orig:116 emcc ] [116])
+                (const_int 256 [0x100])) [2 emcc_4(D)->ctrl+0 S4 A32])
+        (reg:SI 3 r3 [orig:115 _2 ] [115])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":68:16 760 {*thumb2_movsi_vfp}
+     (expr_list:REG_DEAD (reg:SI 3 r3 [orig:115 _2 ] [115])
+        (expr_list:REG_DEAD (reg/v/f:SI 0 r0 [orig:116 emcc ] [116])
+            (nil))))
+(note 15 9 16 2 NOTE_INSN_EPILOGUE_BEG)
+(jump_insn 16 15 17 2 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":69:1 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 17 16 13)
+(note 13 17 0 NOTE_INSN_DELETED)
+
+;; Function MXC_EMCC_RevA_CriticalWordFirstEnable (MXC_EMCC_RevA_CriticalWordFirstEnable, funcdef_no=141, decl_uid=7468, cgraph_uid=142, symbol_order=141)
+
+(note 1 0 19 NOTE_INSN_DELETED)
+(note 19 1 4 (var_location emcc (reg:SI 0 r0 [ emcc ])) NOTE_INSN_VAR_LOCATION)
+(note 4 19 14 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 14 4 3 2 NOTE_INSN_PROLOGUE_END)
+(note 3 14 18 2 NOTE_INSN_FUNCTION_BEG)
+(note 18 3 7 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c:73 NOTE_INSN_BEGIN_STMT)
+(insn 7 18 8 2 (set (reg:SI 3 r3 [orig:114 _1 ] [114])
+        (mem/v:SI (plus:SI (reg/v/f:SI 0 r0 [orig:116 emcc ] [116])
+                (const_int 256 [0x100])) [2 emcc_4(D)->ctrl+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":73:9 760 {*thumb2_movsi_vfp}
+     (nil))
+(insn 8 7 9 2 (set (reg:SI 3 r3 [orig:115 _2 ] [115])
+        (ior:SI (reg:SI 3 r3 [orig:114 _1 ] [114])
+            (const_int 4 [0x4]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":73:16 110 {*iorsi3_insn}
+     (nil))
+(insn 9 8 15 2 (set (mem/v:SI (plus:SI (reg/v/f:SI 0 r0 [orig:116 emcc ] [116])
+                (const_int 256 [0x100])) [2 emcc_4(D)->ctrl+0 S4 A32])
+        (reg:SI 3 r3 [orig:115 _2 ] [115])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":73:16 760 {*thumb2_movsi_vfp}
+     (expr_list:REG_DEAD (reg:SI 3 r3 [orig:115 _2 ] [115])
+        (expr_list:REG_DEAD (reg/v/f:SI 0 r0 [orig:116 emcc ] [116])
+            (nil))))
+(note 15 9 16 2 NOTE_INSN_EPILOGUE_BEG)
+(jump_insn 16 15 17 2 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":74:1 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 17 16 13)
+(note 13 17 0 NOTE_INSN_DELETED)
+
+;; Function MXC_EMCC_RevA_CriticalWordFirstDisable (MXC_EMCC_RevA_CriticalWordFirstDisable, funcdef_no=142, decl_uid=7470, cgraph_uid=143, symbol_order=142)
+
+(note 1 0 19 NOTE_INSN_DELETED)
+(note 19 1 4 (var_location emcc (reg:SI 0 r0 [ emcc ])) NOTE_INSN_VAR_LOCATION)
+(note 4 19 14 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 14 4 3 2 NOTE_INSN_PROLOGUE_END)
+(note 3 14 18 2 NOTE_INSN_FUNCTION_BEG)
+(note 18 3 7 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c:78 NOTE_INSN_BEGIN_STMT)
+(insn 7 18 8 2 (set (reg:SI 3 r3 [orig:114 _1 ] [114])
+        (mem/v:SI (plus:SI (reg/v/f:SI 0 r0 [orig:116 emcc ] [116])
+                (const_int 256 [0x100])) [2 emcc_4(D)->ctrl+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":78:9 760 {*thumb2_movsi_vfp}
+     (nil))
+(insn 8 7 9 2 (set (reg:SI 3 r3 [orig:115 _2 ] [115])
+        (and:SI (reg:SI 3 r3 [orig:114 _1 ] [114])
+            (const_int -5 [0xfffffffffffffffb]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":78:16 90 {*arm_andsi3_insn}
+     (nil))
+(insn 9 8 15 2 (set (mem/v:SI (plus:SI (reg/v/f:SI 0 r0 [orig:116 emcc ] [116])
+                (const_int 256 [0x100])) [2 emcc_4(D)->ctrl+0 S4 A32])
+        (reg:SI 3 r3 [orig:115 _2 ] [115])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":78:16 760 {*thumb2_movsi_vfp}
+     (expr_list:REG_DEAD (reg:SI 3 r3 [orig:115 _2 ] [115])
+        (expr_list:REG_DEAD (reg/v/f:SI 0 r0 [orig:116 emcc ] [116])
+            (nil))))
+(note 15 9 16 2 NOTE_INSN_EPILOGUE_BEG)
+(jump_insn 16 15 17 2 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":79:1 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 17 16 13)
+(note 13 17 0 NOTE_INSN_DELETED)
+
+;; Function MXC_EMCC_RevA_Ready (MXC_EMCC_RevA_Ready, funcdef_no=143, decl_uid=7472, cgraph_uid=144, symbol_order=143)
+
+(note 1 0 24 NOTE_INSN_DELETED)
+(note 24 1 4 (var_location emcc (reg:SI 0 r0 [ emcc ])) NOTE_INSN_VAR_LOCATION)
+(note 4 24 19 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 19 4 3 2 NOTE_INSN_PROLOGUE_END)
+(note 3 19 23 2 NOTE_INSN_FUNCTION_BEG)
+(note 23 3 7 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c:83 NOTE_INSN_BEGIN_STMT)
+(insn 7 23 25 2 (set (reg:SI 0 r0 [orig:114 _1 ] [114])
+        (mem/v:SI (plus:SI (reg/v/f:SI 0 r0 [orig:117 emcc ] [117])
+                (const_int 256 [0x100])) [2 emcc_4(D)->ctrl+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":83:17 760 {*thumb2_movsi_vfp}
+     (nil))
+(note 25 7 8 2 (var_location emcc (subreg:SI (entry_value:DI (reg:DI 0 r0)) 0)) NOTE_INSN_VAR_LOCATION)
+(note 8 25 9 2 NOTE_INSN_DELETED)
+(note 9 8 14 2 NOTE_INSN_DELETED)
+(insn 14 9 15 2 (set (reg/i:SI 0 r0)
+        (zero_extract:SI (reg:SI 0 r0 [orig:114 _1 ] [114])
+            (const_int 1 [0x1])
+            (const_int 16 [0x10]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":84:1 165 {extzv_t2}
+     (nil))
+(insn 15 14 20 2 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":84:1 -1
+     (nil))
+(note 20 15 21 2 NOTE_INSN_EPILOGUE_BEG)
+(jump_insn 21 20 22 2 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/EMCC/emcc_reva.c":84:1 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 22 21 18)
+(note 18 22 0 NOTE_INSN_DELETED)

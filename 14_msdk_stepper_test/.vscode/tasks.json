@@ -1,0 +1,32 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "type": "shell",
+      "command": "arm-none-eabi-gdb --cd=\"${workspaceFolder}\" --se=\"${config:cfs.programFile}\" --symbols=${config:cfs.programFile} -x=\"${workspaceFolder}/.vscode/flash.gdb\" --ex=\"flash_m4_run ${config:cfs.openocd.path} ${config:cfs.openocd.interface} ${config:cfs.openocd.target}\" --batch",
+      "options": {
+        "cwd": "c:\\Users\\tharu\\cfs\\2.3.0\\14_msdk_stepper_test",
+        "env": {
+          "PYTHONHOME": "",
+          "PYTHONPATH": "",
+          "MAXIM_PATH": "C:\\analog\\cfs\\2.3.0\\SDK\\MAX",
+          "PYTHON_CMD": "none",
+          "PATH": "C:\\analog\\cfs\\2.3.0\\Utils\\cfsutil\\bin;C:\\analog\\cfs\\2.3.0\\Tools\\cfsai\\bin;C:\\analog\\cfs\\2.3.0\\Tools\\cmake\\bin;C:\\analog\\cfs\\2.3.0\\Tools\\dtc\\bin;C:\\analog\\cfs\\2.3.0\\Tools\\git\\cmd;C:\\analog\\cfs\\2.3.0\\Tools\\git\\bin;C:\\analog\\cfs\\2.3.0\\Tools\\git\\usr\\bin;C:\\analog\\cfs\\2.3.0\\Tools\\openocd\\bin;C:\\analog\\cfs\\2.3.0\\Tools\\python;C:\\analog\\cfs\\2.3.0\\Tools\\python\\bin;C:\\analog\\cfs\\2.3.0\\Tools\\python\\Scripts;C:\\analog\\cfs\\2.3.0\\Tools\\gcc\\arm-none-eabi\\bin;C:\\analog\\cfs\\2.3.0\\Tools\\gcc\\riscv-none-elf\\bin;C:\\analog\\cfs\\2.3.0\\Tools\\zephyr-sdk\\arm-zephyr-eabi\\bin;C:\\analog\\cfs\\2.3.0\\SDK\\MAX\\bin;C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\bin;C:/analog/cfs/2.3.0;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Docker\\Docker\\resources\\bin;c:\\Users\\tharu\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin;C:\\Users\\tharu\\AppData\\Local\\Programs\\Python\\Python310;C:\\flutter\\bin;C:\\Users\\tharu\\AppData\\Local\\Pub\\Cache\\bin;C:\\Users\\tharu\\Downloads\\jdk-17.0.12_windows-x64_bin\\jdk-17.0.12\\bin;C:\\Program Files\\PuTTY\\;C:\\Program Files\\Git\\cmd;C:\\Users\\tharu\\vcpkg;C:\\ffmpeg-2025-11-02-git-f5eb11a71d-full_build\\bin;C:\\flexlm\\License.dat;C:\\Program Files\\MongoDB\\Server\\8.2\\bin;C:\\Program Files\\CMake\\bin;C:\\Users\\tharu\\miniconda3\\Scripts\\;C:\\Users\\tharu\\miniconda3\\Library\\bin;C:\\Users\\tharu\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\;C:\\msys64\\ucrt64\\bin;C:\\msys64\\mingw64\\bin;C:\\iverilog\\bin;C:\\iverilog\\gtkwave\\bin;C:\\msys64\\usr\\bin;C:\\xpack-riscv-none-elf-gcc-15.2.0-1\\bin;C:\\Program Files\\MySQL\\MySQL Server 8.0\\bin;C:\\analog\\cfs\\2.3.0\\Utils\\cfsutil\\bin;C:\\Users\\tharu\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\;C:\\Users\\tharu\\AppData\\Local\\Programs\\Python\\Python310\\;C:\\Users\\tharu\\AppData\\Local\\Programs\\Python\\Launcher\\;C:\\Users\\tharu\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\tharu\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Users\\tharu\\AppData\\Roaming\\npm;C:\\Users\\tharu\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin;C:\\Users\\tharu\\AppData\\Local\\Programs\\Antigravity\\bin;C:\\Users\\tharu\\AppData\\Local\\Programs\\Antigravity IDE\\bin;C:\\Users\\tharu\\AppData\\Local\\Microsoft\\WinGet\\Links;C:\\Users\\tharu\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim",
+          "CMAKE_PREFIX_PATH": "C:\\analog\\cfs\\2.3.0\\Tools\\zephyr-sdk",
+          "ZEPHYR_SDK_INSTALL_DIR": "C:\\analog\\cfs\\2.3.0\\Tools\\zephyr-sdk",
+          "GIT_EXEC_PATH": "",
+          "CFSAI_PATH": "C:/analog/cfs/2.3.0/Tools/cfsai",
+          "ZEPHYR_BASE": "C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr"
+        },
+        "shell": {
+          "args": [
+            "/c"
+          ],
+          "executable": "${env:windir}\\System32\\cmd.exe"
+        }
+      },
+      "group": "build",
+      "label": "CFS: flash & run (OpenOCD)"
+    }
+  ]
+}

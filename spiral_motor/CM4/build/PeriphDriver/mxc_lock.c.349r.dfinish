@@ -1,0 +1,181 @@
+
+;; Function MXC_GetLock (MXC_GetLock, funcdef_no=134, decl_uid=7406, cgraph_uid=135, symbol_order=134)
+
+(note 1 0 4 NOTE_INSN_DELETED)
+(note 4 1 64 NOTE_INSN_FUNCTION_BEG)
+(note 64 4 85 NOTE_INSN_PROLOGUE_END)
+(note 85 64 86 (var_location value (reg:SI 1 r1 [ value ])) NOTE_INSN_VAR_LOCATION)
+(note 86 85 38 (var_location lock (reg:SI 0 r0 [ lock ])) NOTE_INSN_VAR_LOCATION)
+(code_label 38 86 9 2 3 (nil) [1 uses])
+(note 9 38 70 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 70 9 71 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/SYS/mxc_lock.c:29 NOTE_INSN_BEGIN_STMT)
+(note 71 70 87 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/SYS/mxc_lock.c:31 NOTE_INSN_BEGIN_STMT)
+(note 87 71 100 2 (var_location addr (reg:SI 0 r0 [ lock ])) NOTE_INSN_VAR_LOCATION)
+(note 100 87 72 2 0000016bca649c00 NOTE_INSN_BLOCK_BEG)
+(note 72 100 101 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h:476 NOTE_INSN_INLINE_ENTRY)
+(note 101 72 73 2 0000016bca649c60 NOTE_INSN_BLOCK_BEG)
+(note 73 101 74 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h:478 NOTE_INSN_BEGIN_STMT)
+(note 74 73 17 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h:480 NOTE_INSN_BEGIN_STMT)
+(insn 17 74 88 2 (set (reg:SI 3 r3 [orig:119 result ] [119])
+        (asm_operands/v:SI ("ldrex %0, %1") ("=r") 0 [
+                (mem/v:SI (reg/v/f:SI 0 r0 [orig:117 lock ] [117]) [1 MEM[(volatile uint32_t *)lock_5(D)]+0 S4 A32])
+            ]
+             [
+                (asm_input:SI ("Q") C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h:480)
+            ]
+             [] C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h:480)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h":480:4 -1
+     (nil))
+(note 88 17 75 2 (var_location result (reg:SI 3 r3 [orig:119 result ] [119])) NOTE_INSN_VAR_LOCATION)
+(note 75 88 89 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h:481 NOTE_INSN_BEGIN_STMT)
+(note 89 75 90 2 (var_location addr (nil) [uninit]) NOTE_INSN_VAR_LOCATION)
+(note 90 89 22 2 (var_location result (nil) [uninit]) NOTE_INSN_VAR_LOCATION)
+(note 22 90 102 2 NOTE_INSN_DELETED)
+(note 102 22 103 2 0000016bca649c60 NOTE_INSN_BLOCK_END)
+(note 103 102 23 2 0000016bca649c00 NOTE_INSN_BLOCK_END)
+(jump_insn 23 103 24 2 (parallel [
+            (set (pc)
+                (if_then_else (ne (reg:SI 3 r3 [orig:119 result ] [119])
+                        (const_int 0 [0]))
+                    (label_ref:SI 58)
+                    (pc)))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/SYS/mxc_lock.c":31:12 discrim 1 1059 {*thumb2_cbnz}
+     (expr_list:REG_DEAD (reg:SI 3 r3 [orig:119 result ] [119])
+        (expr_list:REG_UNUSED (reg:CC 100 cc)
+            (int_list:REG_BR_PROB 59055804 (nil))))
+ -> 58)
+(note 24 23 76 3 [bb 3] NOTE_INSN_BASIC_BLOCK)
+(note 76 24 91 3 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/SYS/mxc_lock.c:36 NOTE_INSN_BEGIN_STMT)
+(note 91 76 92 3 (var_location value (reg:SI 1 r1 [ value ])) NOTE_INSN_VAR_LOCATION)
+(note 92 91 104 3 (var_location addr (reg:SI 0 r0 [ lock ])) NOTE_INSN_VAR_LOCATION)
+(note 104 92 77 3 0000016bca649d20 NOTE_INSN_BLOCK_BEG)
+(note 77 104 105 3 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h:527 NOTE_INSN_INLINE_ENTRY)
+(note 105 77 78 3 0000016bca649d80 NOTE_INSN_BLOCK_BEG)
+(note 78 105 79 3 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h:529 NOTE_INSN_BEGIN_STMT)
+(note 79 78 32 3 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h:531 NOTE_INSN_BEGIN_STMT)
+(insn 32 79 93 3 (parallel [
+            (set (reg:SI 3 r3 [orig:120 result ] [120])
+                (asm_operands/v:SI ("strex %0, %2, %1") ("=&r") 0 [
+                        (reg/v:SI 1 r1 [orig:118 value ] [118])
+                    ]
+                     [
+                        (asm_input:SI ("r") C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h:531)
+                    ]
+                     [] C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h:531))
+            (set (mem/v:SI (reg/v/f:SI 0 r0 [orig:117 lock ] [117]) [1 MEM[(volatile uint32_t *)lock_5(D)]+0 S4 A32])
+                (asm_operands/v:SI ("strex %0, %2, %1") ("=Q") 1 [
+                        (reg/v:SI 1 r1 [orig:118 value ] [118])
+                    ]
+                     [
+                        (asm_input:SI ("r") C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h:531)
+                    ]
+                     [] C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h:531))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h":531:4 -1
+     (nil))
+(note 93 32 80 3 (var_location result (reg:SI 3 r3 [orig:120 result ] [120])) NOTE_INSN_VAR_LOCATION)
+(note 80 93 94 3 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h:532 NOTE_INSN_BEGIN_STMT)
+(note 94 80 95 3 (var_location value (nil) [uninit]) NOTE_INSN_VAR_LOCATION)
+(note 95 94 96 3 (var_location addr (nil) [uninit]) NOTE_INSN_VAR_LOCATION)
+(note 96 95 39 3 (var_location result (nil) [uninit]) NOTE_INSN_VAR_LOCATION)
+(note 39 96 106 3 NOTE_INSN_DELETED)
+(note 106 39 107 3 0000016bca649d80 NOTE_INSN_BLOCK_END)
+(note 107 106 40 3 0000016bca649d20 NOTE_INSN_BLOCK_END)
+(jump_insn 40 107 41 3 (parallel [
+            (set (pc)
+                (if_then_else (ne (reg:SI 3 r3 [orig:120 result ] [120])
+                        (const_int 0 [0]))
+                    (label_ref 38)
+                    (pc)))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/SYS/mxc_lock.c":36:57 discrim 1 1059 {*thumb2_cbnz}
+     (expr_list:REG_DEAD (reg:SI 3 r3 [orig:120 result ] [120])
+        (expr_list:REG_UNUSED (reg:CC 100 cc)
+            (int_list:REG_BR_PROB 1014686028 (nil))))
+ -> 38)
+(note 41 40 81 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(note 81 41 108 4 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/SYS/mxc_lock.c:39 NOTE_INSN_BEGIN_STMT)
+(note 108 81 82 4 0000016bca649de0 NOTE_INSN_BLOCK_BEG)
+(note 82 108 109 4 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h:280 NOTE_INSN_INLINE_ENTRY)
+(note 109 82 83 4 0000016bca649e40 NOTE_INSN_BLOCK_BEG)
+(note 83 109 45 4 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h:282 NOTE_INSN_BEGIN_STMT)
+(insn 45 83 110 4 (parallel [
+            (asm_operands/v ("dmb 0xF") ("") 0 []
+                 []
+                 [] C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h:282)
+            (clobber (mem:BLK (scratch) [0  A8]))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h":282:3 -1
+     (nil))
+(note 110 45 111 4 0000016bca649e40 NOTE_INSN_BLOCK_END)
+(note 111 110 84 4 0000016bca649de0 NOTE_INSN_BLOCK_END)
+(note 84 111 6 4 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/SYS/mxc_lock.c:41 NOTE_INSN_BEGIN_STMT)
+(insn 6 84 97 4 (parallel [
+            (set (reg:SI 0 r0 [orig:116 <retval> ] [116])
+                (const_int 0 [0]))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/SYS/mxc_lock.c":41:12 1050 {*thumb2_movsi_shortim}
+     (expr_list:REG_EQUAL (const_int 0 [0])
+        (nil)))
+(note 97 6 69 4 (var_location lock (subreg:SI (entry_value:DI (reg:DI 0 r0)) 0)) NOTE_INSN_VAR_LOCATION)
+(insn 69 97 61 4 (use (reg/i:SI 0 r0)) -1
+     (nil))
+(jump_insn 61 69 62 4 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/SYS/mxc_lock.c":41:12 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 62 61 98)
+(note 98 62 58 (var_location lock (reg:SI 0 r0 [ lock ])) NOTE_INSN_VAR_LOCATION)
+(code_label 58 98 57 5 4 (nil) [1 uses])
+(note 57 58 5 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(insn 5 57 99 5 (set (reg:SI 0 r0 [orig:116 <retval> ] [116])
+        (const_int -6 [0xfffffffffffffffa])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/SYS/mxc_lock.c":32:20 760 {*thumb2_movsi_vfp}
+     (expr_list:REG_EQUAL (const_int -6 [0xfffffffffffffffa])
+        (nil)))
+(note 99 5 53 5 (var_location lock (subreg:SI (entry_value:DI (reg:DI 0 r0)) 0)) NOTE_INSN_VAR_LOCATION)
+(insn 53 99 65 5 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/SYS/mxc_lock.c":42:1 -1
+     (nil))
+(note 65 53 66 5 NOTE_INSN_EPILOGUE_BEG)
+(jump_insn 66 65 67 5 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/SYS/mxc_lock.c":42:1 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 67 66 63)
+(note 63 67 0 NOTE_INSN_DELETED)
+
+;; Function MXC_FreeLock (MXC_FreeLock, funcdef_no=135, decl_uid=7408, cgraph_uid=136, symbol_order=135)
+
+(note 1 0 25 NOTE_INSN_DELETED)
+(note 25 1 4 (var_location lock (reg:SI 0 r0 [ lock ])) NOTE_INSN_VAR_LOCATION)
+(note 4 25 17 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 17 4 3 2 NOTE_INSN_PROLOGUE_END)
+(note 3 17 21 2 NOTE_INSN_FUNCTION_BEG)
+(note 21 3 26 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/SYS/mxc_lock.c:48 NOTE_INSN_BEGIN_STMT)
+(note 26 21 22 2 0000016bca649ea0 NOTE_INSN_BLOCK_BEG)
+(note 22 26 27 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h:280 NOTE_INSN_INLINE_ENTRY)
+(note 27 22 23 2 0000016bca649f00 NOTE_INSN_BLOCK_BEG)
+(note 23 27 9 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h:282 NOTE_INSN_BEGIN_STMT)
+(insn 9 23 28 2 (parallel [
+            (asm_operands/v ("dmb 0xF") ("") 0 []
+                 []
+                 [] C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h:282)
+            (clobber (mem:BLK (scratch) [0  A8]))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h":282:3 -1
+     (nil))
+(note 28 9 29 2 0000016bca649f00 NOTE_INSN_BLOCK_END)
+(note 29 28 24 2 0000016bca649ea0 NOTE_INSN_BLOCK_END)
+(note 24 29 11 2 C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/SYS/mxc_lock.c:49 NOTE_INSN_BEGIN_STMT)
+(insn 11 24 12 2 (parallel [
+            (set (reg:SI 3 r3 [115])
+                (const_int 0 [0]))
+            (clobber (reg:CC 100 cc))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/SYS/mxc_lock.c":49:11 1050 {*thumb2_movsi_shortim}
+     (expr_list:REG_EQUIV (const_int 0 [0])
+        (nil)))
+(insn 12 11 18 2 (set (mem:SI (reg/v/f:SI 0 r0 [orig:114 lock ] [114]) [1 *lock_2(D)+0 S4 A32])
+        (reg:SI 3 r3 [115])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/SYS/mxc_lock.c":49:11 760 {*thumb2_movsi_vfp}
+     (expr_list:REG_DEAD (reg:SI 3 r3 [115])
+        (expr_list:REG_DEAD (reg/v/f:SI 0 r0 [orig:114 lock ] [114])
+            (nil))))
+(note 18 12 19 2 NOTE_INSN_EPILOGUE_BEG)
+(jump_insn 19 18 20 2 (simple_return) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/SYS/mxc_lock.c":50:1 1043 {*thumb2_return}
+     (nil)
+ -> simple_return)
+(barrier 20 19 16)
+(note 16 20 0 NOTE_INSN_DELETED)

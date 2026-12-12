@@ -1,0 +1,1553 @@
+
+;; Function aes256_ecb_oneblock (aes256_ecb_oneblock, funcdef_no=138, decl_uid=8373, cgraph_uid=139, symbol_order=139)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Edge 4->6 redirected to 7
+Forwarding edge 5->6 to 7 failed.
+Deleted label in block 6.
+
+
+try_optimize_cfg iteration 2
+
+Forwarding edge 5->6 to 7 failed.
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 6 NOTE_INSN_DELETED)
+(note 6 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 6 3 2 (set (reg/v:SI 117 [ key ])
+        (reg:SI 0 r0 [ key ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":49:1 -1
+     (nil))
+(insn 3 2 4 2 (set (reg/v/f:SI 118 [ plaintext ])
+        (reg:SI 1 r1 [ plaintext ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":49:1 -1
+     (nil))
+(insn 4 3 5 2 (set (reg/v/f:SI 119 [ ciphertext ])
+        (reg:SI 2 r2 [ ciphertext ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":49:1 -1
+     (nil))
+(note 5 4 8 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 8 5 9 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":50:5 -1
+     (nil))
+(debug_insn 9 8 10 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":55:5 -1
+     (nil))
+(insn 10 9 11 2 (set (reg:SI 0 r0)
+        (const_int 32 [0x20])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":55:5 -1
+     (nil))
+(call_insn 11 10 12 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_CTB_Init") [flags 0x41]  <function_decl 0000020a5cfd8300 MXC_CTB_Init>) [0 MXC_CTB_Init S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":55:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 12 11 13 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":56:5 -1
+     (nil))
+(insn 13 12 14 2 (set (reg:SI 0 r0)
+        (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":56:5 -1
+     (nil))
+(call_insn 14 13 15 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_CTB_Cipher_SetMode") [flags 0x41]  <function_decl 0000020a5d01bc00 MXC_CTB_Cipher_SetMode>) [0 MXC_CTB_Cipher_SetMode S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":56:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 15 14 16 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":57:5 -1
+     (nil))
+(insn 16 15 17 2 (set (reg:SI 0 r0)
+        (const_int 3 [0x3])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":57:5 -1
+     (nil))
+(call_insn 17 16 18 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_CTB_Cipher_SetCipher") [flags 0x41]  <function_decl 0000020a5d01be00 MXC_CTB_Cipher_SetCipher>) [0 MXC_CTB_Cipher_SetCipher S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":57:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 18 17 19 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":59:5 -1
+     (nil))
+(insn 19 18 20 2 (set (reg:SI 0 r0)
+        (reg/v:SI 117 [ key ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":59:5 -1
+     (nil))
+(call_insn 20 19 21 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_CTB_Cipher_SetKeySource") [flags 0x41]  <function_decl 0000020a5d01e000 MXC_CTB_Cipher_SetKeySource>) [0 MXC_CTB_Cipher_SetKeySource S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":59:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 21 20 22 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":61:5 -1
+     (nil))
+(debug_insn 22 21 23 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":62:5 -1
+     (nil))
+(insn 23 22 24 2 (set (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -20 [0xffffffffffffffec])) [2 aesReq.plaintext+0 S4 A32])
+        (reg/v/f:SI 118 [ plaintext ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":62:22 -1
+     (nil))
+(debug_insn 24 23 25 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":63:5 -1
+     (nil))
+(insn 25 24 26 2 (set (reg:SI 120)
+        (const_int 16 [0x10])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":63:18 -1
+     (nil))
+(insn 26 25 27 2 (set (mem/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -16 [0xfffffffffffffff0])) [1 aesReq.ptLen+0 S4 A32])
+        (reg:SI 120)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":63:18 -1
+     (nil))
+(debug_insn 27 26 28 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":64:5 -1
+     (nil))
+(insn 28 27 29 2 (set (reg:SI 121)
+        (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":64:15 -1
+     (nil))
+(insn 29 28 30 2 (set (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -12 [0xfffffffffffffff4])) [2 aesReq.iv+0 S4 A32])
+        (reg:SI 121)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":64:15 -1
+     (nil))
+(debug_insn 30 29 31 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":65:5 -1
+     (nil))
+(insn 31 30 32 2 (set (mem/f/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -8 [0xfffffffffffffff8])) [2 aesReq.ciphertext+0 S4 A32])
+        (reg/v/f:SI 119 [ ciphertext ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":65:23 -1
+     (nil))
+(debug_insn 32 31 33 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":66:5 -1
+     (nil))
+(insn 33 32 34 2 (set (reg:SI 122)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -20 [0xffffffffffffffec]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":66:5 -1
+     (nil))
+(insn 34 33 35 2 (set (reg:SI 0 r0)
+        (reg:SI 122)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":66:5 -1
+     (nil))
+(call_insn 35 34 48 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_CTB_Cipher_Encrypt") [flags 0x41]  <function_decl 0000020a5d01e700 MXC_CTB_Cipher_Encrypt>) [0 MXC_CTB_Cipher_Encrypt S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":66:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(code_label 48 35 36 4 3 (nil) [1 uses])
+(note 36 48 37 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 37 36 38 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":67:5 -1
+     (nil))
+(debug_insn 38 37 39 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":68:9 -1
+     (nil))
+(insn 39 38 40 4 (set (reg/f:SI 123)
+        (const_int 1073745920 [0x40001000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":68:18 -1
+     (nil))
+(insn 40 39 41 4 (set (reg/v:SI 116 [ ctb_stat ])
+        (mem/v:SI (reg/f:SI 123) [1 MEM[(struct mxc_ctb_regs_t *)1073745920B].ctrl+0 S4 A64])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":68:18 -1
+     (nil))
+(debug_insn 41 40 42 4 (var_location:SI ctb_stat (reg/v:SI 116 [ ctb_stat ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":68:18 -1
+     (nil))
+(debug_insn 42 41 43 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":69:93 discrim 2 -1
+     (nil))
+(insn 43 42 44 4 (set (reg:SI 114 [ _1 ])
+        (and:SI (reg/v:SI 116 [ ctb_stat ])
+            (const_int 150994944 [0x9000000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":69:52 discrim 2 -1
+     (nil))
+(insn 44 43 45 4 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 114 [ _1 ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":69:93 discrim 2 -1
+     (nil))
+(jump_insn 45 44 46 4 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 55)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":69:93 discrim 2 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 59055804 (nil))
+ -> 55)
+(note 46 45 47 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(insn 47 46 51 5 (set (reg:SI 115 [ ctb_stat.0_2 ])
+        (reg/v:SI 116 [ ctb_stat ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":70:14 -1
+     (nil))
+(insn 51 47 52 5 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 115 [ ctb_stat.0_2 ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":69:93 discrim 1 -1
+     (nil))
+(jump_insn 52 51 54 5 (set (pc)
+        (if_then_else (ge (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 48)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":69:93 discrim 1 -1
+     (int_list:REG_BR_PROB 1014686028 (nil))
+ -> 48)
+(note 54 52 55 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(code_label 55 54 56 7 1 (nil) [1 uses])
+(note 56 55 0 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+
+;; Function MXC_PUF_Generate_Key (MXC_PUF_Generate_Key, funcdef_no=139, decl_uid=7621, cgraph_uid=140, symbol_order=140)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+;; Generating RTL for gimple basic block 6
+
+;; Generating RTL for gimple basic block 7
+
+;; Generating RTL for gimple basic block 8
+
+;; Generating RTL for gimple basic block 9
+
+;; Generating RTL for gimple basic block 10
+
+;; Generating RTL for gimple basic block 11
+
+;; Generating RTL for gimple basic block 12
+
+;; Generating RTL for gimple basic block 13
+
+;; Generating RTL for gimple basic block 14
+
+;; Generating RTL for gimple basic block 15
+
+;; Generating RTL for gimple basic block 16
+
+;; Generating RTL for gimple basic block 17
+
+;; Generating RTL for gimple basic block 18
+
+;; Generating RTL for gimple basic block 19
+
+;; Generating RTL for gimple basic block 20
+
+;; Generating RTL for gimple basic block 21
+
+;; Generating RTL for gimple basic block 22
+
+;; Generating RTL for gimple basic block 23
+
+;; Generating RTL for gimple basic block 24
+
+;; Generating RTL for gimple basic block 25
+
+;; Generating RTL for gimple basic block 26
+
+;; Generating RTL for gimple basic block 27
+
+;; Generating RTL for gimple basic block 28
+
+;; Generating RTL for gimple basic block 29
+
+;; Generating RTL for gimple basic block 30
+
+;; Generating RTL for gimple basic block 31
+Edge 2->31 redirected to 38
+Edge 3->6 redirected to 39
+Edge 4->6 redirected to 40
+Edge 6->31 redirected to 41
+Edge 14->16 redirected to 43
+Edge 15->31 redirected to 44
+Edge 18->31 redirected to 45
+Edge 21->31 redirected to 46
+Edge 25->31 redirected to 47
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Forwarding edge 23->24 to 28 failed.
+Forwarding edge 31->32 to 47 failed.
+Redirecting jump 284 from 35 to 47.
+Forwarding edge 34->35 to 47 failed.
+Deleted label in block 35.
+Redirecting jump 321 from 46 to 47.
+Redirecting jump 351 from 46 to 47.
+Redirecting jump 363 from 46 to 47.
+Redirecting jump 372 from 46 to 47.
+Redirecting jump 376 from 46 to 47.
+Redirecting jump 380 from 46 to 47.
+Redirecting jump 384 from 46 to 47.
+Merging block 46 into block 45...
+Merged blocks 45 and 46.
+Merged 45 and 46 without moving.
+Removing jump 344.
+
+
+try_optimize_cfg iteration 2
+
+Forwarding edge 23->24 to 28 failed.
+Forwarding edge 31->32 to 47 failed.
+Forwarding edge 34->35 to 47 failed.
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 17 NOTE_INSN_DELETED)
+(note 17 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 17 3 2 (set (reg/v:SI 151 [ key ])
+        (reg:SI 0 r0 [ key ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":74:1 -1
+     (nil))
+(note 3 2 19 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 19 3 20 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":76:5 -1
+     (nil))
+(debug_insn 20 19 21 2 (var_location:SI puf_iteration_max (const_int 2 [0x2])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":76:9 -1
+     (nil))
+(debug_insn 21 20 22 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":77:5 -1
+     (nil))
+(debug_insn 22 21 23 2 (var_location:SI puf_checkval_comparefail (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":77:9 -1
+     (nil))
+(debug_insn 23 22 24 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":78:5 -1
+     (nil))
+(debug_insn 24 23 25 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":79:5 -1
+     (nil))
+(debug_insn 25 24 26 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":80:5 -1
+     (nil))
+(debug_insn 26 25 27 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":81:5 -1
+     (nil))
+(debug_insn 27 26 28 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":82:5 -1
+     (nil))
+(debug_insn 28 27 29 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":83:5 -1
+     (nil))
+(debug_insn 29 28 30 2 (var_location:SI infoblock_key0_checkval (const_int 276832192 [0x10801fc0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":83:14 -1
+     (nil))
+(debug_insn 30 29 31 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":84:5 -1
+     (nil))
+(debug_insn 31 30 32 2 (var_location:SI infoblock_key1_checkval (const_int 276832208 [0x10801fd0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":84:14 -1
+     (nil))
+(debug_insn 32 31 33 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":85:5 -1
+     (nil))
+(debug_insn 33 32 34 2 (var_location:SI infoblock_rawusn (const_int 276824064 [0x10800000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":85:14 -1
+     (nil))
+(debug_insn 34 33 35 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":88:5 -1
+     (nil))
+(insn 35 34 36 2 (set (reg:SI 152)
+        (plus:SI (reg/v:SI 151 [ key ])
+            (const_int -1 [0xffffffffffffffff]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":88:56 -1
+     (nil))
+(insn 36 35 41 2 (set (reg:SI 114 [ _1 ])
+        (zero_extend:SI (subreg:QI (reg:SI 152) 0))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":88:56 -1
+     (nil))
+(insn 41 36 42 2 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 114 [ _1 ])
+            (const_int 2 [0x2]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":88:8 -1
+     (nil))
+(jump_insn 42 41 43 2 (set (pc)
+        (if_then_else (gtu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 354)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":88:8 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 22441212 (nil))
+ -> 354)
+(note 43 42 44 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 44 43 45 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":92:5 -1
+     (nil))
+(debug_insn 45 44 46 4 (var_location:SI infoblock_fetch_error (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":92:9 -1
+     (nil))
+(debug_insn 46 45 47 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":95:5 -1
+     (nil))
+(insn 47 46 48 4 (set (reg:SI 0 r0)
+        (const_int 276824064 [0x10800000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":95:5 -1
+     (nil))
+(call_insn 48 47 49 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_UnlockInfoBlock") [flags 0x41]  <function_decl 0000020a5d02af00 MXC_FLC_UnlockInfoBlock>) [0 MXC_FLC_UnlockInfoBlock S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":95:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 49 48 50 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":99:5 -1
+     (nil))
+(insn 50 49 51 4 (set (reg/f:SI 155)
+        (const_int 276832000 [0x10801f00])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":99:33 -1
+     (nil))
+(insn 51 50 52 4 (set (reg:SI 115 [ _2 ])
+        (zero_extend:SI (mem:QI (plus:SI (reg/f:SI 155)
+                    (const_int 199 [0xc7])) [0 MEM[(uint8_t *)276832199B]+0 S1 A8]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":99:33 -1
+     (nil))
+(insn 52 51 57 4 (set (reg:SI 116 [ _3 ])
+        (sign_extend:SI (subreg/s/v:QI (reg:SI 115 [ _2 ]) 0))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":99:9 -1
+     (nil))
+(insn 57 52 58 4 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 116 [ _3 ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":99:8 -1
+     (nil))
+(jump_insn 58 57 59 4 (set (pc)
+        (if_then_else (lt (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 358)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":99:8 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 440234148 (nil))
+ -> 358)
+(note 59 58 60 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(insn 60 59 61 5 (set (reg/f:SI 158)
+        (const_int 276832000 [0x10801f00])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":99:72 discrim 1 -1
+     (nil))
+(insn 61 60 66 5 (set (reg:SI 117 [ _4 ])
+        (zero_extend:SI (mem:QI (plus:SI (reg/f:SI 158)
+                    (const_int 215 [0xd7])) [0 MEM[(uint8_t *)276832215B]+0 S1 A8]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":99:72 discrim 1 -1
+     (nil))
+(insn 66 61 67 5 (set (reg:SI 161)
+        (sign_extend:SI (subreg/s/v:QI (reg:SI 117 [ _4 ]) 0))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":99:45 discrim 1 -1
+     (nil))
+(insn 67 66 68 5 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 161)
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":99:45 discrim 1 -1
+     (nil))
+(jump_insn 68 67 69 5 (set (pc)
+        (if_then_else (lt (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 362)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":99:45 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 440234148 (nil))
+ -> 362)
+(note 69 68 70 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 70 69 71 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":102:9 -1
+     (nil))
+(insn 71 70 72 6 (set (reg/f:SI 162)
+        (const_int 276828160 [0x10801000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":102:9 -1
+     (nil))
+(insn 72 71 73 6 (set (reg:SI 148 [ _45 ])
+        (mem:SI (plus:SI (reg/f:SI 162)
+                (const_int 4032 [0xfc0])) [0 MEM <unsigned int> [(char * {ref-all})276832192B]+0 S4 A64])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":102:9 -1
+     (nil))
+(insn 73 72 74 6 (set (mem/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -36 [0xffffffffffffffdc])) [0 MEM <unsigned int> [(char * {ref-all})&key0_checkval]+0 S4 A32])
+        (reg:SI 148 [ _45 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":102:9 -1
+     (nil))
+(debug_insn 74 73 75 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":103:9 -1
+     (nil))
+(insn 75 74 76 6 (set (reg/f:SI 163)
+        (const_int 276828160 [0x10801000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":103:9 -1
+     (nil))
+(insn 76 75 77 6 (set (reg:SI 149 [ _47 ])
+        (mem:SI (plus:SI (reg/f:SI 163)
+                (const_int 4048 [0xfd0])) [0 MEM <unsigned int> [(char * {ref-all})276832208B]+0 S4 A64])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":103:9 -1
+     (nil))
+(insn 77 76 5 6 (set (mem/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -40 [0xffffffffffffffd8])) [0 MEM <unsigned int> [(char * {ref-all})&key1_checkval]+0 S4 A64])
+        (reg:SI 149 [ _47 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":103:9 -1
+     (nil))
+(insn 5 77 355 6 (set (reg/v:SI 150 [ <retval> ])
+        (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":92:9 -1
+     (nil))
+(jump_insn 355 5 356 6 (set (pc)
+        (label_ref 78)) -1
+     (nil)
+ -> 78)
+(barrier 356 355 358)
+(code_label 358 356 357 7 26 (nil) [1 uses])
+(note 357 358 6 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(insn 6 357 359 7 (set (reg/v:SI 150 [ <retval> ])
+        (const_int 1 [0x1])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":100:31 -1
+     (nil))
+(jump_insn 359 6 360 7 (set (pc)
+        (label_ref 78)) -1
+     (nil)
+ -> 78)
+(barrier 360 359 362)
+(code_label 362 360 361 8 27 (nil) [1 uses])
+(note 361 362 4 8 [bb 8] NOTE_INSN_BASIC_BLOCK)
+(insn 4 361 78 8 (set (reg/v:SI 150 [ <retval> ])
+        (const_int 1 [0x1])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":100:31 -1
+     (nil))
+(code_label 78 4 79 9 9 (nil) [2 uses])
+(note 79 78 80 9 [bb 9] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 80 79 81 9 (var_location:SI infoblock_fetch_error (reg/v:SI 150 [ <retval> ])) -1
+     (nil))
+(debug_insn 81 80 82 9 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":106:5 -1
+     (nil))
+(insn 82 81 83 9 (set (reg/f:SI 164)
+        (const_int 276824064 [0x10800000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":106:5 -1
+     (nil))
+(insn 83 82 84 9 (set (reg:SI 165)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -16 [0xfffffffffffffff0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":106:5 -1
+     (nil))
+(insn 84 83 85 9 (set (reg:SI 166)
+        (reg/f:SI 164)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":106:5 -1
+     (nil))
+(insn 85 84 86 9 (parallel [
+            (set (reg:SI 0 r0)
+                (mem:SI (reg:SI 166) [0 MEM <unsigned char[16]> [(char * {ref-all})276824064B]+0 S4 A64]))
+            (set (reg:SI 1 r1)
+                (mem:SI (plus:SI (reg:SI 166)
+                        (const_int 4 [0x4])) [0 MEM <unsigned char[16]> [(char * {ref-all})276824064B]+4 S4 A32]))
+            (set (reg:SI 2 r2)
+                (mem:SI (plus:SI (reg:SI 166)
+                        (const_int 8 [0x8])) [0 MEM <unsigned char[16]> [(char * {ref-all})276824064B]+8 S4 A64]))
+            (set (reg:SI 3 r3)
+                (mem:SI (plus:SI (reg:SI 166)
+                        (const_int 12 [0xc])) [0 MEM <unsigned char[16]> [(char * {ref-all})276824064B]+12 S4 A32]))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":106:5 -1
+     (nil))
+(insn 86 85 87 9 (parallel [
+            (set (mem/c:SI (reg:SI 165) [0 MEM <unsigned char[16]> [(char * {ref-all})&raw_usn]+0 S4 A64])
+                (reg:SI 0 r0))
+            (set (mem/c:SI (plus:SI (reg:SI 165)
+                        (const_int 4 [0x4])) [0 MEM <unsigned char[16]> [(char * {ref-all})&raw_usn]+4 S4 A32])
+                (reg:SI 1 r1))
+            (set (mem/c:SI (plus:SI (reg:SI 165)
+                        (const_int 8 [0x8])) [0 MEM <unsigned char[16]> [(char * {ref-all})&raw_usn]+8 S4 A64])
+                (reg:SI 2 r2))
+            (set (mem/c:SI (plus:SI (reg:SI 165)
+                        (const_int 12 [0xc])) [0 MEM <unsigned char[16]> [(char * {ref-all})&raw_usn]+12 S4 A32])
+                (reg:SI 3 r3))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":106:5 -1
+     (nil))
+(debug_insn 87 86 88 9 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":107:5 -1
+     (nil))
+(insn 88 87 89 9 (set (reg:SI 0 r0)
+        (const_int 276824064 [0x10800000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":107:5 -1
+     (nil))
+(call_insn 89 88 90 9 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_FLC_LockInfoBlock") [flags 0x41]  <function_decl 0000020a5d034000 MXC_FLC_LockInfoBlock>) [0 MXC_FLC_LockInfoBlock S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":107:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 90 89 91 9 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":111:5 -1
+     (nil))
+(insn 91 90 92 9 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 150 [ <retval> ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":111:8 -1
+     (nil))
+(jump_insn 92 91 93 9 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 366)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":111:8 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 22441212 (nil))
+ -> 366)
+(note 93 92 94 10 [bb 10] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 94 93 95 10 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":116:5 -1
+     (nil))
+(insn 95 94 96 10 (set (reg:SI 0 r0)
+        (const_int 35 [0x23])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":116:11 -1
+     (nil))
+(call_insn 96 95 97 10 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_SYS_IsClockEnabled") [flags 0x41]  <function_decl 0000020a5cf78b00 MXC_SYS_IsClockEnabled>) [0 MXC_SYS_IsClockEnabled S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":116:11 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (nil))))
+(insn 97 96 98 10 (set (reg:SI 119 [ _6 ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":116:11 -1
+     (nil))
+(insn 98 97 99 10 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 119 [ _6 ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":116:8 discrim 1 -1
+     (nil))
+(jump_insn 99 98 100 10 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 331)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":116:8 discrim 1 -1
+     (int_list:REG_BR_PROB 719407028 (nil))
+ -> 331)
+(note 100 99 101 11 [bb 11] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 101 100 102 11 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":117:9 -1
+     (nil))
+(insn 102 101 103 11 (set (reg:SI 0 r0)
+        (const_int 35 [0x23])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":117:9 -1
+     (nil))
+(call_insn 103 102 104 11 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_SYS_ClockEnable") [flags 0x41]  <function_decl 0000020a5cf78d00 MXC_SYS_ClockEnable>) [0 MXC_SYS_ClockEnable S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":117:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (nil))))
+(jump_insn 104 103 105 11 (set (pc)
+        (label_ref 331)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":117:9 -1
+     (nil)
+ -> 331)
+(barrier 105 104 337)
+(code_label 337 105 106 12 24 (nil) [1 uses])
+(note 106 337 107 12 [bb 12] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 107 106 108 12 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":122:9 -1
+     (nil))
+(insn 108 107 109 12 (set (reg:SI 0 r0)
+        (const_int 60 [0x3c])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":122:9 -1
+     (nil))
+(call_insn 109 108 110 12 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_SYS_Reset_Periph") [flags 0x41]  <function_decl 0000020a5cf94700 MXC_SYS_Reset_Periph>) [0 MXC_SYS_Reset_Periph S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":122:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 110 109 111 12 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":125:9 -1
+     (nil))
+(insn 111 110 112 12 (set (reg/f:SI 167)
+        (const_int 1073770496 [0x40007000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":125:16 -1
+     (nil))
+(insn 112 111 113 12 (set (reg:SI 120 [ _7 ])
+        (mem/v:SI (reg/f:SI 167) [1 MEM[(struct mxc_puf_regs_t *)1073770496B].ctrl+0 S4 A64])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":125:16 -1
+     (nil))
+(insn 113 112 114 12 (set (reg:SI 121 [ _8 ])
+        (ior:SI (reg:SI 120 [ _7 ])
+            (const_int 2 [0x2]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":125:23 -1
+     (nil))
+(insn 114 113 115 12 (set (reg/f:SI 168)
+        (const_int 1073770496 [0x40007000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":125:23 -1
+     (nil))
+(insn 115 114 116 12 (set (mem/v:SI (reg/f:SI 168) [1 MEM[(struct mxc_puf_regs_t *)1073770496B].ctrl+0 S4 A64])
+        (reg:SI 121 [ _8 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":125:23 -1
+     (nil))
+(debug_insn 116 115 117 12 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":128:9 -1
+     (nil))
+(insn 117 116 118 12 (set (reg/f:SI 169)
+        (const_int 1073770496 [0x40007000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":128:23 -1
+     (nil))
+(insn 118 117 119 12 (set (reg:SI 170)
+        (const_int 197390 [0x3030e])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":128:23 -1
+     (nil))
+(insn 119 118 120 12 (set (mem/v:SI (plus:SI (reg/f:SI 169)
+                (const_int 4 [0x4])) [1 MEM[(struct mxc_puf_regs_t *)1073770496B].stat+0 S4 A32])
+        (reg:SI 170)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":128:23 -1
+     (nil))
+(debug_insn 120 119 121 12 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":131:9 -1
+     (nil))
+(insn 121 120 122 12 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 151 [ key ])
+            (const_int 1 [0x1]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":131:12 -1
+     (nil))
+(jump_insn 122 121 123 12 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 126)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":131:12 -1
+     (int_list:REG_BR_PROB 365072228 (nil))
+ -> 126)
+(note 123 122 124 13 [bb 13] NOTE_INSN_BASIC_BLOCK)
+(insn 124 123 125 13 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 151 [ key ])
+            (const_int 3 [0x3]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":131:35 discrim 1 -1
+     (nil))
+(jump_insn 125 124 126 13 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 140)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":131:35 discrim 1 -1
+     (int_list:REG_BR_PROB 708669604 (nil))
+ -> 140)
+(code_label 126 125 127 14 11 (nil) [1 uses])
+(note 127 126 128 14 [bb 14] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 128 127 129 14 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":133:13 -1
+     (nil))
+(insn 129 128 130 14 (set (reg/f:SI 171)
+        (const_int 1073770496 [0x40007000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":133:20 -1
+     (nil))
+(insn 130 129 131 14 (set (reg:SI 122 [ _9 ])
+        (mem/v:SI (plus:SI (reg/f:SI 171)
+                (const_int 4 [0x4])) [1 MEM[(struct mxc_puf_regs_t *)1073770496B].stat+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":133:20 -1
+     (nil))
+(insn 131 130 132 14 (set (reg:SI 123 [ _10 ])
+        (ior:SI (reg:SI 122 [ _9 ])
+            (const_int 16777216 [0x1000000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":133:27 -1
+     (nil))
+(insn 132 131 133 14 (set (reg/f:SI 172)
+        (const_int 1073770496 [0x40007000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":133:27 -1
+     (nil))
+(insn 133 132 134 14 (set (mem/v:SI (plus:SI (reg/f:SI 172)
+                (const_int 4 [0x4])) [1 MEM[(struct mxc_puf_regs_t *)1073770496B].stat+0 S4 A32])
+        (reg:SI 123 [ _10 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":133:27 -1
+     (nil))
+(debug_insn 134 133 135 14 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":135:13 -1
+     (nil))
+(insn 135 134 136 14 (set (reg/f:SI 173)
+        (const_int 1073770496 [0x40007000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":135:20 -1
+     (nil))
+(insn 136 135 137 14 (set (reg:SI 124 [ _11 ])
+        (mem/v:SI (reg/f:SI 173) [1 MEM[(struct mxc_puf_regs_t *)1073770496B].ctrl+0 S4 A64])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":135:20 -1
+     (nil))
+(insn 137 136 138 14 (set (reg:SI 125 [ _12 ])
+        (ior:SI (reg:SI 124 [ _11 ])
+            (const_int 256 [0x100]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":135:27 -1
+     (nil))
+(insn 138 137 139 14 (set (reg/f:SI 174)
+        (const_int 1073770496 [0x40007000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":135:27 -1
+     (nil))
+(insn 139 138 140 14 (set (mem/v:SI (reg/f:SI 174) [1 MEM[(struct mxc_puf_regs_t *)1073770496B].ctrl+0 S4 A64])
+        (reg:SI 125 [ _12 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":135:27 -1
+     (nil))
+(code_label 140 139 141 15 12 (nil) [1 uses])
+(note 141 140 142 15 [bb 15] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 142 141 143 15 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":137:9 -1
+     (nil))
+(insn 143 142 144 15 (set (reg:SI 175)
+        (plus:SI (reg/v:SI 151 [ key ])
+            (const_int -2 [0xfffffffffffffffe]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":137:35 -1
+     (nil))
+(insn 144 143 149 15 (set (reg:SI 126 [ _13 ])
+        (zero_extend:SI (subreg:QI (reg:SI 175) 0))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":137:35 -1
+     (nil))
+(insn 149 144 150 15 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 126 [ _13 ])
+            (const_int 1 [0x1]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":137:12 -1
+     (nil))
+(jump_insn 150 149 151 15 (set (pc)
+        (if_then_else (gtu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 164)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":137:12 -1
+     (int_list:REG_BR_PROB 633507684 (nil))
+ -> 164)
+(note 151 150 152 16 [bb 16] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 152 151 153 16 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":139:13 -1
+     (nil))
+(insn 153 152 154 16 (set (reg/f:SI 178)
+        (const_int 1073770496 [0x40007000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":139:20 -1
+     (nil))
+(insn 154 153 155 16 (set (reg:SI 127 [ _14 ])
+        (mem/v:SI (plus:SI (reg/f:SI 178)
+                (const_int 4 [0x4])) [1 MEM[(struct mxc_puf_regs_t *)1073770496B].stat+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":139:20 -1
+     (nil))
+(insn 155 154 156 16 (set (reg:SI 128 [ _15 ])
+        (ior:SI (reg:SI 127 [ _14 ])
+            (const_int 33554432 [0x2000000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":139:27 -1
+     (nil))
+(insn 156 155 157 16 (set (reg/f:SI 179)
+        (const_int 1073770496 [0x40007000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":139:27 -1
+     (nil))
+(insn 157 156 158 16 (set (mem/v:SI (plus:SI (reg/f:SI 179)
+                (const_int 4 [0x4])) [1 MEM[(struct mxc_puf_regs_t *)1073770496B].stat+0 S4 A32])
+        (reg:SI 128 [ _15 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":139:27 -1
+     (nil))
+(debug_insn 158 157 159 16 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":141:13 -1
+     (nil))
+(insn 159 158 160 16 (set (reg/f:SI 180)
+        (const_int 1073770496 [0x40007000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":141:20 -1
+     (nil))
+(insn 160 159 161 16 (set (reg:SI 129 [ _16 ])
+        (mem/v:SI (reg/f:SI 180) [1 MEM[(struct mxc_puf_regs_t *)1073770496B].ctrl+0 S4 A64])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":141:20 -1
+     (nil))
+(insn 161 160 162 16 (set (reg:SI 130 [ _17 ])
+        (ior:SI (reg:SI 129 [ _16 ])
+            (const_int 512 [0x200]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":141:27 -1
+     (nil))
+(insn 162 161 163 16 (set (reg/f:SI 181)
+        (const_int 1073770496 [0x40007000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":141:27 -1
+     (nil))
+(insn 163 162 164 16 (set (mem/v:SI (reg/f:SI 181) [1 MEM[(struct mxc_puf_regs_t *)1073770496B].ctrl+0 S4 A64])
+        (reg:SI 130 [ _17 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":141:27 -1
+     (nil))
+(code_label 164 163 165 17 13 (nil) [1 uses])
+(note 165 164 166 17 [bb 17] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 166 165 167 17 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":145:9 -1
+     (nil))
+(insn 167 166 168 17 (set (reg/f:SI 182)
+        (const_int 1073770496 [0x40007000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":145:16 -1
+     (nil))
+(insn 168 167 169 17 (set (reg:SI 131 [ _18 ])
+        (mem/v:SI (reg/f:SI 182) [1 MEM[(struct mxc_puf_regs_t *)1073770496B].ctrl+0 S4 A64])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":145:16 -1
+     (nil))
+(insn 169 168 170 17 (set (reg:SI 132 [ _19 ])
+        (ior:SI (reg:SI 131 [ _18 ])
+            (const_int 1 [0x1]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":145:23 -1
+     (nil))
+(insn 170 169 171 17 (set (reg/f:SI 183)
+        (const_int 1073770496 [0x40007000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":145:23 -1
+     (nil))
+(insn 171 170 172 17 (set (mem/v:SI (reg/f:SI 183) [1 MEM[(struct mxc_puf_regs_t *)1073770496B].ctrl+0 S4 A64])
+        (reg:SI 132 [ _19 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":145:23 -1
+     (nil))
+(debug_insn 172 171 173 17 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":147:9 -1
+     (nil))
+(debug_insn 173 172 174 17 (var_location:SI puf_gen_loopcount (const_int 1200000 [0x124f80])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":147:27 -1
+     (nil))
+(debug_insn 174 173 175 17 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":149:9 -1
+     (nil))
+(insn 175 174 176 17 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 151 [ key ])
+            (const_int 3 [0x3]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":149:12 -1
+     (nil))
+(jump_insn 176 175 179 17 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 371)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":149:12 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 365072228 (nil))
+ -> 371)
+(note 179 176 8 18 [bb 18] NOTE_INSN_BASIC_BLOCK)
+(insn 8 179 177 18 (set (reg/v:SI 147 [ puf_gen_loopcount ])
+        (const_int 1200000 [0x124f80])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":147:27 -1
+     (nil))
+(jump_insn 177 8 178 18 (set (pc)
+        (label_ref 218)) -1
+     (nil)
+ -> 218)
+(barrier 178 177 203)
+(code_label 203 178 180 19 17 (nil) [1 uses])
+(note 180 203 181 19 [bb 19] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 181 180 182 19 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":155:17 -1
+     (nil))
+(insn 182 181 183 19 (set (reg/v:SI 146 [ puf_gen_loopcount ])
+        (plus:SI (reg/v:SI 146 [ puf_gen_loopcount ])
+            (const_int -1 [0xffffffffffffffff]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":155:34 -1
+     (nil))
+(debug_insn 183 182 184 19 (var_location:SI puf_gen_loopcount (reg/v:SI 146 [ puf_gen_loopcount ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":155:34 -1
+     (nil))
+(debug_insn 184 183 187 19 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":156:17 -1
+     (nil))
+(insn 187 184 188 19 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 146 [ puf_gen_loopcount ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":156:20 -1
+     (nil))
+(jump_insn 188 187 367 19 (set (pc)
+        (if_then_else (le (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 375)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":156:20 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 10737420 (nil))
+ -> 375)
+(note 367 188 368 20 [bb 20] NOTE_INSN_BASIC_BLOCK)
+(jump_insn 368 367 369 20 (set (pc)
+        (label_ref 189)) -1
+     (nil)
+ -> 189)
+(barrier 369 368 371)
+(code_label 371 369 370 21 29 (nil) [1 uses])
+(note 370 371 7 21 [bb 21] NOTE_INSN_BASIC_BLOCK)
+(insn 7 370 189 21 (set (reg/v:SI 146 [ puf_gen_loopcount ])
+        (const_int 1200000 [0x124f80])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":147:27 -1
+     (nil))
+(code_label 189 7 190 22 14 (nil) [1 uses])
+(note 190 189 191 22 [bb 22] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 191 190 192 22 (var_location:SI puf_gen_loopcount (reg/v:SI 146 [ puf_gen_loopcount ])) -1
+     (nil))
+(debug_insn 192 191 193 22 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":152:72 -1
+     (nil))
+(insn 193 192 194 22 (set (reg/f:SI 184)
+        (const_int 1073770496 [0x40007000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":151:29 -1
+     (nil))
+(insn 194 193 195 22 (set (reg:SI 133 [ _20 ])
+        (mem/v:SI (plus:SI (reg/f:SI 184)
+                (const_int 4 [0x4])) [1 MEM[(struct mxc_puf_regs_t *)1073770496B].stat+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":151:29 -1
+     (nil))
+(insn 195 194 196 22 (set (reg:SI 134 [ _21 ])
+        (and:SI (reg:SI 133 [ _20 ])
+            (const_int 50331648 [0x3000000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":151:36 -1
+     (nil))
+(insn 196 195 197 22 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 134 [ _21 ])
+            (const_int 50331648 [0x3000000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":152:72 -1
+     (nil))
+(jump_insn 197 196 198 22 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 235)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":152:72 -1
+     (int_list:REG_BR_PROB 39298956 (nil))
+ -> 235)
+(note 198 197 199 23 [bb 23] NOTE_INSN_BASIC_BLOCK)
+(insn 199 198 200 23 (set (reg/f:SI 185)
+        (const_int 1073770496 [0x40007000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":153:29 -1
+     (nil))
+(insn 200 199 201 23 (set (reg:SI 135 [ _22 ])
+        (mem/v:SI (plus:SI (reg/f:SI 185)
+                (const_int 4 [0x4])) [1 MEM[(struct mxc_puf_regs_t *)1073770496B].stat+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":153:29 -1
+     (nil))
+(insn 201 200 202 23 (set (reg:SI 186)
+        (const_int 197390 [0x3030e])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":153:36 -1
+     (nil))
+(insn 202 201 204 23 (set (reg:SI 136 [ _23 ])
+        (and:SI (reg:SI 135 [ _22 ])
+            (reg:SI 186))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":153:36 -1
+     (nil))
+(insn 204 202 205 23 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 136 [ _23 ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":152:72 discrim 1 -1
+     (nil))
+(jump_insn 205 204 208 23 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 203)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":152:72 discrim 1 -1
+     (int_list:REG_BR_PROB 1034442876 (nil))
+ -> 203)
+(note 208 205 206 24 [bb 24] NOTE_INSN_BASIC_BLOCK)
+(jump_insn 206 208 207 24 (set (pc)
+        (label_ref 235)) -1
+     (nil)
+ -> 235)
+(barrier 207 206 232)
+(code_label 232 207 209 25 18 (nil) [1 uses])
+(note 209 232 210 25 [bb 25] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 210 209 211 25 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":165:17 -1
+     (nil))
+(insn 211 210 212 25 (set (reg/v:SI 147 [ puf_gen_loopcount ])
+        (plus:SI (reg/v:SI 147 [ puf_gen_loopcount ])
+            (const_int -1 [0xffffffffffffffff]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":165:34 -1
+     (nil))
+(debug_insn 212 211 213 25 (var_location:SI puf_gen_loopcount (reg/v:SI 147 [ puf_gen_loopcount ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":165:34 -1
+     (nil))
+(debug_insn 213 212 216 25 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":166:17 -1
+     (nil))
+(insn 216 213 217 25 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 147 [ puf_gen_loopcount ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":166:20 -1
+     (nil))
+(jump_insn 217 216 218 25 (set (pc)
+        (if_then_else (le (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 379)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":166:20 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 10737420 (nil))
+ -> 379)
+(code_label 218 217 219 26 15 (nil) [1 uses])
+(note 219 218 220 26 [bb 26] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 220 219 221 26 (var_location:SI puf_gen_loopcount (reg/v:SI 147 [ puf_gen_loopcount ])) -1
+     (nil))
+(debug_insn 221 220 222 26 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":162:89 -1
+     (nil))
+(insn 222 221 223 26 (set (reg/f:SI 187)
+        (const_int 1073770496 [0x40007000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":162:29 -1
+     (nil))
+(insn 223 222 224 26 (set (reg:SI 137 [ _24 ])
+        (mem/v:SI (plus:SI (reg/f:SI 187)
+                (const_int 4 [0x4])) [1 MEM[(struct mxc_puf_regs_t *)1073770496B].stat+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":162:29 -1
+     (nil))
+(insn 224 223 225 26 (set (reg:SI 138 [ _25 ])
+        (and:SI (reg:SI 137 [ _24 ])
+            (const_int 50331648 [0x3000000]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":162:36 -1
+     (nil))
+(insn 225 224 226 26 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 138 [ _25 ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":162:89 -1
+     (nil))
+(jump_insn 226 225 227 26 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 235)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":162:89 -1
+     (int_list:REG_BR_PROB 39298956 (nil))
+ -> 235)
+(note 227 226 228 27 [bb 27] NOTE_INSN_BASIC_BLOCK)
+(insn 228 227 229 27 (set (reg/f:SI 188)
+        (const_int 1073770496 [0x40007000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":163:29 -1
+     (nil))
+(insn 229 228 230 27 (set (reg:SI 139 [ _26 ])
+        (mem/v:SI (plus:SI (reg/f:SI 188)
+                (const_int 4 [0x4])) [1 MEM[(struct mxc_puf_regs_t *)1073770496B].stat+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":163:29 -1
+     (nil))
+(insn 230 229 231 27 (set (reg:SI 189)
+        (const_int 197390 [0x3030e])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":163:36 -1
+     (nil))
+(insn 231 230 233 27 (set (reg:SI 140 [ _27 ])
+        (and:SI (reg:SI 139 [ _26 ])
+            (reg:SI 189))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":163:36 -1
+     (nil))
+(insn 233 231 234 27 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 140 [ _27 ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":162:89 discrim 1 -1
+     (nil))
+(jump_insn 234 233 235 27 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 232)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":162:89 discrim 1 -1
+     (int_list:REG_BR_PROB 1034442876 (nil))
+ -> 232)
+(code_label 235 234 236 28 16 (nil) [3 uses])
+(note 236 235 237 28 [bb 28] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 237 236 238 28 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":173:9 -1
+     (nil))
+(insn 238 237 239 28 (set (reg/f:SI 190)
+        (const_int 1073770496 [0x40007000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":173:20 -1
+     (nil))
+(insn 239 238 240 28 (set (reg:SI 141 [ _28 ])
+        (mem/v:SI (plus:SI (reg/f:SI 190)
+                (const_int 4 [0x4])) [1 MEM[(struct mxc_puf_regs_t *)1073770496B].stat+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":173:20 -1
+     (nil))
+(insn 240 239 241 28 (set (reg:SI 191)
+        (const_int 197390 [0x3030e])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":173:27 -1
+     (nil))
+(insn 241 240 242 28 (set (reg:SI 142 [ _29 ])
+        (and:SI (reg:SI 141 [ _28 ])
+            (reg:SI 191))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":173:27 -1
+     (nil))
+(insn 242 241 243 28 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 142 [ _29 ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":173:12 -1
+     (nil))
+(jump_insn 243 242 244 28 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 383)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":173:12 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 21474844 (nil))
+ -> 383)
+(note 244 243 245 29 [bb 29] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 245 244 246 29 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":178:9 -1
+     (nil))
+(insn 246 245 247 29 (set (reg:SI 0 r0)
+        (const_int 32 [0x20])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":178:9 -1
+     (nil))
+(call_insn 247 246 248 29 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_CTB_Init") [flags 0x41]  <function_decl 0000020a5cfd8300 MXC_CTB_Init>) [0 MXC_CTB_Init S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":178:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 248 247 249 29 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":179:9 -1
+     (nil))
+(insn 249 248 250 29 (set (reg:SI 0 r0)
+        (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":179:9 -1
+     (nil))
+(call_insn 250 249 251 29 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_CTB_Cipher_SetMode") [flags 0x41]  <function_decl 0000020a5d01bc00 MXC_CTB_Cipher_SetMode>) [0 MXC_CTB_Cipher_SetMode S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":179:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 251 250 252 29 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":180:9 -1
+     (nil))
+(insn 252 251 253 29 (set (reg:SI 0 r0)
+        (const_int 3 [0x3])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":180:9 -1
+     (nil))
+(call_insn 253 252 254 29 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_CTB_Cipher_SetCipher") [flags 0x41]  <function_decl 0000020a5d01be00 MXC_CTB_Cipher_SetCipher>) [0 MXC_CTB_Cipher_SetCipher S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":180:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 254 253 255 29 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":183:9 -1
+     (nil))
+(debug_insn 255 254 256 29 (var_location:SI puf_checkval_comparefail (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":183:34 -1
+     (nil))
+(debug_insn 256 255 257 29 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":184:9 -1
+     (nil))
+(insn 257 256 258 29 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 151 [ key ])
+            (const_int 1 [0x1]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":184:12 -1
+     (nil))
+(jump_insn 258 257 259 29 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 262)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":184:12 -1
+     (int_list:REG_BR_PROB 217325348 (nil))
+ -> 262)
+(note 259 258 260 30 [bb 30] NOTE_INSN_BASIC_BLOCK)
+(insn 260 259 261 30 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 151 [ key ])
+            (const_int 3 [0x3]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":184:35 discrim 1 -1
+     (nil))
+(jump_insn 261 260 262 30 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 287)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":184:35 discrim 1 -1
+     (int_list:REG_BR_PROB 708669604 (nil))
+ -> 287)
+(code_label 262 261 263 31 19 (nil) [1 uses])
+(note 263 262 264 31 [bb 31] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 264 263 265 31 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":188:13 -1
+     (nil))
+(insn 265 264 266 31 (set (reg:SI 192)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -32 [0xffffffffffffffe0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":188:13 -1
+     (nil))
+(insn 266 265 267 31 (set (reg:SI 193)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -16 [0xfffffffffffffff0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":188:13 -1
+     (nil))
+(insn 267 266 268 31 (set (reg:SI 2 r2)
+        (reg:SI 192)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":188:13 -1
+     (nil))
+(insn 268 267 269 31 (set (reg:SI 1 r1)
+        (reg:SI 193)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":188:13 -1
+     (nil))
+(insn 269 268 270 31 (set (reg:SI 0 r0)
+        (const_int 4 [0x4])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":188:13 -1
+     (nil))
+(call_insn 270 269 271 31 (parallel [
+            (call (mem:SI (symbol_ref:SI ("aes256_ecb_oneblock") [flags 0x3]  <function_decl 0000020a5d0ec700 aes256_ecb_oneblock>) [0 aes256_ecb_oneblock S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":188:13 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (expr_list:SI (use (reg:SI 2 r2))
+                    (nil))))))
+(debug_insn 271 270 272 31 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":190:13 -1
+     (nil))
+(insn 272 271 273 31 (set (reg:SI 194)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -36 [0xffffffffffffffdc]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":190:17 -1
+     (nil))
+(insn 273 272 274 31 (set (reg:SI 195)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -32 [0xffffffffffffffe0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":190:17 -1
+     (nil))
+(insn 274 273 275 31 (set (reg:SI 196)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -32 [0xffffffffffffffe0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":190:17 -1
+     (nil))
+(insn 275 274 276 31 (set (reg:SI 197)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -36 [0xffffffffffffffdc]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":190:17 -1
+     (nil))
+(insn 276 275 277 31 (set (reg:SI 2 r2)
+        (const_int 4 [0x4])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":190:17 -1
+     (nil))
+(insn 277 276 278 31 (set (reg:SI 1 r1)
+        (reg:SI 196)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":190:17 -1
+     (nil))
+(insn 278 277 279 31 (set (reg:SI 0 r0)
+        (reg:SI 197)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":190:17 -1
+     (nil))
+(call_insn/i 279 278 280 31 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("memcmp") [flags 0x41]  <function_decl 0000020a5c9f6500 memcmp>) [0 __builtin_memcmp S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":190:17 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (expr_list:SI (use (reg:SI 2 r2))
+                    (nil))))))
+(insn 280 279 281 31 (set (reg:SI 198)
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":190:17 -1
+     (nil))
+(insn 281 280 282 31 (set (reg:SI 143 [ _30 ])
+        (reg:SI 198)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":190:17 -1
+     (nil))
+(insn 282 281 283 31 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 143 [ _30 ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":190:16 discrim 1 -1
+     (nil))
+(jump_insn 283 282 286 31 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 323)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":190:16 discrim 1 -1
+     (int_list:REG_BR_PROB 1052266988 (nil))
+ -> 323)
+(note 286 283 284 32 [bb 32] NOTE_INSN_BASIC_BLOCK)
+(jump_insn 284 286 285 32 (set (pc)
+        (label_ref:SI 346)) 288 {*arm_jump}
+     (nil)
+ -> 346)
+(barrier 285 284 287)
+(code_label 287 285 288 33 20 (nil) [1 uses])
+(note 288 287 289 33 [bb 33] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 289 288 294 33 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":194:16 -1
+     (nil))
+(insn 294 289 295 33 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 126 [ _13 ])
+            (const_int 1 [0x1]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":194:19 -1
+     (nil))
+(jump_insn 295 294 296 33 (set (pc)
+        (if_then_else (gtu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 387)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":194:19 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 21474844 (nil))
+ -> 387)
+(note 296 295 297 34 [bb 34] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 297 296 298 34 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":198:13 -1
+     (nil))
+(insn 298 297 299 34 (set (reg:SI 201)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -32 [0xffffffffffffffe0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":198:13 -1
+     (nil))
+(insn 299 298 300 34 (set (reg:SI 202)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -16 [0xfffffffffffffff0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":198:13 -1
+     (nil))
+(insn 300 299 301 34 (set (reg:SI 2 r2)
+        (reg:SI 201)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":198:13 -1
+     (nil))
+(insn 301 300 302 34 (set (reg:SI 1 r1)
+        (reg:SI 202)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":198:13 -1
+     (nil))
+(insn 302 301 303 34 (set (reg:SI 0 r0)
+        (const_int 5 [0x5])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":198:13 -1
+     (nil))
+(call_insn 303 302 304 34 (parallel [
+            (call (mem:SI (symbol_ref:SI ("aes256_ecb_oneblock") [flags 0x3]  <function_decl 0000020a5d0ec700 aes256_ecb_oneblock>) [0 aes256_ecb_oneblock S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":198:13 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (expr_list:SI (use (reg:SI 2 r2))
+                    (nil))))))
+(debug_insn 304 303 305 34 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":200:13 -1
+     (nil))
+(insn 305 304 306 34 (set (reg:SI 203)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -40 [0xffffffffffffffd8]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":200:17 -1
+     (nil))
+(insn 306 305 307 34 (set (reg:SI 204)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -32 [0xffffffffffffffe0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":200:17 -1
+     (nil))
+(insn 307 306 308 34 (set (reg:SI 205)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -32 [0xffffffffffffffe0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":200:17 -1
+     (nil))
+(insn 308 307 309 34 (set (reg:SI 206)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -40 [0xffffffffffffffd8]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":200:17 -1
+     (nil))
+(insn 309 308 310 34 (set (reg:SI 2 r2)
+        (const_int 4 [0x4])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":200:17 -1
+     (nil))
+(insn 310 309 311 34 (set (reg:SI 1 r1)
+        (reg:SI 205)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":200:17 -1
+     (nil))
+(insn 311 310 312 34 (set (reg:SI 0 r0)
+        (reg:SI 206)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":200:17 -1
+     (nil))
+(call_insn/i 312 311 313 34 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("memcmp") [flags 0x41]  <function_decl 0000020a5c9f6500 memcmp>) [0 __builtin_memcmp S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":200:17 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (expr_list:SI (use (reg:SI 2 r2))
+                    (nil))))))
+(insn 313 312 314 34 (set (reg:SI 207)
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":200:17 -1
+     (nil))
+(insn 314 313 315 34 (set (reg:SI 144 [ _31 ])
+        (reg:SI 207)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":200:17 -1
+     (nil))
+(insn 315 314 316 34 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 144 [ _31 ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":200:16 discrim 1 -1
+     (nil))
+(jump_insn 316 315 318 34 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 323)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":200:16 discrim 1 -1
+     (int_list:REG_BR_PROB 1052266988 (nil))
+ -> 323)
+(note 318 316 319 35 [bb 35] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 319 318 320 35 (var_location:SI puf_checkval_comparefail (clobber (const_int 0 [0]))) -1
+     (nil))
+(debug_insn 320 319 321 35 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":211:13 -1
+     (nil))
+(jump_insn 321 320 322 35 (set (pc)
+        (label_ref:SI 346)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":211:20 288 {*arm_jump}
+     (nil)
+ -> 346)
+(barrier 322 321 323)
+(code_label 323 322 324 36 21 (nil) [2 uses])
+(note 324 323 325 36 [bb 36] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 325 324 326 36 (var_location:SI puf_checkval_comparefail (clobber (const_int 0 [0]))) -1
+     (nil))
+(debug_insn 326 325 327 36 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":120:52 -1
+     (nil))
+(insn 327 326 328 36 (set (reg/v:SI 145 [ puf_iteration_max ])
+        (plus:SI (reg/v:SI 145 [ puf_iteration_max ])
+            (const_int -1 [0xffffffffffffffff]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":120:52 -1
+     (nil))
+(debug_insn 328 327 329 36 (var_location:SI puf_iteration_max (reg/v:SI 145 [ puf_iteration_max ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":120:52 -1
+     (nil))
+(jump_insn 329 328 330 36 (set (pc)
+        (label_ref 333)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":120:52 -1
+     (nil)
+ -> 333)
+(barrier 330 329 331)
+(code_label 331 330 332 37 10 (nil) [2 uses])
+(note 332 331 9 37 [bb 37] NOTE_INSN_BASIC_BLOCK)
+(insn 9 332 333 37 (set (reg/v:SI 145 [ puf_iteration_max ])
+        (const_int 2 [0x2])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":147:27 -1
+     (nil))
+(code_label 333 9 334 38 23 (nil) [1 uses])
+(note 334 333 335 38 [bb 38] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 335 334 336 38 (var_location:SI puf_iteration_max (reg/v:SI 145 [ puf_iteration_max ])) -1
+     (nil))
+(debug_insn 336 335 340 38 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":120:30 discrim 1 -1
+     (nil))
+(insn 340 336 341 38 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 145 [ puf_iteration_max ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":120:30 discrim 1 -1
+     (nil))
+(jump_insn 341 340 350 38 (set (pc)
+        (if_then_else (gt (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 337)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":120:30 discrim 1 -1
+     (int_list:REG_BR_PROB 715863676 (nil))
+ -> 337)
+(note 350 341 16 39 [bb 39] NOTE_INSN_BASIC_BLOCK)
+(insn 16 350 351 39 (set (reg/v:SI 150 [ <retval> ])
+        (const_int -255 [0xffffffffffffff01])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":217:12 -1
+     (nil))
+(jump_insn 351 16 352 39 (set (pc)
+        (label_ref:SI 346)) 288 {*arm_jump}
+     (nil)
+ -> 346)
+(barrier 352 351 354)
+(code_label 354 352 353 40 25 (nil) [1 uses])
+(note 353 354 10 40 [bb 40] NOTE_INSN_BASIC_BLOCK)
+(insn 10 353 363 40 (set (reg/v:SI 150 [ <retval> ])
+        (const_int -3 [0xfffffffffffffffd])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":89:16 -1
+     (nil))
+(jump_insn 363 10 364 40 (set (pc)
+        (label_ref:SI 346)) 288 {*arm_jump}
+     (nil)
+ -> 346)
+(barrier 364 363 366)
+(code_label 366 364 365 41 28 (nil) [1 uses])
+(note 365 366 11 41 [bb 41] NOTE_INSN_BASIC_BLOCK)
+(insn 11 365 372 41 (set (reg/v:SI 150 [ <retval> ])
+        (const_int -16 [0xfffffffffffffff0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":112:16 -1
+     (nil))
+(jump_insn 372 11 373 41 (set (pc)
+        (label_ref:SI 346)) 288 {*arm_jump}
+     (nil)
+ -> 346)
+(barrier 373 372 375)
+(code_label 375 373 374 42 30 (nil) [1 uses])
+(note 374 375 12 42 [bb 42] NOTE_INSN_BASIC_BLOCK)
+(insn 12 374 376 42 (set (reg/v:SI 150 [ <retval> ])
+        (const_int -10 [0xfffffffffffffff6])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":157:28 -1
+     (nil))
+(jump_insn 376 12 377 42 (set (pc)
+        (label_ref:SI 346)) 288 {*arm_jump}
+     (nil)
+ -> 346)
+(barrier 377 376 379)
+(code_label 379 377 378 43 31 (nil) [1 uses])
+(note 378 379 13 43 [bb 43] NOTE_INSN_BASIC_BLOCK)
+(insn 13 378 380 43 (set (reg/v:SI 150 [ <retval> ])
+        (const_int -10 [0xfffffffffffffff6])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":167:28 -1
+     (nil))
+(jump_insn 380 13 381 43 (set (pc)
+        (label_ref:SI 346)) 288 {*arm_jump}
+     (nil)
+ -> 346)
+(barrier 381 380 383)
+(code_label 383 381 382 44 32 (nil) [1 uses])
+(note 382 383 14 44 [bb 44] NOTE_INSN_BASIC_BLOCK)
+(insn 14 382 384 44 (set (reg/v:SI 150 [ <retval> ])
+        (const_int -255 [0xffffffffffffff01])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":175:20 -1
+     (nil))
+(jump_insn 384 14 385 44 (set (pc)
+        (label_ref:SI 346)) 288 {*arm_jump}
+     (nil)
+ -> 346)
+(barrier 385 384 387)
+(code_label 387 385 386 45 33 (nil) [1 uses])
+(note 386 387 15 45 [bb 45] NOTE_INSN_BASIC_BLOCK)
+(insn 15 386 346 45 (set (reg/v:SI 150 [ <retval> ])
+        (const_int -3 [0xfffffffffffffffd])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":206:20 -1
+     (nil))
+(code_label 346 15 349 47 7 (nil) [8 uses])
+(note 349 346 347 47 [bb 47] NOTE_INSN_BASIC_BLOCK)
+(insn 347 349 348 47 (set (reg/i:SI 0 r0)
+        (reg/v:SI 150 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":218:1 -1
+     (nil))
+(insn 348 347 0 47 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":218:1 -1
+     (nil))
+
+;; Function MXC_PUF_Clear_Keys (MXC_PUF_Clear_Keys, funcdef_no=140, decl_uid=7623, cgraph_uid=141, symbol_order=141)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 28.
+Merging block 6 into block 5...
+Merged blocks 5 and 6.
+Merged 5 and 6 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 3 NOTE_INSN_DELETED)
+(note 3 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 2 3 5 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 5 2 6 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":223:5 -1
+     (nil))
+(insn 6 5 7 2 (set (reg:SI 0 r0)
+        (const_int 35 [0x23])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":223:11 -1
+     (nil))
+(call_insn 7 6 8 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_SYS_IsClockEnabled") [flags 0x41]  <function_decl 0000020a5cf78b00 MXC_SYS_IsClockEnabled>) [0 MXC_SYS_IsClockEnabled S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":223:11 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (nil))))
+(insn 8 7 9 2 (set (reg:SI 114 [ _1 ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":223:11 -1
+     (nil))
+(insn 9 8 10 2 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 114 [ _1 ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":223:8 discrim 1 -1
+     (nil))
+(jump_insn 10 9 11 2 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 15)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":223:8 discrim 1 -1
+     (int_list:REG_BR_PROB 719407028 (nil))
+ -> 15)
+(note 11 10 12 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 12 11 13 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":224:9 -1
+     (nil))
+(insn 13 12 14 4 (set (reg:SI 0 r0)
+        (const_int 35 [0x23])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":224:9 -1
+     (nil))
+(call_insn 14 13 15 4 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_SYS_ClockEnable") [flags 0x41]  <function_decl 0000020a5cf78d00 MXC_SYS_ClockEnable>) [0 MXC_SYS_ClockEnable S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":224:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (nil))))
+(code_label 15 14 16 5 41 (nil) [1 uses])
+(note 16 15 17 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 17 16 18 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":227:5 -1
+     (nil))
+(insn 18 17 19 5 (set (reg:SI 0 r0)
+        (const_int 60 [0x3c])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":227:5 -1
+     (nil))
+(call_insn 19 18 20 5 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_SYS_Reset_Periph") [flags 0x41]  <function_decl 0000020a5cf94700 MXC_SYS_Reset_Periph>) [0 MXC_SYS_Reset_Periph S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":227:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 20 19 21 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":230:5 -1
+     (nil))
+(insn 21 20 22 5 (set (reg/f:SI 118)
+        (const_int 1073770496 [0x40007000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":230:12 -1
+     (nil))
+(insn 22 21 23 5 (set (reg:SI 115 [ _2 ])
+        (mem/v:SI (reg/f:SI 118) [1 MEM[(struct mxc_puf_regs_t *)1073770496B].ctrl+0 S4 A64])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":230:12 -1
+     (nil))
+(insn 23 22 24 5 (set (reg:SI 116 [ _3 ])
+        (ior:SI (reg:SI 115 [ _2 ])
+            (const_int 2 [0x2]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":230:19 -1
+     (nil))
+(insn 24 23 25 5 (set (reg/f:SI 119)
+        (const_int 1073770496 [0x40007000])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":230:19 -1
+     (nil))
+(insn 25 24 26 5 (set (mem/v:SI (reg/f:SI 119) [1 MEM[(struct mxc_puf_regs_t *)1073770496B].ctrl+0 S4 A64])
+        (reg:SI 116 [ _3 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":230:19 -1
+     (nil))
+(debug_insn 26 25 27 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":232:5 -1
+     (nil))
+(insn 27 26 31 5 (set (reg:SI 117 [ <retval> ])
+        (const_int 0 [0])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":232:12 discrim 1 -1
+     (nil))
+(insn 31 27 32 5 (set (reg/i:SI 0 r0)
+        (reg:SI 117 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":233:1 -1
+     (nil))
+(insn 32 31 0 5 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/PUF/puf_me18.c":233:1 -1
+     (nil))

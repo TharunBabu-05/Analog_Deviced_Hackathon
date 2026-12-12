@@ -1,0 +1,95 @@
+
+;; Function PinInit (PinInit, funcdef_no=138, decl_uid=7619, cgraph_uid=139, symbol_order=139)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 10.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 3 NOTE_INSN_DELETED)
+(note 3 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 2 3 5 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 5 2 6 2 (debug_marker) "soc_init.c":22:3 -1
+     (nil))
+(insn 6 5 7 2 (set (reg:SI 0 r0)
+        (const_int 1 [0x1])) "soc_init.c":22:3 -1
+     (nil))
+(call_insn 7 6 8 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_GPIO_SetConfigLock") [flags 0x41]  <function_decl 000001c2624fd000 MXC_GPIO_SetConfigLock>) [0 MXC_GPIO_SetConfigLock S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "soc_init.c":22:3 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 8 7 9 2 (debug_marker) "soc_init.c":24:3 -1
+     (nil))
+(insn 9 8 13 2 (set (reg:SI 114 [ <retval> ])
+        (const_int 0 [0])) "soc_init.c":24:10 discrim 1 -1
+     (nil))
+(insn 13 9 14 2 (set (reg/i:SI 0 r0)
+        (reg:SI 114 [ <retval> ])) "soc_init.c":25:1 -1
+     (nil))
+(insn 14 13 0 2 (use (reg/i:SI 0 r0)) "soc_init.c":25:1 -1
+     (nil))
+
+;; Function PeripheralInit (PeripheralInit, funcdef_no=139, decl_uid=7621, cgraph_uid=140, symbol_order=140)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 9.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 3 NOTE_INSN_DELETED)
+(note 3 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 2 3 5 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 5 2 6 2 (debug_marker) "soc_init.c":28:3 -1
+     (nil))
+(debug_insn 6 5 7 2 (var_location:SI result (const_int 0 [0])) "soc_init.c":28:7 -1
+     (nil))
+(debug_insn 7 6 8 2 (debug_marker) "soc_init.c":31:3 -1
+     (nil))
+(insn 8 7 12 2 (set (reg:SI 114 [ <retval> ])
+        (const_int 0 [0])) "soc_init.c":31:10 discrim 1 -1
+     (nil))
+(insn 12 8 13 2 (set (reg/i:SI 0 r0)
+        (reg:SI 114 [ <retval> ])) "soc_init.c":32:1 -1
+     (nil))
+(insn 13 12 0 2 (use (reg/i:SI 0 r0)) "soc_init.c":32:1 -1
+     (nil))

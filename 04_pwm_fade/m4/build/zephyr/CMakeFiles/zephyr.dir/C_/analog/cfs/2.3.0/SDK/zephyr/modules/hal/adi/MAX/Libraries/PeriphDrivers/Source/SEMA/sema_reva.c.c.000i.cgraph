@@ -1,0 +1,2520 @@
+Trivially needed symbols: MXC_SEMA_RevA_Handler/183 MXC_SEMA_RevA_ReadHandler/182 MXC_SEMA_RevA_WriteHandler/181 MXC_SEMA_RevA_WriteBoxAsync/180 MXC_SEMA_RevA_WriteBox/179 semaWriteBox/178 semaGetWriteBoxAvailLen/177 MXC_SEMA_RevA_ReadBoxAsync/176 MXC_SEMA_RevA_ReadBox/175 semaReadBox/174 semaGetReadBoxAvailLen/173 MXC_SEMA_RevA_InitBoxes/172 MXC_SEMA_RevA_Init/171 MXC_SEMA_RevA_FreeSema/170 MXC_SEMA_RevA_Status/169 MXC_SEMA_RevA_CheckSema/168 MXC_SEMA_RevA_GetSema/167 mxcSemaCb/166 mxcSemaBox1/165 mxcSemaBox0/164 _state/159
+
+
+Initial Symbol table:
+
+memcpy/186 (memcpy) @00000000057d4118
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: semaWriteBox/178 semaReadBox/174 
+  Calls: 
+_mailbox_1/185 (_mailbox_1) @00000000057d2200
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: mxcSemaBox1/165 (addr) 
+  Availability: not-ready
+  Varpool flags:
+_mailbox_0/184 (_mailbox_0) @00000000057d2180
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: mxcSemaBox0/164 (addr) 
+  Availability: not-ready
+  Varpool flags:
+MXC_SEMA_RevA_Handler/183 (MXC_SEMA_RevA_Handler) @00000000057d4000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0000000001d89da0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_SEMA_RevA_WriteHandler/181 MXC_SEMA_RevA_ReadHandler/182 
+MXC_SEMA_RevA_ReadHandler/182 (MXC_SEMA_RevA_ReadHandler) @00000000057b9e38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @00000000057d4000
+  References: mxcSemaCb/166 (read) mxcSemaBox1/165 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (write) mxcSemaCb/166 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (write) mxcSemaCb/166 (read) mxcSemaCb/166 (write) mxcSemaCb/166 (read) mxcSemaCb/166 (write) mxcSemaCb/166 (read) mxcSemaCb/166 (read) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_Handler/183 
+  Calls: MXC_SEMA_RevA_FreeSema/170 semaReadBox/174 semaReadBox/174 MXC_SEMA_RevA_FreeSema/170 semaGetReadBoxAvailLen/173 MXC_SEMA_RevA_GetSema/167 
+   Indirect callnum speculative call targets: 0
+MXC_SEMA_RevA_WriteHandler/181 (MXC_SEMA_RevA_WriteHandler) @00000000057b9d20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @00000000057b9e38
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_Handler/183 
+  Calls: 
+MXC_SEMA_RevA_WriteBoxAsync/180 (MXC_SEMA_RevA_WriteBoxAsync) @00000000057b9c08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057b9d20
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_WriteBox/179 (MXC_SEMA_RevA_WriteBox) @00000000057b9af0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057b9c08
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+semaWriteBox/178 (semaWriteBox) @00000000057b99d8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @00000000057b9af0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: memcpy/186 
+semaGetWriteBoxAvailLen/177 (semaGetWriteBoxAvailLen) @00000000057b98c0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @00000000057b99d8
+  References: mxcSemaBox0/164 (read) mxcSemaBox0/164 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_ReadBoxAsync/176 (MXC_SEMA_RevA_ReadBoxAsync) @00000000057b97a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057b98c0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_ReadBox/175 (MXC_SEMA_RevA_ReadBox) @00000000057b9690
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057b97a8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+semaReadBox/174 (semaReadBox) @00000000057b9578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @00000000057b9690
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_ReadHandler/182 MXC_SEMA_RevA_ReadHandler/182 
+  Calls: memcpy/186 
+semaGetReadBoxAvailLen/173 (semaGetReadBoxAvailLen) @00000000057b9460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @00000000057b9578
+  References: mxcSemaBox1/165 (read) mxcSemaBox1/165 (read) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_ReadHandler/182 
+  Calls: 
+MXC_SEMA_RevA_InitBoxes/172 (MXC_SEMA_RevA_InitBoxes) @00000000057b9348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057b9460
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_Init/171 (MXC_SEMA_RevA_Init) @00000000057b9230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057b9348
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_FreeSema/170 (MXC_SEMA_RevA_FreeSema) @00000000057b9118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057b9230
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_ReadHandler/182 MXC_SEMA_RevA_ReadHandler/182 
+  Calls: 
+MXC_SEMA_RevA_Status/169 (MXC_SEMA_RevA_Status) @00000000057b9000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057b9118
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_CheckSema/168 (MXC_SEMA_RevA_CheckSema) @0000000005680e38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057b9000
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_GetSema/167 (MXC_SEMA_RevA_GetSema) @0000000005680d20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0000000005680e38
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_ReadHandler/182 
+  Calls: 
+mxcSemaCb/166 (mxcSemaCb) @00000000057abc00
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0000000005680d20
+  References: 
+  Referring: MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (write) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (write) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (write) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (write) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) 
+  Availability: not-ready
+  Varpool flags:
+mxcSemaBox1/165 (mxcSemaBox1) @00000000057abb80
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057abc00
+  References: _mailbox_1/185 (addr) 
+  Referring: semaGetReadBoxAvailLen/173 (read) semaGetReadBoxAvailLen/173 (read) MXC_SEMA_RevA_ReadHandler/182 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+mxcSemaBox0/164 (mxcSemaBox0) @00000000057abb00
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @00000000057abb80
+  References: _mailbox_0/184 (addr) 
+  Referring: semaGetWriteBoxAvailLen/177 (read) semaGetWriteBoxAvailLen/177 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+MXC_SYS_In_Crit_Section/163 (MXC_SYS_In_Crit_Section) @0000000005680af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_Crit_Exit/162 (MXC_SYS_Crit_Exit) @00000000056809d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_Crit_Enter/161 (MXC_SYS_Crit_Enter) @00000000056808c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+_mxc_crit_get_state/160 (_mxc_crit_get_state) @00000000056807a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+_state/159 (_state) @00000000056e9800
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @00000000057abb00
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+ITM_CheckChar/158 (ITM_CheckChar) @0000000005680690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_ReceiveChar/157 (ITM_ReceiveChar) @0000000005680578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_SendChar/156 (ITM_SendChar) @0000000005680460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SysTick_Config/155 (SysTick_Config) @0000000005680348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SCB_GetFPUType/154 (SCB_GetFPUType) @0000000005680230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Load/153 (ARM_MPU_Load) @0000000005680118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_OrderedMemcpy/152 (ARM_MPU_OrderedMemcpy) @0000000005680000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegionEx/151 (ARM_MPU_SetRegionEx) @000000000566ae38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegion/150 (ARM_MPU_SetRegion) @000000000566ad20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_ClrRegion/149 (ARM_MPU_ClrRegion) @000000000566ac08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Disable/148 (ARM_MPU_Disable) @000000000566aaf0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Enable/147 (ARM_MPU_Enable) @000000000566a9d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SystemReset/146 (__NVIC_SystemReset) @000000000566a8c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetVector/145 (__NVIC_GetVector) @000000000566a7a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetVector/144 (__NVIC_SetVector) @000000000566a690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_DecodePriority/143 (NVIC_DecodePriority) @000000000566a578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_EncodePriority/142 (NVIC_EncodePriority) @000000000566a460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriority/141 (__NVIC_GetPriority) @000000000566a348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriority/140 (__NVIC_SetPriority) @000000000566a230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetActive/139 (__NVIC_GetActive) @000000000566a118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_ClearPendingIRQ/138 (__NVIC_ClearPendingIRQ) @000000000566a000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPendingIRQ/137 (__NVIC_SetPendingIRQ) @00000000055f7e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPendingIRQ/136 (__NVIC_GetPendingIRQ) @00000000055f7d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_DisableIRQ/135 (__NVIC_DisableIRQ) @00000000055f7c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetEnableIRQ/134 (__NVIC_GetEnableIRQ) @00000000055f7af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_EnableIRQ/133 (__NVIC_EnableIRQ) @00000000055f79d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriorityGrouping/132 (__NVIC_GetPriorityGrouping) @00000000055f78c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriorityGrouping/131 (__NVIC_SetPriorityGrouping) @00000000055f77a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FAULTMASK/130 (__set_FAULTMASK) @00000000055f7690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FAULTMASK/129 (__get_FAULTMASK) @00000000055f7578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI_MAX/128 (__set_BASEPRI_MAX) @00000000055f7460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI/127 (__set_BASEPRI) @00000000055f7348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_BASEPRI/126 (__get_BASEPRI) @00000000055f7230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PRIMASK/125 (__set_PRIMASK) @00000000055f7118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PRIMASK/124 (__get_PRIMASK) @00000000055f7000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_MSP/123 (__set_MSP) @00000000055dce38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_MSP/122 (__get_MSP) @00000000055dcd20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PSP/121 (__set_PSP) @00000000055dcc08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PSP/120 (__get_PSP) @00000000055dcaf0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_xPSR/119 (__get_xPSR) @00000000055dc9d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_APSR/118 (__get_APSR) @00000000055dc8c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_IPSR/117 (__get_IPSR) @00000000055dc7a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_CONTROL/116 (__set_CONTROL) @00000000055dc690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_CONTROL/115 (__get_CONTROL) @00000000055dc578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMMLA/114 (__SMMLA) @00000000055dc460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTAB16_RORn/113 (__SXTAB16_RORn) @00000000055dc348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTB16_RORn/112 (__SXTB16_RORn) @00000000055dc230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FPSCR/111 (__set_FPSCR) @00000000055dc118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FPSCR/110 (__get_FPSCR) @00000000055dc000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_fault_irq/109 (__disable_fault_irq) @00000000055d1e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__enable_fault_irq/108 (__enable_fault_irq) @00000000055d1d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_irq/107 (__disable_irq) @00000000055d1c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__enable_irq/106 (__enable_irq) @00000000055d1af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRT/105 (__STRT) @00000000055d19d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRHT/104 (__STRHT) @00000000055d18c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRBT/103 (__STRBT) @00000000055d17a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRT/102 (__LDRT) @00000000055d1690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRHT/101 (__LDRHT) @00000000055d1578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRBT/100 (__LDRBT) @00000000055d1460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RRX/99 (__RRX) @00000000055d1348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXW/98 (__STREXW) @00000000055d1230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXW/97 (__LDREXW) @00000000055d1118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXH/96 (__STREXH) @00000000055d1000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXH/95 (__LDREXH) @00000000055c1e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXB/94 (__STREXB) @00000000055c1d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXB/93 (__LDREXB) @00000000055c1c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLREX/92 (__CLREX) @00000000055c1af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLZ/91 (__CLZ) @00000000055c19d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RBIT/90 (__RBIT) @00000000055c18c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ROR/89 (__ROR) @00000000055c17a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REVSH/88 (__REVSH) @00000000055c1690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV16/87 (__REV16) @00000000055c1578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV/86 (__REV) @00000000055c1460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DMB/85 (__DMB) @00000000055c1348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DSB/84 (__DSB) @00000000055c1230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ISB/83 (__ISB) @00000000055c1118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlawt/82 (__smlawt) @00000000055afe38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlawb/81 (__smlawb) @00000000055afd20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlatt/80 (__smlatt) @00000000055afc08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlabt/79 (__smlabt) @00000000055afaf0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlatb/78 (__smlatb) @00000000055af9d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlabb/77 (__smlabb) @00000000055af8c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qdbl/76 (__qdbl) @00000000055af7a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsub/75 (__qsub) @00000000055af690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qadd/74 (__qadd) @00000000055af578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ignore_saturation/73 (__ignore_saturation) @00000000055af460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smuadx/72 (__smuadx) @00000000055af348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smuad/71 (__smuad) @00000000055af230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsdx/70 (__smlsdx) @00000000055af118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsd/69 (__smlsd) @00000000055af000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smladx/68 (__smladx) @00000000055a5e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlad/67 (__smlad) @00000000055a5d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usub16/66 (__usub16) @00000000055a5c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usax/65 (__usax) @00000000055a5af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uasx/64 (__uasx) @00000000055a59d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uadd16/63 (__uadd16) @00000000055a58c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ssub16/62 (__ssub16) @00000000055a57a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ssax/61 (__ssax) @00000000055a5690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sasx/60 (__sasx) @00000000055a5578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sadd16/59 (__sadd16) @00000000055a5460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usub8/58 (__usub8) @00000000055a5348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uadd8/57 (__uadd8) @00000000055a5230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ssub8/56 (__ssub8) @00000000055a5118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sadd8/55 (__sadd8) @00000000055a5000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sel/54 (__sel) @000000000559ee38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsldx/53 (__smlsldx) @000000000559ed20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsld/52 (__smlsld) @000000000559ec08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlaldx/51 (__smlaldx) @000000000559eaf0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlald/50 (__smlald) @000000000559e9d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usada8/49 (__usada8) @000000000559e8c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usad8/48 (__usad8) @000000000559e7a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smusdx/47 (__smusdx) @000000000559e690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smusd/46 (__smusd) @000000000559e578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqsub16/45 (__uqsub16) @000000000559e460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqsax/44 (__uqsax) @000000000559e348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqasx/43 (__uqasx) @000000000559e230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqadd16/42 (__uqadd16) @000000000559e118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhsub16/41 (__uhsub16) @000000000559e000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhsax/40 (__uhsax) @0000000005593e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhasx/39 (__uhasx) @0000000005593d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhadd16/38 (__uhadd16) @0000000005593c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shsub16/37 (__shsub16) @0000000005593af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shsax/36 (__shsax) @00000000055939d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shasx/35 (__shasx) @00000000055938c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shadd16/34 (__shadd16) @00000000055937a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsub16/33 (__qsub16) @0000000005593690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsax/32 (__qsax) @0000000005593578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qasx/31 (__qasx) @0000000005593460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qadd16/30 (__qadd16) @0000000005593348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqsub8/29 (__uqsub8) @0000000005593230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqadd8/28 (__uqadd8) @0000000005593118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhsub8/27 (__uhsub8) @0000000005593000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhadd8/26 (__uhadd8) @0000000005571e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shsub8/25 (__shsub8) @0000000005571d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shadd8/24 (__shadd8) @0000000005571c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsub8/23 (__qsub8) @0000000005571af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qadd8/22 (__qadd8) @00000000055719d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uxtb16/21 (__uxtb16) @00000000055718c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uxtab16/20 (__uxtab16) @00000000055717a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sxtb16/19 (__sxtb16) @0000000005571690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sxtab16/18 (__sxtab16) @0000000005571578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrrc2/17 (__arm_mrrc2) @0000000005571460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcrr2/16 (__arm_mcrr2) @0000000005571348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrrc/15 (__arm_mrrc) @0000000005571230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcrr/14 (__arm_mcrr) @0000000005571118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrc2/13 (__arm_mrc2) @0000000005571000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcr2/12 (__arm_mcr2) @0000000005467e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stc2l/11 (__arm_stc2l) @0000000005467d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stc2/10 (__arm_stc2) @0000000005467c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldc2l/9 (__arm_ldc2l) @0000000005467af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldc2/8 (__arm_ldc2) @00000000054679d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_cdp2/7 (__arm_cdp2) @00000000054678c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrc/6 (__arm_mrc) @00000000054677a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcr/5 (__arm_mcr) @0000000005467690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stcl/4 (__arm_stcl) @0000000005467578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stc/3 (__arm_stc) @0000000005467460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldcl/2 (__arm_ldcl) @0000000005467348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldc/1 (__arm_ldc) @0000000005467230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_cdp/0 (__arm_cdp) @0000000005467118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+
+Removing unused symbols: MXC_SYS_In_Crit_Section/163 MXC_SYS_Crit_Exit/162 MXC_SYS_Crit_Enter/161 _mxc_crit_get_state/160 ITM_CheckChar/158 ITM_ReceiveChar/157 ITM_SendChar/156 SysTick_Config/155 SCB_GetFPUType/154 ARM_MPU_Load/153 ARM_MPU_OrderedMemcpy/152 ARM_MPU_SetRegionEx/151 ARM_MPU_SetRegion/150 ARM_MPU_ClrRegion/149 ARM_MPU_Disable/148 ARM_MPU_Enable/147 __NVIC_SystemReset/146 __NVIC_GetVector/145 __NVIC_SetVector/144 NVIC_DecodePriority/143 NVIC_EncodePriority/142 __NVIC_GetPriority/141 __NVIC_SetPriority/140 __NVIC_GetActive/139 __NVIC_ClearPendingIRQ/138 __NVIC_SetPendingIRQ/137 __NVIC_GetPendingIRQ/136 __NVIC_DisableIRQ/135 __NVIC_GetEnableIRQ/134 __NVIC_EnableIRQ/133 __NVIC_GetPriorityGrouping/132 __NVIC_SetPriorityGrouping/131 __set_FAULTMASK/130 __get_FAULTMASK/129 __set_BASEPRI_MAX/128 __set_BASEPRI/127 __get_BASEPRI/126 __set_PRIMASK/125 __get_PRIMASK/124 __set_MSP/123 __get_MSP/122 __set_PSP/121 __get_PSP/120 __get_xPSR/119 __get_APSR/118 __get_IPSR/117 __set_CONTROL/116 __get_CONTROL/115 __SMMLA/114 __SXTAB16_RORn/113 __SXTB16_RORn/112 __set_FPSCR/111 __get_FPSCR/110 __disable_fault_irq/109 __enable_fault_irq/108 __disable_irq/107 __enable_irq/106 __STRT/105 __STRHT/104 __STRBT/103 __LDRT/102 __LDRHT/101 __LDRBT/100 __RRX/99 __STREXW/98 __LDREXW/97 __STREXH/96 __LDREXH/95 __STREXB/94 __LDREXB/93 __CLREX/92 __CLZ/91 __RBIT/90 __ROR/89 __REVSH/88 __REV16/87 __REV/86 __DMB/85 __DSB/84 __ISB/83 __smlawt/82 __smlawb/81 __smlatt/80 __smlabt/79 __smlatb/78 __smlabb/77 __qdbl/76 __qsub/75 __qadd/74 __ignore_saturation/73 __smuadx/72 __smuad/71 __smlsdx/70 __smlsd/69 __smladx/68 __smlad/67 __usub16/66 __usax/65 __uasx/64 __uadd16/63 __ssub16/62 __ssax/61 __sasx/60 __sadd16/59 __usub8/58 __uadd8/57 __ssub8/56 __sadd8/55 __sel/54 __smlsldx/53 __smlsld/52 __smlaldx/51 __smlald/50 __usada8/49 __usad8/48 __smusdx/47 __smusd/46 __uqsub16/45 __uqsax/44 __uqasx/43 __uqadd16/42 __uhsub16/41 __uhsax/40 __uhasx/39 __uhadd16/38 __shsub16/37 __shsax/36 __shasx/35 __shadd16/34 __qsub16/33 __qsax/32 __qasx/31 __qadd16/30 __uqsub8/29 __uqadd8/28 __uhsub8/27 __uhadd8/26 __shsub8/25 __shadd8/24 __qsub8/23 __qadd8/22 __uxtb16/21 __uxtab16/20 __sxtb16/19 __sxtab16/18 __arm_mrrc2/17 __arm_mcrr2/16 __arm_mrrc/15 __arm_mcrr/14 __arm_mrc2/13 __arm_mcr2/12 __arm_stc2l/11 __arm_stc2/10 __arm_ldc2l/9 __arm_ldc2/8 __arm_cdp2/7 __arm_mrc/6 __arm_mcr/5 __arm_stcl/4 __arm_stc/3 __arm_ldcl/2 __arm_ldc/1 __arm_cdp/0
+
+Reclaimed Symbol table:
+
+memcpy/186 (memcpy) @00000000057d4118
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: semaWriteBox/178 semaReadBox/174 
+  Calls: 
+_mailbox_1/185 (_mailbox_1) @00000000057d2200
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: mxcSemaBox1/165 (addr) 
+  Availability: not-ready
+  Varpool flags:
+_mailbox_0/184 (_mailbox_0) @00000000057d2180
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: mxcSemaBox0/164 (addr) 
+  Availability: not-ready
+  Varpool flags:
+MXC_SEMA_RevA_Handler/183 (MXC_SEMA_RevA_Handler) @00000000057d4000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_SEMA_RevA_WriteHandler/181 MXC_SEMA_RevA_ReadHandler/182 
+MXC_SEMA_RevA_ReadHandler/182 (MXC_SEMA_RevA_ReadHandler) @00000000057b9e38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: mxcSemaCb/166 (read) mxcSemaBox1/165 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (write) mxcSemaCb/166 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (write) mxcSemaCb/166 (read) mxcSemaCb/166 (write) mxcSemaCb/166 (read) mxcSemaCb/166 (write) mxcSemaCb/166 (read) mxcSemaCb/166 (read) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_Handler/183 
+  Calls: MXC_SEMA_RevA_FreeSema/170 semaReadBox/174 semaReadBox/174 MXC_SEMA_RevA_FreeSema/170 semaGetReadBoxAvailLen/173 MXC_SEMA_RevA_GetSema/167 
+   Indirect callnum speculative call targets: 0
+MXC_SEMA_RevA_WriteHandler/181 (MXC_SEMA_RevA_WriteHandler) @00000000057b9d20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_Handler/183 
+  Calls: 
+MXC_SEMA_RevA_WriteBoxAsync/180 (MXC_SEMA_RevA_WriteBoxAsync) @00000000057b9c08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_WriteBox/179 (MXC_SEMA_RevA_WriteBox) @00000000057b9af0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+semaWriteBox/178 (semaWriteBox) @00000000057b99d8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: memcpy/186 
+semaGetWriteBoxAvailLen/177 (semaGetWriteBoxAvailLen) @00000000057b98c0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: mxcSemaBox0/164 (read) mxcSemaBox0/164 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_ReadBoxAsync/176 (MXC_SEMA_RevA_ReadBoxAsync) @00000000057b97a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_ReadBox/175 (MXC_SEMA_RevA_ReadBox) @00000000057b9690
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+semaReadBox/174 (semaReadBox) @00000000057b9578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_ReadHandler/182 MXC_SEMA_RevA_ReadHandler/182 
+  Calls: memcpy/186 
+semaGetReadBoxAvailLen/173 (semaGetReadBoxAvailLen) @00000000057b9460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: mxcSemaBox1/165 (read) mxcSemaBox1/165 (read) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_ReadHandler/182 
+  Calls: 
+MXC_SEMA_RevA_InitBoxes/172 (MXC_SEMA_RevA_InitBoxes) @00000000057b9348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_Init/171 (MXC_SEMA_RevA_Init) @00000000057b9230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_FreeSema/170 (MXC_SEMA_RevA_FreeSema) @00000000057b9118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_ReadHandler/182 MXC_SEMA_RevA_ReadHandler/182 
+  Calls: 
+MXC_SEMA_RevA_Status/169 (MXC_SEMA_RevA_Status) @00000000057b9000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_CheckSema/168 (MXC_SEMA_RevA_CheckSema) @0000000005680e38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_GetSema/167 (MXC_SEMA_RevA_GetSema) @0000000005680d20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_ReadHandler/182 
+  Calls: 
+mxcSemaCb/166 (mxcSemaCb) @00000000057abc00
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (write) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (write) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (write) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (write) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) 
+  Availability: not-ready
+  Varpool flags:
+mxcSemaBox1/165 (mxcSemaBox1) @00000000057abb80
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: _mailbox_1/185 (addr) 
+  Referring: semaGetReadBoxAvailLen/173 (read) semaGetReadBoxAvailLen/173 (read) MXC_SEMA_RevA_ReadHandler/182 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+mxcSemaBox0/164 (mxcSemaBox0) @00000000057abb00
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: _mailbox_0/184 (addr) 
+  Referring: semaGetWriteBoxAvailLen/177 (read) semaGetWriteBoxAvailLen/177 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+_state/159 (_state) @00000000056e9800
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+
+
+Initial Symbol table:
+
+memcpy/186 (memcpy) @00000000057d4118
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: semaWriteBox/178 semaReadBox/174 
+  Calls: 
+_mailbox_1/185 (_mailbox_1) @00000000057d2200
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: mxcSemaBox1/165 (addr) 
+  Availability: not-ready
+  Varpool flags:
+_mailbox_0/184 (_mailbox_0) @00000000057d2180
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: mxcSemaBox0/164 (addr) 
+  Availability: not-ready
+  Varpool flags:
+MXC_SEMA_RevA_Handler/183 (MXC_SEMA_RevA_Handler) @00000000057d4000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_SEMA_RevA_WriteHandler/181 MXC_SEMA_RevA_ReadHandler/182 
+MXC_SEMA_RevA_ReadHandler/182 (MXC_SEMA_RevA_ReadHandler) @00000000057b9e38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: mxcSemaCb/166 (read) mxcSemaBox1/165 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (write) mxcSemaCb/166 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (write) mxcSemaCb/166 (read) mxcSemaCb/166 (write) mxcSemaCb/166 (read) mxcSemaCb/166 (write) mxcSemaCb/166 (read) mxcSemaCb/166 (read) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_Handler/183 
+  Calls: MXC_SEMA_RevA_FreeSema/170 semaReadBox/174 semaReadBox/174 MXC_SEMA_RevA_FreeSema/170 semaGetReadBoxAvailLen/173 MXC_SEMA_RevA_GetSema/167 
+   Indirect callnum speculative call targets: 0
+MXC_SEMA_RevA_WriteHandler/181 (MXC_SEMA_RevA_WriteHandler) @00000000057b9d20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_Handler/183 
+  Calls: 
+MXC_SEMA_RevA_WriteBoxAsync/180 (MXC_SEMA_RevA_WriteBoxAsync) @00000000057b9c08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_WriteBox/179 (MXC_SEMA_RevA_WriteBox) @00000000057b9af0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+semaWriteBox/178 (semaWriteBox) @00000000057b99d8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: memcpy/186 
+semaGetWriteBoxAvailLen/177 (semaGetWriteBoxAvailLen) @00000000057b98c0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: mxcSemaBox0/164 (read) mxcSemaBox0/164 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_ReadBoxAsync/176 (MXC_SEMA_RevA_ReadBoxAsync) @00000000057b97a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_ReadBox/175 (MXC_SEMA_RevA_ReadBox) @00000000057b9690
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+semaReadBox/174 (semaReadBox) @00000000057b9578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_ReadHandler/182 MXC_SEMA_RevA_ReadHandler/182 
+  Calls: memcpy/186 
+semaGetReadBoxAvailLen/173 (semaGetReadBoxAvailLen) @00000000057b9460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: mxcSemaBox1/165 (read) mxcSemaBox1/165 (read) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_ReadHandler/182 
+  Calls: 
+MXC_SEMA_RevA_InitBoxes/172 (MXC_SEMA_RevA_InitBoxes) @00000000057b9348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_Init/171 (MXC_SEMA_RevA_Init) @00000000057b9230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_FreeSema/170 (MXC_SEMA_RevA_FreeSema) @00000000057b9118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_ReadHandler/182 MXC_SEMA_RevA_ReadHandler/182 
+  Calls: 
+MXC_SEMA_RevA_Status/169 (MXC_SEMA_RevA_Status) @00000000057b9000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_CheckSema/168 (MXC_SEMA_RevA_CheckSema) @0000000005680e38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_GetSema/167 (MXC_SEMA_RevA_GetSema) @0000000005680d20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_ReadHandler/182 
+  Calls: 
+mxcSemaCb/166 (mxcSemaCb) @00000000057abc00
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (write) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (write) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (write) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (write) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) 
+  Availability: not-ready
+  Varpool flags:
+mxcSemaBox1/165 (mxcSemaBox1) @00000000057abb80
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: _mailbox_1/185 (addr) 
+  Referring: semaGetReadBoxAvailLen/173 (read) semaGetReadBoxAvailLen/173 (read) MXC_SEMA_RevA_ReadHandler/182 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+mxcSemaBox0/164 (mxcSemaBox0) @00000000057abb00
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: _mailbox_0/184 (addr) 
+  Referring: semaGetWriteBoxAvailLen/177 (read) semaGetWriteBoxAvailLen/177 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+_state/159 (_state) @00000000056e9800
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+memcpy/186 (memcpy) @00000000057d4118
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: semaWriteBox/178 semaReadBox/174 
+  Calls: 
+_mailbox_1/185 (_mailbox_1) @00000000057d2200
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: mxcSemaBox1/165 (addr) 
+  Availability: not-ready
+  Varpool flags:
+_mailbox_0/184 (_mailbox_0) @00000000057d2180
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: mxcSemaBox0/164 (addr) 
+  Availability: not-ready
+  Varpool flags:
+MXC_SEMA_RevA_Handler/183 (MXC_SEMA_RevA_Handler) @00000000057d4000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_SEMA_RevA_WriteHandler/181 MXC_SEMA_RevA_ReadHandler/182 
+MXC_SEMA_RevA_ReadHandler/182 (MXC_SEMA_RevA_ReadHandler) @00000000057b9e38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: mxcSemaCb/166 (read) mxcSemaBox1/165 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (write) mxcSemaCb/166 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (write) mxcSemaCb/166 (read) mxcSemaCb/166 (write) mxcSemaCb/166 (read) mxcSemaCb/166 (write) mxcSemaCb/166 (read) mxcSemaCb/166 (read) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_Handler/183 
+  Calls: MXC_SEMA_RevA_FreeSema/170 semaReadBox/174 semaReadBox/174 MXC_SEMA_RevA_FreeSema/170 semaGetReadBoxAvailLen/173 MXC_SEMA_RevA_GetSema/167 
+   Indirect callnum speculative call targets: 0
+MXC_SEMA_RevA_WriteHandler/181 (MXC_SEMA_RevA_WriteHandler) @00000000057b9d20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_Handler/183 
+  Calls: 
+MXC_SEMA_RevA_WriteBoxAsync/180 (MXC_SEMA_RevA_WriteBoxAsync) @00000000057b9c08
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_WriteBox/179 (MXC_SEMA_RevA_WriteBox) @00000000057b9af0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+semaWriteBox/178 (semaWriteBox) @00000000057b99d8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: memcpy/186 
+semaGetWriteBoxAvailLen/177 (semaGetWriteBoxAvailLen) @00000000057b98c0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: mxcSemaBox0/164 (read) mxcSemaBox0/164 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_ReadBoxAsync/176 (MXC_SEMA_RevA_ReadBoxAsync) @00000000057b97a8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_ReadBox/175 (MXC_SEMA_RevA_ReadBox) @00000000057b9690
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+semaReadBox/174 (semaReadBox) @00000000057b9578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_ReadHandler/182 MXC_SEMA_RevA_ReadHandler/182 
+  Calls: memcpy/186 
+semaGetReadBoxAvailLen/173 (semaGetReadBoxAvailLen) @00000000057b9460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: mxcSemaBox1/165 (read) mxcSemaBox1/165 (read) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_ReadHandler/182 
+  Calls: 
+MXC_SEMA_RevA_InitBoxes/172 (MXC_SEMA_RevA_InitBoxes) @00000000057b9348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_Init/171 (MXC_SEMA_RevA_Init) @00000000057b9230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_FreeSema/170 (MXC_SEMA_RevA_FreeSema) @00000000057b9118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_ReadHandler/182 MXC_SEMA_RevA_ReadHandler/182 
+  Calls: 
+MXC_SEMA_RevA_Status/169 (MXC_SEMA_RevA_Status) @00000000057b9000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_CheckSema/168 (MXC_SEMA_RevA_CheckSema) @0000000005680e38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_GetSema/167 (MXC_SEMA_RevA_GetSema) @0000000005680d20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: MXC_SEMA_RevA_ReadHandler/182 
+  Calls: 
+mxcSemaCb/166 (mxcSemaCb) @00000000057abc00
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (write) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (write) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (write) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (write) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) 
+  Availability: not-ready
+  Varpool flags:
+mxcSemaBox1/165 (mxcSemaBox1) @00000000057abb80
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: _mailbox_1/185 (addr) 
+  Referring: semaGetReadBoxAvailLen/173 (read) semaGetReadBoxAvailLen/173 (read) MXC_SEMA_RevA_ReadHandler/182 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+mxcSemaBox0/164 (mxcSemaBox0) @00000000057abb00
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: _mailbox_0/184 (addr) 
+  Referring: semaGetWriteBoxAvailLen/177 (read) semaGetWriteBoxAvailLen/177 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+_state/159 (_state) @00000000056e9800
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+memcpy/186 (memcpy) @00000000057d4118
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: semaWriteBox/178 semaReadBox/174 
+  Calls: 
+_mailbox_1/185 (_mailbox_1) @00000000057d2200
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: mxcSemaBox1/165 (addr) 
+  Availability: not_available
+  Varpool flags:
+_mailbox_0/184 (_mailbox_0) @00000000057d2180
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: mxcSemaBox0/164 (addr) 
+  Availability: not_available
+  Varpool flags:
+MXC_SEMA_RevA_Handler/183 (MXC_SEMA_RevA_Handler) @00000000057d4000
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: MXC_SEMA_RevA_WriteHandler/181 MXC_SEMA_RevA_ReadHandler/182 
+MXC_SEMA_RevA_ReadHandler/182 (MXC_SEMA_RevA_ReadHandler) @00000000057b9e38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: mxcSemaCb/166 (read) mxcSemaBox1/165 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (write) mxcSemaCb/166 (read) mxcSemaCb/166 (read) mxcSemaCb/166 (write) mxcSemaCb/166 (read) mxcSemaCb/166 (write) mxcSemaCb/166 (read) mxcSemaCb/166 (write) mxcSemaCb/166 (read) mxcSemaCb/166 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: MXC_SEMA_RevA_Handler/183 
+  Calls: MXC_SEMA_RevA_FreeSema/170 semaReadBox/174 semaReadBox/174 MXC_SEMA_RevA_FreeSema/170 semaGetReadBoxAvailLen/173 MXC_SEMA_RevA_GetSema/167 
+   Indirect callnum speculative call targets: 0
+MXC_SEMA_RevA_WriteHandler/181 (MXC_SEMA_RevA_WriteHandler) @00000000057b9d20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: MXC_SEMA_RevA_Handler/183 
+  Calls: 
+MXC_SEMA_RevA_WriteBoxAsync/180 (MXC_SEMA_RevA_WriteBoxAsync) @00000000057b9c08
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_WriteBox/179 (MXC_SEMA_RevA_WriteBox) @00000000057b9af0
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+semaWriteBox/178 (semaWriteBox) @00000000057b99d8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: memcpy/186 
+semaGetWriteBoxAvailLen/177 (semaGetWriteBoxAvailLen) @00000000057b98c0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: mxcSemaBox0/164 (read) mxcSemaBox0/164 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_ReadBoxAsync/176 (MXC_SEMA_RevA_ReadBoxAsync) @00000000057b97a8
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_ReadBox/175 (MXC_SEMA_RevA_ReadBox) @00000000057b9690
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+semaReadBox/174 (semaReadBox) @00000000057b9578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: MXC_SEMA_RevA_ReadHandler/182 MXC_SEMA_RevA_ReadHandler/182 
+  Calls: memcpy/186 
+semaGetReadBoxAvailLen/173 (semaGetReadBoxAvailLen) @00000000057b9460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: mxcSemaBox1/165 (read) mxcSemaBox1/165 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: MXC_SEMA_RevA_ReadHandler/182 
+  Calls: 
+MXC_SEMA_RevA_InitBoxes/172 (MXC_SEMA_RevA_InitBoxes) @00000000057b9348
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_Init/171 (MXC_SEMA_RevA_Init) @00000000057b9230
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_FreeSema/170 (MXC_SEMA_RevA_FreeSema) @00000000057b9118
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: MXC_SEMA_RevA_ReadHandler/182 MXC_SEMA_RevA_ReadHandler/182 
+  Calls: 
+MXC_SEMA_RevA_Status/169 (MXC_SEMA_RevA_Status) @00000000057b9000
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_CheckSema/168 (MXC_SEMA_RevA_CheckSema) @0000000005680e38
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_GetSema/167 (MXC_SEMA_RevA_GetSema) @0000000005680d20
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: MXC_SEMA_RevA_ReadHandler/182 
+  Calls: 
+mxcSemaCb/166 (mxcSemaCb) @00000000057abc00
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (write) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (write) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (write) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (write) MXC_SEMA_RevA_ReadHandler/182 (read) MXC_SEMA_RevA_ReadHandler/182 (read) 
+  Availability: available
+  Varpool flags:
+mxcSemaBox1/165 (mxcSemaBox1) @00000000057abb80
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: _mailbox_1/185 (addr) 
+  Referring: semaGetReadBoxAvailLen/173 (read) semaGetReadBoxAvailLen/173 (read) MXC_SEMA_RevA_ReadHandler/182 (read) 
+  Availability: available
+  Varpool flags: initialized
+mxcSemaBox0/164 (mxcSemaBox0) @00000000057abb00
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: _mailbox_0/184 (addr) 
+  Referring: semaGetWriteBoxAvailLen/177 (read) semaGetWriteBoxAvailLen/177 (read) 
+  Availability: available
+  Varpool flags: initialized
+_state/159 (_state) @00000000056e9800
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+Trivially needed variables: mxcSemaCb/166 mxcSemaBox1/165 mxcSemaBox0/164 _state/159
+Removing variables:
+
+Final Symbol table:
+
+memcpy/186 (memcpy) @00000000057d4118
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+_mailbox_1/185 (_mailbox_1) @00000000057d2200
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: mxcSemaBox1/165 (addr) 
+  Availability: not_available
+  Varpool flags:
+_mailbox_0/184 (_mailbox_0) @00000000057d2180
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: mxcSemaBox0/164 (addr) 
+  Availability: not_available
+  Varpool flags:
+MXC_SEMA_RevA_Handler/183 (MXC_SEMA_RevA_Handler) @00000000057d4000
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SEMA_RevA_Handler (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_ReadHandler/182 (MXC_SEMA_RevA_ReadHandler) @00000000057b9e38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.MXC_SEMA_RevA_ReadHandler (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_WriteHandler/181 (MXC_SEMA_RevA_WriteHandler) @00000000057b9d20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.MXC_SEMA_RevA_WriteHandler (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_WriteBoxAsync/180 (MXC_SEMA_RevA_WriteBoxAsync) @00000000057b9c08
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SEMA_RevA_WriteBoxAsync (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_WriteBox/179 (MXC_SEMA_RevA_WriteBox) @00000000057b9af0
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SEMA_RevA_WriteBox (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+semaWriteBox/178 (semaWriteBox) @00000000057b99d8
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.semaWriteBox (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+semaGetWriteBoxAvailLen/177 (semaGetWriteBoxAvailLen) @00000000057b98c0
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.semaGetWriteBoxAvailLen (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_ReadBoxAsync/176 (MXC_SEMA_RevA_ReadBoxAsync) @00000000057b97a8
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SEMA_RevA_ReadBoxAsync (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_ReadBox/175 (MXC_SEMA_RevA_ReadBox) @00000000057b9690
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SEMA_RevA_ReadBox (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+semaReadBox/174 (semaReadBox) @00000000057b9578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.semaReadBox (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+semaGetReadBoxAvailLen/173 (semaGetReadBoxAvailLen) @00000000057b9460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.semaGetReadBoxAvailLen (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_InitBoxes/172 (MXC_SEMA_RevA_InitBoxes) @00000000057b9348
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SEMA_RevA_InitBoxes (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_Init/171 (MXC_SEMA_RevA_Init) @00000000057b9230
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SEMA_RevA_Init (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_FreeSema/170 (MXC_SEMA_RevA_FreeSema) @00000000057b9118
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SEMA_RevA_FreeSema (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_Status/169 (MXC_SEMA_RevA_Status) @00000000057b9000
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SEMA_RevA_Status (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_CheckSema/168 (MXC_SEMA_RevA_CheckSema) @0000000005680e38
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SEMA_RevA_CheckSema (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SEMA_RevA_GetSema/167 (MXC_SEMA_RevA_GetSema) @0000000005680d20
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.MXC_SEMA_RevA_GetSema (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+mxcSemaCb/166 (mxcSemaCb) @00000000057abc00
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.bss.mxcSemaCb (implicit_section)
+  Aux: @0000000000000001
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:
+mxcSemaBox1/165 (mxcSemaBox1) @00000000057abb80
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.data.mxcSemaBox1 (implicit_section)
+  Aux: @00000000057abc00
+  References: _mailbox_1/185 (addr) 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+mxcSemaBox0/164 (mxcSemaBox0) @00000000057abb00
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.data.mxcSemaBox0 (implicit_section)
+  Aux: @00000000057abb80
+  References: _mailbox_0/184 (addr) 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+_state/159 (_state) @00000000056e9800
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.data._state (implicit_section)
+  Aux: @00000000057abb00
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized

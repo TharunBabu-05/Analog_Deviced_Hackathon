@@ -1,0 +1,1075 @@
+Trivially needed symbols: Ext_Flash_GetAvailableFlash/18 Ext_Flash_Block_WP/17 Ext_Flash_Write_SR/16 Ext_Flash_Read_SR/15 Ext_Flash_Erase/14 Ext_Flash_Bulk_Erase/13 Ext_Flash_Program_Page/12 Ext_Flash_Read/11 Ext_Flash_Quad/10 Ext_Flash_ID/9 Ext_Flash_Reset/8 Ext_Flash_Init/7 Ext_Flash_Configure/6
+
+
+Initial Symbol table:
+
+Ext_Flash_GetAvailableFlash/18 (Ext_Flash_GetAvailableFlash)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @00007ff7fe520e40
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+Ext_Flash_Block_WP/17 (Ext_Flash_Block_WP)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001cbb2cdb348
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+Ext_Flash_Write_SR/16 (Ext_Flash_Write_SR)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001cbb2cdb230
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: Ext_Flash_Quad/10 
+  Calls: write_reg/5 
+Ext_Flash_Read_SR/15 (Ext_Flash_Read_SR)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001cbb2cdb118
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: write_enable/3 Ext_Flash_Quad/10 Ext_Flash_Quad/10 flash_busy/2 
+  Calls: read_reg/4 
+Ext_Flash_Erase/14 (Ext_Flash_Erase)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001cbb2cdb000
+  References: g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 write_enable/3 flash_busy/2 
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Bulk_Erase/13 (Ext_Flash_Bulk_Erase)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001cbb2bf0e38
+  References: g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 write_enable/3 flash_busy/2 
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Program_Page/12 (Ext_Flash_Program_Page)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001cbb2bf0d20
+  References: g_cfg/0 (read) g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 write_enable/3 flash_busy/2 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Read/11 (Ext_Flash_Read)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001cbb2bf0c08
+  References: g_cfg/0 (read) g_cfg/0 (read) g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Quad/10 (Ext_Flash_Quad)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001cbb2bf0af0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 Ext_Flash_Read_SR/15 flash_busy/2 Ext_Flash_Write_SR/16 write_enable/3 Ext_Flash_Read_SR/15 flash_busy/2 
+Ext_Flash_ID/9 (Ext_Flash_ID)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001cbb2bf09d8
+  References: g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Reset/8 (Ext_Flash_Reset)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001cbb2bf08c0
+  References: g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Init/7 (Ext_Flash_Init)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001cbb2bf07a8
+  References: g_is_configured/1 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Configure/6 (Ext_Flash_Configure)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001cbb2bf0690
+  References: g_cfg/0 (write) g_is_configured/1 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+write_reg/5 (write_reg)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001cbb2cdb230
+  References: g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: Ext_Flash_Write_SR/16 
+  Calls: write_enable/3 
+   Indirect callnum speculative call targets: 0
+read_reg/4 (read_reg)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001cbb2cdb118
+  References: g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: Ext_Flash_Read_SR/15 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+write_enable/3 (write_enable)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001cbb2bf0af0
+  References: g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: write_reg/5 Ext_Flash_Erase/14 Ext_Flash_Bulk_Erase/13 Ext_Flash_Program_Page/12 Ext_Flash_Quad/10 
+  Calls: Ext_Flash_Read_SR/15 
+   Indirect callnum speculative call targets: 0
+flash_busy/2 (flash_busy)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001cbb2bf08c0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: Ext_Flash_Erase/14 Ext_Flash_Erase/14 Ext_Flash_Bulk_Erase/13 Ext_Flash_Bulk_Erase/13 Ext_Flash_Program_Page/12 Ext_Flash_Program_Page/12 Ext_Flash_Read/11 Ext_Flash_Quad/10 Ext_Flash_Quad/10 Ext_Flash_Quad/10 Ext_Flash_Reset/8 
+  Calls: Ext_Flash_Read_SR/15 
+g_is_configured/1 (g_is_configured)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001cbb2c7e400
+  References: 
+  Referring: Ext_Flash_Configure/6 (write) Ext_Flash_Init/7 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+g_cfg/0 (g_cfg)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001cbb2bf0690
+  References: 
+  Referring: Ext_Flash_Configure/6 (write) Ext_Flash_Init/7 (read) Ext_Flash_Reset/8 (read) Ext_Flash_Reset/8 (read) Ext_Flash_ID/9 (read) Ext_Flash_ID/9 (read) write_enable/3 (read) Ext_Flash_Read/11 (read) Ext_Flash_Read/11 (read) Ext_Flash_Read/11 (read) Ext_Flash_Read/11 (read) Ext_Flash_Program_Page/12 (read) Ext_Flash_Program_Page/12 (read) Ext_Flash_Program_Page/12 (read) Ext_Flash_Bulk_Erase/13 (read) Ext_Flash_Erase/14 (read) read_reg/4 (read) read_reg/4 (read) write_reg/5 (read) 
+  Availability: not-ready
+  Varpool flags:
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+Ext_Flash_GetAvailableFlash/18 (Ext_Flash_GetAvailableFlash)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+Ext_Flash_Block_WP/17 (Ext_Flash_Block_WP)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+Ext_Flash_Write_SR/16 (Ext_Flash_Write_SR)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: Ext_Flash_Quad/10 
+  Calls: write_reg/5 
+Ext_Flash_Read_SR/15 (Ext_Flash_Read_SR)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: write_enable/3 Ext_Flash_Quad/10 Ext_Flash_Quad/10 flash_busy/2 
+  Calls: read_reg/4 
+Ext_Flash_Erase/14 (Ext_Flash_Erase)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 write_enable/3 flash_busy/2 
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Bulk_Erase/13 (Ext_Flash_Bulk_Erase)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 write_enable/3 flash_busy/2 
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Program_Page/12 (Ext_Flash_Program_Page)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_cfg/0 (read) g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 write_enable/3 flash_busy/2 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Read/11 (Ext_Flash_Read)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_cfg/0 (read) g_cfg/0 (read) g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Quad/10 (Ext_Flash_Quad)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 Ext_Flash_Read_SR/15 flash_busy/2 Ext_Flash_Write_SR/16 write_enable/3 Ext_Flash_Read_SR/15 flash_busy/2 
+Ext_Flash_ID/9 (Ext_Flash_ID)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Reset/8 (Ext_Flash_Reset)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Init/7 (Ext_Flash_Init)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_is_configured/1 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Configure/6 (Ext_Flash_Configure)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_cfg/0 (write) g_is_configured/1 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+write_reg/5 (write_reg)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: Ext_Flash_Write_SR/16 
+  Calls: write_enable/3 
+   Indirect callnum speculative call targets: 0
+read_reg/4 (read_reg)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: Ext_Flash_Read_SR/15 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+write_enable/3 (write_enable)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: write_reg/5 Ext_Flash_Erase/14 Ext_Flash_Bulk_Erase/13 Ext_Flash_Program_Page/12 Ext_Flash_Quad/10 
+  Calls: Ext_Flash_Read_SR/15 
+   Indirect callnum speculative call targets: 0
+flash_busy/2 (flash_busy)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: Ext_Flash_Erase/14 Ext_Flash_Erase/14 Ext_Flash_Bulk_Erase/13 Ext_Flash_Bulk_Erase/13 Ext_Flash_Program_Page/12 Ext_Flash_Program_Page/12 Ext_Flash_Read/11 Ext_Flash_Quad/10 Ext_Flash_Quad/10 Ext_Flash_Quad/10 Ext_Flash_Reset/8 
+  Calls: Ext_Flash_Read_SR/15 
+g_is_configured/1 (g_is_configured)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: Ext_Flash_Configure/6 (write) Ext_Flash_Init/7 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+g_cfg/0 (g_cfg)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: Ext_Flash_Configure/6 (write) Ext_Flash_Init/7 (read) Ext_Flash_Reset/8 (read) Ext_Flash_Reset/8 (read) Ext_Flash_ID/9 (read) Ext_Flash_ID/9 (read) write_enable/3 (read) Ext_Flash_Read/11 (read) Ext_Flash_Read/11 (read) Ext_Flash_Read/11 (read) Ext_Flash_Read/11 (read) Ext_Flash_Program_Page/12 (read) Ext_Flash_Program_Page/12 (read) Ext_Flash_Program_Page/12 (read) Ext_Flash_Bulk_Erase/13 (read) Ext_Flash_Erase/14 (read) read_reg/4 (read) read_reg/4 (read) write_reg/5 (read) 
+  Availability: not-ready
+  Varpool flags:
+
+
+Initial Symbol table:
+
+Ext_Flash_GetAvailableFlash/18 (Ext_Flash_GetAvailableFlash)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+Ext_Flash_Block_WP/17 (Ext_Flash_Block_WP)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+Ext_Flash_Write_SR/16 (Ext_Flash_Write_SR)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: Ext_Flash_Quad/10 
+  Calls: write_reg/5 
+Ext_Flash_Read_SR/15 (Ext_Flash_Read_SR)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: write_enable/3 Ext_Flash_Quad/10 Ext_Flash_Quad/10 flash_busy/2 
+  Calls: read_reg/4 
+Ext_Flash_Erase/14 (Ext_Flash_Erase)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 write_enable/3 flash_busy/2 
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Bulk_Erase/13 (Ext_Flash_Bulk_Erase)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 write_enable/3 flash_busy/2 
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Program_Page/12 (Ext_Flash_Program_Page)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_cfg/0 (read) g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 write_enable/3 flash_busy/2 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Read/11 (Ext_Flash_Read)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_cfg/0 (read) g_cfg/0 (read) g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Quad/10 (Ext_Flash_Quad)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 Ext_Flash_Read_SR/15 flash_busy/2 Ext_Flash_Write_SR/16 write_enable/3 Ext_Flash_Read_SR/15 flash_busy/2 
+Ext_Flash_ID/9 (Ext_Flash_ID)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Reset/8 (Ext_Flash_Reset)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Init/7 (Ext_Flash_Init)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_is_configured/1 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Configure/6 (Ext_Flash_Configure)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_cfg/0 (write) g_is_configured/1 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+write_reg/5 (write_reg)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: Ext_Flash_Write_SR/16 
+  Calls: write_enable/3 
+   Indirect callnum speculative call targets: 0
+read_reg/4 (read_reg)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: Ext_Flash_Read_SR/15 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+write_enable/3 (write_enable)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: write_reg/5 Ext_Flash_Erase/14 Ext_Flash_Bulk_Erase/13 Ext_Flash_Program_Page/12 Ext_Flash_Quad/10 
+  Calls: Ext_Flash_Read_SR/15 
+   Indirect callnum speculative call targets: 0
+flash_busy/2 (flash_busy)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: Ext_Flash_Erase/14 Ext_Flash_Erase/14 Ext_Flash_Bulk_Erase/13 Ext_Flash_Bulk_Erase/13 Ext_Flash_Program_Page/12 Ext_Flash_Program_Page/12 Ext_Flash_Read/11 Ext_Flash_Quad/10 Ext_Flash_Quad/10 Ext_Flash_Quad/10 Ext_Flash_Reset/8 
+  Calls: Ext_Flash_Read_SR/15 
+g_is_configured/1 (g_is_configured)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: Ext_Flash_Configure/6 (write) Ext_Flash_Init/7 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+g_cfg/0 (g_cfg)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: Ext_Flash_Configure/6 (write) Ext_Flash_Init/7 (read) Ext_Flash_Reset/8 (read) Ext_Flash_Reset/8 (read) Ext_Flash_ID/9 (read) Ext_Flash_ID/9 (read) write_enable/3 (read) Ext_Flash_Read/11 (read) Ext_Flash_Read/11 (read) Ext_Flash_Read/11 (read) Ext_Flash_Read/11 (read) Ext_Flash_Program_Page/12 (read) Ext_Flash_Program_Page/12 (read) Ext_Flash_Program_Page/12 (read) Ext_Flash_Bulk_Erase/13 (read) Ext_Flash_Erase/14 (read) read_reg/4 (read) read_reg/4 (read) write_reg/5 (read) 
+  Availability: not-ready
+  Varpool flags:
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+Ext_Flash_GetAvailableFlash/18 (Ext_Flash_GetAvailableFlash)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+Ext_Flash_Block_WP/17 (Ext_Flash_Block_WP)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+Ext_Flash_Write_SR/16 (Ext_Flash_Write_SR)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: Ext_Flash_Quad/10 
+  Calls: write_reg/5 
+Ext_Flash_Read_SR/15 (Ext_Flash_Read_SR)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: write_enable/3 Ext_Flash_Quad/10 Ext_Flash_Quad/10 flash_busy/2 
+  Calls: read_reg/4 
+Ext_Flash_Erase/14 (Ext_Flash_Erase)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 write_enable/3 flash_busy/2 
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Bulk_Erase/13 (Ext_Flash_Bulk_Erase)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 write_enable/3 flash_busy/2 
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Program_Page/12 (Ext_Flash_Program_Page)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_cfg/0 (read) g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 write_enable/3 flash_busy/2 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Read/11 (Ext_Flash_Read)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_cfg/0 (read) g_cfg/0 (read) g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Quad/10 (Ext_Flash_Quad)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 Ext_Flash_Read_SR/15 flash_busy/2 Ext_Flash_Write_SR/16 write_enable/3 Ext_Flash_Read_SR/15 flash_busy/2 
+Ext_Flash_ID/9 (Ext_Flash_ID)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Reset/8 (Ext_Flash_Reset)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: flash_busy/2 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Init/7 (Ext_Flash_Init)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_is_configured/1 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+Ext_Flash_Configure/6 (Ext_Flash_Configure)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: g_cfg/0 (write) g_is_configured/1 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+write_reg/5 (write_reg)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: Ext_Flash_Write_SR/16 
+  Calls: write_enable/3 
+   Indirect callnum speculative call targets: 0
+read_reg/4 (read_reg)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: Ext_Flash_Read_SR/15 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+write_enable/3 (write_enable)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: g_cfg/0 (read) 
+  Referring: 
+  Function flags: body
+  Called by: write_reg/5 Ext_Flash_Erase/14 Ext_Flash_Bulk_Erase/13 Ext_Flash_Program_Page/12 Ext_Flash_Quad/10 
+  Calls: Ext_Flash_Read_SR/15 
+   Indirect callnum speculative call targets: 0
+flash_busy/2 (flash_busy)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: Ext_Flash_Erase/14 Ext_Flash_Erase/14 Ext_Flash_Bulk_Erase/13 Ext_Flash_Bulk_Erase/13 Ext_Flash_Program_Page/12 Ext_Flash_Program_Page/12 Ext_Flash_Read/11 Ext_Flash_Quad/10 Ext_Flash_Quad/10 Ext_Flash_Quad/10 Ext_Flash_Reset/8 
+  Calls: Ext_Flash_Read_SR/15 
+g_is_configured/1 (g_is_configured)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: Ext_Flash_Configure/6 (write) Ext_Flash_Init/7 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+g_cfg/0 (g_cfg)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: Ext_Flash_Configure/6 (write) Ext_Flash_Init/7 (read) Ext_Flash_Reset/8 (read) Ext_Flash_Reset/8 (read) Ext_Flash_ID/9 (read) Ext_Flash_ID/9 (read) write_enable/3 (read) Ext_Flash_Read/11 (read) Ext_Flash_Read/11 (read) Ext_Flash_Read/11 (read) Ext_Flash_Read/11 (read) Ext_Flash_Program_Page/12 (read) Ext_Flash_Program_Page/12 (read) Ext_Flash_Program_Page/12 (read) Ext_Flash_Bulk_Erase/13 (read) Ext_Flash_Erase/14 (read) read_reg/4 (read) read_reg/4 (read) write_reg/5 (read) 
+  Availability: not-ready
+  Varpool flags:
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+Ext_Flash_GetAvailableFlash/18 (Ext_Flash_GetAvailableFlash)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn
+  Called by: 
+  Calls: 
+Ext_Flash_Block_WP/17 (Ext_Flash_Block_WP)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn
+  Called by: 
+  Calls: 
+Ext_Flash_Write_SR/16 (Ext_Flash_Write_SR)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: Ext_Flash_Quad/10 (76324424 (estimated locally),0.65 per call) 
+  Calls: write_reg/5 (1073741824 (estimated locally),1.00 per call) 
+Ext_Flash_Read_SR/15 (Ext_Flash_Read_SR)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: Ext_Flash_Quad/10 (50374120 (estimated locally),0.43 per call) Ext_Flash_Quad/10 (118111600 (estimated locally),1.00 per call) write_enable/3 (524845000 (estimated locally),0.49 per call) flash_busy/2 (1073741824 (estimated locally),1.00 per call) 
+  Calls: read_reg/4 (1073741824 (estimated locally),1.00 per call) 
+Ext_Flash_Erase/14 (Ext_Flash_Erase)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: g_cfg/0 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:179618674 (estimated locally) body
+  Called by: 
+  Calls: flash_busy/2 (1073741824 (estimated locally),5.98 per call) write_enable/3 (175864643 (estimated locally),0.98 per call) flash_busy/2 (179618674 (estimated locally),1.00 per call) 
+   Indirect call(174035653 (estimated locally),0.97 per call) num speculative call targets: 0
+Ext_Flash_Bulk_Erase/13 (Ext_Flash_Bulk_Erase)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: g_cfg/0 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:179618675 (estimated locally) body
+  Called by: 
+  Calls: flash_busy/2 (1073741824 (estimated locally),5.98 per call) write_enable/3 (175864644 (estimated locally),0.98 per call) flash_busy/2 (179618675 (estimated locally),1.00 per call) 
+   Indirect call(174035652 (estimated locally),0.97 per call) num speculative call targets: 0
+Ext_Flash_Program_Page/12 (Ext_Flash_Program_Page)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: g_cfg/0 (read) g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:92852788 (estimated locally) body
+  Called by: 
+  Calls: flash_busy/2 (519587257 (estimated locally),5.60 per call) write_enable/3 (1073741824 (estimated locally),11.56 per call) flash_busy/2 (89561828 (estimated locally),0.96 per call) 
+   Indirect call(56717190 (estimated locally),0.61 per call) num speculative call targets: 0
+   Indirect call(57874684 (estimated locally),0.62 per call) num speculative call targets: 0
+   Indirect call(59055800 (estimated locally),0.64 per call) num speculative call targets: 0
+Ext_Flash_Read/11 (Ext_Flash_Read)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: g_cfg/0 (read) g_cfg/0 (read) g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741822 (estimated locally) body
+  Called by: 
+  Calls: flash_busy/2 (1073741822 (estimated locally),1.00 per call) 
+   Indirect call(462857626 (estimated locally),0.43 per call) num speculative call targets: 0
+   Indirect call(462857626 (estimated locally),0.43 per call) num speculative call targets: 0
+   Indirect call(701299437 (estimated locally),0.65 per call) num speculative call targets: 0
+   Indirect call(1062574910 (estimated locally),0.99 per call) num speculative call targets: 0
+Ext_Flash_Quad/10 (Ext_Flash_Quad)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:118111600 (estimated locally) body
+  Called by: 
+  Calls: flash_busy/2 (302244717 (estimated locally),2.56 per call) Ext_Flash_Read_SR/15 (50374120 (estimated locally),0.43 per call) flash_busy/2 (457946544 (estimated locally),3.88 per call) Ext_Flash_Write_SR/16 (76324424 (estimated locally),0.65 per call) write_enable/3 (77953656 (estimated locally),0.66 per call) Ext_Flash_Read_SR/15 (118111600 (estimated locally),1.00 per call) flash_busy/2 (1073741824 (estimated locally),9.09 per call) 
+Ext_Flash_ID/9 (Ext_Flash_ID)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741822 (estimated locally) body
+  Called by: 
+  Calls: 
+   Indirect call(708669599 (estimated locally),0.66 per call) num speculative call targets: 0
+   Indirect call(1073741822 (estimated locally),1.00 per call) num speculative call targets: 0
+Ext_Flash_Reset/8 (Ext_Flash_Reset)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:158867444 (estimated locally) body
+  Called by: 
+  Calls: flash_busy/2 (1073741823 (estimated locally),6.76 per call) 
+   Indirect call(104852513 (estimated locally),0.66 per call) num speculative call targets: 0
+   Indirect call(158867444 (estimated locally),1.00 per call) num speculative call targets: 0
+Ext_Flash_Init/7 (Ext_Flash_Init)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: g_is_configured/1 (read) g_cfg/0 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: 
+   Indirect call(1062574912 (estimated locally),0.99 per call) num speculative call targets: 0
+Ext_Flash_Configure/6 (Ext_Flash_Configure)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: g_cfg/0 (write) g_is_configured/1 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn
+  Called by: 
+  Calls: 
+write_reg/5 (write_reg)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: g_cfg/0 (read) 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741822 (estimated locally) body local
+  Called by: Ext_Flash_Write_SR/16 (1073741824 (estimated locally),1.00 per call) 
+  Calls: write_enable/3 (1046569759 (estimated locally),0.97 per call) 
+   Indirect call(690736038 (estimated locally),0.64 per call) num speculative call targets: 0
+read_reg/4 (read_reg)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: g_cfg/0 (read) g_cfg/0 (read) 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741822 (estimated locally) body local
+  Called by: Ext_Flash_Read_SR/15 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+   Indirect call(705480585 (estimated locally),0.66 per call) num speculative call targets: 0
+   Indirect call(1068909982 (estimated locally),1.00 per call) num speculative call targets: 0
+write_enable/3 (write_enable)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: g_cfg/0 (read) 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local
+  Called by: Ext_Flash_Quad/10 (77953656 (estimated locally),0.66 per call) write_reg/5 (1046569759 (estimated locally),0.97 per call) Ext_Flash_Erase/14 (175864643 (estimated locally),0.98 per call) Ext_Flash_Bulk_Erase/13 (175864644 (estimated locally),0.98 per call) Ext_Flash_Program_Page/12 (1073741824 (estimated locally),11.56 per call) 
+  Calls: Ext_Flash_Read_SR/15 (524845000 (estimated locally),0.49 per call) 
+   Indirect call(1073741824 (estimated locally),1.00 per call) num speculative call targets: 0
+flash_busy/2 (flash_busy)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local
+  Called by: Ext_Flash_Quad/10 (302244717 (estimated locally),2.56 per call) Ext_Flash_Quad/10 (457946544 (estimated locally),3.88 per call) Ext_Flash_Quad/10 (1073741824 (estimated locally),9.09 per call) Ext_Flash_Erase/14 (1073741824 (estimated locally),5.98 per call) Ext_Flash_Erase/14 (179618674 (estimated locally),1.00 per call) Ext_Flash_Bulk_Erase/13 (1073741824 (estimated locally),5.98 per call) Ext_Flash_Bulk_Erase/13 (179618675 (estimated locally),1.00 per call) Ext_Flash_Program_Page/12 (519587257 (estimated locally),5.60 per call) Ext_Flash_Program_Page/12 (89561828 (estimated locally),0.96 per call) Ext_Flash_Read/11 (1073741822 (estimated locally),1.00 per call) Ext_Flash_Reset/8 (1073741823 (estimated locally),6.76 per call) 
+  Calls: Ext_Flash_Read_SR/15 (1073741824 (estimated locally),1.00 per call) 
+g_is_configured/1 (g_is_configured)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: Ext_Flash_Configure/6 (write) Ext_Flash_Init/7 (read) 
+  Availability: available
+  Varpool flags: initialized
+g_cfg/0 (g_cfg)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: Ext_Flash_Erase/14 (read) read_reg/4 (read) read_reg/4 (read) Ext_Flash_Init/7 (read) Ext_Flash_Read/11 (read) Ext_Flash_Configure/6 (write) Ext_Flash_Reset/8 (read) Ext_Flash_Program_Page/12 (read) Ext_Flash_Bulk_Erase/13 (read) Ext_Flash_ID/9 (read) Ext_Flash_ID/9 (read) Ext_Flash_Read/11 (read) Ext_Flash_Reset/8 (read) Ext_Flash_Read/11 (read) write_enable/3 (read) Ext_Flash_Read/11 (read) Ext_Flash_Program_Page/12 (read) Ext_Flash_Program_Page/12 (read) write_reg/5 (read) 
+  Availability: available
+  Varpool flags:
+Trivially needed variables: g_is_configured/1 g_cfg/0
+Removing variables:
+
+Final Symbol table:
+
+Ext_Flash_GetAvailableFlash/18 (Ext_Flash_GetAvailableFlash)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.Ext_Flash_GetAvailableFlash (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn
+  Called by: 
+  Calls: 
+Ext_Flash_Block_WP/17 (Ext_Flash_Block_WP)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.Ext_Flash_Block_WP (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn
+  Called by: 
+  Calls: 
+Ext_Flash_Write_SR/16 (Ext_Flash_Write_SR)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.Ext_Flash_Write_SR (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+Ext_Flash_Read_SR/15 (Ext_Flash_Read_SR)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.Ext_Flash_Read_SR (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+Ext_Flash_Erase/14 (Ext_Flash_Erase)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.Ext_Flash_Erase (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:179618674 (estimated locally)
+  Called by: 
+  Calls: 
+Ext_Flash_Bulk_Erase/13 (Ext_Flash_Bulk_Erase)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.Ext_Flash_Bulk_Erase (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:179618675 (estimated locally)
+  Called by: 
+  Calls: 
+Ext_Flash_Program_Page/12 (Ext_Flash_Program_Page)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.Ext_Flash_Program_Page (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:92852788 (estimated locally)
+  Called by: 
+  Calls: 
+Ext_Flash_Read/11 (Ext_Flash_Read)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.Ext_Flash_Read (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741822 (estimated locally)
+  Called by: 
+  Calls: 
+Ext_Flash_Quad/10 (Ext_Flash_Quad)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.Ext_Flash_Quad (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:118111600 (estimated locally)
+  Called by: 
+  Calls: 
+Ext_Flash_ID/9 (Ext_Flash_ID)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.Ext_Flash_ID (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741822 (estimated locally)
+  Called by: 
+  Calls: 
+Ext_Flash_Reset/8 (Ext_Flash_Reset)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.Ext_Flash_Reset (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:158867444 (estimated locally)
+  Called by: 
+  Calls: 
+Ext_Flash_Init/7 (Ext_Flash_Init)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.Ext_Flash_Init (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+Ext_Flash_Configure/6 (Ext_Flash_Configure)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.Ext_Flash_Configure (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn
+  Called by: 
+  Calls: 
+write_reg/5 (write_reg)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.write_reg (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741822 (estimated locally) local
+  Called by: 
+  Calls: 
+read_reg/4 (read_reg)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.read_reg (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741822 (estimated locally) local
+  Called by: 
+  Calls: 
+write_enable/3 (write_enable)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.write_enable (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) local
+  Called by: 
+  Calls: 
+flash_busy/2 (flash_busy)
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.flash_busy (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) local
+  Called by: 
+  Calls: 
+g_is_configured/1 (g_is_configured)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.bss.g_is_configured (implicit_section)
+  Aux: @0000000000000001
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+g_cfg/0 (g_cfg)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.bss.g_cfg (implicit_section)
+  Aux: @000001cbb2c7e480
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:

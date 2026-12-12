@@ -1,0 +1,1195 @@
+Trivially needed symbols: log_cache_release/42 log_cache_put/41 log_cache_get/40 log_cache_init/39
+
+
+Initial Symbol table:
+
+log_cache_release/42 (log_cache_release) @0000000006db5578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0000000001d89da0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: sys_slist_prepend/26 
+log_cache_put/41 (log_cache_put) @0000000006db5460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0000000006db5578
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: sys_slist_prepend/26 
+log_cache_get/40 (log_cache_get) @0000000006db5348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0000000006db5460
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: sys_slist_remove/33 sys_slist_get/32 sys_slist_prepend/26 sys_slist_remove/33 sys_slist_peek_next/25 sys_slist_peek_next/25 sys_slist_peek_tail/22 sys_slist_peek_head/21 sys_slist_peek_head/21 
+   Indirect callnum speculative call targets: 0
+log_cache_init/39 (log_cache_init) @0000000006db5000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0000000006db5348
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: sys_slist_append/27 sys_slist_init/16 sys_slist_init/16 
+log_cache_get_miss/38 (log_cache_get_miss) @0000000006d92e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+log_cache_get_hit/37 (log_cache_get_hit) @0000000006d92d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_find_and_remove/36 (sys_slist_find_and_remove) @0000000006d92c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_len/35 (sys_slist_len) @0000000006d92af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_find/34 (sys_slist_find) @0000000006d929d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_remove/33 (sys_slist_remove) @0000000006d928c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000006db5460
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_get/40 log_cache_get/40 
+  Calls: z_snode_next_set/18 z_slist_tail_set/20 sys_slist_peek_tail/22 z_snode_next_set/18 z_snode_next_peek/17 z_slist_tail_set/20 sys_slist_peek_head/21 sys_slist_peek_tail/22 z_slist_head_set/19 z_snode_next_peek/17 
+sys_slist_get/32 (sys_slist_get) @0000000006d927a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000006d928c0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_get/40 
+  Calls: sys_slist_get_not_empty/31 sys_slist_is_empty/23 
+sys_slist_get_not_empty/31 (sys_slist_get_not_empty) @0000000006d92690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000006d928c0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_get/32 
+  Calls: z_slist_tail_set/20 sys_slist_peek_head/21 sys_slist_peek_tail/22 z_slist_head_set/19 z_snode_next_peek/17 sys_slist_peek_head/21 
+sys_slist_insert/30 (sys_slist_insert) @0000000006d92578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_merge_slist/29 (sys_slist_merge_slist) @0000000006d92460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_append_list/28 (sys_slist_append_list) @0000000006d92348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_append/27 (sys_slist_append) @0000000006d92230
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000006db5348
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_init/39 
+  Calls: z_slist_tail_set/20 z_snode_next_set/18 sys_slist_peek_tail/22 z_slist_head_set/19 z_slist_tail_set/20 sys_slist_peek_tail/22 z_snode_next_set/18 
+sys_slist_prepend/26 (sys_slist_prepend) @0000000006d92118
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000006d927a8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_release/42 log_cache_put/41 log_cache_get/40 
+  Calls: z_slist_tail_set/20 sys_slist_peek_head/21 sys_slist_peek_tail/22 z_slist_head_set/19 z_snode_next_set/18 sys_slist_peek_head/21 
+sys_slist_peek_next/25 (sys_slist_peek_next) @0000000006d92000
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000006d92118
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_get/40 log_cache_get/40 
+  Calls: sys_slist_peek_next_no_check/24 
+sys_slist_peek_next_no_check/24 (sys_slist_peek_next_no_check) @0000000006d8ce38
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000006d92118
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_peek_next/25 
+  Calls: z_snode_next_peek/17 
+sys_slist_is_empty/23 (sys_slist_is_empty) @0000000006d8cc08
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000006d92690
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_get/32 
+  Calls: sys_slist_peek_head/21 
+sys_slist_peek_tail/22 (sys_slist_peek_tail) @0000000006d8c9d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000006d8c578
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_prepend/26 log_cache_get/40 sys_slist_append/27 sys_slist_append/27 
+  Calls: 
+sys_slist_peek_head/21 (sys_slist_peek_head) @0000000006d8c8c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000006d92000
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_get_not_empty/31 sys_slist_is_empty/23 sys_slist_prepend/26 sys_slist_prepend/26 log_cache_get/40 log_cache_get/40 
+  Calls: 
+z_slist_tail_set/20 (z_slist_tail_set) @0000000006d8c7a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000006db5348
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_prepend/26 sys_slist_append/27 sys_slist_append/27 
+  Calls: 
+z_slist_head_set/19 (z_slist_head_set) @0000000006d8c690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000006d8c9d8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_prepend/26 sys_slist_append/27 
+  Calls: 
+z_snode_next_set/18 (z_snode_next_set) @0000000006d8c578
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000006d8c7a8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_remove/33 sys_slist_prepend/26 sys_slist_append/27 sys_slist_append/27 
+  Calls: 
+z_snode_next_peek/17 (z_snode_next_peek) @0000000006d8c460
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000006d92118
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_peek_next_no_check/24 
+  Calls: 
+sys_slist_init/16 (sys_slist_init) @0000000006d8c348
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000006d92230
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_init/39 log_cache_init/39 
+  Calls: 
+sys_count_bits/15 (sys_count_bits) @0000000006d4a9d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+util_eq/14 (util_eq) @0000000006d4a8c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+util_memeq/13 (util_memeq) @0000000006d4a7a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+mem_xor_128/12 (mem_xor_128) @0000000006d4a690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+mem_xor_32/11 (mem_xor_32) @0000000006d4a578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+mem_xor_n/10 (mem_xor_n) @0000000006d4a460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sign_extend_64/9 (sign_extend_64) @0000000006d4a348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sign_extend/8 (sign_extend) @0000000006d4a230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+bin2bcd/7 (bin2bcd) @0000000006d4a118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+bcd2bin/6 (bcd2bin) @0000000006d4a000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+byteswp/5 (byteswp) @000000000672ce38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+bytecpy/4 (bytecpy) @000000000672cd20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+arithmetic_shift_right/3 (arithmetic_shift_right) @000000000672cc08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+is_null_no_warn/2 (is_null_no_warn) @000000000672caf0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+is_power_of_two/1 (is_power_of_two) @000000000672c9d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+errno/0 (errno) @0000000003be8080
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: tls-local-exec
+
+Removing unused symbols: log_cache_get_miss/38 log_cache_get_hit/37 sys_slist_find_and_remove/36 sys_slist_len/35 sys_slist_find/34 sys_slist_insert/30 sys_slist_merge_slist/29 sys_slist_append_list/28 sys_count_bits/15 util_eq/14 util_memeq/13 mem_xor_128/12 mem_xor_32/11 mem_xor_n/10 sign_extend_64/9 sign_extend/8 bin2bcd/7 bcd2bin/6 byteswp/5 bytecpy/4 arithmetic_shift_right/3 is_null_no_warn/2 is_power_of_two/1 errno/0
+
+Reclaimed Symbol table:
+
+log_cache_release/42 (log_cache_release) @0000000006db5578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: sys_slist_prepend/26 
+log_cache_put/41 (log_cache_put) @0000000006db5460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: sys_slist_prepend/26 
+log_cache_get/40 (log_cache_get) @0000000006db5348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: sys_slist_remove/33 sys_slist_get/32 sys_slist_prepend/26 sys_slist_remove/33 sys_slist_peek_next/25 sys_slist_peek_next/25 sys_slist_peek_tail/22 sys_slist_peek_head/21 sys_slist_peek_head/21 
+   Indirect callnum speculative call targets: 0
+log_cache_init/39 (log_cache_init) @0000000006db5000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: sys_slist_append/27 sys_slist_init/16 sys_slist_init/16 
+sys_slist_remove/33 (sys_slist_remove) @0000000006d928c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_get/40 log_cache_get/40 
+  Calls: z_snode_next_set/18 z_slist_tail_set/20 sys_slist_peek_tail/22 z_snode_next_set/18 z_snode_next_peek/17 z_slist_tail_set/20 sys_slist_peek_head/21 sys_slist_peek_tail/22 z_slist_head_set/19 z_snode_next_peek/17 
+sys_slist_get/32 (sys_slist_get) @0000000006d927a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_get/40 
+  Calls: sys_slist_get_not_empty/31 sys_slist_is_empty/23 
+sys_slist_get_not_empty/31 (sys_slist_get_not_empty) @0000000006d92690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_get/32 
+  Calls: z_slist_tail_set/20 sys_slist_peek_head/21 sys_slist_peek_tail/22 z_slist_head_set/19 z_snode_next_peek/17 sys_slist_peek_head/21 
+sys_slist_append/27 (sys_slist_append) @0000000006d92230
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_init/39 
+  Calls: z_slist_tail_set/20 z_snode_next_set/18 sys_slist_peek_tail/22 z_slist_head_set/19 z_slist_tail_set/20 sys_slist_peek_tail/22 z_snode_next_set/18 
+sys_slist_prepend/26 (sys_slist_prepend) @0000000006d92118
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_release/42 log_cache_put/41 log_cache_get/40 
+  Calls: z_slist_tail_set/20 sys_slist_peek_head/21 sys_slist_peek_tail/22 z_slist_head_set/19 z_snode_next_set/18 sys_slist_peek_head/21 
+sys_slist_peek_next/25 (sys_slist_peek_next) @0000000006d92000
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_get/40 log_cache_get/40 
+  Calls: sys_slist_peek_next_no_check/24 
+sys_slist_peek_next_no_check/24 (sys_slist_peek_next_no_check) @0000000006d8ce38
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_peek_next/25 
+  Calls: z_snode_next_peek/17 
+sys_slist_is_empty/23 (sys_slist_is_empty) @0000000006d8cc08
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_get/32 
+  Calls: sys_slist_peek_head/21 
+sys_slist_peek_tail/22 (sys_slist_peek_tail) @0000000006d8c9d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_prepend/26 log_cache_get/40 sys_slist_append/27 sys_slist_append/27 
+  Calls: 
+sys_slist_peek_head/21 (sys_slist_peek_head) @0000000006d8c8c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_get_not_empty/31 sys_slist_is_empty/23 sys_slist_prepend/26 sys_slist_prepend/26 log_cache_get/40 log_cache_get/40 
+  Calls: 
+z_slist_tail_set/20 (z_slist_tail_set) @0000000006d8c7a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_prepend/26 sys_slist_append/27 sys_slist_append/27 
+  Calls: 
+z_slist_head_set/19 (z_slist_head_set) @0000000006d8c690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_prepend/26 sys_slist_append/27 
+  Calls: 
+z_snode_next_set/18 (z_snode_next_set) @0000000006d8c578
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_remove/33 sys_slist_prepend/26 sys_slist_append/27 sys_slist_append/27 
+  Calls: 
+z_snode_next_peek/17 (z_snode_next_peek) @0000000006d8c460
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_peek_next_no_check/24 
+  Calls: 
+sys_slist_init/16 (sys_slist_init) @0000000006d8c348
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_init/39 log_cache_init/39 
+  Calls: 
+
+
+Initial Symbol table:
+
+log_cache_release/42 (log_cache_release) @0000000006db5578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: sys_slist_prepend/26 
+log_cache_put/41 (log_cache_put) @0000000006db5460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: sys_slist_prepend/26 
+log_cache_get/40 (log_cache_get) @0000000006db5348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: sys_slist_remove/33 sys_slist_get/32 sys_slist_prepend/26 sys_slist_remove/33 sys_slist_peek_next/25 sys_slist_peek_next/25 sys_slist_peek_tail/22 sys_slist_peek_head/21 sys_slist_peek_head/21 
+   Indirect callnum speculative call targets: 0
+log_cache_init/39 (log_cache_init) @0000000006db5000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: sys_slist_append/27 sys_slist_init/16 sys_slist_init/16 
+sys_slist_remove/33 (sys_slist_remove) @0000000006d928c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_get/40 log_cache_get/40 
+  Calls: z_snode_next_set/18 z_slist_tail_set/20 sys_slist_peek_tail/22 z_snode_next_set/18 z_snode_next_peek/17 z_slist_tail_set/20 sys_slist_peek_head/21 sys_slist_peek_tail/22 z_slist_head_set/19 z_snode_next_peek/17 
+sys_slist_get/32 (sys_slist_get) @0000000006d927a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_get/40 
+  Calls: sys_slist_get_not_empty/31 sys_slist_is_empty/23 
+sys_slist_get_not_empty/31 (sys_slist_get_not_empty) @0000000006d92690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_get/32 
+  Calls: z_slist_tail_set/20 sys_slist_peek_head/21 sys_slist_peek_tail/22 z_slist_head_set/19 z_snode_next_peek/17 sys_slist_peek_head/21 
+sys_slist_append/27 (sys_slist_append) @0000000006d92230
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_init/39 
+  Calls: z_slist_tail_set/20 z_snode_next_set/18 sys_slist_peek_tail/22 z_slist_head_set/19 z_slist_tail_set/20 sys_slist_peek_tail/22 z_snode_next_set/18 
+sys_slist_prepend/26 (sys_slist_prepend) @0000000006d92118
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_release/42 log_cache_put/41 log_cache_get/40 
+  Calls: z_slist_tail_set/20 sys_slist_peek_head/21 sys_slist_peek_tail/22 z_slist_head_set/19 z_snode_next_set/18 sys_slist_peek_head/21 
+sys_slist_peek_next/25 (sys_slist_peek_next) @0000000006d92000
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_get/40 log_cache_get/40 
+  Calls: sys_slist_peek_next_no_check/24 
+sys_slist_peek_next_no_check/24 (sys_slist_peek_next_no_check) @0000000006d8ce38
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_peek_next/25 
+  Calls: z_snode_next_peek/17 
+sys_slist_is_empty/23 (sys_slist_is_empty) @0000000006d8cc08
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_get/32 
+  Calls: sys_slist_peek_head/21 
+sys_slist_peek_tail/22 (sys_slist_peek_tail) @0000000006d8c9d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_prepend/26 log_cache_get/40 sys_slist_append/27 sys_slist_append/27 
+  Calls: 
+sys_slist_peek_head/21 (sys_slist_peek_head) @0000000006d8c8c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_get_not_empty/31 sys_slist_is_empty/23 sys_slist_prepend/26 sys_slist_prepend/26 log_cache_get/40 log_cache_get/40 
+  Calls: 
+z_slist_tail_set/20 (z_slist_tail_set) @0000000006d8c7a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_prepend/26 sys_slist_append/27 sys_slist_append/27 
+  Calls: 
+z_slist_head_set/19 (z_slist_head_set) @0000000006d8c690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_prepend/26 sys_slist_append/27 
+  Calls: 
+z_snode_next_set/18 (z_snode_next_set) @0000000006d8c578
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_remove/33 sys_slist_prepend/26 sys_slist_append/27 sys_slist_append/27 
+  Calls: 
+z_snode_next_peek/17 (z_snode_next_peek) @0000000006d8c460
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_peek_next_no_check/24 
+  Calls: 
+sys_slist_init/16 (sys_slist_init) @0000000006d8c348
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_init/39 log_cache_init/39 
+  Calls: 
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+log_cache_release/42 (log_cache_release) @0000000006db5578
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: sys_slist_prepend/26 
+log_cache_put/41 (log_cache_put) @0000000006db5460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: sys_slist_prepend/26 
+log_cache_get/40 (log_cache_get) @0000000006db5348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: sys_slist_remove/33 sys_slist_get/32 sys_slist_prepend/26 sys_slist_remove/33 sys_slist_peek_next/25 sys_slist_peek_next/25 sys_slist_peek_tail/22 sys_slist_peek_head/21 sys_slist_peek_head/21 
+   Indirect callnum speculative call targets: 0
+log_cache_init/39 (log_cache_init) @0000000006db5000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: sys_slist_append/27 sys_slist_init/16 sys_slist_init/16 
+sys_slist_remove/33 (sys_slist_remove) @0000000006d928c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_get/40 log_cache_get/40 
+  Calls: z_snode_next_set/18 z_slist_tail_set/20 sys_slist_peek_tail/22 z_snode_next_set/18 z_snode_next_peek/17 z_slist_tail_set/20 sys_slist_peek_head/21 sys_slist_peek_tail/22 z_slist_head_set/19 z_snode_next_peek/17 
+sys_slist_get/32 (sys_slist_get) @0000000006d927a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_get/40 
+  Calls: sys_slist_get_not_empty/31 sys_slist_is_empty/23 
+sys_slist_get_not_empty/31 (sys_slist_get_not_empty) @0000000006d92690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_get/32 
+  Calls: z_slist_tail_set/20 sys_slist_peek_head/21 sys_slist_peek_tail/22 z_slist_head_set/19 z_snode_next_peek/17 sys_slist_peek_head/21 
+sys_slist_append/27 (sys_slist_append) @0000000006d92230
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_init/39 
+  Calls: z_slist_tail_set/20 z_snode_next_set/18 sys_slist_peek_tail/22 z_slist_head_set/19 z_slist_tail_set/20 sys_slist_peek_tail/22 z_snode_next_set/18 
+sys_slist_prepend/26 (sys_slist_prepend) @0000000006d92118
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_release/42 log_cache_put/41 log_cache_get/40 
+  Calls: z_slist_tail_set/20 sys_slist_peek_head/21 sys_slist_peek_tail/22 z_slist_head_set/19 z_snode_next_set/18 sys_slist_peek_head/21 
+sys_slist_peek_next/25 (sys_slist_peek_next) @0000000006d92000
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_get/40 log_cache_get/40 
+  Calls: sys_slist_peek_next_no_check/24 
+sys_slist_peek_next_no_check/24 (sys_slist_peek_next_no_check) @0000000006d8ce38
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_peek_next/25 
+  Calls: z_snode_next_peek/17 
+sys_slist_is_empty/23 (sys_slist_is_empty) @0000000006d8cc08
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_get/32 
+  Calls: sys_slist_peek_head/21 
+sys_slist_peek_tail/22 (sys_slist_peek_tail) @0000000006d8c9d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_prepend/26 log_cache_get/40 sys_slist_append/27 sys_slist_append/27 
+  Calls: 
+sys_slist_peek_head/21 (sys_slist_peek_head) @0000000006d8c8c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_get_not_empty/31 sys_slist_is_empty/23 sys_slist_prepend/26 sys_slist_prepend/26 log_cache_get/40 log_cache_get/40 
+  Calls: 
+z_slist_tail_set/20 (z_slist_tail_set) @0000000006d8c7a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_prepend/26 sys_slist_append/27 sys_slist_append/27 
+  Calls: 
+z_slist_head_set/19 (z_slist_head_set) @0000000006d8c690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_prepend/26 sys_slist_append/27 
+  Calls: 
+z_snode_next_set/18 (z_snode_next_set) @0000000006d8c578
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_remove/33 sys_slist_prepend/26 sys_slist_append/27 sys_slist_append/27 
+  Calls: 
+z_snode_next_peek/17 (z_snode_next_peek) @0000000006d8c460
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: sys_slist_remove/33 sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_peek_next_no_check/24 
+  Calls: 
+sys_slist_init/16 (sys_slist_init) @0000000006d8c348
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: log_cache_init/39 log_cache_init/39 
+  Calls: 
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+log_cache_release/42 (log_cache_release) @0000000006db5578
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: sys_slist_prepend/26 
+log_cache_put/41 (log_cache_put) @0000000006db5460
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: sys_slist_prepend/26 
+log_cache_get/40 (log_cache_get) @0000000006db5348
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: sys_slist_remove/33 sys_slist_get/32 sys_slist_prepend/26 sys_slist_remove/33 sys_slist_peek_next/25 sys_slist_peek_next/25 sys_slist_peek_tail/22 sys_slist_peek_head/21 sys_slist_peek_head/21 
+   Indirect callnum speculative call targets: 0
+log_cache_init/39 (log_cache_init) @0000000006db5000
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: sys_slist_append/27 sys_slist_init/16 sys_slist_init/16 
+sys_slist_remove/33 (sys_slist_remove) @0000000006d928c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: log_cache_get/40 log_cache_get/40 
+  Calls: z_snode_next_set/18 z_slist_tail_set/20 sys_slist_peek_tail/22 z_snode_next_set/18 z_snode_next_peek/17 z_slist_tail_set/20 sys_slist_peek_head/21 sys_slist_peek_tail/22 z_slist_head_set/19 z_snode_next_peek/17 
+sys_slist_get/32 (sys_slist_get) @0000000006d927a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: log_cache_get/40 
+  Calls: sys_slist_get_not_empty/31 sys_slist_is_empty/23 
+sys_slist_get_not_empty/31 (sys_slist_get_not_empty) @0000000006d92690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: sys_slist_get/32 
+  Calls: z_slist_tail_set/20 sys_slist_peek_head/21 sys_slist_peek_tail/22 z_slist_head_set/19 z_snode_next_peek/17 sys_slist_peek_head/21 
+sys_slist_append/27 (sys_slist_append) @0000000006d92230
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: log_cache_init/39 
+  Calls: z_slist_tail_set/20 z_snode_next_set/18 sys_slist_peek_tail/22 z_slist_head_set/19 z_slist_tail_set/20 sys_slist_peek_tail/22 z_snode_next_set/18 
+sys_slist_prepend/26 (sys_slist_prepend) @0000000006d92118
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: log_cache_release/42 log_cache_put/41 log_cache_get/40 
+  Calls: z_slist_tail_set/20 sys_slist_peek_head/21 sys_slist_peek_tail/22 z_slist_head_set/19 z_snode_next_set/18 sys_slist_peek_head/21 
+sys_slist_peek_next/25 (sys_slist_peek_next) @0000000006d92000
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: log_cache_get/40 log_cache_get/40 
+  Calls: sys_slist_peek_next_no_check/24 
+sys_slist_peek_next_no_check/24 (sys_slist_peek_next_no_check) @0000000006d8ce38
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: sys_slist_peek_next/25 
+  Calls: z_snode_next_peek/17 
+sys_slist_is_empty/23 (sys_slist_is_empty) @0000000006d8cc08
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: sys_slist_get/32 
+  Calls: sys_slist_peek_head/21 
+sys_slist_peek_tail/22 (sys_slist_peek_tail) @0000000006d8c9d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: log_cache_get/40 sys_slist_remove/33 sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_append/27 sys_slist_append/27 sys_slist_prepend/26 
+  Calls: 
+sys_slist_peek_head/21 (sys_slist_peek_head) @0000000006d8c8c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: log_cache_get/40 log_cache_get/40 sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_get_not_empty/31 sys_slist_prepend/26 sys_slist_prepend/26 sys_slist_is_empty/23 
+  Calls: 
+z_slist_tail_set/20 (z_slist_tail_set) @0000000006d8c7a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: sys_slist_remove/33 sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_append/27 sys_slist_append/27 sys_slist_prepend/26 
+  Calls: 
+z_slist_head_set/19 (z_slist_head_set) @0000000006d8c690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_append/27 sys_slist_prepend/26 
+  Calls: 
+z_snode_next_set/18 (z_snode_next_set) @0000000006d8c578
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: sys_slist_remove/33 sys_slist_remove/33 sys_slist_append/27 sys_slist_append/27 sys_slist_prepend/26 
+  Calls: 
+z_snode_next_peek/17 (z_snode_next_peek) @0000000006d8c460
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: sys_slist_remove/33 sys_slist_remove/33 sys_slist_get_not_empty/31 sys_slist_peek_next_no_check/24 
+  Calls: 
+sys_slist_init/16 (sys_slist_init) @0000000006d8c348
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: log_cache_init/39 log_cache_init/39 
+  Calls: 
+Trivially needed variables:
+Removing variables:
+
+Final Symbol table:
+
+log_cache_release/42 (log_cache_release) @0000000006db5578
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.log_cache_release (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+log_cache_put/41 (log_cache_put) @0000000006db5460
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.log_cache_put (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+log_cache_get/40 (log_cache_get) @0000000006db5348
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.log_cache_get (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+log_cache_init/39 (log_cache_init) @0000000006db5000
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.log_cache_init (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+sys_slist_remove/33 (sys_slist_remove) @0000000006d928c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.sys_slist_remove (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+sys_slist_get/32 (sys_slist_get) @0000000006d927a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.sys_slist_get (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+sys_slist_get_not_empty/31 (sys_slist_get_not_empty) @0000000006d92690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.sys_slist_get_not_empty (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+sys_slist_append/27 (sys_slist_append) @0000000006d92230
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.sys_slist_append (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+sys_slist_prepend/26 (sys_slist_prepend) @0000000006d92118
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.sys_slist_prepend (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+sys_slist_peek_next/25 (sys_slist_peek_next) @0000000006d92000
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.sys_slist_peek_next (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+sys_slist_peek_next_no_check/24 (sys_slist_peek_next_no_check) @0000000006d8ce38
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.sys_slist_peek_next_no_check (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+sys_slist_is_empty/23 (sys_slist_is_empty) @0000000006d8cc08
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.sys_slist_is_empty (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+sys_slist_peek_tail/22 (sys_slist_peek_tail) @0000000006d8c9d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.sys_slist_peek_tail (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+sys_slist_peek_head/21 (sys_slist_peek_head) @0000000006d8c8c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.sys_slist_peek_head (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+z_slist_tail_set/20 (z_slist_tail_set) @0000000006d8c7a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.z_slist_tail_set (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+z_slist_head_set/19 (z_slist_head_set) @0000000006d8c690
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.z_slist_head_set (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+z_snode_next_set/18 (z_snode_next_set) @0000000006d8c578
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.z_snode_next_set (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+z_snode_next_peek/17 (z_snode_next_peek) @0000000006d8c460
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.z_snode_next_peek (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+sys_slist_init/16 (sys_slist_init) @0000000006d8c348
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.sys_slist_init (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 

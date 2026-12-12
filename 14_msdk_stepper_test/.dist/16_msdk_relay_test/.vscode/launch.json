@@ -1,0 +1,42 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "CFS: Debug with GDB and OpenOCD (ARM Embedded)",
+      "executable": "${config:cfs.programFile}",
+      "cwd": "${config:cfs.debugPath}",
+      "request": "launch",
+      "type": "cortex-debug",
+      "runToEntryPoint": "main",
+      "servertype": "openocd",
+      "serverpath": "${config:cfs.openocd.path}/bin/openocd",
+      "linux": {
+        "gdbPath": "${config:cfs.toolchain.armAArch32GCC.path}/bin/arm-none-eabi-gdb"
+      },
+      "windows": {
+        "gdbPath": "${config:cfs.toolchain.armAArch32GCC.path}/bin/arm-none-eabi-gdb.exe"
+      },
+      "osx": {
+        "gdbPath": "${config:cfs.toolchain.armAArch32GCC.path}/bin/arm-none-eabi-gdb"
+      },
+      "svdPath": "${config:cfs.cmsis.svdFile}",
+      "searchDir": [
+        "${config:cfs.openocd.path}/share/openocd/scripts"
+      ],
+      "configFiles": [
+        "${command:cfs.openocd.selectInterface}",
+        "${command:cfs.openocd.selectTarget}"
+      ],
+      "gdbTarget": "localhost:3333",
+      "preLaunchCommands": [
+        "set logging overwrite on",
+        "set logging file debug-arm.log",
+        "set logging on",
+        "tbreak abort",
+        "tbreak _exit",
+        "set remotetimeout 60"
+      ],
+      "preLaunchTask": "CFS: build"
+    }
+  ]
+}

@@ -1,0 +1,2031 @@
+Trivially needed symbols: MXC_Delay/174 MXC_DelayAbort/173 MXC_DelayCheck/172 MXC_DelayAsync/171 MXC_DelayHandler/169 SysTick_Handler/168 overflows/164
+
+
+Initial Symbol table:
+
+SystemCoreClock/175 (SystemCoreClock) @000000000639b080
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_DelayInit/170 (read) 
+  Availability: not-ready
+  Varpool flags:
+MXC_Delay/174 (MXC_Delay) @0000000006392348
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @0000000001d89da0
+  References: overflows/164 (read) overflows/164 (read) overflows/164 (write) overflows/164 (read) endtick/165 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DelayAbort/173 MXC_DelayInit/170 
+MXC_DelayAbort/173 (MXC_DelayAbort) @0000000006392230
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @0000000006392348
+  References: cbFunc/167 (read) cbFunc/167 (read) cbFunc/167 (write) ctrl_save/166 (read) overflows/164 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_Delay/174 MXC_DelayCheck/172 MXC_DelayHandler/169 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+MXC_DelayCheck/172 (MXC_DelayCheck) @0000000006392118
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @0000000006392230
+  References: overflows/164 (read) cbFunc/167 (read) cbFunc/167 (read) cbFunc/167 (write) overflows/164 (read) endtick/165 (read) cbFunc/167 (read) cbFunc/167 (read) cbFunc/167 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DelayAbort/173 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+MXC_DelayAsync/171 (MXC_DelayAsync) @0000000006392000
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @0000000006392118
+  References: cbFunc/167 (write) overflows/164 (read) overflows/164 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DelayInit/170 
+MXC_DelayInit/170 (MXC_DelayInit) @0000000006293e38
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @0000000006392118
+  References: ctrl_save/166 (write) SystemCoreClock/175 (read) overflows/164 (write) overflows/164 (read) overflows/164 (write) endtick/165 (write) endtick/165 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_Delay/174 MXC_DelayAsync/171 
+  Calls: 
+MXC_DelayHandler/169 (MXC_DelayHandler) @0000000006293d20
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @0000000006392000
+  References: overflows/164 (read) overflows/164 (read) overflows/164 (write) cbFunc/167 (read) cbFunc/167 (read) cbFunc/167 (write) 
+  Referring: 
+  Function flags: body
+  Called by: SysTick_Handler/168 
+  Calls: MXC_DelayAbort/173 
+   Indirect callnum speculative call targets: 0
+SysTick_Handler/168 (SysTick_Handler) @0000000006293c08
+  Type: function definition analyzed
+  Visibility: semantic_interposition public weak
+  Aux: @0000000006293d20
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DelayHandler/169 
+cbFunc/167 (cbFunc) @0000000006385d00
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  Aux: @0000000006392000
+  References: 
+  Referring: MXC_DelayHandler/169 (read) MXC_DelayHandler/169 (read) MXC_DelayHandler/169 (write) MXC_DelayAsync/171 (write) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (write) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (write) MXC_DelayAbort/173 (read) MXC_DelayAbort/173 (read) MXC_DelayAbort/173 (write) 
+  Availability: not-ready
+  Varpool flags:
+ctrl_save/166 (ctrl_save) @0000000006385c80
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  Aux: @0000000006392118
+  References: 
+  Referring: MXC_DelayInit/170 (write) MXC_DelayAbort/173 (read) 
+  Availability: not-ready
+  Varpool flags:
+endtick/165 (endtick) @0000000006385c00
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  Aux: @0000000006385c80
+  References: 
+  Referring: MXC_DelayInit/170 (write) MXC_DelayInit/170 (write) MXC_DelayCheck/172 (read) MXC_Delay/174 (read) 
+  Availability: not-ready
+  Varpool flags:
+overflows/164 (overflows) @0000000006385b80
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition
+  Aux: @0000000006293c08
+  References: 
+  Referring: MXC_DelayHandler/169 (read) MXC_DelayHandler/169 (read) MXC_DelayHandler/169 (write) MXC_DelayAsync/171 (read) MXC_DelayAsync/171 (read) MXC_DelayInit/170 (write) MXC_DelayInit/170 (read) MXC_DelayInit/170 (write) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (read) MXC_DelayAbort/173 (write) MXC_Delay/174 (read) MXC_Delay/174 (read) MXC_Delay/174 (write) MXC_Delay/174 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+MXC_SYS_In_Crit_Section/163 (MXC_SYS_In_Crit_Section) @0000000006293af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_Crit_Exit/162 (MXC_SYS_Crit_Exit) @00000000062939d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_Crit_Enter/161 (MXC_SYS_Crit_Enter) @00000000062938c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+_mxc_crit_get_state/160 (_mxc_crit_get_state) @00000000062937a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+_state/159 (_state) @00000000062e5e80
+  Type: variable definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+ITM_CheckChar/158 (ITM_CheckChar) @0000000006293690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_ReceiveChar/157 (ITM_ReceiveChar) @0000000006293578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_SendChar/156 (ITM_SendChar) @0000000006293460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SysTick_Config/155 (SysTick_Config) @0000000006293348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SCB_GetFPUType/154 (SCB_GetFPUType) @0000000006293230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Load/153 (ARM_MPU_Load) @0000000006293118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_OrderedMemcpy/152 (ARM_MPU_OrderedMemcpy) @0000000006293000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegionEx/151 (ARM_MPU_SetRegionEx) @000000000627be38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegion/150 (ARM_MPU_SetRegion) @000000000627bd20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_ClrRegion/149 (ARM_MPU_ClrRegion) @000000000627bc08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Disable/148 (ARM_MPU_Disable) @000000000627baf0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Enable/147 (ARM_MPU_Enable) @000000000627b9d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SystemReset/146 (__NVIC_SystemReset) @000000000627b8c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetVector/145 (__NVIC_GetVector) @000000000627b7a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetVector/144 (__NVIC_SetVector) @000000000627b690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_DecodePriority/143 (NVIC_DecodePriority) @000000000627b578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_EncodePriority/142 (NVIC_EncodePriority) @000000000627b460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriority/141 (__NVIC_GetPriority) @000000000627b348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriority/140 (__NVIC_SetPriority) @000000000627b230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetActive/139 (__NVIC_GetActive) @000000000627b118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_ClearPendingIRQ/138 (__NVIC_ClearPendingIRQ) @000000000627b000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPendingIRQ/137 (__NVIC_SetPendingIRQ) @0000000006204e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPendingIRQ/136 (__NVIC_GetPendingIRQ) @0000000006204d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_DisableIRQ/135 (__NVIC_DisableIRQ) @0000000006204c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetEnableIRQ/134 (__NVIC_GetEnableIRQ) @0000000006204af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_EnableIRQ/133 (__NVIC_EnableIRQ) @00000000062049d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriorityGrouping/132 (__NVIC_GetPriorityGrouping) @00000000062048c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriorityGrouping/131 (__NVIC_SetPriorityGrouping) @00000000062047a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FAULTMASK/130 (__set_FAULTMASK) @0000000006204690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FAULTMASK/129 (__get_FAULTMASK) @0000000006204578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI_MAX/128 (__set_BASEPRI_MAX) @0000000006204460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI/127 (__set_BASEPRI) @0000000006204348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_BASEPRI/126 (__get_BASEPRI) @0000000006204230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PRIMASK/125 (__set_PRIMASK) @0000000006204118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PRIMASK/124 (__get_PRIMASK) @0000000006204000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_MSP/123 (__set_MSP) @00000000061f0e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_MSP/122 (__get_MSP) @00000000061f0d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PSP/121 (__set_PSP) @00000000061f0c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PSP/120 (__get_PSP) @00000000061f0af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_xPSR/119 (__get_xPSR) @00000000061f09d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_APSR/118 (__get_APSR) @00000000061f08c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_IPSR/117 (__get_IPSR) @00000000061f07a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_CONTROL/116 (__set_CONTROL) @00000000061f0690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_CONTROL/115 (__get_CONTROL) @00000000061f0578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMMLA/114 (__SMMLA) @00000000061f0460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTAB16_RORn/113 (__SXTAB16_RORn) @00000000061f0348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTB16_RORn/112 (__SXTB16_RORn) @00000000061f0230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FPSCR/111 (__set_FPSCR) @00000000061f0118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FPSCR/110 (__get_FPSCR) @00000000061f0000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_fault_irq/109 (__disable_fault_irq) @00000000061e7e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__enable_fault_irq/108 (__enable_fault_irq) @00000000061e7d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_irq/107 (__disable_irq) @00000000061e7c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__enable_irq/106 (__enable_irq) @00000000061e7af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRT/105 (__STRT) @00000000061e79d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRHT/104 (__STRHT) @00000000061e78c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRBT/103 (__STRBT) @00000000061e77a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRT/102 (__LDRT) @00000000061e7690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRHT/101 (__LDRHT) @00000000061e7578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRBT/100 (__LDRBT) @00000000061e7460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RRX/99 (__RRX) @00000000061e7348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXW/98 (__STREXW) @00000000061e7230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXW/97 (__LDREXW) @00000000061e7118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXH/96 (__STREXH) @00000000061e7000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXH/95 (__LDREXH) @00000000061d4e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXB/94 (__STREXB) @00000000061d4d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXB/93 (__LDREXB) @00000000061d4c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLREX/92 (__CLREX) @00000000061d4af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLZ/91 (__CLZ) @00000000061d49d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RBIT/90 (__RBIT) @00000000061d48c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ROR/89 (__ROR) @00000000061d47a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REVSH/88 (__REVSH) @00000000061d4690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV16/87 (__REV16) @00000000061d4578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV/86 (__REV) @00000000061d4460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DMB/85 (__DMB) @00000000061d4348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DSB/84 (__DSB) @00000000061d4230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ISB/83 (__ISB) @00000000061d4118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlawt/82 (__smlawt) @00000000061c4e38
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlawb/81 (__smlawb) @00000000061c4d20
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlatt/80 (__smlatt) @00000000061c4c08
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlabt/79 (__smlabt) @00000000061c4af0
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlatb/78 (__smlatb) @00000000061c49d8
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlabb/77 (__smlabb) @00000000061c48c0
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qdbl/76 (__qdbl) @00000000061c47a8
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsub/75 (__qsub) @00000000061c4690
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qadd/74 (__qadd) @00000000061c4578
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ignore_saturation/73 (__ignore_saturation) @00000000061c4460
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smuadx/72 (__smuadx) @00000000061c4348
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smuad/71 (__smuad) @00000000061c4230
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsdx/70 (__smlsdx) @00000000061c4118
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsd/69 (__smlsd) @00000000061c4000
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smladx/68 (__smladx) @00000000061bae38
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlad/67 (__smlad) @00000000061bad20
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usub16/66 (__usub16) @00000000061bac08
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usax/65 (__usax) @00000000061baaf0
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uasx/64 (__uasx) @00000000061ba9d8
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uadd16/63 (__uadd16) @00000000061ba8c0
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ssub16/62 (__ssub16) @00000000061ba7a8
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ssax/61 (__ssax) @00000000061ba690
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sasx/60 (__sasx) @00000000061ba578
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sadd16/59 (__sadd16) @00000000061ba460
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usub8/58 (__usub8) @00000000061ba348
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uadd8/57 (__uadd8) @00000000061ba230
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ssub8/56 (__ssub8) @00000000061ba118
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sadd8/55 (__sadd8) @00000000061ba000
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sel/54 (__sel) @00000000061afe38
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsldx/53 (__smlsldx) @00000000061afd20
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlsld/52 (__smlsld) @00000000061afc08
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlaldx/51 (__smlaldx) @00000000061afaf0
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smlald/50 (__smlald) @00000000061af9d8
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usada8/49 (__usada8) @00000000061af8c0
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__usad8/48 (__usad8) @00000000061af7a8
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smusdx/47 (__smusdx) @00000000061af690
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__smusd/46 (__smusd) @00000000061af578
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqsub16/45 (__uqsub16) @00000000061af460
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqsax/44 (__uqsax) @00000000061af348
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqasx/43 (__uqasx) @00000000061af230
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqadd16/42 (__uqadd16) @00000000061af118
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhsub16/41 (__uhsub16) @00000000061af000
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhsax/40 (__uhsax) @00000000061a5e38
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhasx/39 (__uhasx) @00000000061a5d20
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhadd16/38 (__uhadd16) @00000000061a5c08
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shsub16/37 (__shsub16) @00000000061a5af0
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shsax/36 (__shsax) @00000000061a59d8
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shasx/35 (__shasx) @00000000061a58c0
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shadd16/34 (__shadd16) @00000000061a57a8
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsub16/33 (__qsub16) @00000000061a5690
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsax/32 (__qsax) @00000000061a5578
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qasx/31 (__qasx) @00000000061a5460
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qadd16/30 (__qadd16) @00000000061a5348
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqsub8/29 (__uqsub8) @00000000061a5230
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uqadd8/28 (__uqadd8) @00000000061a5118
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhsub8/27 (__uhsub8) @00000000061a5000
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uhadd8/26 (__uhadd8) @000000000619ce38
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shsub8/25 (__shsub8) @000000000619cd20
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__shadd8/24 (__shadd8) @000000000619cc08
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qsub8/23 (__qsub8) @000000000619caf0
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__qadd8/22 (__qadd8) @000000000619c9d8
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uxtb16/21 (__uxtb16) @000000000619c8c0
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__uxtab16/20 (__uxtab16) @000000000619c7a8
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sxtb16/19 (__sxtb16) @000000000619c690
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sxtab16/18 (__sxtab16) @000000000619c578
+  Type: function definition
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrrc2/17 (__arm_mrrc2) @000000000619c460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcrr2/16 (__arm_mcrr2) @000000000619c348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrrc/15 (__arm_mrrc) @000000000619c230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcrr/14 (__arm_mcrr) @000000000619c118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrc2/13 (__arm_mrc2) @000000000619c000
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcr2/12 (__arm_mcr2) @0000000006087e38
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stc2l/11 (__arm_stc2l) @0000000006087d20
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stc2/10 (__arm_stc2) @0000000006087c08
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldc2l/9 (__arm_ldc2l) @0000000006087af0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldc2/8 (__arm_ldc2) @00000000060879d8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_cdp2/7 (__arm_cdp2) @00000000060878c0
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mrc/6 (__arm_mrc) @00000000060877a8
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_mcr/5 (__arm_mcr) @0000000006087690
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stcl/4 (__arm_stcl) @0000000006087578
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_stc/3 (__arm_stc) @0000000006087460
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldcl/2 (__arm_ldcl) @0000000006087348
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_ldc/1 (__arm_ldc) @0000000006087230
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__arm_cdp/0 (__arm_cdp) @0000000006087118
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+
+Removing unused symbols: MXC_SYS_In_Crit_Section/163 MXC_SYS_Crit_Exit/162 MXC_SYS_Crit_Enter/161 _mxc_crit_get_state/160 _state/159 ITM_CheckChar/158 ITM_ReceiveChar/157 ITM_SendChar/156 SysTick_Config/155 SCB_GetFPUType/154 ARM_MPU_Load/153 ARM_MPU_OrderedMemcpy/152 ARM_MPU_SetRegionEx/151 ARM_MPU_SetRegion/150 ARM_MPU_ClrRegion/149 ARM_MPU_Disable/148 ARM_MPU_Enable/147 __NVIC_SystemReset/146 __NVIC_GetVector/145 __NVIC_SetVector/144 NVIC_DecodePriority/143 NVIC_EncodePriority/142 __NVIC_GetPriority/141 __NVIC_SetPriority/140 __NVIC_GetActive/139 __NVIC_ClearPendingIRQ/138 __NVIC_SetPendingIRQ/137 __NVIC_GetPendingIRQ/136 __NVIC_DisableIRQ/135 __NVIC_GetEnableIRQ/134 __NVIC_EnableIRQ/133 __NVIC_GetPriorityGrouping/132 __NVIC_SetPriorityGrouping/131 __set_FAULTMASK/130 __get_FAULTMASK/129 __set_BASEPRI_MAX/128 __set_BASEPRI/127 __get_BASEPRI/126 __set_PRIMASK/125 __get_PRIMASK/124 __set_MSP/123 __get_MSP/122 __set_PSP/121 __get_PSP/120 __get_xPSR/119 __get_APSR/118 __get_IPSR/117 __set_CONTROL/116 __get_CONTROL/115 __SMMLA/114 __SXTAB16_RORn/113 __SXTB16_RORn/112 __set_FPSCR/111 __get_FPSCR/110 __disable_fault_irq/109 __enable_fault_irq/108 __disable_irq/107 __enable_irq/106 __STRT/105 __STRHT/104 __STRBT/103 __LDRT/102 __LDRHT/101 __LDRBT/100 __RRX/99 __STREXW/98 __LDREXW/97 __STREXH/96 __LDREXH/95 __STREXB/94 __LDREXB/93 __CLREX/92 __CLZ/91 __RBIT/90 __ROR/89 __REVSH/88 __REV16/87 __REV/86 __DMB/85 __DSB/84 __ISB/83 __smlawt/82 __smlawb/81 __smlatt/80 __smlabt/79 __smlatb/78 __smlabb/77 __qdbl/76 __qsub/75 __qadd/74 __ignore_saturation/73 __smuadx/72 __smuad/71 __smlsdx/70 __smlsd/69 __smladx/68 __smlad/67 __usub16/66 __usax/65 __uasx/64 __uadd16/63 __ssub16/62 __ssax/61 __sasx/60 __sadd16/59 __usub8/58 __uadd8/57 __ssub8/56 __sadd8/55 __sel/54 __smlsldx/53 __smlsld/52 __smlaldx/51 __smlald/50 __usada8/49 __usad8/48 __smusdx/47 __smusd/46 __uqsub16/45 __uqsax/44 __uqasx/43 __uqadd16/42 __uhsub16/41 __uhsax/40 __uhasx/39 __uhadd16/38 __shsub16/37 __shsax/36 __shasx/35 __shadd16/34 __qsub16/33 __qsax/32 __qasx/31 __qadd16/30 __uqsub8/29 __uqadd8/28 __uhsub8/27 __uhadd8/26 __shsub8/25 __shadd8/24 __qsub8/23 __qadd8/22 __uxtb16/21 __uxtab16/20 __sxtb16/19 __sxtab16/18 __arm_mrrc2/17 __arm_mcrr2/16 __arm_mrrc/15 __arm_mcrr/14 __arm_mrc2/13 __arm_mcr2/12 __arm_stc2l/11 __arm_stc2/10 __arm_ldc2l/9 __arm_ldc2/8 __arm_cdp2/7 __arm_mrc/6 __arm_mcr/5 __arm_stcl/4 __arm_stc/3 __arm_ldcl/2 __arm_ldc/1 __arm_cdp/0
+
+Reclaimed Symbol table:
+
+SystemCoreClock/175 (SystemCoreClock) @000000000639b080
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_DelayInit/170 (read) 
+  Availability: not-ready
+  Varpool flags:
+MXC_Delay/174 (MXC_Delay) @0000000006392348
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: overflows/164 (read) overflows/164 (read) overflows/164 (write) overflows/164 (read) endtick/165 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DelayAbort/173 MXC_DelayInit/170 
+MXC_DelayAbort/173 (MXC_DelayAbort) @0000000006392230
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: cbFunc/167 (read) cbFunc/167 (read) cbFunc/167 (write) ctrl_save/166 (read) overflows/164 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_Delay/174 MXC_DelayCheck/172 MXC_DelayHandler/169 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+MXC_DelayCheck/172 (MXC_DelayCheck) @0000000006392118
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: overflows/164 (read) cbFunc/167 (read) cbFunc/167 (read) cbFunc/167 (write) overflows/164 (read) endtick/165 (read) cbFunc/167 (read) cbFunc/167 (read) cbFunc/167 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DelayAbort/173 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+MXC_DelayAsync/171 (MXC_DelayAsync) @0000000006392000
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: cbFunc/167 (write) overflows/164 (read) overflows/164 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DelayInit/170 
+MXC_DelayInit/170 (MXC_DelayInit) @0000000006293e38
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: ctrl_save/166 (write) SystemCoreClock/175 (read) overflows/164 (write) overflows/164 (read) overflows/164 (write) endtick/165 (write) endtick/165 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_Delay/174 MXC_DelayAsync/171 
+  Calls: 
+MXC_DelayHandler/169 (MXC_DelayHandler) @0000000006293d20
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: overflows/164 (read) overflows/164 (read) overflows/164 (write) cbFunc/167 (read) cbFunc/167 (read) cbFunc/167 (write) 
+  Referring: 
+  Function flags: body
+  Called by: SysTick_Handler/168 
+  Calls: MXC_DelayAbort/173 
+   Indirect callnum speculative call targets: 0
+SysTick_Handler/168 (SysTick_Handler) @0000000006293c08
+  Type: function definition analyzed
+  Visibility: semantic_interposition public weak
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DelayHandler/169 
+cbFunc/167 (cbFunc) @0000000006385d00
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: MXC_DelayHandler/169 (read) MXC_DelayHandler/169 (read) MXC_DelayHandler/169 (write) MXC_DelayAsync/171 (write) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (write) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (write) MXC_DelayAbort/173 (read) MXC_DelayAbort/173 (read) MXC_DelayAbort/173 (write) 
+  Availability: not-ready
+  Varpool flags:
+ctrl_save/166 (ctrl_save) @0000000006385c80
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: MXC_DelayInit/170 (write) MXC_DelayAbort/173 (read) 
+  Availability: not-ready
+  Varpool flags:
+endtick/165 (endtick) @0000000006385c00
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: MXC_DelayInit/170 (write) MXC_DelayInit/170 (write) MXC_DelayCheck/172 (read) MXC_Delay/174 (read) 
+  Availability: not-ready
+  Varpool flags:
+overflows/164 (overflows) @0000000006385b80
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition
+  References: 
+  Referring: MXC_DelayHandler/169 (read) MXC_DelayHandler/169 (read) MXC_DelayHandler/169 (write) MXC_DelayAsync/171 (read) MXC_DelayAsync/171 (read) MXC_DelayInit/170 (write) MXC_DelayInit/170 (read) MXC_DelayInit/170 (write) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (read) MXC_DelayAbort/173 (write) MXC_Delay/174 (read) MXC_Delay/174 (read) MXC_Delay/174 (write) MXC_Delay/174 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+
+
+Initial Symbol table:
+
+SystemCoreClock/175 (SystemCoreClock) @000000000639b080
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_DelayInit/170 (read) 
+  Availability: not-ready
+  Varpool flags:
+MXC_Delay/174 (MXC_Delay) @0000000006392348
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: overflows/164 (read) overflows/164 (read) overflows/164 (write) overflows/164 (read) endtick/165 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DelayAbort/173 MXC_DelayInit/170 
+MXC_DelayAbort/173 (MXC_DelayAbort) @0000000006392230
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: cbFunc/167 (read) cbFunc/167 (read) cbFunc/167 (write) ctrl_save/166 (read) overflows/164 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_Delay/174 MXC_DelayCheck/172 MXC_DelayHandler/169 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+MXC_DelayCheck/172 (MXC_DelayCheck) @0000000006392118
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: overflows/164 (read) cbFunc/167 (read) cbFunc/167 (read) cbFunc/167 (write) overflows/164 (read) endtick/165 (read) cbFunc/167 (read) cbFunc/167 (read) cbFunc/167 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DelayAbort/173 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+MXC_DelayAsync/171 (MXC_DelayAsync) @0000000006392000
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: cbFunc/167 (write) overflows/164 (read) overflows/164 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DelayInit/170 
+MXC_DelayInit/170 (MXC_DelayInit) @0000000006293e38
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: ctrl_save/166 (write) SystemCoreClock/175 (read) overflows/164 (write) overflows/164 (read) overflows/164 (write) endtick/165 (write) endtick/165 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_Delay/174 MXC_DelayAsync/171 
+  Calls: 
+MXC_DelayHandler/169 (MXC_DelayHandler) @0000000006293d20
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: overflows/164 (read) overflows/164 (read) overflows/164 (write) cbFunc/167 (read) cbFunc/167 (read) cbFunc/167 (write) 
+  Referring: 
+  Function flags: body
+  Called by: SysTick_Handler/168 
+  Calls: MXC_DelayAbort/173 
+   Indirect callnum speculative call targets: 0
+SysTick_Handler/168 (SysTick_Handler) @0000000006293c08
+  Type: function definition analyzed
+  Visibility: semantic_interposition public weak
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DelayHandler/169 
+cbFunc/167 (cbFunc) @0000000006385d00
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: MXC_DelayHandler/169 (read) MXC_DelayHandler/169 (read) MXC_DelayHandler/169 (write) MXC_DelayAsync/171 (write) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (write) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (write) MXC_DelayAbort/173 (read) MXC_DelayAbort/173 (read) MXC_DelayAbort/173 (write) 
+  Availability: not-ready
+  Varpool flags:
+ctrl_save/166 (ctrl_save) @0000000006385c80
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: MXC_DelayInit/170 (write) MXC_DelayAbort/173 (read) 
+  Availability: not-ready
+  Varpool flags:
+endtick/165 (endtick) @0000000006385c00
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: MXC_DelayInit/170 (write) MXC_DelayInit/170 (write) MXC_DelayCheck/172 (read) MXC_Delay/174 (read) 
+  Availability: not-ready
+  Varpool flags:
+overflows/164 (overflows) @0000000006385b80
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition
+  References: 
+  Referring: MXC_DelayHandler/169 (read) MXC_DelayHandler/169 (read) MXC_DelayHandler/169 (write) MXC_DelayAsync/171 (read) MXC_DelayAsync/171 (read) MXC_DelayInit/170 (write) MXC_DelayInit/170 (read) MXC_DelayInit/170 (write) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (read) MXC_DelayAbort/173 (write) MXC_Delay/174 (read) MXC_Delay/174 (read) MXC_Delay/174 (write) MXC_Delay/174 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+SystemCoreClock/175 (SystemCoreClock) @000000000639b080
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_DelayInit/170 (read) 
+  Availability: not-ready
+  Varpool flags:
+MXC_Delay/174 (MXC_Delay) @0000000006392348
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: overflows/164 (read) overflows/164 (read) overflows/164 (write) overflows/164 (read) endtick/165 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DelayAbort/173 MXC_DelayInit/170 
+MXC_DelayAbort/173 (MXC_DelayAbort) @0000000006392230
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: cbFunc/167 (read) cbFunc/167 (read) cbFunc/167 (write) ctrl_save/166 (read) overflows/164 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_Delay/174 MXC_DelayCheck/172 MXC_DelayHandler/169 
+  Calls: 
+   Indirect callnum speculative call targets: 0
+MXC_DelayCheck/172 (MXC_DelayCheck) @0000000006392118
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: overflows/164 (read) cbFunc/167 (read) cbFunc/167 (read) cbFunc/167 (write) overflows/164 (read) endtick/165 (read) cbFunc/167 (read) cbFunc/167 (read) cbFunc/167 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DelayAbort/173 
+   Indirect callnum speculative call targets: 0
+   Indirect callnum speculative call targets: 0
+MXC_DelayAsync/171 (MXC_DelayAsync) @0000000006392000
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: cbFunc/167 (write) overflows/164 (read) overflows/164 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DelayInit/170 
+MXC_DelayInit/170 (MXC_DelayInit) @0000000006293e38
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: ctrl_save/166 (write) SystemCoreClock/175 (read) overflows/164 (write) overflows/164 (read) overflows/164 (write) endtick/165 (write) endtick/165 (write) 
+  Referring: 
+  Function flags: body
+  Called by: MXC_Delay/174 MXC_DelayAsync/171 
+  Calls: 
+MXC_DelayHandler/169 (MXC_DelayHandler) @0000000006293d20
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: overflows/164 (read) overflows/164 (read) overflows/164 (write) cbFunc/167 (read) cbFunc/167 (read) cbFunc/167 (write) 
+  Referring: 
+  Function flags: body
+  Called by: SysTick_Handler/168 
+  Calls: MXC_DelayAbort/173 
+   Indirect callnum speculative call targets: 0
+SysTick_Handler/168 (SysTick_Handler) @0000000006293c08
+  Type: function definition analyzed
+  Visibility: semantic_interposition public weak
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DelayHandler/169 
+cbFunc/167 (cbFunc) @0000000006385d00
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: MXC_DelayHandler/169 (read) MXC_DelayHandler/169 (read) MXC_DelayHandler/169 (write) MXC_DelayAsync/171 (write) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (write) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (write) MXC_DelayAbort/173 (read) MXC_DelayAbort/173 (read) MXC_DelayAbort/173 (write) 
+  Availability: not-ready
+  Varpool flags:
+ctrl_save/166 (ctrl_save) @0000000006385c80
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: MXC_DelayInit/170 (write) MXC_DelayAbort/173 (read) 
+  Availability: not-ready
+  Varpool flags:
+endtick/165 (endtick) @0000000006385c00
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: MXC_DelayInit/170 (write) MXC_DelayInit/170 (write) MXC_DelayCheck/172 (read) MXC_Delay/174 (read) 
+  Availability: not-ready
+  Varpool flags:
+overflows/164 (overflows) @0000000006385b80
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition
+  References: 
+  Referring: MXC_DelayHandler/169 (read) MXC_DelayHandler/169 (read) MXC_DelayHandler/169 (write) MXC_DelayAsync/171 (read) MXC_DelayAsync/171 (read) MXC_DelayInit/170 (write) MXC_DelayInit/170 (read) MXC_DelayInit/170 (write) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (read) MXC_DelayAbort/173 (write) MXC_Delay/174 (read) MXC_Delay/174 (read) MXC_Delay/174 (write) MXC_Delay/174 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+MXC_DelayAbort/182 (MXC_DelayAbort) @0000000006293af0
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  next sharing asm name: 181
+  References: cbFunc/167 (read) cbFunc/167 (write) ctrl_save/166 (read) overflows/164 (write) 
+  Referring: 
+  Function MXC_DelayAbort/182 is inline copy in MXC_DelayHandler/169
+  Clone of MXC_DelayAbort/173
+  Availability: local
+  Function flags: count:136902084 (estimated locally) body local
+  Called by: MXC_DelayHandler.part.0/176 (inlined) (136902084 (estimated locally),0.13 per call) 
+  Calls: 
+   Indirect call(95831459 (estimated locally),0.09 per call) num speculative call targets: 0
+MXC_DelayAbort/181 (MXC_DelayAbort) @0000000006392d20
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  next sharing asm name: 180
+  previous sharing asm name: 182
+  References: cbFunc/167 (read) cbFunc/167 (write) ctrl_save/166 (read) overflows/164 (write) 
+  Referring: 
+  Function MXC_DelayAbort/181 is inline copy in SysTick_Handler/168
+  Clone of MXC_DelayAbort/173
+  Availability: local
+  Function flags: count:136902084 (estimated locally) body local
+  Called by: MXC_DelayHandler.part.0/178 (inlined) (136902084 (estimated locally),0.13 per call) 
+  Calls: 
+   Indirect call(95831459 (estimated locally),0.09 per call) num speculative call targets: 0
+MXC_DelayAbort/180 (MXC_DelayAbort) @0000000006392af0
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  next sharing asm name: 179
+  previous sharing asm name: 181
+  References: cbFunc/167 (read) cbFunc/167 (write) ctrl_save/166 (read) overflows/164 (write) 
+  Referring: 
+  Function MXC_DelayAbort/180 is inline copy in MXC_Delay/174
+  Clone of MXC_DelayAbort/173
+  Availability: local
+  Function flags: count:59055800 (estimated locally) body local
+  Called by: MXC_Delay/174 (inlined) (59055800 (estimated locally),0.48 per call) 
+  Calls: 
+   Indirect call(41339060 (estimated locally),0.34 per call) num speculative call targets: 0
+MXC_DelayAbort/179 (MXC_DelayAbort) @00000000063928c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  next sharing asm name: 173
+  previous sharing asm name: 180
+  References: cbFunc/167 (read) cbFunc/167 (write) ctrl_save/166 (read) overflows/164 (write) 
+  Referring: 
+  Function MXC_DelayAbort/179 is inline copy in MXC_DelayCheck/172
+  Clone of MXC_DelayAbort/173
+  Availability: local
+  Function flags: count:717237636 (estimated locally) body local
+  Called by: MXC_DelayCheck/172 (inlined) (717237636 (estimated locally),0.67 per call) 
+  Calls: 
+   Indirect call(502066348 (estimated locally),0.47 per call) num speculative call targets: 0
+MXC_DelayHandler.part.0/178 (MXC_DelayHandler.part.0) @0000000006392690
+  Type: function definition analyzed
+  Visibility: semantic_interposition artificial
+  next sharing asm name: 176
+  References: cbFunc/167 (read) cbFunc/167 (write) 
+  Referring: 
+  Function MXC_DelayHandler.part.0/178 is inline copy in SysTick_Handler/168
+  Clone of MXC_DelayHandler.part.0/176
+  Availability: local
+  Function flags: count:136902084 (estimated locally) body local split_part
+  Called by: MXC_DelayHandler/177 (inlined) (136902084 (estimated locally),0.13 per call) 
+  Calls: MXC_DelayAbort/181 (inlined) (136902084 (estimated locally),0.13 per call) 
+   Indirect call(95831459 (estimated locally),0.09 per call) num speculative call targets: 0
+MXC_DelayHandler/177 (MXC_DelayHandler) @0000000006392578
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  next sharing asm name: 169
+  References: overflows/164 (read) overflows/164 (read) overflows/164 (write) 
+  Referring: 
+  Function MXC_DelayHandler/177 is inline copy in SysTick_Handler/168
+  Clone of MXC_DelayHandler/169
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local
+  Called by: SysTick_Handler/168 (inlined) (1073741824 (estimated locally),1.00 per call) 
+  Calls: MXC_DelayHandler.part.0/178 (inlined) (136902084 (estimated locally),0.13 per call) 
+MXC_DelayHandler.part.0/176 (MXC_DelayHandler.part.0) @0000000006392460
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly artificial
+  previous sharing asm name: 178
+  References: cbFunc/167 (read) cbFunc/167 (write) 
+  Referring: 
+  Function MXC_DelayHandler.part.0/176 is inline copy in MXC_DelayHandler/169
+  Availability: local
+  Function flags: count:136902084 (estimated locally) body local split_part
+  Called by: MXC_DelayHandler/169 (inlined) (136902084 (estimated locally),0.13 per call) 
+  Calls: MXC_DelayAbort/182 (inlined) (136902084 (estimated locally),0.13 per call) 
+   Indirect call(95831459 (estimated locally),0.09 per call) num speculative call targets: 0
+SystemCoreClock/175 (SystemCoreClock) @000000000639b080
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: MXC_DelayInit/170 (read) 
+  Availability: not_available
+  Varpool flags:
+MXC_Delay/174 (MXC_Delay) @0000000006392348
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: overflows/164 (read) overflows/164 (read) overflows/164 (write) overflows/164 (read) endtick/165 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:122645335 (estimated locally) body
+  Called by: 
+  Calls: MXC_DelayAbort/180 (inlined) (59055800 (estimated locally),0.48 per call) MXC_DelayInit/170 (59055799 (estimated locally),0.48 per call) 
+MXC_DelayAbort/173 (MXC_DelayAbort) @0000000006392230
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  previous sharing asm name: 179
+  References: cbFunc/167 (read) cbFunc/167 (write) ctrl_save/166 (read) overflows/164 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: 
+   Indirect call(751619281 (estimated locally),0.70 per call) num speculative call targets: 0
+MXC_DelayCheck/172 (MXC_DelayCheck) @0000000006392118
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: overflows/164 (read) cbFunc/167 (read) cbFunc/167 (write) overflows/164 (read) endtick/165 (read) cbFunc/167 (read) cbFunc/167 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741823 (estimated locally) body
+  Called by: 
+  Calls: MXC_DelayAbort/179 (inlined) (717237636 (estimated locally),0.67 per call) 
+   Indirect call(502066347 (estimated locally),0.47 per call) num speculative call targets: 0
+   Indirect call(198126842 (estimated locally),0.18 per call) num speculative call targets: 0
+MXC_DelayAsync/171 (MXC_DelayAsync) @0000000006392000
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: cbFunc/167 (write) overflows/164 (read) overflows/164 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn
+  Called by: 
+  Calls: MXC_DelayInit/170 (517024810 (estimated locally),0.48 per call) 
+MXC_DelayInit/170 (MXC_DelayInit) @0000000006293e38
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: ctrl_save/166 (write) SystemCoreClock/175 (read) overflows/164 (write) overflows/164 (read) overflows/164 (write) endtick/165 (write) endtick/165 (write) 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local nonfreeing_fn
+  Called by: MXC_Delay/174 (59055799 (estimated locally),0.48 per call) MXC_DelayAsync/171 (517024810 (estimated locally),0.48 per call) 
+  Calls: 
+MXC_DelayHandler/169 (MXC_DelayHandler) @0000000006293d20
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  previous sharing asm name: 177
+  References: overflows/164 (read) overflows/164 (read) overflows/164 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_DelayHandler.part.0/176 (inlined) (136902084 (estimated locally),0.13 per call) 
+SysTick_Handler/168 (SysTick_Handler) @0000000006293c08
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public weak
+  References: 
+  Referring: 
+  Availability: overwritable
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_DelayHandler/177 (inlined) (1073741824 (estimated locally),1.00 per call) 
+cbFunc/167 (cbFunc) @0000000006385d00
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: MXC_DelayAbort/173 (write) MXC_DelayHandler.part.0/176 (read) MXC_DelayAsync/171 (write) MXC_DelayHandler.part.0/176 (write) MXC_DelayAbort/173 (read) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (write) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (write) MXC_DelayHandler.part.0/178 (read) MXC_DelayHandler.part.0/178 (write) MXC_DelayAbort/179 (read) MXC_DelayAbort/179 (write) MXC_DelayAbort/180 (read) MXC_DelayAbort/180 (write) MXC_DelayAbort/181 (read) MXC_DelayAbort/181 (write) MXC_DelayAbort/182 (read) MXC_DelayAbort/182 (write) 
+  Availability: available
+  Varpool flags:
+ctrl_save/166 (ctrl_save) @0000000006385c80
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: MXC_DelayInit/170 (write) MXC_DelayAbort/173 (read) MXC_DelayAbort/179 (read) MXC_DelayAbort/180 (read) MXC_DelayAbort/181 (read) MXC_DelayAbort/182 (read) 
+  Availability: available
+  Varpool flags:
+endtick/165 (endtick) @0000000006385c00
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: MXC_DelayCheck/172 (read) MXC_DelayInit/170 (write) MXC_DelayInit/170 (write) MXC_Delay/174 (read) 
+  Availability: available
+  Varpool flags:
+overflows/164 (overflows) @0000000006385b80
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: MXC_DelayHandler/169 (read) MXC_DelayInit/170 (read) MXC_DelayAsync/171 (read) MXC_DelayCheck/172 (read) MXC_DelayCheck/172 (read) MXC_DelayInit/170 (write) MXC_DelayHandler/169 (read) MXC_DelayHandler/169 (write) MXC_DelayAsync/171 (read) MXC_DelayAbort/173 (write) MXC_DelayInit/170 (write) MXC_Delay/174 (read) MXC_Delay/174 (read) MXC_Delay/174 (write) MXC_Delay/174 (read) MXC_DelayHandler/177 (read) MXC_DelayHandler/177 (read) MXC_DelayHandler/177 (write) MXC_DelayAbort/179 (write) MXC_DelayAbort/180 (write) MXC_DelayAbort/181 (write) MXC_DelayAbort/182 (write) 
+  Availability: available
+  Varpool flags: initialized
+Trivially needed variables: cbFunc/167 ctrl_save/166 endtick/165 overflows/164
+Removing variables:
+
+Final Symbol table:
+
+SystemCoreClock/175 (SystemCoreClock) @000000000639b080
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Varpool flags:
+MXC_Delay/174 (MXC_Delay) @0000000006392348
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_Delay (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:122645335 (estimated locally)
+  Called by: 
+  Calls: 
+MXC_DelayAbort/173 (MXC_DelayAbort) @0000000006392230
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_DelayAbort (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+MXC_DelayCheck/172 (MXC_DelayCheck) @0000000006392118
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_DelayCheck (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741823 (estimated locally)
+  Called by: 
+  Calls: 
+MXC_DelayAsync/171 (MXC_DelayAsync) @0000000006392000
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_DelayAsync (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn
+  Called by: 
+  Calls: 
+MXC_DelayInit/170 (MXC_DelayInit) @0000000006293e38
+  Type: function definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.text.MXC_DelayInit (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) local nonfreeing_fn
+  Called by: 
+  Calls: 
+MXC_DelayHandler/169 (MXC_DelayHandler) @0000000006293d20
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.MXC_DelayHandler (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+SysTick_Handler/168 (SysTick_Handler) @0000000006293c08
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.SysTick_Handler (implicit_section)
+  References: 
+  Referring: 
+  Availability: overwritable
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+cbFunc/167 (cbFunc) @0000000006385d00
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.bss.cbFunc (implicit_section)
+  Aux: @0000000000000001
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:
+ctrl_save/166 (ctrl_save) @0000000006385c80
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.bss.ctrl_save (implicit_section)
+  Aux: @0000000006385d00
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:
+endtick/165 (endtick) @0000000006385c00
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.bss.endtick (implicit_section)
+  Aux: @0000000006385c80
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:
+overflows/164 (overflows) @0000000006385b80
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition prevailing_def_ironly asm_written section:.data.overflows (implicit_section)
+  Aux: @0000000006385c00
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized

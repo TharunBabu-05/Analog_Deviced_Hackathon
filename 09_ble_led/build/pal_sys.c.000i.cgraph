@@ -1,0 +1,3008 @@
+Trivially needed symbols: PalSysIsBusy/169 PalSysSetIdle/168 PalSysSetBusy/167 PalSysSleep/166 PalSysGetStackUsage/165 PalSysGetAssertCount/164 PalSysSetTrap/163 PalSysAssertTrap/162 PalSysInit/161 DMA15_IRQHandler/160 DMA14_IRQHandler/159 DMA13_IRQHandler/158 DMA12_IRQHandler/157 DMA11_IRQHandler/156 DMA10_IRQHandler/155 DMA9_IRQHandler/154 DMA8_IRQHandler/153 DMA7_IRQHandler/152 DMA6_IRQHandler/151 DMA5_IRQHandler/150 DMA4_IRQHandler/149 DMA3_IRQHandler/148 DMA2_IRQHandler/147 DMA1_IRQHandler/146 DMA0_IRQHandler/145 PalExitCs/144 PalEnterCs/143 PalSysAssertTrapEnable/141
+
+
+Initial Symbol table:
+
+PalRtcInit/175 (PalRtcInit)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: PalSysInit/161 
+  Calls: 
+PalCryptoInit/174 (PalCryptoInit)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: PalSysInit/161 
+  Calls: 
+PalLedOn/173 (PalLedOn)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: PalSysAssertTrap/162 PalSysInit/161 
+  Calls: 
+PalLedOff/172 (PalLedOff)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: PalSysInit/161 
+  Calls: 
+PalLedInit/171 (PalLedInit)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: PalSysInit/161 
+  Calls: 
+MXC_DMA_Handler/170 (MXC_DMA_Handler)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: DMA15_IRQHandler/160 DMA14_IRQHandler/159 DMA13_IRQHandler/158 DMA12_IRQHandler/157 DMA11_IRQHandler/156 DMA10_IRQHandler/155 DMA9_IRQHandler/154 DMA8_IRQHandler/153 DMA7_IRQHandler/152 DMA6_IRQHandler/151 DMA5_IRQHandler/150 DMA4_IRQHandler/149 DMA3_IRQHandler/148 DMA2_IRQHandler/147 DMA1_IRQHandler/146 DMA0_IRQHandler/145 
+  Calls: 
+PalSysIsBusy/169 (PalSysIsBusy)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @00007ff6cdee0e40
+  References: palSysBusyCount/142 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: PalExitCs/144 PalEnterCs/143 
+PalSysSetIdle/168 (PalSysSetIdle)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d249a26690
+  References: palSysBusyCount/142 (read) palSysBusyCount/142 (read) palSysBusyCount/142 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: PalExitCs/144 PalEnterCs/143 
+PalSysSetBusy/167 (PalSysSetBusy)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d249a26578
+  References: palSysBusyCount/142 (read) palSysBusyCount/142 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: PalExitCs/144 PalEnterCs/143 
+PalSysSleep/166 (PalSysSleep)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d249a26460
+  References: palSysBusyCount/142 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+PalSysGetStackUsage/165 (PalSysGetStackUsage)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d249a26348
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+PalSysGetAssertCount/164 (PalSysGetAssertCount)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d249a26230
+  References: palSysAssertCount/140 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+PalSysSetTrap/163 (PalSysSetTrap)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d249a26118
+  References: PalSysAssertTrapEnable/141 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+PalSysAssertTrap/162 (PalSysAssertTrap)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d249a26000
+  References: palSysAssertCount/140 (read) palSysAssertCount/140 (write) PalSysAssertTrapEnable/141 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: PalExitCs/144 PalLedOn/173 PalEnterCs/143 
+PalSysInit/161 (PalSysInit)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d249a1de38
+  References: palSysAssertCount/140 (write) PalSysAssertTrapEnable/141 (write) palSysBusyCount/142 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: PalRtcInit/175 PalCryptoInit/174 PalLedOn/173 PalLedOff/172 PalLedInit/171 
+DMA15_IRQHandler/160 (DMA15_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d249a1dd20
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA14_IRQHandler/159 (DMA14_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d249a1dc08
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA13_IRQHandler/158 (DMA13_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d249a1daf0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA12_IRQHandler/157 (DMA12_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d249a1d9d8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA11_IRQHandler/156 (DMA11_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d249a1d8c0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA10_IRQHandler/155 (DMA10_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d249a1d7a8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA9_IRQHandler/154 (DMA9_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d249a1d690
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA8_IRQHandler/153 (DMA8_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d249a1d578
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA7_IRQHandler/152 (DMA7_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d249a1d460
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA6_IRQHandler/151 (DMA6_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d249a1d348
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA5_IRQHandler/150 (DMA5_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d249a1d230
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA4_IRQHandler/149 (DMA4_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d249a1d118
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA3_IRQHandler/148 (DMA3_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d249a1d000
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA2_IRQHandler/147 (DMA2_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d2497cde38
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA1_IRQHandler/146 (DMA1_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d2497cdd20
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA0_IRQHandler/145 (DMA0_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d2497cdc08
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+PalExitCs/144 (PalExitCs)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d2497cdaf0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: PalSysIsBusy/169 PalSysSetIdle/168 PalSysSetBusy/167 PalSysAssertTrap/162 
+  Calls: __enable_irq/25 
+PalEnterCs/143 (PalEnterCs)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  Aux: @000001d2497cd9d8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: PalSysIsBusy/169 PalSysSetIdle/168 PalSysSetBusy/167 PalSysAssertTrap/162 
+  Calls: __disable_irq/26 
+palSysBusyCount/142 (palSysBusyCount)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001d249a15f00
+  References: 
+  Referring: PalSysInit/161 (write) PalSysSleep/166 (read) PalSysSetBusy/167 (read) PalSysSetBusy/167 (write) PalSysSetIdle/168 (read) PalSysSetIdle/168 (read) PalSysSetIdle/168 (write) PalSysIsBusy/169 (read) 
+  Availability: not-ready
+  Varpool flags:
+PalSysAssertTrapEnable/141 (PalSysAssertTrapEnable)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition
+  Aux: @000001d2497cd8c0
+  References: 
+  Referring: PalSysInit/161 (write) PalSysAssertTrap/162 (read) PalSysSetTrap/163 (write) 
+  Availability: not-ready
+  Varpool flags:
+palSysAssertCount/140 (palSysAssertCount)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001d249a1de38
+  References: 
+  Referring: PalSysInit/161 (write) PalSysAssertTrap/162 (read) PalSysAssertTrap/162 (write) PalSysGetAssertCount/164 (read) 
+  Availability: not-ready
+  Varpool flags:
+MXC_SYS_In_Crit_Section/139 (MXC_SYS_In_Crit_Section)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_Crit_Exit/138 (MXC_SYS_Crit_Exit)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_SYS_Crit_Enter/137 (MXC_SYS_Crit_Enter)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+_mxc_crit_get_state/136 (_mxc_crit_get_state)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+_state/135 (_state)
+  Type: variable definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+ITM_CheckChar/134 (ITM_CheckChar)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_ReceiveChar/133 (ITM_ReceiveChar)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_SendChar/132 (ITM_SendChar)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SysTick_Config/131 (SysTick_Config)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SCB_GetFPUType/130 (SCB_GetFPUType)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Load/129 (ARM_MPU_Load)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_OrderedMemcpy/128 (ARM_MPU_OrderedMemcpy)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegionEx/127 (ARM_MPU_SetRegionEx)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegion/126 (ARM_MPU_SetRegion)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_ClrRegion/125 (ARM_MPU_ClrRegion)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Disable/124 (ARM_MPU_Disable)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Enable/123 (ARM_MPU_Enable)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SystemReset/122 (__NVIC_SystemReset)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetVector/121 (__NVIC_GetVector)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetVector/120 (__NVIC_SetVector)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_DecodePriority/119 (NVIC_DecodePriority)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_EncodePriority/118 (NVIC_EncodePriority)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriority/117 (__NVIC_GetPriority)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriority/116 (__NVIC_SetPriority)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetActive/115 (__NVIC_GetActive)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_ClearPendingIRQ/114 (__NVIC_ClearPendingIRQ)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPendingIRQ/113 (__NVIC_SetPendingIRQ)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPendingIRQ/112 (__NVIC_GetPendingIRQ)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_DisableIRQ/111 (__NVIC_DisableIRQ)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetEnableIRQ/110 (__NVIC_GetEnableIRQ)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_EnableIRQ/109 (__NVIC_EnableIRQ)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriorityGrouping/108 (__NVIC_GetPriorityGrouping)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriorityGrouping/107 (__NVIC_SetPriorityGrouping)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMMLA/106 (__SMMLA)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QSUB/105 (__QSUB)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QADD/104 (__QADD)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SEL/103 (__SEL)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLSLDX/102 (__SMLSLDX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLSLD/101 (__SMLSLD)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLSDX/100 (__SMLSDX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLSD/99 (__SMLSD)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMUSDX/98 (__SMUSDX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMUSD/97 (__SMUSD)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLALDX/96 (__SMLALDX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLALD/95 (__SMLALD)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLADX/94 (__SMLADX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMLAD/93 (__SMLAD)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMUADX/92 (__SMUADX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SMUAD/91 (__SMUAD)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTAB16_RORn/90 (__SXTAB16_RORn)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTAB16/89 (__SXTAB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTB16_RORn/88 (__SXTB16_RORn)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SXTB16/87 (__SXTB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UXTAB16/86 (__UXTAB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UXTB16/85 (__UXTB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__USADA8/84 (__USADA8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__USAD8/83 (__USAD8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UHSAX/82 (__UHSAX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UQSAX/81 (__UQSAX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__USAX/80 (__USAX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SHSAX/79 (__SHSAX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QSAX/78 (__QSAX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SSAX/77 (__SSAX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UHASX/76 (__UHASX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UQASX/75 (__UQASX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UASX/74 (__UASX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SHASX/73 (__SHASX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QASX/72 (__QASX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SASX/71 (__SASX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UHSUB16/70 (__UHSUB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UQSUB16/69 (__UQSUB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__USUB16/68 (__USUB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SHSUB16/67 (__SHSUB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QSUB16/66 (__QSUB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SSUB16/65 (__SSUB16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UHADD16/64 (__UHADD16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UQADD16/63 (__UQADD16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UADD16/62 (__UADD16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SHADD16/61 (__SHADD16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QADD16/60 (__QADD16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SADD16/59 (__SADD16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UHSUB8/58 (__UHSUB8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UQSUB8/57 (__UQSUB8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__USUB8/56 (__USUB8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SHSUB8/55 (__SHSUB8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QSUB8/54 (__QSUB8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SSUB8/53 (__SSUB8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UHADD8/52 (__UHADD8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UQADD8/51 (__UQADD8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__UADD8/50 (__UADD8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SHADD8/49 (__SHADD8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__QADD8/48 (__QADD8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__SADD8/47 (__SADD8)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FPSCR/46 (__set_FPSCR)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FPSCR/45 (__get_FPSCR)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FAULTMASK/44 (__set_FAULTMASK)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FAULTMASK/43 (__get_FAULTMASK)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI_MAX/42 (__set_BASEPRI_MAX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI/41 (__set_BASEPRI)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_BASEPRI/40 (__get_BASEPRI)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_fault_irq/39 (__disable_fault_irq)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__enable_fault_irq/38 (__enable_fault_irq)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PRIMASK/37 (__set_PRIMASK)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PRIMASK/36 (__get_PRIMASK)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_MSP/35 (__set_MSP)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_MSP/34 (__get_MSP)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PSP/33 (__set_PSP)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PSP/32 (__get_PSP)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_xPSR/31 (__get_xPSR)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_APSR/30 (__get_APSR)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_IPSR/29 (__get_IPSR)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_CONTROL/28 (__set_CONTROL)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_CONTROL/27 (__get_CONTROL)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_irq/26 (__disable_irq)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001d2497cd9d8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: PalEnterCs/143 
+  Calls: 
+__enable_irq/25 (__enable_irq)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  Aux: @000001d2497cdaf0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: PalExitCs/144 
+  Calls: 
+__STRT/24 (__STRT)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRHT/23 (__STRHT)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRBT/22 (__STRBT)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRT/21 (__LDRT)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRHT/20 (__LDRHT)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRBT/19 (__LDRBT)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RRX/18 (__RRX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLREX/17 (__CLREX)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXW/16 (__STREXW)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXH/15 (__STREXH)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXB/14 (__STREXB)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXW/13 (__LDREXW)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXH/12 (__LDREXH)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXB/11 (__LDREXB)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLZ/10 (__CLZ)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RBIT/9 (__RBIT)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ROR/8 (__ROR)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REVSH/7 (__REVSH)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV16/6 (__REV16)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV/5 (__REV)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DMB/4 (__DMB)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DSB/3 (__DSB)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ISB/2 (__ISB)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__cmsis_start/1 (__cmsis_start)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+PalBbIsValidPrbsType/0 (PalBbIsValidPrbsType)
+  Type: function definition
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+
+Removing unused symbols: MXC_SYS_In_Crit_Section/139 MXC_SYS_Crit_Exit/138 MXC_SYS_Crit_Enter/137 _mxc_crit_get_state/136 _state/135 ITM_CheckChar/134 ITM_ReceiveChar/133 ITM_SendChar/132 SysTick_Config/131 SCB_GetFPUType/130 ARM_MPU_Load/129 ARM_MPU_OrderedMemcpy/128 ARM_MPU_SetRegionEx/127 ARM_MPU_SetRegion/126 ARM_MPU_ClrRegion/125 ARM_MPU_Disable/124 ARM_MPU_Enable/123 __NVIC_SystemReset/122 __NVIC_GetVector/121 __NVIC_SetVector/120 NVIC_DecodePriority/119 NVIC_EncodePriority/118 __NVIC_GetPriority/117 __NVIC_SetPriority/116 __NVIC_GetActive/115 __NVIC_ClearPendingIRQ/114 __NVIC_SetPendingIRQ/113 __NVIC_GetPendingIRQ/112 __NVIC_DisableIRQ/111 __NVIC_GetEnableIRQ/110 __NVIC_EnableIRQ/109 __NVIC_GetPriorityGrouping/108 __NVIC_SetPriorityGrouping/107 __SMMLA/106 __QSUB/105 __QADD/104 __SEL/103 __SMLSLDX/102 __SMLSLD/101 __SMLSDX/100 __SMLSD/99 __SMUSDX/98 __SMUSD/97 __SMLALDX/96 __SMLALD/95 __SMLADX/94 __SMLAD/93 __SMUADX/92 __SMUAD/91 __SXTAB16_RORn/90 __SXTAB16/89 __SXTB16_RORn/88 __SXTB16/87 __UXTAB16/86 __UXTB16/85 __USADA8/84 __USAD8/83 __UHSAX/82 __UQSAX/81 __USAX/80 __SHSAX/79 __QSAX/78 __SSAX/77 __UHASX/76 __UQASX/75 __UASX/74 __SHASX/73 __QASX/72 __SASX/71 __UHSUB16/70 __UQSUB16/69 __USUB16/68 __SHSUB16/67 __QSUB16/66 __SSUB16/65 __UHADD16/64 __UQADD16/63 __UADD16/62 __SHADD16/61 __QADD16/60 __SADD16/59 __UHSUB8/58 __UQSUB8/57 __USUB8/56 __SHSUB8/55 __QSUB8/54 __SSUB8/53 __UHADD8/52 __UQADD8/51 __UADD8/50 __SHADD8/49 __QADD8/48 __SADD8/47 __set_FPSCR/46 __get_FPSCR/45 __set_FAULTMASK/44 __get_FAULTMASK/43 __set_BASEPRI_MAX/42 __set_BASEPRI/41 __get_BASEPRI/40 __disable_fault_irq/39 __enable_fault_irq/38 __set_PRIMASK/37 __get_PRIMASK/36 __set_MSP/35 __get_MSP/34 __set_PSP/33 __get_PSP/32 __get_xPSR/31 __get_APSR/30 __get_IPSR/29 __set_CONTROL/28 __get_CONTROL/27 __STRT/24 __STRHT/23 __STRBT/22 __LDRT/21 __LDRHT/20 __LDRBT/19 __RRX/18 __CLREX/17 __STREXW/16 __STREXH/15 __STREXB/14 __LDREXW/13 __LDREXH/12 __LDREXB/11 __CLZ/10 __RBIT/9 __ROR/8 __REVSH/7 __REV16/6 __REV/5 __DMB/4 __DSB/3 __ISB/2 __cmsis_start/1 PalBbIsValidPrbsType/0
+
+Reclaimed Symbol table:
+
+PalRtcInit/175 (PalRtcInit)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: PalSysInit/161 
+  Calls: 
+PalCryptoInit/174 (PalCryptoInit)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: PalSysInit/161 
+  Calls: 
+PalLedOn/173 (PalLedOn)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: PalSysAssertTrap/162 PalSysInit/161 
+  Calls: 
+PalLedOff/172 (PalLedOff)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: PalSysInit/161 
+  Calls: 
+PalLedInit/171 (PalLedInit)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: PalSysInit/161 
+  Calls: 
+MXC_DMA_Handler/170 (MXC_DMA_Handler)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: DMA15_IRQHandler/160 DMA14_IRQHandler/159 DMA13_IRQHandler/158 DMA12_IRQHandler/157 DMA11_IRQHandler/156 DMA10_IRQHandler/155 DMA9_IRQHandler/154 DMA8_IRQHandler/153 DMA7_IRQHandler/152 DMA6_IRQHandler/151 DMA5_IRQHandler/150 DMA4_IRQHandler/149 DMA3_IRQHandler/148 DMA2_IRQHandler/147 DMA1_IRQHandler/146 DMA0_IRQHandler/145 
+  Calls: 
+PalSysIsBusy/169 (PalSysIsBusy)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: palSysBusyCount/142 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: PalExitCs/144 PalEnterCs/143 
+PalSysSetIdle/168 (PalSysSetIdle)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: palSysBusyCount/142 (read) palSysBusyCount/142 (read) palSysBusyCount/142 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: PalExitCs/144 PalEnterCs/143 
+PalSysSetBusy/167 (PalSysSetBusy)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: palSysBusyCount/142 (read) palSysBusyCount/142 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: PalExitCs/144 PalEnterCs/143 
+PalSysSleep/166 (PalSysSleep)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: palSysBusyCount/142 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+PalSysGetStackUsage/165 (PalSysGetStackUsage)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+PalSysGetAssertCount/164 (PalSysGetAssertCount)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: palSysAssertCount/140 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+PalSysSetTrap/163 (PalSysSetTrap)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: PalSysAssertTrapEnable/141 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+PalSysAssertTrap/162 (PalSysAssertTrap)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: palSysAssertCount/140 (read) palSysAssertCount/140 (write) PalSysAssertTrapEnable/141 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: PalExitCs/144 PalLedOn/173 PalEnterCs/143 
+PalSysInit/161 (PalSysInit)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: palSysAssertCount/140 (write) PalSysAssertTrapEnable/141 (write) palSysBusyCount/142 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: PalRtcInit/175 PalCryptoInit/174 PalLedOn/173 PalLedOff/172 PalLedInit/171 
+DMA15_IRQHandler/160 (DMA15_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA14_IRQHandler/159 (DMA14_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA13_IRQHandler/158 (DMA13_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA12_IRQHandler/157 (DMA12_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA11_IRQHandler/156 (DMA11_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA10_IRQHandler/155 (DMA10_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA9_IRQHandler/154 (DMA9_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA8_IRQHandler/153 (DMA8_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA7_IRQHandler/152 (DMA7_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA6_IRQHandler/151 (DMA6_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA5_IRQHandler/150 (DMA5_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA4_IRQHandler/149 (DMA4_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA3_IRQHandler/148 (DMA3_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA2_IRQHandler/147 (DMA2_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA1_IRQHandler/146 (DMA1_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA0_IRQHandler/145 (DMA0_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+PalExitCs/144 (PalExitCs)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: PalSysIsBusy/169 PalSysSetIdle/168 PalSysSetBusy/167 PalSysAssertTrap/162 
+  Calls: __enable_irq/25 
+PalEnterCs/143 (PalEnterCs)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: PalSysIsBusy/169 PalSysSetIdle/168 PalSysSetBusy/167 PalSysAssertTrap/162 
+  Calls: __disable_irq/26 
+palSysBusyCount/142 (palSysBusyCount)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: PalSysInit/161 (write) PalSysSleep/166 (read) PalSysSetBusy/167 (read) PalSysSetBusy/167 (write) PalSysSetIdle/168 (read) PalSysSetIdle/168 (read) PalSysSetIdle/168 (write) PalSysIsBusy/169 (read) 
+  Availability: not-ready
+  Varpool flags:
+PalSysAssertTrapEnable/141 (PalSysAssertTrapEnable)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition
+  References: 
+  Referring: PalSysInit/161 (write) PalSysAssertTrap/162 (read) PalSysSetTrap/163 (write) 
+  Availability: not-ready
+  Varpool flags:
+palSysAssertCount/140 (palSysAssertCount)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: PalSysInit/161 (write) PalSysAssertTrap/162 (read) PalSysAssertTrap/162 (write) PalSysGetAssertCount/164 (read) 
+  Availability: not-ready
+  Varpool flags:
+__disable_irq/26 (__disable_irq)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: PalEnterCs/143 
+  Calls: 
+__enable_irq/25 (__enable_irq)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: PalExitCs/144 
+  Calls: 
+
+
+Initial Symbol table:
+
+PalRtcInit/175 (PalRtcInit)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: PalSysInit/161 
+  Calls: 
+PalCryptoInit/174 (PalCryptoInit)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: PalSysInit/161 
+  Calls: 
+PalLedOn/173 (PalLedOn)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: PalSysAssertTrap/162 PalSysInit/161 
+  Calls: 
+PalLedOff/172 (PalLedOff)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: PalSysInit/161 
+  Calls: 
+PalLedInit/171 (PalLedInit)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: PalSysInit/161 
+  Calls: 
+MXC_DMA_Handler/170 (MXC_DMA_Handler)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: DMA15_IRQHandler/160 DMA14_IRQHandler/159 DMA13_IRQHandler/158 DMA12_IRQHandler/157 DMA11_IRQHandler/156 DMA10_IRQHandler/155 DMA9_IRQHandler/154 DMA8_IRQHandler/153 DMA7_IRQHandler/152 DMA6_IRQHandler/151 DMA5_IRQHandler/150 DMA4_IRQHandler/149 DMA3_IRQHandler/148 DMA2_IRQHandler/147 DMA1_IRQHandler/146 DMA0_IRQHandler/145 
+  Calls: 
+PalSysIsBusy/169 (PalSysIsBusy)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: palSysBusyCount/142 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: PalExitCs/144 PalEnterCs/143 
+PalSysSetIdle/168 (PalSysSetIdle)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: palSysBusyCount/142 (read) palSysBusyCount/142 (read) palSysBusyCount/142 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: PalExitCs/144 PalEnterCs/143 
+PalSysSetBusy/167 (PalSysSetBusy)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: palSysBusyCount/142 (read) palSysBusyCount/142 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: PalExitCs/144 PalEnterCs/143 
+PalSysSleep/166 (PalSysSleep)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: palSysBusyCount/142 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+PalSysGetStackUsage/165 (PalSysGetStackUsage)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+PalSysGetAssertCount/164 (PalSysGetAssertCount)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: palSysAssertCount/140 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+PalSysSetTrap/163 (PalSysSetTrap)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: PalSysAssertTrapEnable/141 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+PalSysAssertTrap/162 (PalSysAssertTrap)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: palSysAssertCount/140 (read) palSysAssertCount/140 (write) PalSysAssertTrapEnable/141 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: PalExitCs/144 PalLedOn/173 PalEnterCs/143 
+PalSysInit/161 (PalSysInit)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: palSysAssertCount/140 (write) PalSysAssertTrapEnable/141 (write) palSysBusyCount/142 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: PalRtcInit/175 PalCryptoInit/174 PalLedOn/173 PalLedOff/172 PalLedInit/171 
+DMA15_IRQHandler/160 (DMA15_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA14_IRQHandler/159 (DMA14_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA13_IRQHandler/158 (DMA13_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA12_IRQHandler/157 (DMA12_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA11_IRQHandler/156 (DMA11_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA10_IRQHandler/155 (DMA10_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA9_IRQHandler/154 (DMA9_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA8_IRQHandler/153 (DMA8_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA7_IRQHandler/152 (DMA7_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA6_IRQHandler/151 (DMA6_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA5_IRQHandler/150 (DMA5_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA4_IRQHandler/149 (DMA4_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA3_IRQHandler/148 (DMA3_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA2_IRQHandler/147 (DMA2_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA1_IRQHandler/146 (DMA1_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA0_IRQHandler/145 (DMA0_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+PalExitCs/144 (PalExitCs)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: PalSysIsBusy/169 PalSysSetIdle/168 PalSysSetBusy/167 PalSysAssertTrap/162 
+  Calls: __enable_irq/25 
+PalEnterCs/143 (PalEnterCs)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: PalSysIsBusy/169 PalSysSetIdle/168 PalSysSetBusy/167 PalSysAssertTrap/162 
+  Calls: __disable_irq/26 
+palSysBusyCount/142 (palSysBusyCount)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: PalSysInit/161 (write) PalSysSleep/166 (read) PalSysSetBusy/167 (read) PalSysSetBusy/167 (write) PalSysSetIdle/168 (read) PalSysSetIdle/168 (read) PalSysSetIdle/168 (write) PalSysIsBusy/169 (read) 
+  Availability: not-ready
+  Varpool flags:
+PalSysAssertTrapEnable/141 (PalSysAssertTrapEnable)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition
+  References: 
+  Referring: PalSysInit/161 (write) PalSysAssertTrap/162 (read) PalSysSetTrap/163 (write) 
+  Availability: not-ready
+  Varpool flags:
+palSysAssertCount/140 (palSysAssertCount)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: PalSysInit/161 (write) PalSysAssertTrap/162 (read) PalSysAssertTrap/162 (write) PalSysGetAssertCount/164 (read) 
+  Availability: not-ready
+  Varpool flags:
+__disable_irq/26 (__disable_irq)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: PalEnterCs/143 
+  Calls: 
+__enable_irq/25 (__enable_irq)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: PalExitCs/144 
+  Calls: 
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+PalRtcInit/175 (PalRtcInit)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: PalSysInit/161 
+  Calls: 
+PalCryptoInit/174 (PalCryptoInit)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: PalSysInit/161 
+  Calls: 
+PalLedOn/173 (PalLedOn)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: PalSysAssertTrap/162 PalSysInit/161 
+  Calls: 
+PalLedOff/172 (PalLedOff)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: PalSysInit/161 
+  Calls: 
+PalLedInit/171 (PalLedInit)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: PalSysInit/161 
+  Calls: 
+MXC_DMA_Handler/170 (MXC_DMA_Handler)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: DMA15_IRQHandler/160 DMA14_IRQHandler/159 DMA13_IRQHandler/158 DMA12_IRQHandler/157 DMA11_IRQHandler/156 DMA10_IRQHandler/155 DMA9_IRQHandler/154 DMA8_IRQHandler/153 DMA7_IRQHandler/152 DMA6_IRQHandler/151 DMA5_IRQHandler/150 DMA4_IRQHandler/149 DMA3_IRQHandler/148 DMA2_IRQHandler/147 DMA1_IRQHandler/146 DMA0_IRQHandler/145 
+  Calls: 
+PalSysIsBusy/169 (PalSysIsBusy)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: palSysBusyCount/142 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: PalExitCs/144 PalEnterCs/143 
+PalSysSetIdle/168 (PalSysSetIdle)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: palSysBusyCount/142 (read) palSysBusyCount/142 (read) palSysBusyCount/142 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: PalExitCs/144 PalEnterCs/143 
+PalSysSetBusy/167 (PalSysSetBusy)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: palSysBusyCount/142 (read) palSysBusyCount/142 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: PalExitCs/144 PalEnterCs/143 
+PalSysSleep/166 (PalSysSleep)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: palSysBusyCount/142 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+PalSysGetStackUsage/165 (PalSysGetStackUsage)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+PalSysGetAssertCount/164 (PalSysGetAssertCount)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: palSysAssertCount/140 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+PalSysSetTrap/163 (PalSysSetTrap)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: PalSysAssertTrapEnable/141 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+PalSysAssertTrap/162 (PalSysAssertTrap)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: palSysAssertCount/140 (read) palSysAssertCount/140 (write) PalSysAssertTrapEnable/141 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: PalExitCs/144 PalLedOn/173 PalEnterCs/143 
+PalSysInit/161 (PalSysInit)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: palSysAssertCount/140 (write) PalSysAssertTrapEnable/141 (write) palSysBusyCount/142 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: PalRtcInit/175 PalCryptoInit/174 PalLedOn/173 PalLedOff/172 PalLedInit/171 
+DMA15_IRQHandler/160 (DMA15_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA14_IRQHandler/159 (DMA14_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA13_IRQHandler/158 (DMA13_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA12_IRQHandler/157 (DMA12_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA11_IRQHandler/156 (DMA11_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA10_IRQHandler/155 (DMA10_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA9_IRQHandler/154 (DMA9_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA8_IRQHandler/153 (DMA8_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA7_IRQHandler/152 (DMA7_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA6_IRQHandler/151 (DMA6_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA5_IRQHandler/150 (DMA5_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA4_IRQHandler/149 (DMA4_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA3_IRQHandler/148 (DMA3_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA2_IRQHandler/147 (DMA2_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA1_IRQHandler/146 (DMA1_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+DMA0_IRQHandler/145 (DMA0_IRQHandler)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 
+PalExitCs/144 (PalExitCs)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: PalSysIsBusy/169 PalSysSetIdle/168 PalSysSetBusy/167 PalSysAssertTrap/162 
+  Calls: __enable_irq/25 
+PalEnterCs/143 (PalEnterCs)
+  Type: function definition analyzed
+  Visibility: semantic_interposition public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: PalSysIsBusy/169 PalSysSetIdle/168 PalSysSetBusy/167 PalSysAssertTrap/162 
+  Calls: __disable_irq/26 
+palSysBusyCount/142 (palSysBusyCount)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: PalSysInit/161 (write) PalSysSleep/166 (read) PalSysSetBusy/167 (read) PalSysSetBusy/167 (write) PalSysSetIdle/168 (read) PalSysSetIdle/168 (read) PalSysSetIdle/168 (write) PalSysIsBusy/169 (read) 
+  Availability: not-ready
+  Varpool flags:
+PalSysAssertTrapEnable/141 (PalSysAssertTrapEnable)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition
+  References: 
+  Referring: PalSysInit/161 (write) PalSysAssertTrap/162 (read) PalSysSetTrap/163 (write) 
+  Availability: not-ready
+  Varpool flags:
+palSysAssertCount/140 (palSysAssertCount)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: PalSysInit/161 (write) PalSysAssertTrap/162 (read) PalSysAssertTrap/162 (write) PalSysGetAssertCount/164 (read) 
+  Availability: not-ready
+  Varpool flags:
+__disable_irq/26 (__disable_irq)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: PalEnterCs/143 
+  Calls: 
+__enable_irq/25 (__enable_irq)
+  Type: function definition analyzed
+  Visibility: semantic_interposition
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: PalExitCs/144 
+  Calls: 
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+PalRtcInit/175 (PalRtcInit)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: PalSysInit/161 (118111600 (estimated locally),1.00 per call) 
+  Calls: 
+PalCryptoInit/174 (PalCryptoInit)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: PalSysInit/161 (118111600 (estimated locally),1.00 per call) 
+  Calls: 
+PalLedOn/173 (PalLedOn)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: PalSysAssertTrap/162 (118111600 (estimated locally),1.00 per call) PalSysInit/161 (118111600 (estimated locally),1.00 per call) 
+  Calls: 
+PalLedOff/172 (PalLedOff)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: PalSysInit/161 (118111600 (estimated locally),1.00 per call) 
+  Calls: 
+PalLedInit/171 (PalLedInit)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: PalSysInit/161 (118111600 (estimated locally),1.00 per call) 
+  Calls: 
+MXC_DMA_Handler/170 (MXC_DMA_Handler)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: DMA15_IRQHandler/160 (1073741824 (estimated locally),1.00 per call) DMA14_IRQHandler/159 (1073741824 (estimated locally),1.00 per call) DMA13_IRQHandler/158 (1073741824 (estimated locally),1.00 per call) DMA12_IRQHandler/157 (1073741824 (estimated locally),1.00 per call) DMA11_IRQHandler/156 (1073741824 (estimated locally),1.00 per call) DMA10_IRQHandler/155 (1073741824 (estimated locally),1.00 per call) DMA9_IRQHandler/154 (1073741824 (estimated locally),1.00 per call) DMA8_IRQHandler/153 (1073741824 (estimated locally),1.00 per call) DMA7_IRQHandler/152 (1073741824 (estimated locally),1.00 per call) DMA6_IRQHandler/151 (1073741824 (estimated locally),1.00 per call) DMA5_IRQHandler/150 (1073741824 (estimated locally),1.00 per call) DMA4_IRQHandler/149 (1073741824 (estimated locally),1.00 per call) DMA3_IRQHandler/148 (1073741824 (estimated locally),1.00 per call) DMA2_IRQHandler/147 (1073741824 (estimated locally),1.00 per call) DMA1_IRQHandler/146 (1073741824 (estimated locally),1.00 per call) DMA0_IRQHandler/145 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+PalSysIsBusy/169 (PalSysIsBusy)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: palSysBusyCount/142 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: PalExitCs/144 (1073741824 (estimated locally),1.00 per call) PalEnterCs/143 (1073741824 (estimated locally),1.00 per call) 
+PalSysSetIdle/168 (PalSysSetIdle)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: palSysBusyCount/142 (read) palSysBusyCount/142 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: PalExitCs/144 (1073741824 (estimated locally),1.00 per call) PalEnterCs/143 (1073741824 (estimated locally),1.00 per call) 
+PalSysSetBusy/167 (PalSysSetBusy)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: palSysBusyCount/142 (read) palSysBusyCount/142 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: PalExitCs/144 (1073741824 (estimated locally),1.00 per call) PalEnterCs/143 (1073741824 (estimated locally),1.00 per call) 
+PalSysSleep/166 (PalSysSleep)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: palSysBusyCount/142 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn
+  Called by: 
+  Calls: 
+PalSysGetStackUsage/165 (PalSysGetStackUsage)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn
+  Called by: 
+  Calls: 
+PalSysGetAssertCount/164 (PalSysGetAssertCount)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: palSysAssertCount/140 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn
+  Called by: 
+  Calls: 
+PalSysSetTrap/163 (PalSysSetTrap)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: PalSysAssertTrapEnable/141 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn
+  Called by: 
+  Calls: 
+PalSysAssertTrap/162 (PalSysAssertTrap)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: palSysAssertCount/140 (read) palSysAssertCount/140 (write) PalSysAssertTrapEnable/141 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:118111600 (estimated locally) body
+  Called by: 
+  Calls: PalExitCs/144 (118111600 (estimated locally),1.00 per call) PalLedOn/173 (118111600 (estimated locally),1.00 per call) PalEnterCs/143 (118111600 (estimated locally),1.00 per call) 
+PalSysInit/161 (PalSysInit)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: palSysAssertCount/140 (write) PalSysAssertTrapEnable/141 (write) palSysBusyCount/142 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:118111600 (estimated locally) body
+  Called by: 
+  Calls: PalRtcInit/175 (118111600 (estimated locally),1.00 per call) PalCryptoInit/174 (118111600 (estimated locally),1.00 per call) PalLedOn/173 (118111600 (estimated locally),1.00 per call) PalLedOff/172 (118111600 (estimated locally),1.00 per call) PalLedInit/171 (118111600 (estimated locally),1.00 per call) 
+DMA15_IRQHandler/160 (DMA15_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 (1073741824 (estimated locally),1.00 per call) 
+DMA14_IRQHandler/159 (DMA14_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 (1073741824 (estimated locally),1.00 per call) 
+DMA13_IRQHandler/158 (DMA13_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 (1073741824 (estimated locally),1.00 per call) 
+DMA12_IRQHandler/157 (DMA12_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 (1073741824 (estimated locally),1.00 per call) 
+DMA11_IRQHandler/156 (DMA11_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 (1073741824 (estimated locally),1.00 per call) 
+DMA10_IRQHandler/155 (DMA10_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 (1073741824 (estimated locally),1.00 per call) 
+DMA9_IRQHandler/154 (DMA9_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 (1073741824 (estimated locally),1.00 per call) 
+DMA8_IRQHandler/153 (DMA8_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 (1073741824 (estimated locally),1.00 per call) 
+DMA7_IRQHandler/152 (DMA7_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 (1073741824 (estimated locally),1.00 per call) 
+DMA6_IRQHandler/151 (DMA6_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 (1073741824 (estimated locally),1.00 per call) 
+DMA5_IRQHandler/150 (DMA5_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 (1073741824 (estimated locally),1.00 per call) 
+DMA4_IRQHandler/149 (DMA4_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 (1073741824 (estimated locally),1.00 per call) 
+DMA3_IRQHandler/148 (DMA3_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 (1073741824 (estimated locally),1.00 per call) 
+DMA2_IRQHandler/147 (DMA2_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 (1073741824 (estimated locally),1.00 per call) 
+DMA1_IRQHandler/146 (DMA1_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 (1073741824 (estimated locally),1.00 per call) 
+DMA0_IRQHandler/145 (DMA0_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: 
+  Calls: MXC_DMA_Handler/170 (1073741824 (estimated locally),1.00 per call) 
+PalExitCs/144 (PalExitCs)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: PalSysIsBusy/169 (1073741824 (estimated locally),1.00 per call) PalSysSetIdle/168 (1073741824 (estimated locally),1.00 per call) PalSysSetBusy/167 (1073741824 (estimated locally),1.00 per call) PalSysAssertTrap/162 (118111600 (estimated locally),1.00 per call) 
+  Calls: 
+PalEnterCs/143 (PalEnterCs)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body
+  Called by: PalSysIsBusy/169 (1073741824 (estimated locally),1.00 per call) PalSysSetIdle/168 (1073741824 (estimated locally),1.00 per call) PalSysSetBusy/167 (1073741824 (estimated locally),1.00 per call) PalSysAssertTrap/162 (118111600 (estimated locally),1.00 per call) 
+  Calls: 
+palSysBusyCount/142 (palSysBusyCount)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: PalSysSetBusy/167 (write) PalSysSetIdle/168 (write) PalSysSleep/166 (read) PalSysInit/161 (write) PalSysSetBusy/167 (read) PalSysSetIdle/168 (read) PalSysIsBusy/169 (read) 
+  Availability: available
+  Varpool flags:
+PalSysAssertTrapEnable/141 (PalSysAssertTrapEnable)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: PalSysInit/161 (write) PalSysAssertTrap/162 (read) PalSysSetTrap/163 (write) 
+  Availability: available
+  Varpool flags:
+palSysAssertCount/140 (palSysAssertCount)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly
+  References: 
+  Referring: PalSysInit/161 (write) PalSysAssertTrap/162 (write) PalSysAssertTrap/162 (read) PalSysGetAssertCount/164 (read) 
+  Availability: available
+  Varpool flags:
+Trivially needed variables: palSysBusyCount/142 PalSysAssertTrapEnable/141 palSysAssertCount/140
+Removing variables:
+
+Final Symbol table:
+
+PalRtcInit/175 (PalRtcInit)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+PalCryptoInit/174 (PalCryptoInit)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+PalLedOn/173 (PalLedOn)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+PalLedOff/172 (PalLedOff)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+PalLedInit/171 (PalLedInit)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+MXC_DMA_Handler/170 (MXC_DMA_Handler)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+PalSysIsBusy/169 (PalSysIsBusy)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.PalSysIsBusy (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+PalSysSetIdle/168 (PalSysSetIdle)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.PalSysSetIdle (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+PalSysSetBusy/167 (PalSysSetBusy)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.PalSysSetBusy (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+PalSysSleep/166 (PalSysSleep)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.PalSysSleep (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn
+  Called by: 
+  Calls: 
+PalSysGetStackUsage/165 (PalSysGetStackUsage)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.PalSysGetStackUsage (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn
+  Called by: 
+  Calls: 
+PalSysGetAssertCount/164 (PalSysGetAssertCount)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.PalSysGetAssertCount (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn
+  Called by: 
+  Calls: 
+PalSysSetTrap/163 (PalSysSetTrap)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.PalSysSetTrap (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn
+  Called by: 
+  Calls: 
+PalSysAssertTrap/162 (PalSysAssertTrap)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.PalSysAssertTrap (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:118111600 (estimated locally)
+  Called by: 
+  Calls: 
+PalSysInit/161 (PalSysInit)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.PalSysInit (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:118111600 (estimated locally)
+  Called by: 
+  Calls: 
+DMA15_IRQHandler/160 (DMA15_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.DMA15_IRQHandler (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+DMA14_IRQHandler/159 (DMA14_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.DMA14_IRQHandler (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+DMA13_IRQHandler/158 (DMA13_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.DMA13_IRQHandler (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+DMA12_IRQHandler/157 (DMA12_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.DMA12_IRQHandler (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+DMA11_IRQHandler/156 (DMA11_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.DMA11_IRQHandler (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+DMA10_IRQHandler/155 (DMA10_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.DMA10_IRQHandler (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+DMA9_IRQHandler/154 (DMA9_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.DMA9_IRQHandler (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+DMA8_IRQHandler/153 (DMA8_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.DMA8_IRQHandler (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+DMA7_IRQHandler/152 (DMA7_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.DMA7_IRQHandler (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+DMA6_IRQHandler/151 (DMA6_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.DMA6_IRQHandler (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+DMA5_IRQHandler/150 (DMA5_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.DMA5_IRQHandler (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+DMA4_IRQHandler/149 (DMA4_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.DMA4_IRQHandler (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+DMA3_IRQHandler/148 (DMA3_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.DMA3_IRQHandler (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+DMA2_IRQHandler/147 (DMA2_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.DMA2_IRQHandler (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+DMA1_IRQHandler/146 (DMA1_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.DMA1_IRQHandler (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+DMA0_IRQHandler/145 (DMA0_IRQHandler)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.DMA0_IRQHandler (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+PalExitCs/144 (PalExitCs)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.PalExitCs (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+PalEnterCs/143 (PalEnterCs)
+  Type: function definition analyzed
+  Visibility: externally_visible semantic_interposition asm_written public section:.text.PalEnterCs (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally)
+  Called by: 
+  Calls: 
+palSysBusyCount/142 (palSysBusyCount)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.bss.palSysBusyCount (implicit_section)
+  Aux: @0000000000000001
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:
+PalSysAssertTrapEnable/141 (PalSysAssertTrapEnable)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition prevailing_def_ironly asm_written section:.bss.PalSysAssertTrapEnable (implicit_section)
+  Aux: @000001d249a18000
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:
+palSysAssertCount/140 (palSysAssertCount)
+  Type: variable definition analyzed
+  Visibility: semantic_interposition prevailing_def_ironly asm_written section:.bss.palSysAssertCount (implicit_section)
+  Aux: @000001d249a15f80
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:

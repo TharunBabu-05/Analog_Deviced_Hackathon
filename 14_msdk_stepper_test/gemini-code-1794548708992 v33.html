@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCARA Dosa Robot - Dynamic Velocity & Pitch IK</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { margin: 0; overflow: hidden; background-color: #0f172a; color: #cbd5e1; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        canvas { display: block; }
+        .ui-panel {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 340px;
+            max-height: 90vh;
+            overflow-y: auto;
+            background: rgba(30, 41, 59, 0.85);
+            backdrop-filter: blur(8px);
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+        }
+        
+        /* Custom Scrollbar for Panel */
+        .ui-panel::-webkit-scrollbar { width: 6px; }
+        .ui-panel::-webkit-scrollbar-track { background: transparent; }
+        .ui-panel::-webkit-scrollbar-thumb { background: #475569; border-radius: 4px; }
+
+        .data-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-family: monospace;
+            font-size: 14px;
+        }
+        .val { color: #10b981; font-weight: bold; }
+        .val.angle { color: #f59e0b; }
+        .btn {
+            background: #3b82f6; color: white; padding: 10px 16px; border: none; border-radius: 6px; cursor: pointer; font-weight: bold; width: 48%;
+            transition: background 0.2s;
+        }
+        .btn:hover { background: #2563eb; }
+        .btn-reset { background: #475569; }
+        .btn-reset:hover { background: #334155; }
+        input[type=range] { width: 100%; margin-top: 8px; margin-bottom: 2px; accent-color: #3b82f6; }
+        .info-text { font-size: 11px; color: #94a3b8; margin-top: 2px; margin-bottom: 12px; line-height: 1.2; }
+    </style>
+</head>
+<body>
+
+    <div class="ui-panel">
+        <h2 class="text-xl font-bold text-white mb-1">Dosa Trajectory IK</h2>
+        <p class="text-xs text-slate-400 mb-4">Non-Linear Spiral & Velocity Profile</p>
+
+        <div class="bg-slate-800 rounded p-3 mb-4 border border-slate-700">
+            <div class="data-row"><span>Target (X, Y)</span> <span id="posOut" class="val">0.0, 0.0</span></div>
+            <div class="data-row mt-2"><span>&theta;₁ (Shoulder)</span> <span id="th1Out" class="val angle">0.0&deg;</span></div>
+            <div class="data-row"><span>&theta;₂ (Elbow)</span> <span id="th2Out" class="val angle">0.0&deg;</span></div>
+        </div>
+
+        <div>
+            <label class="text-sm font-semibold">Max Radius (mm): <span id="radLabel">144</span></label>
+            <input type="range" id="radiusSlider" min="50" max="144" value="144">
+            <p class="info-text">Maximum boundary of the dosa.</p>
+        </div>
+
+        <div>
+            <label class="text-sm font-semibold">Spiral Turns: <span id="turnsLabel">15</span></label>
+            <input type="range" id="turnsSlider" min="3" max="25" value="15">
+            <p class="info-text">Total number of revolutions.</p>
+        </div>
+        
+        <div>
+            <label class="text-sm font-semibold text-sky-400">Pitch Factor (Spatial): <span id="pitchLabel">Aggressive (2.5)</span></label>
+            <input type="range" id="pitchSlider" min="10" max="40" value="25">
+            <p class="info-text">Controls physical density. Higher = tighter center coils, wider edge sweep.</p>
+        </div>
+
+        <div>
+            <label class="text-sm font-semibold text-rose-400">Base Speed: <span id="speedLabel">0.30</span></label>
+            <input type="range" id="speedSlider" min="10" max="150" value="30">
+            <p class="info-text">Initial RPM. Increase this to finish the pour in the 5-8 second window.</p>
+        </div>
+
+        <div>
+            <label class="text-sm font-semibold text-rose-400">Speed Decel Factor: <span id="decelLabel">2.0</span></label>
+            <input type="range" id="decelSlider" min="0" max="50" value="20">
+            <p class="info-text">Controls how rapidly the arm slows down as it reaches the outer edge.</p>
+        </div>
+
+        <div class="flex justify-between mt-4">
+            <button class="btn btn-reset" id="resetBtn">RESET</button>
+            <button class="btn" id="playBtn">PLAY</button>
+        </div>
+    </div>
+
+    <canvas id="ikCanvas"></canvas>
+
+    <script>
+        const canvas = document.getElementById('ikCanvas');
+        const ctx = canvas.getContext('2d');
+        
+        // Robot Constants
+        const L1 = 228;
+        const L2 = 144;
+        const centerX = 161.22;
+        const centerY = 161.22;
+
+        let scale = 1;
+        let offsetX = 0;
+        let offsetY = 0;
+
+        // Animation State
+        let isPlaying = false;
+        let currentTheta = 0; 
+        let isClosingSweep = false; // Phase 2 of the pour
+        let closingSweepTheta = 0;
+        let pathPoints = []; 
+        
+        // UI Elements
+        const posOut = document.getElementById('posOut');
+        const th1Out = document.getElementById('th1Out');
+        const th2Out = document.getElementById('th2Out');
+        const radiusSlider = document.getElementById('radiusSlider');
+        const turnsSlider = document.getElementById('turnsSlider');
+        const pitchSlider = document.getElementById('pitchSlider');
+        const speedSlider = document.getElementById('speedSlider');
+        const decelSlider = document.getElementById('decelSlider');
+        const playBtn = document.getElementById('playBtn');
+        const resetBtn = document.getElementById('resetBtn');
+
+        function resize() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            offsetX = window.innerWidth * 0.35;
+            offsetY = window.innerHeight * 0.75;
+            scale = Math.min(window.innerWidth, window.innerHeight) / 800;
+        }
+        window.addEventListener('resize', resize);
+        resize();
+
+        // IK Math (Strict Elbow Down)
+        function solveIK(x, y) {
+            let dSq = x*x + y*y;
+            let cosTh2 = (dSq - L1*L1 - L2*L2) / (2 * L1 * L2);
+            cosTh2 = Math.max(-1, Math.min(1, cosTh2)); // Clamp
+            let th2 = Math.acos(cosTh2); 
+            let th1 = Math.atan2(y, x) - Math.atan2(L2 * Math.sin(th2), L1 + L2 * Math.cos(th2));
+            return { th1, th2 };
+        }
+
+        function toScreen(x, y) {
+            return {
+                x: offsetX + (x * scale),
+                y: offsetY - (y * scale) 
+            };
+        }
+
+        function drawGrid() {
+            ctx.strokeStyle = '#1e293b';
+            ctx.lineWidth = 1;
+            for (let i = -500; i <= 500; i += 100) {
+                let p1 = toScreen(i, -500);
+                let p2 = toScreen(i, 500);
+                ctx.beginPath(); ctx.moveTo(p1.x, p1.y); ctx.lineTo(p2.x, p2.y); ctx.stroke();
+                
+                let p3 = toScreen(-500, i);
+                let p4 = toScreen(500, i);
+                ctx.beginPath(); ctx.moveTo(p3.x, p3.y); ctx.lineTo(p4.x, p4.y); ctx.stroke();
+            }
+            
+            ctx.strokeStyle = '#334155';
+            ctx.lineWidth = 2;
+            let orig = toScreen(0,0);
+            ctx.beginPath(); ctx.moveTo(0, orig.y); ctx.lineTo(canvas.width, orig.y); ctx.stroke();
+            ctx.beginPath(); ctx.moveTo(orig.x, 0); ctx.lineTo(orig.x, canvas.height); ctx.stroke();
+        }
+
+        function drawWorkEnvelope() {
+            let orig = toScreen(0,0);
+            ctx.beginPath();
+            ctx.arc(orig.x, orig.y, (L1+L2)*scale, 0, Math.PI*2);
+            ctx.strokeStyle = 'rgba(255, 255, 255, 0.05)';
+            ctx.lineWidth = 2;
+            ctx.stroke();
+
+            ctx.beginPath();
+            ctx.arc(orig.x, orig.y, Math.abs(L1-L2)*scale, 0, Math.PI*2);
+            ctx.fillStyle = 'rgba(0, 0, 0, 0.3)';
+            ctx.fill();
+            ctx.stroke();
+        }
+
+        function drawArm(x, y) {
+            const ik = solveIK(x, y);
+            const { th1, th2 } = ik;
+
+            const j1X = L1 * Math.cos(th1);
+            const j1Y = L1 * Math.sin(th1);
+            const j2X = j1X + L2 * Math.cos(th1 + th2);
+            const j2Y = j1Y + L2 * Math.sin(th1 + th2);
+
+            const p0 = toScreen(0, 0);
+            const p1 = toScreen(j1X, j1Y);
+            const p2 = toScreen(j2X, j2Y);
+
+            ctx.beginPath();
+            ctx.moveTo(p0.x, p0.y); ctx.lineTo(p1.x, p1.y);
+            ctx.strokeStyle = '#94a3b8'; ctx.lineWidth = 14 * scale; ctx.lineCap = 'round'; ctx.stroke();
+
+            ctx.beginPath();
+            ctx.moveTo(p1.x, p1.y); ctx.lineTo(p2.x, p2.y);
+            ctx.strokeStyle = '#e2e8f0'; ctx.lineWidth = 10 * scale; ctx.stroke();
+
+            ctx.fillStyle = '#0ea5e9';
+            ctx.beginPath(); ctx.arc(p0.x, p0.y, 8*scale, 0, Math.PI*2); ctx.fill();
+            
+            ctx.fillStyle = '#f59e0b';
+            ctx.beginPath(); ctx.arc(p1.x, p1.y, 8*scale, 0, Math.PI*2); ctx.fill();
+            
+            ctx.fillStyle = '#10b981';
+            ctx.beginPath(); ctx.arc(p2.x, p2.y, 6*scale, 0, Math.PI*2); ctx.fill();
+
+            posOut.innerText = `${x.toFixed(1)}, ${y.toFixed(1)}`;
+            th1Out.innerText = `${(th1 * 180 / Math.PI).toFixed(2)}°`;
+            th2Out.innerText = `${(th2 * 180 / Math.PI).toFixed(2)}°`;
+        }
+
+        function drawBatterPath() {
+            if(pathPoints.length < 2) return;
+            ctx.beginPath();
+            let start = toScreen(pathPoints[0].x, pathPoints[0].y);
+            ctx.moveTo(start.x, start.y);
+            for(let i=1; i<pathPoints.length; i++) {
+                let p = toScreen(pathPoints[i].x, pathPoints[i].y);
+                ctx.lineTo(p.x, p.y);
+            }
+            ctx.strokeStyle = 'rgba(253, 224, 71, 0.85)'; 
+            ctx.lineWidth = 18 * scale; 
+            ctx.lineJoin = 'round';
+            ctx.lineCap = 'round';
+            ctx.stroke();
+            
+            ctx.strokeStyle = 'rgba(250, 204, 21, 0.4)';
+            ctx.lineWidth = 26 * scale;
+            ctx.stroke();
+        }
+
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            drawGrid();
+            drawWorkEnvelope();
+            
+            let maxRad = parseFloat(radiusSlider.value);
+            let turns = parseFloat(turnsSlider.value);
+            let maxTheta = turns * 2 * Math.PI;
+            
+            let centerPos = toScreen(centerX, centerY);
+            ctx.beginPath();
+            ctx.arc(centerPos.x, centerPos.y, maxRad * scale, 0, Math.PI*2);
+            ctx.strokeStyle = 'rgba(255, 255, 255, 0.15)';
+            ctx.lineWidth = 2;
+            ctx.setLineDash([5, 5]);
+            ctx.stroke();
+            ctx.setLineDash([]);
+
+            let targetX = centerX;
+            let targetY = centerY;
+
+            if (isPlaying) {
+                let pitchFactor = parseFloat(pitchSlider.value) / 10; 
+                let baseSpeed = parseFloat(speedSlider.value) / 100; // e.g. 0.3 rad per frame
+                let decelFactor = parseFloat(decelSlider.value) / 10; // Power curve exponent
+                
+                if (!isClosingSweep) {
+                    // PHASE 1: Spiral Spreading
+                    let progress = currentTheta / maxTheta;
+                    
+                    // Velocity Profile: decays from baseSpeed down to 15% of baseSpeed
+                    let minSpeedRatio = 0.15;
+                    let speedMultiplier = minSpeedRatio + (1.0 - minSpeedRatio) * Math.pow(1.0 - progress, decelFactor);
+                    
+                    currentTheta += (baseSpeed * speedMultiplier);
+
+                    if (currentTheta >= maxTheta) {
+                        currentTheta = maxTheta;
+                        isClosingSweep = true; // Trigger Phase 2
+                        closingSweepTheta = 0;
+                    }
+
+                    // Pitch Profile: Math.pow(progress, pitchFactor)
+                    let currentRadius = maxRad * Math.pow(currentTheta / maxTheta, pitchFactor);
+
+                    targetX = centerX + currentRadius * Math.cos(currentTheta);
+                    targetY = centerY + currentRadius * Math.sin(currentTheta);
+                    pathPoints.push({x: targetX, y: targetY});
+
+                } else {
+                    // PHASE 2: Closing Sweep (Perfect Outer Circle)
+                    // Continues at the exact slow speed it ended the spiral with
+                    let finalSlowSpeed = baseSpeed * 0.15;
+                    closingSweepTheta += finalSlowSpeed;
+                    
+                    // Add the closing angle to the final spiral angle
+                    let totalAngle = maxTheta + closingSweepTheta;
+                    
+                    targetX = centerX + maxRad * Math.cos(totalAngle);
+                    targetY = centerY + maxRad * Math.sin(totalAngle);
+                    pathPoints.push({x: targetX, y: targetY});
+
+                    // Stop after one full perfect circle sweep
+                    if (closingSweepTheta >= 2 * Math.PI) {
+                        isPlaying = false;
+                        playBtn.innerText = "PLAY";
+                        playBtn.style.background = "#3b82f6";
+                    }
+                }
+            } else if (pathPoints.length > 0) {
+                targetX = pathPoints[pathPoints.length-1].x;
+                targetY = pathPoints[pathPoints.length-1].y;
+            }
+
+            drawBatterPath();
+            drawArm(targetX, targetY);
+
+            requestAnimationFrame(animate);
+        }
+
+        // UI Listeners
+        document.getElementById('radiusSlider').addEventListener('input', (e) => document.getElementById('radLabel').innerText = e.target.value);
+        document.getElementById('turnsSlider').addEventListener('input', (e) => document.getElementById('turnsLabel').innerText = e.target.value);
+        document.getElementById('pitchSlider').addEventListener('input', (e) => {
+            let val = parseFloat(e.target.value) / 10;
+            document.getElementById('pitchLabel').innerText = val === 1 ? "Linear (1.0)" : "Aggressive (" + val.toFixed(1) + ")";
+        });
+        document.getElementById('speedSlider').addEventListener('input', (e) => {
+            document.getElementById('speedLabel').innerText = (parseFloat(e.target.value) / 100).toFixed(2);
+        });
+        document.getElementById('decelSlider').addEventListener('input', (e) => {
+            document.getElementById('decelLabel').innerText = (parseFloat(e.target.value) / 10).toFixed(1);
+        });
+
+        playBtn.addEventListener('click', () => {
+            if (!isPlaying && isClosingSweep && closingSweepTheta >= 2 * Math.PI) {
+                // Reset if finished
+                currentTheta = 0;
+                isClosingSweep = false;
+                closingSweepTheta = 0;
+                pathPoints = [];
+            }
+            isPlaying = !isPlaying;
+            if (isPlaying) {
+                playBtn.innerText = "PAUSE";
+                playBtn.style.background = "#f59e0b";
+            } else {
+                playBtn.innerText = "RESUME";
+                playBtn.style.background = "#10b981";
+            }
+        });
+
+        resetBtn.addEventListener('click', () => {
+            isPlaying = false;
+            currentTheta = 0;
+            isClosingSweep = false;
+            closingSweepTheta = 0;
+            pathPoints = [];
+            playBtn.innerText = "PLAY";
+            playBtn.style.background = "#3b82f6";
+        });
+
+        // Start
+        animate();
+    </script>
+</body>
+</html>

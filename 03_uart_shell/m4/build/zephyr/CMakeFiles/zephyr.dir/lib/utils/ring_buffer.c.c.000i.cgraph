@@ -1,0 +1,1019 @@
+Trivially needed symbols: ring_buf_item_get/35 ring_buf_item_put/34 ring_buf_peek/33 ring_buf_get/32 ring_buf_put/31 ring_buf_area_finish/30 ring_buf_area_claim/29
+
+
+Initial Symbol table:
+
+memcpy/37 (memcpy) @0000000006d53690
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: ring_buf_item_get/35 ring_buf_item_put/34 ring_buf_peek/33 ring_buf_get/32 ring_buf_put/31 
+  Calls: 
+__builtin_expect/36 (__builtin_expect) @0000000006d53578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: ring_buf_area_finish/30 ring_buf_area_finish/30 ring_buf_area_claim/29 
+  Calls: 
+ring_buf_item_get/35 (ring_buf_item_get) @0000000006d53460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0000000001d89da0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_get_finish/28 memcpy/37 ring_buf_get_claim/27 ring_buf_get_finish/28 ring_buf_get_claim/27 ring_buf_is_empty/19 
+ring_buf_item_put/34 (ring_buf_item_put) @0000000006d53348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0000000006d53460
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_put_finish/26 memcpy/37 ring_buf_put_claim/25 ring_buf_put_claim/25 ring_buf_space_get/21 
+ring_buf_peek/33 (ring_buf_peek) @0000000006d53230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0000000006d53348
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_get_finish/28 memcpy/37 ring_buf_get_claim/27 
+ring_buf_get/32 (ring_buf_get) @0000000006d53118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0000000006d53230
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_get_finish/28 memcpy/37 ring_buf_get_claim/27 
+ring_buf_put/31 (ring_buf_put) @0000000006d53000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0000000006d53118
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_put_finish/26 memcpy/37 ring_buf_put_claim/25 
+ring_buf_area_finish/30 (ring_buf_area_finish) @0000000006d3fe38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0000000006d53000
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_get_finish/28 ring_buf_put_finish/26 
+  Calls: __builtin_expect/36 __builtin_expect/36 
+ring_buf_area_claim/29 (ring_buf_area_claim) @0000000006d3fd20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0000000006d3fe38
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_get_claim/27 ring_buf_put_claim/25 
+  Calls: __builtin_expect/36 
+ring_buf_get_finish/28 (ring_buf_get_finish) @0000000006d3fc08
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000006d53230
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_get/35 ring_buf_item_get/35 ring_buf_peek/33 ring_buf_get/32 
+  Calls: ring_buf_area_finish/30 
+ring_buf_get_claim/27 (ring_buf_get_claim) @0000000006d3faf0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000006d3fc08
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_get/35 ring_buf_item_get/35 ring_buf_peek/33 ring_buf_get/32 
+  Calls: ring_buf_area_claim/29 ring_buf_size_get/24 
+ring_buf_put_finish/26 (ring_buf_put_finish) @0000000006d3f9d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000006d53118
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_put/34 ring_buf_put/31 
+  Calls: ring_buf_area_finish/30 
+ring_buf_put_claim/25 (ring_buf_put_claim) @0000000006d3f8c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000006d3f9d8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_put/34 ring_buf_item_put/34 ring_buf_put/31 
+  Calls: ring_buf_area_claim/29 ring_buf_space_get/21 
+ring_buf_size_get/24 (ring_buf_size_get) @0000000006d3f7a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000006d3fc08
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_get_claim/27 
+  Calls: 
+ring_buf_capacity_get/23 (ring_buf_capacity_get) @0000000006d3f690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_item_space_get/22 (ring_buf_item_space_get) @0000000006d3f578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_space_get/21 (ring_buf_space_get) @0000000006d3f460
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000006d3f9d8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_put/34 ring_buf_put_claim/25 
+  Calls: 
+ring_buf_reset/20 (ring_buf_reset) @0000000006d3f348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_is_empty/19 (ring_buf_is_empty) @0000000006d3f230
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0000000001d89da0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_get/35 
+  Calls: 
+ring_buf_item_init/18 (ring_buf_item_init) @0000000006d3f118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_init/17 (ring_buf_init) @0000000006d3f000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_internal_reset/16 (ring_buf_internal_reset) @0000000006ce7e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+errno/15 (errno) @0000000006d06480
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: tls-local-exec
+sys_count_bits/14 (sys_count_bits) @0000000006ce79d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+util_eq/13 (util_eq) @0000000006ce78c0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+util_memeq/12 (util_memeq) @0000000006ce77a8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+mem_xor_128/11 (mem_xor_128) @0000000006ce7690
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+mem_xor_32/10 (mem_xor_32) @0000000006ce7578
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+mem_xor_n/9 (mem_xor_n) @0000000006ce7460
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sign_extend_64/8 (sign_extend_64) @0000000006ce7348
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+sign_extend/7 (sign_extend) @0000000006ce7230
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+bin2bcd/6 (bin2bcd) @0000000006ce7118
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+bcd2bin/5 (bcd2bin) @0000000006ce7000
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+byteswp/4 (byteswp) @00000000066c0e38
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+bytecpy/3 (bytecpy) @00000000066c0d20
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+arithmetic_shift_right/2 (arithmetic_shift_right) @00000000066c0c08
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+is_null_no_warn/1 (is_null_no_warn) @00000000066c0af0
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+is_power_of_two/0 (is_power_of_two) @00000000066c09d8
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+
+Removing unused symbols: ring_buf_capacity_get/23 ring_buf_item_space_get/22 ring_buf_reset/20 ring_buf_item_init/18 ring_buf_init/17 ring_buf_internal_reset/16 errno/15 sys_count_bits/14 util_eq/13 util_memeq/12 mem_xor_128/11 mem_xor_32/10 mem_xor_n/9 sign_extend_64/8 sign_extend/7 bin2bcd/6 bcd2bin/5 byteswp/4 bytecpy/3 arithmetic_shift_right/2 is_null_no_warn/1 is_power_of_two/0
+
+Reclaimed Symbol table:
+
+memcpy/37 (memcpy) @0000000006d53690
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: ring_buf_item_get/35 ring_buf_item_put/34 ring_buf_peek/33 ring_buf_get/32 ring_buf_put/31 
+  Calls: 
+__builtin_expect/36 (__builtin_expect) @0000000006d53578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: ring_buf_area_finish/30 ring_buf_area_finish/30 ring_buf_area_claim/29 
+  Calls: 
+ring_buf_item_get/35 (ring_buf_item_get) @0000000006d53460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_get_finish/28 memcpy/37 ring_buf_get_claim/27 ring_buf_get_finish/28 ring_buf_get_claim/27 ring_buf_is_empty/19 
+ring_buf_item_put/34 (ring_buf_item_put) @0000000006d53348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_put_finish/26 memcpy/37 ring_buf_put_claim/25 ring_buf_put_claim/25 ring_buf_space_get/21 
+ring_buf_peek/33 (ring_buf_peek) @0000000006d53230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_get_finish/28 memcpy/37 ring_buf_get_claim/27 
+ring_buf_get/32 (ring_buf_get) @0000000006d53118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_get_finish/28 memcpy/37 ring_buf_get_claim/27 
+ring_buf_put/31 (ring_buf_put) @0000000006d53000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_put_finish/26 memcpy/37 ring_buf_put_claim/25 
+ring_buf_area_finish/30 (ring_buf_area_finish) @0000000006d3fe38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_get_finish/28 ring_buf_put_finish/26 
+  Calls: __builtin_expect/36 __builtin_expect/36 
+ring_buf_area_claim/29 (ring_buf_area_claim) @0000000006d3fd20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_get_claim/27 ring_buf_put_claim/25 
+  Calls: __builtin_expect/36 
+ring_buf_get_finish/28 (ring_buf_get_finish) @0000000006d3fc08
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_get/35 ring_buf_item_get/35 ring_buf_peek/33 ring_buf_get/32 
+  Calls: ring_buf_area_finish/30 
+ring_buf_get_claim/27 (ring_buf_get_claim) @0000000006d3faf0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_get/35 ring_buf_item_get/35 ring_buf_peek/33 ring_buf_get/32 
+  Calls: ring_buf_area_claim/29 ring_buf_size_get/24 
+ring_buf_put_finish/26 (ring_buf_put_finish) @0000000006d3f9d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_put/34 ring_buf_put/31 
+  Calls: ring_buf_area_finish/30 
+ring_buf_put_claim/25 (ring_buf_put_claim) @0000000006d3f8c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_put/34 ring_buf_item_put/34 ring_buf_put/31 
+  Calls: ring_buf_area_claim/29 ring_buf_space_get/21 
+ring_buf_size_get/24 (ring_buf_size_get) @0000000006d3f7a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_get_claim/27 
+  Calls: 
+ring_buf_space_get/21 (ring_buf_space_get) @0000000006d3f460
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_put/34 ring_buf_put_claim/25 
+  Calls: 
+ring_buf_is_empty/19 (ring_buf_is_empty) @0000000006d3f230
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_get/35 
+  Calls: 
+
+
+Initial Symbol table:
+
+memcpy/37 (memcpy) @0000000006d53690
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: ring_buf_item_get/35 ring_buf_item_put/34 ring_buf_peek/33 ring_buf_get/32 ring_buf_put/31 
+  Calls: 
+__builtin_expect/36 (__builtin_expect) @0000000006d53578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: ring_buf_area_finish/30 ring_buf_area_finish/30 ring_buf_area_claim/29 
+  Calls: 
+ring_buf_item_get/35 (ring_buf_item_get) @0000000006d53460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_get_finish/28 memcpy/37 ring_buf_get_claim/27 ring_buf_get_finish/28 ring_buf_get_claim/27 ring_buf_is_empty/19 
+ring_buf_item_put/34 (ring_buf_item_put) @0000000006d53348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_put_finish/26 memcpy/37 ring_buf_put_claim/25 ring_buf_put_claim/25 ring_buf_space_get/21 
+ring_buf_peek/33 (ring_buf_peek) @0000000006d53230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_get_finish/28 memcpy/37 ring_buf_get_claim/27 
+ring_buf_get/32 (ring_buf_get) @0000000006d53118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_get_finish/28 memcpy/37 ring_buf_get_claim/27 
+ring_buf_put/31 (ring_buf_put) @0000000006d53000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_put_finish/26 memcpy/37 ring_buf_put_claim/25 
+ring_buf_area_finish/30 (ring_buf_area_finish) @0000000006d3fe38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_get_finish/28 ring_buf_put_finish/26 
+  Calls: __builtin_expect/36 __builtin_expect/36 
+ring_buf_area_claim/29 (ring_buf_area_claim) @0000000006d3fd20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_get_claim/27 ring_buf_put_claim/25 
+  Calls: __builtin_expect/36 
+ring_buf_get_finish/28 (ring_buf_get_finish) @0000000006d3fc08
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_get/35 ring_buf_item_get/35 ring_buf_peek/33 ring_buf_get/32 
+  Calls: ring_buf_area_finish/30 
+ring_buf_get_claim/27 (ring_buf_get_claim) @0000000006d3faf0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_get/35 ring_buf_item_get/35 ring_buf_peek/33 ring_buf_get/32 
+  Calls: ring_buf_area_claim/29 ring_buf_size_get/24 
+ring_buf_put_finish/26 (ring_buf_put_finish) @0000000006d3f9d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_put/34 ring_buf_put/31 
+  Calls: ring_buf_area_finish/30 
+ring_buf_put_claim/25 (ring_buf_put_claim) @0000000006d3f8c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_put/34 ring_buf_item_put/34 ring_buf_put/31 
+  Calls: ring_buf_area_claim/29 ring_buf_space_get/21 
+ring_buf_size_get/24 (ring_buf_size_get) @0000000006d3f7a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_get_claim/27 
+  Calls: 
+ring_buf_space_get/21 (ring_buf_space_get) @0000000006d3f460
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_put/34 ring_buf_put_claim/25 
+  Calls: 
+ring_buf_is_empty/19 (ring_buf_is_empty) @0000000006d3f230
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_get/35 
+  Calls: 
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+memcpy/37 (memcpy) @0000000006d53690
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: ring_buf_item_get/35 ring_buf_item_put/34 ring_buf_peek/33 ring_buf_get/32 ring_buf_put/31 
+  Calls: 
+__builtin_expect/36 (__builtin_expect) @0000000006d53578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: ring_buf_area_finish/30 ring_buf_area_finish/30 ring_buf_area_claim/29 
+  Calls: 
+ring_buf_item_get/35 (ring_buf_item_get) @0000000006d53460
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_get_finish/28 memcpy/37 ring_buf_get_claim/27 ring_buf_get_finish/28 ring_buf_get_claim/27 ring_buf_is_empty/19 
+ring_buf_item_put/34 (ring_buf_item_put) @0000000006d53348
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_put_finish/26 memcpy/37 ring_buf_put_claim/25 ring_buf_put_claim/25 ring_buf_space_get/21 
+ring_buf_peek/33 (ring_buf_peek) @0000000006d53230
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_get_finish/28 memcpy/37 ring_buf_get_claim/27 
+ring_buf_get/32 (ring_buf_get) @0000000006d53118
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_get_finish/28 memcpy/37 ring_buf_get_claim/27 
+ring_buf_put/31 (ring_buf_put) @0000000006d53000
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_put_finish/26 memcpy/37 ring_buf_put_claim/25 
+ring_buf_area_finish/30 (ring_buf_area_finish) @0000000006d3fe38
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_get_finish/28 ring_buf_put_finish/26 
+  Calls: __builtin_expect/36 __builtin_expect/36 
+ring_buf_area_claim/29 (ring_buf_area_claim) @0000000006d3fd20
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_get_claim/27 ring_buf_put_claim/25 
+  Calls: __builtin_expect/36 
+ring_buf_get_finish/28 (ring_buf_get_finish) @0000000006d3fc08
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_get/35 ring_buf_item_get/35 ring_buf_peek/33 ring_buf_get/32 
+  Calls: ring_buf_area_finish/30 
+ring_buf_get_claim/27 (ring_buf_get_claim) @0000000006d3faf0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_get/35 ring_buf_item_get/35 ring_buf_peek/33 ring_buf_get/32 
+  Calls: ring_buf_area_claim/29 ring_buf_size_get/24 
+ring_buf_put_finish/26 (ring_buf_put_finish) @0000000006d3f9d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_put/34 ring_buf_put/31 
+  Calls: ring_buf_area_finish/30 
+ring_buf_put_claim/25 (ring_buf_put_claim) @0000000006d3f8c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_put/34 ring_buf_item_put/34 ring_buf_put/31 
+  Calls: ring_buf_area_claim/29 ring_buf_space_get/21 
+ring_buf_size_get/24 (ring_buf_size_get) @0000000006d3f7a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_get_claim/27 
+  Calls: 
+ring_buf_space_get/21 (ring_buf_space_get) @0000000006d3f460
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_put/34 ring_buf_put_claim/25 
+  Calls: 
+ring_buf_is_empty/19 (ring_buf_is_empty) @0000000006d3f230
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: ring_buf_item_get/35 
+  Calls: 
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+memcpy/37 (memcpy) @0000000006d53690
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: ring_buf_item_get/35 ring_buf_item_put/34 ring_buf_peek/33 ring_buf_get/32 ring_buf_put/31 
+  Calls: 
+__builtin_expect/36 (__builtin_expect) @0000000006d53578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: ring_buf_area_finish/30 ring_buf_area_finish/30 ring_buf_area_claim/29 
+  Calls: 
+ring_buf_item_get/35 (ring_buf_item_get) @0000000006d53460
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_get_finish/28 memcpy/37 ring_buf_get_claim/27 ring_buf_get_finish/28 ring_buf_get_claim/27 ring_buf_is_empty/19 
+ring_buf_item_put/34 (ring_buf_item_put) @0000000006d53348
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_put_finish/26 memcpy/37 ring_buf_put_claim/25 ring_buf_put_claim/25 ring_buf_space_get/21 
+ring_buf_peek/33 (ring_buf_peek) @0000000006d53230
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_get_finish/28 memcpy/37 ring_buf_get_claim/27 
+ring_buf_get/32 (ring_buf_get) @0000000006d53118
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_get_finish/28 memcpy/37 ring_buf_get_claim/27 
+ring_buf_put/31 (ring_buf_put) @0000000006d53000
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: ring_buf_put_finish/26 memcpy/37 ring_buf_put_claim/25 
+ring_buf_area_finish/30 (ring_buf_area_finish) @0000000006d3fe38
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: ring_buf_get_finish/28 ring_buf_put_finish/26 
+  Calls: __builtin_expect/36 __builtin_expect/36 
+ring_buf_area_claim/29 (ring_buf_area_claim) @0000000006d3fd20
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: ring_buf_get_claim/27 ring_buf_put_claim/25 
+  Calls: __builtin_expect/36 
+ring_buf_get_finish/28 (ring_buf_get_finish) @0000000006d3fc08
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: ring_buf_item_get/35 ring_buf_item_get/35 ring_buf_peek/33 ring_buf_get/32 
+  Calls: ring_buf_area_finish/30 
+ring_buf_get_claim/27 (ring_buf_get_claim) @0000000006d3faf0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: ring_buf_item_get/35 ring_buf_item_get/35 ring_buf_peek/33 ring_buf_get/32 
+  Calls: ring_buf_area_claim/29 ring_buf_size_get/24 
+ring_buf_put_finish/26 (ring_buf_put_finish) @0000000006d3f9d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: ring_buf_item_put/34 ring_buf_put/31 
+  Calls: ring_buf_area_finish/30 
+ring_buf_put_claim/25 (ring_buf_put_claim) @0000000006d3f8c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: ring_buf_item_put/34 ring_buf_item_put/34 ring_buf_put/31 
+  Calls: ring_buf_area_claim/29 ring_buf_space_get/21 
+ring_buf_size_get/24 (ring_buf_size_get) @0000000006d3f7a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: ring_buf_get_claim/27 
+  Calls: 
+ring_buf_space_get/21 (ring_buf_space_get) @0000000006d3f460
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: ring_buf_item_put/34 ring_buf_put_claim/25 
+  Calls: 
+ring_buf_is_empty/19 (ring_buf_is_empty) @0000000006d3f230
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: ring_buf_item_get/35 
+  Calls: 
+Trivially needed variables:
+Removing variables:
+
+Final Symbol table:
+
+memcpy/37 (memcpy) @0000000006d53690
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+__builtin_expect/36 (__builtin_expect) @0000000006d53578
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_item_get/35 (ring_buf_item_get) @0000000006d53460
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.ring_buf_item_get (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_item_put/34 (ring_buf_item_put) @0000000006d53348
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.ring_buf_item_put (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_peek/33 (ring_buf_peek) @0000000006d53230
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.ring_buf_peek (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_get/32 (ring_buf_get) @0000000006d53118
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.ring_buf_get (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_put/31 (ring_buf_put) @0000000006d53000
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.ring_buf_put (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_area_finish/30 (ring_buf_area_finish) @0000000006d3fe38
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.ring_buf_area_finish (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_area_claim/29 (ring_buf_area_claim) @0000000006d3fd20
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.ring_buf_area_claim (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+ring_buf_get_finish/28 (ring_buf_get_finish) @0000000006d3fc08
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.ring_buf_get_finish (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+ring_buf_get_claim/27 (ring_buf_get_claim) @0000000006d3faf0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.ring_buf_get_claim (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+ring_buf_put_finish/26 (ring_buf_put_finish) @0000000006d3f9d8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.ring_buf_put_finish (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+ring_buf_put_claim/25 (ring_buf_put_claim) @0000000006d3f8c0
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.ring_buf_put_claim (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+ring_buf_size_get/24 (ring_buf_size_get) @0000000006d3f7a8
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.ring_buf_size_get (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+ring_buf_space_get/21 (ring_buf_space_get) @0000000006d3f460
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.ring_buf_space_get (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+ring_buf_is_empty/19 (ring_buf_is_empty) @0000000006d3f230
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.ring_buf_is_empty (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 

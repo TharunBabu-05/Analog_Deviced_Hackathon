@@ -1,0 +1,36 @@
+/*
+ * Single-axis stepper: MAX32690 EvKit -> CNC Shield V3 (X slot) -> TMC2209.
+ * Same wiring as the verified MSDK test (14_msdk_stepper_test):
+ *
+ *   EvKit          MAX32690   CNC Shield V3 pin   TMC2209
+ *   JH1 "8"        P0.8       D2  (X.STEP)        STEP
+ *   JH1 "9"        P0.9       D5  (X.DIR)         DIR
+ *   -              -          EN (D8) -> GND      ENN (always enabled)
+ *   V_AUX          3.3 V      5V                  VCC_IO  (JP11 V_AUX SEL = 3V3)
+ *   GND            GND        GND                 GND
+ *
+ * MAX32690 GPIOs are NOT 5 V tolerant, so outputs use VDDIOH (3.3 V).
+ * P0.8 is also the 1-Wire pin in the board DTS; &w1 is disabled in the
+ * generated overlay, so the pin is free.
+ *
+ * To control EN from firmware again, add for example:
+ *   en-gpios = <&gpio2 28 (GPIO_ACTIVE_LOW | MAX32_GPIO_VSEL_VDDIOH)>;
+ *
+ * Applied after the generated board overlay via EXTRA_DTC_OVERLAY_FILE.
+ */
+
+/ {
+	zephyr,user {
+		step-gpios = <&gpio0 8 (GPIO_ACTIVE_HIGH | MAX32_GPIO_VSEL_VDDIOH)>;
+		dir-gpios  = <&gpio0 9 (GPIO_ACTIVE_HIGH | MAX32_GPIO_VSEL_VDDIOH)>;
+	};
+};
+
+/* Timer 1 as a Zephyr counter: its alarm interrupt times every STEP pulse */
+&timer1 {
+	status = "okay";
+
+	step_timer: counter {
+		status = "okay";
+	};
+};

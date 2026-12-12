@@ -1,0 +1,36 @@
+C:/Users/tharu/cfs/2.3.0/14_msdk_stepper_test/build/heap.o: \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/CMSIS/Device/Maxim/MAX32690/Source/heap.c \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/lib/gcc/arm-none-eabi/14.3.1/include/stdint.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/stdint.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/machine/_default_types.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/sys/features.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/_newlib_version.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/sys/_intsup.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/sys/_stdint.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/errno.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/sys/errno.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/sys/reent.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/_ansi.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/newlib.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/sys/config.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/machine/ieeefp.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/lib/gcc/arm-none-eabi/14.3.1/include/stddef.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/sys/cdefs.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/sys/_types.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/machine/_types.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/sys/lock.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/unistd.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/sys/unistd.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/sys/types.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/machine/endian.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/machine/_endian.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/sys/select.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/sys/_sigset.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/sys/_timeval.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/sys/timespec.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/sys/_timespec.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/sys/_pthreadtypes.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/sys/sched.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/machine/types.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/malloc.h \
+ C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/gnu_a04967c404f647/p/arm-none-eabi/include/machine/malloc.h

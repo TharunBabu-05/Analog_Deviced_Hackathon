@@ -1,0 +1,1035 @@
+
+;; Function initGPIOForComp (initGPIOForComp, funcdef_no=141, decl_uid=8622, cgraph_uid=142, symbol_order=144)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+;; Generating RTL for gimple basic block 6
+
+;; Generating RTL for gimple basic block 7
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Edge 2->8 redirected to 9
+Redirecting jump 18 from 8 to 9.
+Redirecting jump 27 from 8 to 9.
+Redirecting jump 36 from 8 to 9.
+Merging block 8 into block 7...
+Merged blocks 7 and 8.
+Merged 7 and 8 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 4 NOTE_INSN_DELETED)
+(note 4 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 4 3 2 (set (reg/v:SI 114 [ cmp ])
+        (reg:SI 0 r0 [ cmp ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":38:1 -1
+     (nil))
+(note 3 2 6 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 6 3 7 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":39:5 -1
+     (nil))
+(jump_insn 7 6 8 2 (parallel [
+            (set (pc)
+                (if_then_else (leu (reg/v:SI 114 [ cmp ])
+                        (const_int 3 [0x3]))
+                    (mem/u/c:SI (plus:SI (mult:SI (reg/v:SI 114 [ cmp ])
+                                (const_int 4 [0x4]))
+                            (label_ref:SI 8)) [0  S4 A32])
+                    (label_ref:SI 47)))
+            (clobber (reg:CC 100 cc))
+            (clobber (scratch:SI))
+            (use (label_ref:SI 8))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":39:5 -1
+     (insn_list:REG_LABEL_TARGET 45 (nil))
+ -> 8)
+(code_label 8 7 9 4 (nil) [2 uses])
+(jump_table_data 9 8 10 (addr_diff_vec:SI (label_ref:SI 8)
+         [
+            (label_ref:SI 11)
+            (label_ref:SI 20)
+            (label_ref:SI 29)
+            (label_ref:SI 38)
+        ]
+        (const_int 0 [0])
+        (const_int 0 [0])))
+(barrier 10 9 11)
+(code_label 11 10 12 4 7 (nil) [1 uses])
+(note 12 11 13 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 13 12 14 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":41:9 -1
+     (nil))
+(insn 14 13 15 4 (set (reg:SI 115)
+        (symbol_ref:SI ("gpio_cfg_cmp0") [flags 0x40]  <var_decl 00000149e16d7d80 gpio_cfg_cmp0>)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":41:9 -1
+     (nil))
+(insn 15 14 16 4 (set (reg:SI 0 r0)
+        (reg:SI 115)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":41:9 -1
+     (nil))
+(call_insn 16 15 17 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_GPIO_Config") [flags 0x41]  <function_decl 00000149e16c2300 MXC_GPIO_Config>) [0 MXC_GPIO_Config S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":41:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 17 16 18 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":42:9 -1
+     (nil))
+(jump_insn 18 17 19 4 (set (pc)
+        (label_ref:SI 47)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":42:9 288 {*arm_jump}
+     (nil)
+ -> 47)
+(barrier 19 18 20)
+(code_label 20 19 21 5 6 (nil) [1 uses])
+(note 21 20 22 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 22 21 23 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":44:9 -1
+     (nil))
+(insn 23 22 24 5 (set (reg:SI 116)
+        (symbol_ref:SI ("gpio_cfg_cmp1") [flags 0x40]  <var_decl 00000149e16d7e10 gpio_cfg_cmp1>)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":44:9 -1
+     (nil))
+(insn 24 23 25 5 (set (reg:SI 0 r0)
+        (reg:SI 116)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":44:9 -1
+     (nil))
+(call_insn 25 24 26 5 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_GPIO_Config") [flags 0x41]  <function_decl 00000149e16c2300 MXC_GPIO_Config>) [0 MXC_GPIO_Config S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":44:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 26 25 27 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":45:9 -1
+     (nil))
+(jump_insn 27 26 28 5 (set (pc)
+        (label_ref:SI 47)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":45:9 288 {*arm_jump}
+     (nil)
+ -> 47)
+(barrier 28 27 29)
+(code_label 29 28 30 6 5 (nil) [1 uses])
+(note 30 29 31 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 31 30 32 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":47:9 -1
+     (nil))
+(insn 32 31 33 6 (set (reg:SI 117)
+        (symbol_ref:SI ("gpio_cfg_cmp2") [flags 0x40]  <var_decl 00000149e16d7ea0 gpio_cfg_cmp2>)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":47:9 -1
+     (nil))
+(insn 33 32 34 6 (set (reg:SI 0 r0)
+        (reg:SI 117)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":47:9 -1
+     (nil))
+(call_insn 34 33 35 6 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_GPIO_Config") [flags 0x41]  <function_decl 00000149e16c2300 MXC_GPIO_Config>) [0 MXC_GPIO_Config S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":47:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 35 34 36 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":48:9 -1
+     (nil))
+(jump_insn 36 35 37 6 (set (pc)
+        (label_ref:SI 47)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":48:9 288 {*arm_jump}
+     (nil)
+ -> 47)
+(barrier 37 36 38)
+(code_label 38 37 39 7 3 (nil) [1 uses])
+(note 39 38 40 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 40 39 41 7 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":50:9 -1
+     (nil))
+(insn 41 40 42 7 (set (reg:SI 118)
+        (symbol_ref:SI ("gpio_cfg_cmp3") [flags 0x40]  <var_decl 00000149e16d7f30 gpio_cfg_cmp3>)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":50:9 -1
+     (nil))
+(insn 42 41 43 7 (set (reg:SI 0 r0)
+        (reg:SI 118)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":50:9 -1
+     (nil))
+(call_insn 43 42 44 7 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_GPIO_Config") [flags 0x41]  <function_decl 00000149e16c2300 MXC_GPIO_Config>) [0 MXC_GPIO_Config S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":50:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 44 43 47 7 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":51:9 -1
+     (nil))
+(code_label 47 44 48 9 1 (nil) [4 uses])
+(note 48 47 0 9 [bb 9] NOTE_INSN_BASIC_BLOCK)
+
+;; Function MXC_LPCMP_Init (MXC_LPCMP_Init, funcdef_no=142, decl_uid=7068, cgraph_uid=143, symbol_order=145)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+Edge 2->5 redirected to 8
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Edge 4->7 redirected to 8
+Redirecting jump 47 from 7 to 8.
+Merging block 7 into block 6...
+Merged blocks 6 and 7.
+Merged 6 and 7 without moving.
+Removing jump 41.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 5 NOTE_INSN_DELETED)
+(note 5 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 5 3 2 (set (reg/v:SI 119 [ cmp ])
+        (reg:SI 0 r0 [ cmp ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":58:1 -1
+     (nil))
+(note 3 2 7 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 7 3 8 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":59:5 -1
+     (nil))
+(debug_insn 8 7 9 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":61:5 -1
+     (nil))
+(insn 9 8 10 2 (set (reg:SI 0 r0)
+        (reg/v:SI 119 [ cmp ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":61:5 -1
+     (nil))
+(call_insn 10 9 11 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("initGPIOForComp") [flags 0x3]  <function_decl 00000149e177b400 initGPIOForComp>) [0 initGPIOForComp S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":61:5 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 11 10 16 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":63:5 -1
+     (nil))
+(insn 16 11 17 2 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 119 [ cmp ])
+            (const_int 3 [0x3]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":63:8 -1
+     (nil))
+(jump_insn 17 16 18 2 (set (pc)
+        (if_then_else (gtu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 50)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":63:8 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 22441212 (nil))
+ -> 50)
+(note 18 17 19 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 19 18 20 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":67:5 -1
+     (nil))
+(insn 20 19 21 4 (set (reg:SI 0 r0)
+        (const_int 70 [0x46])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":67:5 -1
+     (nil))
+(call_insn 21 20 22 4 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_SYS_ClockEnable") [flags 0x41]  <function_decl 00000149e1702b00 MXC_SYS_ClockEnable>) [0 MXC_SYS_ClockEnable S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":67:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 22 21 23 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":69:5 -1
+     (nil))
+(insn 23 22 24 4 (set (reg:SI 114 [ _1 ])
+        (reg/v:SI 119 [ cmp ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":69:16 -1
+     (nil))
+(insn 24 23 25 4 (set (reg/f:SI 122)
+        (symbol_ref:SI ("lpcmp_ctrl_regs") [flags 0x2]  <var_decl 00000149e16e5cf0 lpcmp_ctrl_regs>)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":69:51 -1
+     (nil))
+(insn 25 24 26 4 (set (reg/f:SI 115 [ _2 ])
+        (mem/u/f:SI (plus:SI (mult:SI (reg:SI 114 [ _1 ])
+                    (const_int 4 [0x4]))
+                (reg/f:SI 122)) [1 lpcmp_ctrl_regs[_1]+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":69:51 -1
+     (nil))
+(insn 26 25 27 4 (set (reg:SI 0 r0)
+        (reg/f:SI 115 [ _2 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":69:16 -1
+     (nil))
+(call_insn 27 26 28 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_LPCMP_RevA_Init") [flags 0x41]  <function_decl 00000149e1777d00 MXC_LPCMP_RevA_Init>) [0 MXC_LPCMP_RevA_Init S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":69:16 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 28 27 29 4 (set (reg/v:SI 118 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":69:16 -1
+     (nil))
+(debug_insn 29 28 30 4 (var_location:SI ret (reg/v:SI 118 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":69:16 -1
+     (nil))
+(insn 30 29 31 4 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 118 [ <retval> ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":69:8 discrim 1 -1
+     (nil))
+(jump_insn 31 30 32 4 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 43)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":69:8 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 536870916 (nil))
+ -> 43)
+(note 32 31 33 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 33 32 34 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":70:9 -1
+     (nil))
+(insn 34 33 35 5 (set (reg/f:SI 123)
+        (symbol_ref:SI ("init") [flags 0x2]  <var_decl 00000149e16e5c60 init>)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":70:13 -1
+     (nil))
+(insn 35 34 36 5 (set (reg/f:SI 124)
+        (symbol_ref:SI ("init") [flags 0x2]  <var_decl 00000149e16e5c60 init>)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":70:13 -1
+     (nil))
+(insn 36 35 37 5 (set (reg:SI 126)
+        (mem/c:SI (reg/f:SI 124) [2 init+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":70:13 -1
+     (nil))
+(insn 37 36 38 5 (set (reg:SI 125 [ _4 ])
+        (plus:SI (reg:SI 126)
+            (const_int 1 [0x1]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":70:13 -1
+     (nil))
+(insn 38 37 47 5 (set (mem/c:SI (reg/f:SI 123) [2 init+0 S4 A32])
+        (reg:SI 125 [ _4 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":70:13 -1
+     (nil))
+(jump_insn 47 38 48 5 (set (pc)
+        (label_ref:SI 43)) 288 {*arm_jump}
+     (nil)
+ -> 43)
+(barrier 48 47 50)
+(code_label 50 48 49 6 14 (nil) [1 uses])
+(note 49 50 4 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(insn 4 49 43 6 (set (reg/v:SI 118 [ <retval> ])
+        (const_int -3 [0xfffffffffffffffd])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":64:16 -1
+     (nil))
+(code_label 43 4 46 8 12 (nil) [2 uses])
+(note 46 43 44 8 [bb 8] NOTE_INSN_BASIC_BLOCK)
+(insn 44 46 45 8 (set (reg/i:SI 0 r0)
+        (reg/v:SI 118 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":74:1 -1
+     (nil))
+(insn 45 44 0 8 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":74:1 -1
+     (nil))
+
+;; Function MXC_LPCMP_Shutdown (MXC_LPCMP_Shutdown, funcdef_no=143, decl_uid=7070, cgraph_uid=144, symbol_order=146)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+;; Generating RTL for gimple basic block 6
+Edge 2->6 redirected to 9
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Redirecting jump 45 from 8 to 9.
+Merging block 8 into block 7...
+Merged blocks 7 and 8.
+Merged 7 and 8 without moving.
+Removing jump 39.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 5 NOTE_INSN_DELETED)
+(note 5 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 5 3 2 (set (reg/v:SI 119 [ cmp ])
+        (reg:SI 0 r0 [ cmp ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":77:1 -1
+     (nil))
+(note 3 2 7 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 7 3 12 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":78:5 -1
+     (nil))
+(insn 12 7 13 2 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 119 [ cmp ])
+            (const_int 3 [0x3]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":78:8 -1
+     (nil))
+(jump_insn 13 12 14 2 (set (pc)
+        (if_then_else (gtu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 48)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":78:8 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 11166916 (nil))
+ -> 48)
+(note 14 13 15 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 15 14 16 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":82:5 -1
+     (nil))
+(insn 16 15 17 4 (set (reg/f:SI 122)
+        (symbol_ref:SI ("init") [flags 0x2]  <var_decl 00000149e16e5c60 init>)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":82:9 -1
+     (nil))
+(insn 17 16 18 4 (set (reg:SI 123)
+        (mem/c:SI (reg/f:SI 122) [2 init+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":82:9 -1
+     (nil))
+(insn 18 17 19 4 (set (reg:SI 115 [ _2 ])
+        (plus:SI (reg:SI 123)
+            (const_int -1 [0xffffffffffffffff]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":82:9 -1
+     (nil))
+(insn 19 18 20 4 (set (reg/f:SI 124)
+        (symbol_ref:SI ("init") [flags 0x2]  <var_decl 00000149e16e5c60 init>)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":82:9 -1
+     (nil))
+(insn 20 19 21 4 (set (mem/c:SI (reg/f:SI 124) [2 init+0 S4 A32])
+        (reg:SI 115 [ _2 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":82:9 -1
+     (nil))
+(debug_insn 21 20 22 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":83:5 -1
+     (nil))
+(insn 22 21 23 4 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 115 [ _2 ])
+            (const_int 0 [0]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":83:8 -1
+     (nil))
+(jump_insn 23 22 24 4 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 28)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":83:8 -1
+     (int_list:REG_BR_PROB 719407028 (nil))
+ -> 28)
+(note 24 23 25 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 25 24 26 5 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":84:9 -1
+     (nil))
+(insn 26 25 27 5 (set (reg:SI 0 r0)
+        (const_int 70 [0x46])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":84:9 -1
+     (nil))
+(call_insn 27 26 28 5 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_SYS_ClockDisable") [flags 0x41]  <function_decl 00000149e1702a00 MXC_SYS_ClockDisable>) [0 MXC_SYS_ClockDisable S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":84:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (nil))))
+(code_label 28 27 29 6 20 (nil) [1 uses])
+(note 29 28 30 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 30 29 31 6 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":87:5 -1
+     (nil))
+(insn 31 30 32 6 (set (reg:SI 116 [ _3 ])
+        (reg/v:SI 119 [ cmp ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":87:12 -1
+     (nil))
+(insn 32 31 33 6 (set (reg/f:SI 125)
+        (symbol_ref:SI ("lpcmp_ctrl_regs") [flags 0x2]  <var_decl 00000149e16e5cf0 lpcmp_ctrl_regs>)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":87:51 -1
+     (nil))
+(insn 33 32 34 6 (set (reg/f:SI 117 [ _4 ])
+        (mem/u/f:SI (plus:SI (mult:SI (reg:SI 116 [ _3 ])
+                    (const_int 4 [0x4]))
+                (reg/f:SI 125)) [1 lpcmp_ctrl_regs[_3]+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":87:51 -1
+     (nil))
+(insn 34 33 35 6 (set (reg:SI 0 r0)
+        (reg/f:SI 117 [ _4 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":87:12 -1
+     (nil))
+(call_insn 35 34 36 6 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_LPCMP_RevA_Shutdown") [flags 0x41]  <function_decl 00000149e1777e00 MXC_LPCMP_RevA_Shutdown>) [0 MXC_LPCMP_RevA_Shutdown S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":87:12 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 36 35 45 6 (set (reg:SI 118 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":87:12 -1
+     (nil))
+(jump_insn 45 36 46 6 (set (pc)
+        (label_ref:SI 41)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":87:12 288 {*arm_jump}
+     (nil)
+ -> 41)
+(barrier 46 45 48)
+(code_label 48 46 47 7 21 (nil) [1 uses])
+(note 47 48 4 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(insn 4 47 41 7 (set (reg:SI 118 [ <retval> ])
+        (const_int -3 [0xfffffffffffffffd])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":79:16 -1
+     (nil))
+(code_label 41 4 44 9 18 (nil) [1 uses])
+(note 44 41 42 9 [bb 9] NOTE_INSN_BASIC_BLOCK)
+(insn 42 44 43 9 (set (reg/i:SI 0 r0)
+        (reg:SI 118 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":88:1 -1
+     (nil))
+(insn 43 42 0 9 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":88:1 -1
+     (nil))
+
+;; Function MXC_LPCMP_DisableInt (MXC_LPCMP_DisableInt, funcdef_no=145, decl_uid=7075, cgraph_uid=146, symbol_order=148)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+Edge 2->4 redirected to 7
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Redirecting jump 30 from 6 to 7.
+Merging block 6 into block 5...
+Merged blocks 5 and 6.
+Merged 5 and 6 without moving.
+Removing jump 24.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 5 NOTE_INSN_DELETED)
+(note 5 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 5 3 2 (set (reg/v:SI 117 [ cmp ])
+        (reg:SI 0 r0 [ cmp ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":103:1 -1
+     (nil))
+(note 3 2 7 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 7 3 12 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":104:5 -1
+     (nil))
+(insn 12 7 13 2 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 117 [ cmp ])
+            (const_int 3 [0x3]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":104:8 -1
+     (nil))
+(jump_insn 13 12 14 2 (set (pc)
+        (if_then_else (gtu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 33)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":104:8 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 22441212 (nil))
+ -> 33)
+(note 14 13 15 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 15 14 16 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":108:5 -1
+     (nil))
+(insn 16 15 17 4 (set (reg:SI 114 [ _1 ])
+        (reg/v:SI 117 [ cmp ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":108:12 -1
+     (nil))
+(insn 17 16 18 4 (set (reg/f:SI 120)
+        (symbol_ref:SI ("lpcmp_ctrl_regs") [flags 0x2]  <var_decl 00000149e16e5cf0 lpcmp_ctrl_regs>)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":108:53 -1
+     (nil))
+(insn 18 17 19 4 (set (reg/f:SI 115 [ _2 ])
+        (mem/u/f:SI (plus:SI (mult:SI (reg:SI 114 [ _1 ])
+                    (const_int 4 [0x4]))
+                (reg/f:SI 120)) [1 lpcmp_ctrl_regs[_1]+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":108:53 -1
+     (nil))
+(insn 19 18 20 4 (set (reg:SI 0 r0)
+        (reg/f:SI 115 [ _2 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":108:12 -1
+     (nil))
+(call_insn 20 19 21 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_LPCMP_RevA_DisableInt") [flags 0x41]  <function_decl 00000149e177b000 MXC_LPCMP_RevA_DisableInt>) [0 MXC_LPCMP_RevA_DisableInt S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":108:12 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 21 20 30 4 (set (reg:SI 116 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":108:12 -1
+     (nil))
+(jump_insn 30 21 31 4 (set (pc)
+        (label_ref:SI 26)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":108:12 288 {*arm_jump}
+     (nil)
+ -> 26)
+(barrier 31 30 33)
+(code_label 33 31 32 5 31 (nil) [1 uses])
+(note 32 33 4 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(insn 4 32 26 5 (set (reg:SI 116 [ <retval> ])
+        (const_int -3 [0xfffffffffffffffd])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":105:16 -1
+     (nil))
+(code_label 26 4 29 7 29 (nil) [1 uses])
+(note 29 26 27 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(insn 27 29 28 7 (set (reg/i:SI 0 r0)
+        (reg:SI 116 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":109:1 -1
+     (nil))
+(insn 28 27 0 7 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":109:1 -1
+     (nil))
+
+;; Function MXC_LPCMP_GetFlags (MXC_LPCMP_GetFlags, funcdef_no=146, decl_uid=7077, cgraph_uid=147, symbol_order=149)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+Edge 2->4 redirected to 7
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Redirecting jump 30 from 6 to 7.
+Merging block 6 into block 5...
+Merged blocks 5 and 6.
+Merged 5 and 6 without moving.
+Removing jump 24.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 5 NOTE_INSN_DELETED)
+(note 5 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 5 3 2 (set (reg/v:SI 117 [ cmp ])
+        (reg:SI 0 r0 [ cmp ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":112:1 -1
+     (nil))
+(note 3 2 7 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 7 3 12 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":113:5 -1
+     (nil))
+(insn 12 7 13 2 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 117 [ cmp ])
+            (const_int 3 [0x3]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":113:8 -1
+     (nil))
+(jump_insn 13 12 14 2 (set (pc)
+        (if_then_else (gtu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 33)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":113:8 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 22441212 (nil))
+ -> 33)
+(note 14 13 15 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 15 14 16 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":117:5 -1
+     (nil))
+(insn 16 15 17 4 (set (reg:SI 114 [ _1 ])
+        (reg/v:SI 117 [ cmp ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":117:12 -1
+     (nil))
+(insn 17 16 18 4 (set (reg/f:SI 120)
+        (symbol_ref:SI ("lpcmp_ctrl_regs") [flags 0x2]  <var_decl 00000149e16e5cf0 lpcmp_ctrl_regs>)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":117:51 -1
+     (nil))
+(insn 18 17 19 4 (set (reg/f:SI 115 [ _2 ])
+        (mem/u/f:SI (plus:SI (mult:SI (reg:SI 114 [ _1 ])
+                    (const_int 4 [0x4]))
+                (reg/f:SI 120)) [1 lpcmp_ctrl_regs[_1]+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":117:51 -1
+     (nil))
+(insn 19 18 20 4 (set (reg:SI 0 r0)
+        (reg/f:SI 115 [ _2 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":117:12 -1
+     (nil))
+(call_insn 20 19 21 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_LPCMP_RevA_GetFlags") [flags 0x41]  <function_decl 00000149e177b100 MXC_LPCMP_RevA_GetFlags>) [0 MXC_LPCMP_RevA_GetFlags S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":117:12 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 21 20 30 4 (set (reg:SI 116 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":117:12 -1
+     (nil))
+(jump_insn 30 21 31 4 (set (pc)
+        (label_ref:SI 26)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":117:12 288 {*arm_jump}
+     (nil)
+ -> 26)
+(barrier 31 30 33)
+(code_label 33 31 32 5 40 (nil) [1 uses])
+(note 32 33 4 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(insn 4 32 26 5 (set (reg:SI 116 [ <retval> ])
+        (const_int -3 [0xfffffffffffffffd])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":114:16 -1
+     (nil))
+(code_label 26 4 29 7 38 (nil) [1 uses])
+(note 29 26 27 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(insn 27 29 28 7 (set (reg/i:SI 0 r0)
+        (reg:SI 116 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":118:1 -1
+     (nil))
+(insn 28 27 0 7 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":118:1 -1
+     (nil))
+
+;; Function MXC_LPCMP_ClearFlags (MXC_LPCMP_ClearFlags, funcdef_no=147, decl_uid=7079, cgraph_uid=148, symbol_order=150)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+Edge 2->4 redirected to 7
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Redirecting jump 30 from 6 to 7.
+Merging block 6 into block 5...
+Merged blocks 5 and 6.
+Merged 5 and 6 without moving.
+Removing jump 24.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 5 NOTE_INSN_DELETED)
+(note 5 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 5 3 2 (set (reg/v:SI 117 [ cmp ])
+        (reg:SI 0 r0 [ cmp ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":121:1 -1
+     (nil))
+(note 3 2 7 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 7 3 12 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":122:5 -1
+     (nil))
+(insn 12 7 13 2 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 117 [ cmp ])
+            (const_int 3 [0x3]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":122:8 -1
+     (nil))
+(jump_insn 13 12 14 2 (set (pc)
+        (if_then_else (gtu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 33)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":122:8 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 22441212 (nil))
+ -> 33)
+(note 14 13 15 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 15 14 16 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":126:5 -1
+     (nil))
+(insn 16 15 17 4 (set (reg:SI 114 [ _1 ])
+        (reg/v:SI 117 [ cmp ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":126:12 -1
+     (nil))
+(insn 17 16 18 4 (set (reg/f:SI 120)
+        (symbol_ref:SI ("lpcmp_ctrl_regs") [flags 0x2]  <var_decl 00000149e16e5cf0 lpcmp_ctrl_regs>)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":126:53 -1
+     (nil))
+(insn 18 17 19 4 (set (reg/f:SI 115 [ _2 ])
+        (mem/u/f:SI (plus:SI (mult:SI (reg:SI 114 [ _1 ])
+                    (const_int 4 [0x4]))
+                (reg/f:SI 120)) [1 lpcmp_ctrl_regs[_1]+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":126:53 -1
+     (nil))
+(insn 19 18 20 4 (set (reg:SI 0 r0)
+        (reg/f:SI 115 [ _2 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":126:12 -1
+     (nil))
+(call_insn 20 19 21 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_LPCMP_RevA_ClearFlags") [flags 0x41]  <function_decl 00000149e177b200 MXC_LPCMP_RevA_ClearFlags>) [0 MXC_LPCMP_RevA_ClearFlags S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":126:12 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 21 20 30 4 (set (reg:SI 116 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":126:12 -1
+     (nil))
+(jump_insn 30 21 31 4 (set (pc)
+        (label_ref:SI 26)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":126:12 288 {*arm_jump}
+     (nil)
+ -> 26)
+(barrier 31 30 33)
+(code_label 33 31 32 5 49 (nil) [1 uses])
+(note 32 33 4 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(insn 4 32 26 5 (set (reg:SI 116 [ <retval> ])
+        (const_int -3 [0xfffffffffffffffd])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":123:16 -1
+     (nil))
+(code_label 26 4 29 7 47 (nil) [1 uses])
+(note 29 26 27 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(insn 27 29 28 7 (set (reg/i:SI 0 r0)
+        (reg:SI 116 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":127:1 -1
+     (nil))
+(insn 28 27 0 7 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":127:1 -1
+     (nil))
+
+;; Function MXC_LPCMP_SelectPolarity (MXC_LPCMP_SelectPolarity, funcdef_no=148, decl_uid=7082, cgraph_uid=149, symbol_order=151)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+Edge 2->4 redirected to 7
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Redirecting jump 32 from 6 to 7.
+Merging block 6 into block 5...
+Merged blocks 5 and 6.
+Merged 5 and 6 without moving.
+Removing jump 26.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 6 NOTE_INSN_DELETED)
+(note 6 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 6 3 2 (set (reg/v:SI 117 [ cmp ])
+        (reg:SI 0 r0 [ cmp ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":130:1 -1
+     (nil))
+(insn 3 2 4 2 (set (reg/v:SI 118 [ pol ])
+        (reg:SI 1 r1 [ pol ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":130:1 -1
+     (nil))
+(note 4 3 8 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 8 4 13 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":131:5 -1
+     (nil))
+(insn 13 8 14 2 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 117 [ cmp ])
+            (const_int 3 [0x3]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":131:8 -1
+     (nil))
+(jump_insn 14 13 15 2 (set (pc)
+        (if_then_else (gtu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 35)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":131:8 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 22441212 (nil))
+ -> 35)
+(note 15 14 16 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 16 15 17 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":135:5 -1
+     (nil))
+(insn 17 16 18 4 (set (reg:SI 114 [ _1 ])
+        (reg/v:SI 117 [ cmp ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":135:12 -1
+     (nil))
+(insn 18 17 19 4 (set (reg/f:SI 121)
+        (symbol_ref:SI ("lpcmp_ctrl_regs") [flags 0x2]  <var_decl 00000149e16e5cf0 lpcmp_ctrl_regs>)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":135:57 -1
+     (nil))
+(insn 19 18 20 4 (set (reg/f:SI 115 [ _2 ])
+        (mem/u/f:SI (plus:SI (mult:SI (reg:SI 114 [ _1 ])
+                    (const_int 4 [0x4]))
+                (reg/f:SI 121)) [1 lpcmp_ctrl_regs[_1]+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":135:57 -1
+     (nil))
+(insn 20 19 21 4 (set (reg:SI 1 r1)
+        (reg/v:SI 118 [ pol ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":135:12 -1
+     (nil))
+(insn 21 20 22 4 (set (reg:SI 0 r0)
+        (reg/f:SI 115 [ _2 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":135:12 -1
+     (nil))
+(call_insn 22 21 23 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_LPCMP_RevA_SelectPolarity") [flags 0x41]  <function_decl 00000149e177b300 MXC_LPCMP_RevA_SelectPolarity>) [0 MXC_LPCMP_RevA_SelectPolarity S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":135:12 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:QI (use (reg:SI 1 r1))
+                (nil)))))
+(insn 23 22 32 4 (set (reg:SI 116 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":135:12 -1
+     (nil))
+(jump_insn 32 23 33 4 (set (pc)
+        (label_ref:SI 28)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":135:12 288 {*arm_jump}
+     (nil)
+ -> 28)
+(barrier 33 32 35)
+(code_label 35 33 34 5 58 (nil) [1 uses])
+(note 34 35 5 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(insn 5 34 28 5 (set (reg:SI 116 [ <retval> ])
+        (const_int -3 [0xfffffffffffffffd])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":132:16 -1
+     (nil))
+(code_label 28 5 31 7 56 (nil) [1 uses])
+(note 31 28 29 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(insn 29 31 30 7 (set (reg/i:SI 0 r0)
+        (reg:SI 116 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":136:1 -1
+     (nil))
+(insn 30 29 0 7 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":136:1 -1
+     (nil))
+
+;; Function MXC_LPCMP_EnableInt (MXC_LPCMP_EnableInt, funcdef_no=144, decl_uid=7073, cgraph_uid=145, symbol_order=147)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+Edge 2->4 redirected to 7
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Redirecting jump 38 from 6 to 7.
+Merging block 6 into block 5...
+Merged blocks 5 and 6.
+Merged 5 and 6 without moving.
+Removing jump 32.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 6 NOTE_INSN_DELETED)
+(note 6 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 6 3 2 (set (reg/v:SI 117 [ cmp ])
+        (reg:SI 0 r0 [ cmp ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":91:1 -1
+     (nil))
+(insn 3 2 4 2 (set (reg/v:SI 118 [ pol ])
+        (reg:SI 1 r1 [ pol ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":91:1 -1
+     (nil))
+(note 4 3 8 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 8 4 13 2 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":92:5 -1
+     (nil))
+(insn 13 8 14 2 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 117 [ cmp ])
+            (const_int 3 [0x3]))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":92:8 -1
+     (nil))
+(jump_insn 14 13 15 2 (set (pc)
+        (if_then_else (gtu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 41)
+            (pc))) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":92:8 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 22441212 (nil))
+ -> 41)
+(note 15 14 16 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 16 15 17 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":96:5 -1
+     (nil))
+(insn 17 16 18 4 (set (reg:SI 0 r0)
+        (reg/v:SI 117 [ cmp ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":96:5 -1
+     (nil))
+(call_insn 18 17 19 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_LPCMP_ClearFlags") [flags 0x3]  <function_decl 00000149e14b7a00 MXC_LPCMP_ClearFlags>) [0 MXC_LPCMP_ClearFlags S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":96:5 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 19 18 20 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":97:5 -1
+     (nil))
+(insn 20 19 21 4 (set (reg:SI 1 r1)
+        (reg/v:SI 118 [ pol ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":97:5 -1
+     (nil))
+(insn 21 20 22 4 (set (reg:SI 0 r0)
+        (reg/v:SI 117 [ cmp ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":97:5 -1
+     (nil))
+(call_insn 22 21 23 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_LPCMP_SelectPolarity") [flags 0x3]  <function_decl 00000149e14b7b00 MXC_LPCMP_SelectPolarity>) [0 MXC_LPCMP_SelectPolarity S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":97:5 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (expr_list:QI (use (reg:SI 1 r1))
+                (nil)))))
+(debug_insn 23 22 24 4 (debug_marker) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":99:5 -1
+     (nil))
+(insn 24 23 25 4 (set (reg:SI 114 [ _1 ])
+        (reg/v:SI 117 [ cmp ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":99:12 -1
+     (nil))
+(insn 25 24 26 4 (set (reg/f:SI 121)
+        (symbol_ref:SI ("lpcmp_ctrl_regs") [flags 0x2]  <var_decl 00000149e16e5cf0 lpcmp_ctrl_regs>)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":99:52 -1
+     (nil))
+(insn 26 25 27 4 (set (reg/f:SI 115 [ _2 ])
+        (mem/u/f:SI (plus:SI (mult:SI (reg:SI 114 [ _1 ])
+                    (const_int 4 [0x4]))
+                (reg/f:SI 121)) [1 lpcmp_ctrl_regs[_1]+0 S4 A32])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":99:52 -1
+     (nil))
+(insn 27 26 28 4 (set (reg:SI 0 r0)
+        (reg/f:SI 115 [ _2 ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":99:12 -1
+     (nil))
+(call_insn 28 27 29 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_LPCMP_RevA_EnableInt") [flags 0x41]  <function_decl 00000149e1777f00 MXC_LPCMP_RevA_EnableInt>) [0 MXC_LPCMP_RevA_EnableInt S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":99:12 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 29 28 38 4 (set (reg:SI 116 [ <retval> ])
+        (reg:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":99:12 -1
+     (nil))
+(jump_insn 38 29 39 4 (set (pc)
+        (label_ref:SI 34)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":99:12 288 {*arm_jump}
+     (nil)
+ -> 34)
+(barrier 39 38 41)
+(code_label 41 39 40 5 67 (nil) [1 uses])
+(note 40 41 5 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(insn 5 40 34 5 (set (reg:SI 116 [ <retval> ])
+        (const_int -3 [0xfffffffffffffffd])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":93:16 -1
+     (nil))
+(code_label 34 5 37 7 65 (nil) [1 uses])
+(note 37 34 35 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(insn 35 37 36 7 (set (reg/i:SI 0 r0)
+        (reg:SI 116 [ <retval> ])) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":100:1 -1
+     (nil))
+(insn 36 35 0 7 (use (reg/i:SI 0 r0)) "C:/Users/tharu/AppData/Local/com.analog.cfs/Data/packages/conan/p/msdk99aab47a37c88/p/Libraries/PeriphDrivers/Source/LPCMP/lpcmp_me18.c":100:1 -1
+     (nil))

@@ -1,0 +1,1750 @@
+
+;; Function periphCccCback (periphCccCback, funcdef_no=3, decl_uid=10345, cgraph_uid=4, symbol_order=9)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 4 NOTE_INSN_DELETED)
+(note 4 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 4 3 2 (set (reg/v/f:SI 114 [ pEvt ])
+        (reg:SI 0 r0 [ pEvt ])) "periph_main.c":176:48 -1
+     (nil))
+(note 3 2 6 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 6 3 0 2 (debug_marker) "periph_main.c":176:49 -1
+     (nil))
+
+;; Function periphWpWriteCback (periphWpWriteCback, funcdef_no=4, decl_uid=10354, cgraph_uid=5, symbol_order=10)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 26.
+Merging block 6 into block 5...
+Merged blocks 5 and 6.
+Merged 5 and 6 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 10 NOTE_INSN_DELETED)
+(note 10 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 10 3 2 (set (reg/v:SI 116 [ connId ])
+        (reg:SI 0 r0 [ connId ])) "periph_main.c":187:1 -1
+     (nil))
+(insn 3 2 4 2 (set (reg/v:SI 117 [ handle ])
+        (reg:SI 1 r1 [ handle ])) "periph_main.c":187:1 -1
+     (nil))
+(insn 4 3 5 2 (set (reg/v:SI 118 [ operation ])
+        (reg:SI 2 r2 [ operation ])) "periph_main.c":187:1 -1
+     (nil))
+(insn 5 4 6 2 (set (reg/v:SI 119 [ offset ])
+        (reg:SI 3 r3 [ offset ])) "periph_main.c":187:1 -1
+     (nil))
+(insn 6 5 7 2 (set (reg/v:SI 120 [ len ])
+        (zero_extend:SI (mem/c:HI (reg/f:SI 108 virtual-incoming-args) [3 len+0 S2 A64]))) "periph_main.c":187:1 -1
+     (expr_list:REG_EQUIV (zero_extend:SI (mem/c:HI (reg/f:SI 108 virtual-incoming-args) [3 len+0 S2 A64]))
+        (nil)))
+(insn 7 6 8 2 (set (reg/v/f:SI 121 [ pValue ])
+        (mem/f/c:SI (plus:SI (reg/f:SI 108 virtual-incoming-args)
+                (const_int 4 [0x4])) [4 pValue+0 S4 A32])) "periph_main.c":187:1 -1
+     (expr_list:REG_EQUIV (mem/f/c:SI (plus:SI (reg/f:SI 108 virtual-incoming-args)
+                (const_int 4 [0x4])) [4 pValue+0 S4 A32])
+        (nil)))
+(insn 8 7 9 2 (set (reg/v/f:SI 122 [ pAttr ])
+        (mem/f/c:SI (plus:SI (reg/f:SI 108 virtual-incoming-args)
+                (const_int 8 [0x8])) [96 pAttr+0 S4 A64])) "periph_main.c":187:1 -1
+     (expr_list:REG_EQUIV (mem/f/c:SI (plus:SI (reg/f:SI 108 virtual-incoming-args)
+                (const_int 8 [0x8])) [96 pAttr+0 S4 A64])
+        (nil)))
+(note 9 8 12 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 12 9 13 2 (debug_marker) "periph_main.c":189:5 -1
+     (nil))
+(insn 13 12 14 2 (set (reg/f:SI 123)
+        (symbol_ref:SI ("periphCb") [flags 0x2]  <var_decl 0000026c5d18b360 periphCb>)) "periph_main.c":189:17 -1
+     (nil))
+(insn 14 13 15 2 (set (reg/f:SI 114 [ _1 ])
+        (mem/f/c:SI (plus:SI (reg/f:SI 123)
+                (const_int 4 [0x4])) [7 periphCb.rxCb+0 S4 A32])) "periph_main.c":189:17 -1
+     (nil))
+(insn 15 14 16 2 (set (reg:CC 100 cc)
+        (compare:CC (reg/f:SI 114 [ _1 ])
+            (const_int 0 [0]))) "periph_main.c":189:8 -1
+     (nil))
+(jump_insn 16 15 17 2 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 22)
+            (pc))) "periph_main.c":189:8 -1
+     (int_list:REG_BR_PROB 322122548 (nil))
+ -> 22)
+(note 17 16 18 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 18 17 19 4 (debug_marker) "periph_main.c":190:9 -1
+     (nil))
+(insn 19 18 20 4 (set (reg:SI 1 r1)
+        (reg/v:SI 120 [ len ])) "periph_main.c":190:9 -1
+     (nil))
+(insn 20 19 21 4 (set (reg:SI 0 r0)
+        (reg/v/f:SI 121 [ pValue ])) "periph_main.c":190:9 -1
+     (nil))
+(call_insn 21 20 22 4 (parallel [
+            (call (mem:SI (reg/f:SI 114 [ _1 ]) [0 *_1 S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":190:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:HI (use (reg:SI 1 r1))
+                (nil)))))
+(code_label 22 21 23 5 3 (nil) [1 uses])
+(note 23 22 24 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 24 23 25 5 (debug_marker) "periph_main.c":193:5 -1
+     (nil))
+(insn 25 24 29 5 (set (reg:SI 115 [ <retval> ])
+        (const_int 0 [0])) "periph_main.c":193:12 discrim 1 -1
+     (nil))
+(insn 29 25 30 5 (set (reg/i:SI 0 r0)
+        (reg:SI 115 [ <retval> ])) "periph_main.c":194:1 -1
+     (nil))
+(insn 30 29 0 5 (use (reg/i:SI 0 r0)) "periph_main.c":194:1 -1
+     (nil))
+
+;; Function periphSetup (periphSetup, funcdef_no=5, decl_uid=10357, cgraph_uid=6, symbol_order=11)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 4 NOTE_INSN_DELETED)
+(note 4 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 4 3 2 (set (reg/v/f:SI 114 [ pMsg ])
+        (reg:SI 0 r0 [ pMsg ])) "periph_main.c":207:1 -1
+     (nil))
+(note 3 2 6 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 6 3 7 2 (debug_marker) "periph_main.c":209:5 -1
+     (nil))
+(insn 7 6 8 2 (set (reg:SI 115)
+        (symbol_ref:SI ("periphAdvDataDisc") [flags 0x2]  <var_decl 0000026c5d18b1b0 periphAdvDataDisc>)) "periph_main.c":209:5 -1
+     (nil))
+(insn 8 7 9 2 (set (reg:SI 2 r2)
+        (reg:SI 115)) "periph_main.c":209:5 -1
+     (nil))
+(insn 9 8 10 2 (set (reg:SI 1 r1)
+        (const_int 12 [0xc])) "periph_main.c":209:5 -1
+     (nil))
+(insn 10 9 11 2 (set (reg:SI 0 r0)
+        (const_int 2 [0x2])) "periph_main.c":209:5 -1
+     (nil))
+(call_insn 11 10 12 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("AppAdvSetData") [flags 0x41]  <function_decl 0000026c5d0efe00 AppAdvSetData>) [0 AppAdvSetData S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":209:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (expr_list:QI (use (reg:SI 1 r1))
+                (expr_list:SI (use (reg:SI 2 r2))
+                    (nil))))))
+(debug_insn 12 11 13 2 (debug_marker) "periph_main.c":213:5 -1
+     (nil))
+(insn 13 12 14 2 (set (reg:SI 116)
+        (symbol_ref:SI ("periphAdvDataDisc") [flags 0x2]  <var_decl 0000026c5d18b1b0 periphAdvDataDisc>)) "periph_main.c":213:5 -1
+     (nil))
+(insn 14 13 15 2 (set (reg:SI 2 r2)
+        (reg:SI 116)) "periph_main.c":213:5 -1
+     (nil))
+(insn 15 14 16 2 (set (reg:SI 1 r1)
+        (const_int 12 [0xc])) "periph_main.c":213:5 -1
+     (nil))
+(insn 16 15 17 2 (set (reg:SI 0 r0)
+        (const_int 0 [0])) "periph_main.c":213:5 -1
+     (nil))
+(call_insn 17 16 18 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("AppAdvSetData") [flags 0x41]  <function_decl 0000026c5d0efe00 AppAdvSetData>) [0 AppAdvSetData S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":213:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (expr_list:QI (use (reg:SI 1 r1))
+                (expr_list:SI (use (reg:SI 2 r2))
+                    (nil))))))
+(debug_insn 18 17 19 2 (debug_marker) "periph_main.c":217:5 -1
+     (nil))
+(insn 19 18 20 2 (set (reg:SI 0 r0)
+        (const_int 2 [0x2])) "periph_main.c":217:5 -1
+     (nil))
+(call_insn 20 19 0 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("AppAdvStart") [flags 0x41]  <function_decl 0000026c5d109000 AppAdvStart>) [0 AppAdvStart S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":217:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (nil))))
+
+;; Function periphProcMsg (periphProcMsg, funcdef_no=6, decl_uid=10360, cgraph_uid=7, symbol_order=12)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+;; Generating RTL for gimple basic block 6
+
+;; Generating RTL for gimple basic block 7
+
+;; Generating RTL for gimple basic block 8
+Edge 2->7 redirected to 11
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Edge 2->10 redirected to 11
+Merging block 10 into block 9...
+Merged blocks 9 and 10.
+Merged 9 and 10 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 9 NOTE_INSN_DELETED)
+(note 9 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 9 3 2 (set (reg/v/f:SI 118 [ pMsg ])
+        (reg:SI 0 r0 [ pMsg ])) "periph_main.c":230:1 -1
+     (nil))
+(note 3 2 11 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 11 3 12 2 (debug_marker) "periph_main.c":231:5 -1
+     (nil))
+(debug_insn 12 11 13 2 (var_location:QI uiEvent (const_int 0 [0])) "periph_main.c":231:13 -1
+     (nil))
+(debug_insn 13 12 14 2 (debug_marker) "periph_main.c":233:5 -1
+     (nil))
+(insn 14 13 15 2 (set (reg:SI 114 [ _1 ])
+        (zero_extend:SI (mem/j:QI (plus:SI (reg/v/f:SI 118 [ pMsg ])
+                    (const_int 2 [0x2])) [8 pMsg_6(D)->hdr.event+0 S1 A16]))) "periph_main.c":233:22 -1
+     (nil))
+(insn 15 14 16 2 (set (reg:SI 119)
+        (plus:SI (reg:SI 114 [ _1 ])
+            (const_int -32 [0xffffffffffffffe0]))) "periph_main.c":233:5 -1
+     (nil))
+(jump_insn 16 15 17 2 (parallel [
+            (set (pc)
+                (if_then_else (leu (reg:SI 119)
+                        (const_int 8 [0x8]))
+                    (mem/u/c:SI (plus:SI (mult:SI (reg:SI 119)
+                                (const_int 4 [0x4]))
+                            (label_ref:SI 17)) [0  S4 A32])
+                    (label_ref:SI 77)))
+            (clobber (reg:CC 100 cc))
+            (clobber (scratch:SI))
+            (use (label_ref:SI 17))
+        ]) "periph_main.c":233:5 -1
+     (insn_list:REG_LABEL_TARGET 74 (nil))
+ -> 17)
+(code_label 17 16 18 14 (nil) [2 uses])
+(jump_table_data 18 17 19 (addr_diff_vec:SI (label_ref:SI 17)
+         [
+            (label_ref:SI 24)
+            (label_ref:SI 20)
+            (label_ref:SI 82)
+            (label_ref:SI 77)
+            (label_ref:SI 77)
+            (label_ref:SI 77)
+            (label_ref:SI 77)
+            (label_ref:SI 36)
+            (label_ref:SI 56)
+        ]
+        (const_int 0 [0])
+        (const_int 0 [0])))
+(barrier 19 18 20)
+(code_label 20 19 21 4 17 (nil) [1 uses])
+(note 21 20 4 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(insn 4 21 22 4 (set (reg/v:SI 117 [ uiEvent ])
+        (const_int 3 [0x3])) "periph_main.c":233:5 -1
+     (nil))
+(jump_insn 22 4 23 4 (set (pc)
+        (label_ref 68)) -1
+     (nil)
+ -> 68)
+(barrier 23 22 24)
+(code_label 24 23 25 5 18 (nil) [1 uses])
+(note 25 24 26 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 26 25 27 5 (debug_marker) "periph_main.c":235:9 -1
+     (nil))
+(insn 27 26 28 5 (set (reg:SI 0 r0)
+        (reg/v/f:SI 118 [ pMsg ])) "periph_main.c":235:9 -1
+     (nil))
+(call_insn 28 27 29 5 (parallel [
+            (call (mem:SI (symbol_ref:SI ("periphSetup") [flags 0x3]  <function_decl 0000026c5d1a0700 periphSetup>) [0 periphSetup S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":235:9 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 29 28 30 5 (debug_marker) "periph_main.c":236:9 -1
+     (nil))
+(debug_insn 30 29 31 5 (var_location:QI uiEvent (const_int 1 [0x1])) "periph_main.c":236:17 -1
+     (nil))
+(debug_insn 31 30 32 5 (debug_marker) "periph_main.c":237:9 -1
+     (nil))
+(debug_insn 32 31 33 5 (var_location:QI uiEvent (const_int 1 [0x1])) -1
+     (nil))
+(debug_insn 33 32 5 5 (debug_marker) "periph_main.c":263:5 -1
+     (nil))
+(insn 5 33 34 5 (set (reg/v:SI 117 [ uiEvent ])
+        (const_int 1 [0x1])) "periph_main.c":236:17 -1
+     (nil))
+(jump_insn 34 5 35 5 (set (pc)
+        (label_ref 68)) "periph_main.c":235:9 -1
+     (nil)
+ -> 68)
+(barrier 35 34 36)
+(code_label 36 35 37 6 15 (nil) [1 uses])
+(note 37 36 38 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 38 37 39 6 (debug_marker) "periph_main.c":249:9 -1
+     (nil))
+(insn 39 38 40 6 (set (reg:SI 115 [ _2 ])
+        (zero_extend:SI (mem/j:HI (reg/v/f:SI 118 [ pMsg ]) [8 pMsg_6(D)->hdr.param+0 S2 A32]))) "periph_main.c":249:48 -1
+     (nil))
+(insn 40 39 41 6 (set (reg:SI 116 [ _3 ])
+        (zero_extend:SI (subreg:QI (reg:SI 115 [ _2 ]) 0))) "periph_main.c":249:27 -1
+     (nil))
+(insn 41 40 42 6 (set (reg/f:SI 120)
+        (symbol_ref:SI ("periphCb") [flags 0x2]  <var_decl 0000026c5d18b360 periphCb>)) "periph_main.c":249:25 -1
+     (nil))
+(insn 42 41 43 6 (set (reg:QI 121)
+        (subreg/s/v:QI (reg:SI 116 [ _3 ]) 0)) "periph_main.c":249:25 -1
+     (nil))
+(insn 43 42 44 6 (set (mem/c:QI (plus:SI (reg/f:SI 120)
+                (const_int 8 [0x8])) [0 periphCb.connId+0 S1 A32])
+        (reg:QI 121)) "periph_main.c":249:25 -1
+     (nil))
+(debug_insn 44 43 45 6 (debug_marker) "periph_main.c":250:9 -1
+     (nil))
+(insn 45 44 46 6 (set (reg/f:SI 122)
+        (symbol_ref:SI ("periphCb") [flags 0x2]  <var_decl 0000026c5d18b360 periphCb>)) "periph_main.c":250:28 -1
+     (nil))
+(insn 46 45 47 6 (set (reg:SI 123)
+        (const_int 1 [0x1])) "periph_main.c":250:28 -1
+     (nil))
+(insn 47 46 48 6 (set (reg:QI 124)
+        (subreg:QI (reg:SI 123) 0)) "periph_main.c":250:28 -1
+     (nil))
+(insn 48 47 49 6 (set (mem/c:QI (plus:SI (reg/f:SI 122)
+                (const_int 9 [0x9])) [5 periphCb.connected+0 S1 A8])
+        (reg:QI 124)) "periph_main.c":250:28 -1
+     (nil))
+(debug_insn 49 48 50 6 (debug_marker) "periph_main.c":251:9 -1
+     (nil))
+(debug_insn 50 49 51 6 (var_location:QI uiEvent (const_int 8 [0x8])) "periph_main.c":251:17 -1
+     (nil))
+(debug_insn 51 50 52 6 (debug_marker) "periph_main.c":252:9 -1
+     (nil))
+(debug_insn 52 51 53 6 (var_location:QI uiEvent (const_int 8 [0x8])) -1
+     (nil))
+(debug_insn 53 52 7 6 (debug_marker) "periph_main.c":263:5 -1
+     (nil))
+(insn 7 53 54 6 (set (reg/v:SI 117 [ uiEvent ])
+        (const_int 8 [0x8])) "periph_main.c":251:17 -1
+     (nil))
+(jump_insn 54 7 55 6 (set (pc)
+        (label_ref 68)) "periph_main.c":250:28 -1
+     (nil)
+ -> 68)
+(barrier 55 54 56)
+(code_label 56 55 57 7 13 (nil) [1 uses])
+(note 57 56 58 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 58 57 59 7 (debug_marker) "periph_main.c":255:9 -1
+     (nil))
+(insn 59 58 60 7 (set (reg/f:SI 125)
+        (symbol_ref:SI ("periphCb") [flags 0x2]  <var_decl 0000026c5d18b360 periphCb>)) "periph_main.c":255:28 -1
+     (nil))
+(insn 60 59 61 7 (set (reg:SI 126)
+        (const_int 0 [0])) "periph_main.c":255:28 -1
+     (nil))
+(insn 61 60 62 7 (set (reg:QI 127)
+        (subreg:QI (reg:SI 126) 0)) "periph_main.c":255:28 -1
+     (nil))
+(insn 62 61 63 7 (set (mem/c:QI (plus:SI (reg/f:SI 125)
+                (const_int 9 [0x9])) [5 periphCb.connected+0 S1 A8])
+        (reg:QI 127)) "periph_main.c":255:28 -1
+     (nil))
+(debug_insn 63 62 64 7 (debug_marker) "periph_main.c":256:9 -1
+     (nil))
+(debug_insn 64 63 65 7 (var_location:QI uiEvent (const_int 9 [0x9])) "periph_main.c":256:17 -1
+     (nil))
+(debug_insn 65 64 66 7 (debug_marker) "periph_main.c":257:9 -1
+     (nil))
+(debug_insn 66 65 67 7 (var_location:QI uiEvent (const_int 9 [0x9])) -1
+     (nil))
+(debug_insn 67 66 6 7 (debug_marker) "periph_main.c":263:5 -1
+     (nil))
+(insn 6 67 79 7 (set (reg/v:SI 117 [ uiEvent ])
+        (const_int 9 [0x9])) "periph_main.c":256:17 -1
+     (nil))
+(jump_insn 79 6 80 7 (set (pc)
+        (label_ref 68)) -1
+     (nil)
+ -> 68)
+(barrier 80 79 82)
+(code_label 82 80 81 8 19 (nil) [1 uses])
+(note 81 82 8 8 [bb 8] NOTE_INSN_BASIC_BLOCK)
+(insn 8 81 68 8 (set (reg/v:SI 117 [ uiEvent ])
+        (const_int 4 [0x4])) "periph_main.c":244:17 -1
+     (nil))
+(code_label 68 8 69 9 16 (nil) [4 uses])
+(note 69 68 70 9 [bb 9] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 70 69 71 9 (var_location:QI uiEvent (clobber (const_int 0 [0]))) -1
+     (nil))
+(debug_insn 71 70 72 9 (debug_marker) "periph_main.c":264:9 -1
+     (nil))
+(insn 72 71 73 9 (set (reg:SI 0 r0)
+        (reg/v:SI 117 [ uiEvent ])) "periph_main.c":264:9 -1
+     (nil))
+(call_insn 73 72 76 9 (parallel [
+            (call (mem:SI (symbol_ref:SI ("AppUiAction") [flags 0x41]  <function_decl 0000026c5d128a00 AppUiAction>) [0 AppUiAction S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":264:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 76 73 77 9 (var_location:QI uiEvent (clobber (const_int 0 [0]))) -1
+     (nil))
+(code_label 77 76 78 11 11 (nil) [5 uses])
+(note 78 77 0 11 [bb 11] NOTE_INSN_BASIC_BLOCK)
+
+;; Function periphAttCback (periphAttCback, funcdef_no=2, decl_uid=10341, cgraph_uid=3, symbol_order=8)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Edge 2->5 redirected to 6
+Merging block 5 into block 4...
+Merged blocks 4 and 5.
+Merged 4 and 5 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 4 NOTE_INSN_DELETED)
+(note 4 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 4 3 2 (set (reg/v/f:SI 122 [ pEvt ])
+        (reg:SI 0 r0 [ pEvt ])) "periph_main.c":156:1 -1
+     (nil))
+(note 3 2 6 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 6 3 7 2 (debug_marker) "periph_main.c":157:5 -1
+     (nil))
+(debug_insn 7 6 8 2 (debug_marker) "periph_main.c":159:5 -1
+     (nil))
+(insn 8 7 9 2 (set (reg:SI 114 [ _1 ])
+        (zero_extend:SI (mem:HI (plus:SI (reg/v/f:SI 122 [ pEvt ])
+                    (const_int 8 [0x8])) [3 pEvt_10(D)->valueLen+0 S2 A32]))) "periph_main.c":159:52 -1
+     (nil))
+(insn 9 8 10 2 (set (reg:SI 123)
+        (plus:SI (reg:SI 114 [ _1 ])
+            (const_int 16 [0x10]))) "periph_main.c":159:17 -1
+     (nil))
+(insn 10 9 11 2 (set (reg:SI 124)
+        (zero_extend:SI (subreg:HI (reg:SI 123) 0))) "periph_main.c":159:17 -1
+     (nil))
+(insn 11 10 12 2 (set (reg:SI 0 r0)
+        (reg:SI 124)) "periph_main.c":159:17 -1
+     (nil))
+(call_insn 12 11 13 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("WsfMsgAlloc") [flags 0x41]  <function_decl 0000026c5ce18100 WsfMsgAlloc>) [0 WsfMsgAlloc S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":159:17 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:HI (use (reg:SI 0 r0))
+            (nil))))
+(insn 13 12 14 2 (set (reg/v/f:SI 121 [ pMsg ])
+        (reg:SI 0 r0)) "periph_main.c":159:17 -1
+     (nil))
+(debug_insn 14 13 15 2 (var_location:SI pMsg (reg/v/f:SI 121 [ pMsg ])) "periph_main.c":159:17 -1
+     (nil))
+(insn 15 14 16 2 (set (reg:CC 100 cc)
+        (compare:CC (reg/v/f:SI 121 [ pMsg ])
+            (const_int 0 [0]))) "periph_main.c":159:8 discrim 1 -1
+     (nil))
+(jump_insn 16 15 17 2 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 51)
+            (pc))) "periph_main.c":159:8 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 499612076 (nil))
+ -> 51)
+(note 17 16 18 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 18 17 19 4 (debug_marker) "periph_main.c":160:9 -1
+     (nil))
+(insn 19 18 20 4 (set (reg:SI 129)
+        (reg/v/f:SI 121 [ pMsg ])) "periph_main.c":160:9 -1
+     (nil))
+(insn 20 19 21 4 (set (reg:SI 130)
+        (reg/v/f:SI 122 [ pEvt ])) "periph_main.c":160:9 -1
+     (nil))
+(insn 21 20 22 4 (set (reg:SI 125)
+        (unspec:SI [
+                (mem:SI (reg:SI 130) [0 MEM <char[1:16]> [(void *)pEvt_10(D)]+0 S4 A8])
+            ] UNSPEC_UNALIGNED_LOAD)) "periph_main.c":160:9 -1
+     (nil))
+(insn 22 21 23 4 (set (reg:SI 126)
+        (unspec:SI [
+                (mem:SI (plus:SI (reg:SI 130)
+                        (const_int 4 [0x4])) [0 MEM <char[1:16]> [(void *)pEvt_10(D)]+4 S4 A8])
+            ] UNSPEC_UNALIGNED_LOAD)) "periph_main.c":160:9 -1
+     (nil))
+(insn 23 22 24 4 (set (reg:SI 127)
+        (unspec:SI [
+                (mem:SI (plus:SI (reg:SI 130)
+                        (const_int 8 [0x8])) [0 MEM <char[1:16]> [(void *)pEvt_10(D)]+8 S4 A8])
+            ] UNSPEC_UNALIGNED_LOAD)) "periph_main.c":160:9 -1
+     (nil))
+(insn 24 23 25 4 (set (reg:SI 128)
+        (unspec:SI [
+                (mem:SI (plus:SI (reg:SI 130)
+                        (const_int 12 [0xc])) [0 MEM <char[1:16]> [(void *)pEvt_10(D)]+12 S4 A8])
+            ] UNSPEC_UNALIGNED_LOAD)) "periph_main.c":160:9 -1
+     (nil))
+(insn 25 24 26 4 (set (mem:SI (reg:SI 129) [0 MEM <char[1:16]> [(void *)pMsg_12]+0 S4 A8])
+        (unspec:SI [
+                (reg:SI 125)
+            ] UNSPEC_UNALIGNED_STORE)) "periph_main.c":160:9 -1
+     (nil))
+(insn 26 25 27 4 (set (mem:SI (plus:SI (reg:SI 129)
+                (const_int 4 [0x4])) [0 MEM <char[1:16]> [(void *)pMsg_12]+4 S4 A8])
+        (unspec:SI [
+                (reg:SI 126)
+            ] UNSPEC_UNALIGNED_STORE)) "periph_main.c":160:9 -1
+     (nil))
+(insn 27 26 28 4 (set (mem:SI (plus:SI (reg:SI 129)
+                (const_int 8 [0x8])) [0 MEM <char[1:16]> [(void *)pMsg_12]+8 S4 A8])
+        (unspec:SI [
+                (reg:SI 127)
+            ] UNSPEC_UNALIGNED_STORE)) "periph_main.c":160:9 -1
+     (nil))
+(insn 28 27 29 4 (set (mem:SI (plus:SI (reg:SI 129)
+                (const_int 12 [0xc])) [0 MEM <char[1:16]> [(void *)pMsg_12]+12 S4 A8])
+        (unspec:SI [
+                (reg:SI 128)
+            ] UNSPEC_UNALIGNED_STORE)) "periph_main.c":160:9 -1
+     (nil))
+(debug_insn 29 28 30 4 (debug_marker) "periph_main.c":161:9 -1
+     (nil))
+(insn 30 29 31 4 (set (reg/f:SI 116 [ _3 ])
+        (plus:SI (reg/v/f:SI 121 [ pMsg ])
+            (const_int 16 [0x10]))) "periph_main.c":161:41 -1
+     (nil))
+(insn 31 30 32 4 (set (mem/f:SI (plus:SI (reg/v/f:SI 121 [ pMsg ])
+                (const_int 4 [0x4])) [4 pMsg_12->pValue+0 S4 A32])
+        (reg/f:SI 116 [ _3 ])) "periph_main.c":161:22 -1
+     (nil))
+(debug_insn 32 31 33 4 (debug_marker) "periph_main.c":162:9 -1
+     (nil))
+(insn 33 32 34 4 (set (reg/f:SI 117 [ _4 ])
+        (mem/f:SI (plus:SI (reg/v/f:SI 122 [ pEvt ])
+                (const_int 4 [0x4])) [4 pEvt_10(D)->pValue+0 S4 A32])) "periph_main.c":162:34 -1
+     (nil))
+(insn 34 33 35 4 (set (reg:SI 118 [ _5 ])
+        (zero_extend:SI (mem:HI (plus:SI (reg/v/f:SI 122 [ pEvt ])
+                    (const_int 8 [0x8])) [3 pEvt_10(D)->valueLen+0 S2 A32]))) "periph_main.c":162:48 -1
+     (nil))
+(insn 35 34 36 4 (set (reg:SI 131)
+        (reg/f:SI 116 [ _3 ])) "periph_main.c":162:9 -1
+     (nil))
+(insn 36 35 37 4 (set (reg:SI 132)
+        (reg/f:SI 117 [ _4 ])) "periph_main.c":162:9 -1
+     (nil))
+(insn 37 36 38 4 (set (reg:SI 133)
+        (reg:SI 118 [ _5 ])) "periph_main.c":162:9 -1
+     (nil))
+(insn 38 37 39 4 (set (reg:SI 2 r2)
+        (reg:SI 133)) "periph_main.c":162:9 -1
+     (nil))
+(insn 39 38 40 4 (set (reg:SI 1 r1)
+        (reg:SI 132)) "periph_main.c":162:9 -1
+     (nil))
+(insn 40 39 41 4 (set (reg:SI 0 r0)
+        (reg:SI 131)) "periph_main.c":162:9 -1
+     (nil))
+(call_insn 41 40 42 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("memcpy") [flags 0x41]  <function_decl 0000026c5c9f8600 __builtin_memcpy>) [0 __builtin_memcpy S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":162:9 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (set (reg:SI 0 r0)
+                (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 0 r0))
+                (expr_list:SI (use (reg:SI 1 r1))
+                    (expr_list:SI (use (reg:SI 2 r2))
+                        (nil)))))))
+(insn 42 41 43 4 (set (reg:SI 134)
+        (reg:SI 0 r0)) "periph_main.c":162:9 -1
+     (nil))
+(debug_insn 43 42 44 4 (debug_marker) "periph_main.c":163:9 -1
+     (nil))
+(insn 44 43 45 4 (set (reg/f:SI 135)
+        (symbol_ref:SI ("periphCb") [flags 0x2]  <var_decl 0000026c5d18b360 periphCb>)) "periph_main.c":163:9 -1
+     (nil))
+(insn 45 44 46 4 (set (reg:SI 136)
+        (zero_extend:SI (mem/c:QI (reg/f:SI 135) [0 periphCb.handlerId+0 S1 A32]))) "periph_main.c":163:9 -1
+     (nil))
+(insn 46 45 47 4 (set (reg:SI 1 r1)
+        (reg/v/f:SI 121 [ pMsg ])) "periph_main.c":163:9 -1
+     (nil))
+(insn 47 46 48 4 (set (reg:SI 0 r0)
+        (reg:SI 136)) "periph_main.c":163:9 -1
+     (nil))
+(call_insn 48 47 51 4 (parallel [
+            (call (mem:SI (symbol_ref:SI ("WsfMsgSend") [flags 0x41]  <function_decl 0000026c5ce18300 WsfMsgSend>) [0 WsfMsgSend S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":163:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(code_label 51 48 52 6 24 (nil) [1 uses])
+(note 52 51 0 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+
+;; Function periphDmCback (periphDmCback, funcdef_no=1, decl_uid=10336, cgraph_uid=2, symbol_order=7)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Edge 2->5 redirected to 6
+Merging block 5 into block 4...
+Merged blocks 4 and 5.
+Merged 4 and 5 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 4 NOTE_INSN_DELETED)
+(note 4 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 4 3 2 (set (reg/v/f:SI 118 [ pDmEvt ])
+        (reg:SI 0 r0 [ pDmEvt ])) "periph_main.c":134:1 -1
+     (nil))
+(note 3 2 6 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 6 3 7 2 (debug_marker) "periph_main.c":135:5 -1
+     (nil))
+(debug_insn 7 6 8 2 (debug_marker) "periph_main.c":136:5 -1
+     (nil))
+(debug_insn 8 7 9 2 (debug_marker) "periph_main.c":138:5 -1
+     (nil))
+(insn 9 8 10 2 (set (reg:SI 0 r0)
+        (reg/v/f:SI 118 [ pDmEvt ])) "periph_main.c":138:11 -1
+     (nil))
+(call_insn 10 9 11 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("DmSizeOfEvt") [flags 0x41]  <function_decl 0000026c5d067700 DmSizeOfEvt>) [0 DmSizeOfEvt S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":138:11 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 11 10 12 2 (set (reg:SI 119)
+        (reg:SI 0 r0)) "periph_main.c":138:11 -1
+     (nil))
+(insn 12 11 13 2 (set (reg/v:SI 116 [ len ])
+        (reg:SI 119)) "periph_main.c":138:11 -1
+     (nil))
+(debug_insn 13 12 14 2 (var_location:HI len (subreg:HI (reg/v:SI 116 [ len ]) 0)) "periph_main.c":138:11 -1
+     (nil))
+(debug_insn 14 13 15 2 (debug_marker) "periph_main.c":140:5 -1
+     (nil))
+(insn 15 14 16 2 (set (reg:SI 0 r0)
+        (reg/v:SI 116 [ len ])) "periph_main.c":140:17 -1
+     (nil))
+(call_insn 16 15 17 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("WsfMsgAlloc") [flags 0x41]  <function_decl 0000026c5ce18100 WsfMsgAlloc>) [0 WsfMsgAlloc S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":140:17 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:HI (use (reg:SI 0 r0))
+            (nil))))
+(insn 17 16 18 2 (set (reg/v/f:SI 117 [ pMsg ])
+        (reg:SI 0 r0)) "periph_main.c":140:17 -1
+     (nil))
+(debug_insn 18 17 19 2 (var_location:SI pMsg (reg/v/f:SI 117 [ pMsg ])) "periph_main.c":140:17 -1
+     (nil))
+(insn 19 18 20 2 (set (reg:CC 100 cc)
+        (compare:CC (reg/v/f:SI 117 [ pMsg ])
+            (const_int 0 [0]))) "periph_main.c":140:8 discrim 1 -1
+     (nil))
+(jump_insn 20 19 21 2 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 39)
+            (pc))) "periph_main.c":140:8 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 499612076 (nil))
+ -> 39)
+(note 21 20 22 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 22 21 23 4 (debug_marker) "periph_main.c":141:9 -1
+     (nil))
+(insn 23 22 24 4 (set (reg:SI 120)
+        (reg/v/f:SI 117 [ pMsg ])) "periph_main.c":141:9 -1
+     (nil))
+(insn 24 23 25 4 (set (reg:SI 121)
+        (reg/v/f:SI 118 [ pDmEvt ])) "periph_main.c":141:9 -1
+     (nil))
+(insn 25 24 26 4 (set (reg:SI 122)
+        (reg/v:SI 116 [ len ])) "periph_main.c":141:9 -1
+     (nil))
+(insn 26 25 27 4 (set (reg:SI 2 r2)
+        (reg:SI 122)) "periph_main.c":141:9 -1
+     (nil))
+(insn 27 26 28 4 (set (reg:SI 1 r1)
+        (reg:SI 121)) "periph_main.c":141:9 -1
+     (nil))
+(insn 28 27 29 4 (set (reg:SI 0 r0)
+        (reg:SI 120)) "periph_main.c":141:9 -1
+     (nil))
+(call_insn 29 28 30 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("memcpy") [flags 0x41]  <function_decl 0000026c5c9f8600 __builtin_memcpy>) [0 __builtin_memcpy S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":141:9 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (set (reg:SI 0 r0)
+                (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 0 r0))
+                (expr_list:SI (use (reg:SI 1 r1))
+                    (expr_list:SI (use (reg:SI 2 r2))
+                        (nil)))))))
+(insn 30 29 31 4 (set (reg:SI 123)
+        (reg:SI 0 r0)) "periph_main.c":141:9 -1
+     (nil))
+(debug_insn 31 30 32 4 (debug_marker) "periph_main.c":142:9 -1
+     (nil))
+(insn 32 31 33 4 (set (reg/f:SI 124)
+        (symbol_ref:SI ("periphCb") [flags 0x2]  <var_decl 0000026c5d18b360 periphCb>)) "periph_main.c":142:9 -1
+     (nil))
+(insn 33 32 34 4 (set (reg:SI 125)
+        (zero_extend:SI (mem/c:QI (reg/f:SI 124) [0 periphCb.handlerId+0 S1 A32]))) "periph_main.c":142:9 -1
+     (nil))
+(insn 34 33 35 4 (set (reg:SI 1 r1)
+        (reg/v/f:SI 117 [ pMsg ])) "periph_main.c":142:9 -1
+     (nil))
+(insn 35 34 36 4 (set (reg:SI 0 r0)
+        (reg:SI 125)) "periph_main.c":142:9 -1
+     (nil))
+(call_insn 36 35 39 4 (parallel [
+            (call (mem:SI (symbol_ref:SI ("WsfMsgSend") [flags 0x41]  <function_decl 0000026c5ce18300 WsfMsgSend>) [0 WsfMsgSend S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":142:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(code_label 39 36 40 6 29 (nil) [1 uses])
+(note 40 39 0 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+
+;; Function PeriphTXData (PeriphTXData, funcdef_no=7, decl_uid=10312, cgraph_uid=8, symbol_order=13)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+Edge 3->5 redirected to 8
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 37.
+Merging block 8 into block 7...
+Merged blocks 7 and 8.
+Merged 7 and 8 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 6 NOTE_INSN_DELETED)
+(note 6 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 6 3 2 (set (reg/v/f:SI 118 [ data ])
+        (reg:SI 0 r0 [ data ])) "periph_main.c":279:1 -1
+     (nil))
+(insn 3 2 4 2 (set (reg/v:SI 119 [ len ])
+        (reg:SI 1 r1 [ len ])) "periph_main.c":279:1 -1
+     (nil))
+(note 4 3 8 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 8 4 9 2 (debug_marker) "periph_main.c":281:5 -1
+     (nil))
+(insn 9 8 10 2 (set (reg/f:SI 120)
+        (symbol_ref:SI ("periphCb") [flags 0x2]  <var_decl 0000026c5d18b360 periphCb>)) "periph_main.c":281:18 -1
+     (nil))
+(insn 10 9 11 2 (set (reg:SI 117 [ <retval> ])
+        (zero_extend:SI (mem/c:QI (plus:SI (reg/f:SI 120)
+                    (const_int 9 [0x9])) [5 periphCb.connected+0 S1 A8]))) "periph_main.c":281:18 -1
+     (nil))
+(insn 11 10 12 2 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 117 [ <retval> ])
+            (const_int 0 [0]))) "periph_main.c":281:8 -1
+     (nil))
+(jump_insn 12 11 13 2 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 34)
+            (pc))) "periph_main.c":281:8 -1
+     (int_list:REG_BR_PROB 548896828 (nil))
+ -> 34)
+(note 13 12 14 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 14 13 15 4 (debug_marker) "periph_main.c":287:5 -1
+     (nil))
+(insn 15 14 16 4 (set (reg/f:SI 121)
+        (symbol_ref:SI ("periphCb") [flags 0x2]  <var_decl 0000026c5d18b360 periphCb>)) "periph_main.c":287:9 -1
+     (nil))
+(insn 16 15 17 4 (set (reg:SI 122)
+        (zero_extend:SI (mem/c:QI (plus:SI (reg/f:SI 121)
+                    (const_int 8 [0x8])) [0 periphCb.connId+0 S1 A32]))) "periph_main.c":287:9 -1
+     (nil))
+(insn 17 16 18 4 (set (reg:SI 1 r1)
+        (const_int 1 [0x1])) "periph_main.c":287:9 -1
+     (nil))
+(insn 18 17 19 4 (set (reg:SI 0 r0)
+        (reg:SI 122)) "periph_main.c":287:9 -1
+     (nil))
+(call_insn 19 18 20 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("AttsCccEnabled") [flags 0x41]  <function_decl 0000026c5d0cd700 AttsCccEnabled>) [0 AttsCccEnabled S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":287:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (expr_list:QI (use (reg:SI 1 r1))
+                (nil)))))
+(insn 20 19 21 4 (set (reg:SI 123)
+        (reg:SI 0 r0)) "periph_main.c":287:9 -1
+     (nil))
+(insn 21 20 22 4 (set (reg:SI 115 [ _3 ])
+        (reg:SI 123)) "periph_main.c":287:9 -1
+     (nil))
+(insn 22 21 23 4 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 115 [ _3 ])
+            (const_int 0 [0]))) "periph_main.c":287:8 discrim 1 -1
+     (nil))
+(jump_insn 23 22 24 4 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 46)
+            (pc))) "periph_main.c":287:8 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 856416484 (nil))
+ -> 46)
+(note 24 23 25 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 25 24 26 5 (debug_marker) "periph_main.c":289:9 -1
+     (nil))
+(insn 26 25 27 5 (set (reg/f:SI 124)
+        (symbol_ref:SI ("periphCb") [flags 0x2]  <var_decl 0000026c5d18b360 periphCb>)) "periph_main.c":289:9 -1
+     (nil))
+(insn 27 26 28 5 (set (reg:SI 125)
+        (zero_extend:SI (mem/c:QI (plus:SI (reg/f:SI 124)
+                    (const_int 8 [0x8])) [0 periphCb.connId+0 S1 A32]))) "periph_main.c":289:9 -1
+     (nil))
+(insn 28 27 29 5 (set (reg:SI 3 r3)
+        (reg/v/f:SI 118 [ data ])) "periph_main.c":289:9 -1
+     (nil))
+(insn 29 28 30 5 (set (reg:SI 2 r2)
+        (reg/v:SI 119 [ len ])) "periph_main.c":289:9 -1
+     (nil))
+(insn 30 29 31 5 (set (reg:SI 1 r1)
+        (const_int 514 [0x202])) "periph_main.c":289:9 -1
+     (nil))
+(insn 31 30 32 5 (set (reg:SI 0 r0)
+        (reg:SI 125)) "periph_main.c":289:9 -1
+     (nil))
+(call_insn 32 31 33 5 (parallel [
+            (call (mem:SI (symbol_ref:SI ("AttsHandleValueNtf") [flags 0x41]  <function_decl 0000026c5d0c9f00 AttsHandleValueNtf>) [0 AttsHandleValueNtf S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":289:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (expr_list:HI (use (reg:SI 1 r1))
+                (expr_list:HI (use (reg:SI 2 r2))
+                    (expr_list:SI (use (reg:SI 3 r3))
+                        (nil)))))))
+(debug_insn 33 32 43 5 (debug_marker) "periph_main.c":291:9 -1
+     (nil))
+(jump_insn 43 33 44 5 (set (pc)
+        (label_ref 34)) "periph_main.c":291:16 -1
+     (nil)
+ -> 34)
+(barrier 44 43 46)
+(code_label 46 44 45 6 36 (nil) [1 uses])
+(note 45 46 5 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(insn 5 45 34 6 (set (reg:SI 117 [ <retval> ])
+        (const_int 0 [0])) "periph_main.c":294:12 -1
+     (nil))
+(code_label 34 5 35 7 35 (nil) [2 uses])
+(note 35 34 36 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(insn 36 35 40 7 (set (reg:SI 117 [ <retval> ])
+        (reg:SI 117 [ <retval> ])) "periph_main.c":295:1 -1
+     (nil))
+(insn 40 36 41 7 (set (reg/i:SI 0 r0)
+        (reg:SI 117 [ <retval> ])) "periph_main.c":295:1 -1
+     (nil))
+(insn 41 40 0 7 (use (reg/i:SI 0 r0)) "periph_main.c":295:1 -1
+     (nil))
+
+;; Function PeriphRegisterRXCallback (PeriphRegisterRXCallback, funcdef_no=8, decl_uid=10309, cgraph_uid=9, symbol_order=14)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 4 NOTE_INSN_DELETED)
+(note 4 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 4 3 2 (set (reg/v/f:SI 114 [ cb ])
+        (reg:SI 0 r0 [ cb ])) "periph_main.c":307:1 -1
+     (nil))
+(note 3 2 6 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 6 3 7 2 (debug_marker) "periph_main.c":308:5 -1
+     (nil))
+(insn 7 6 8 2 (set (reg/f:SI 115)
+        (symbol_ref:SI ("periphCb") [flags 0x2]  <var_decl 0000026c5d18b360 periphCb>)) "periph_main.c":308:19 -1
+     (nil))
+(insn 8 7 0 2 (set (mem/f/c:SI (plus:SI (reg/f:SI 115)
+                (const_int 4 [0x4])) [7 periphCb.rxCb+0 S4 A32])
+        (reg/v/f:SI 114 [ cb ])) "periph_main.c":308:19 -1
+     (nil))
+
+;; Function PeriphHandlerInit (PeriphHandlerInit, funcdef_no=9, decl_uid=10316, cgraph_uid=10, symbol_order=15)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 4 NOTE_INSN_DELETED)
+(note 4 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 4 3 2 (set (reg/v:SI 126 [ handlerId ])
+        (reg:SI 0 r0 [ handlerId ])) "periph_main.c":321:1 -1
+     (nil))
+(note 3 2 6 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 6 3 7 2 (debug_marker) "periph_main.c":322:5 -1
+     (nil))
+(insn 7 6 8 2 (set (reg:SI 127)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -8 [0xfffffffffffffff8]))) "periph_main.c":322:13 -1
+     (nil))
+(insn 8 7 9 2 (set (reg:SI 128)
+        (const_int 0 [0])) "periph_main.c":322:13 -1
+     (nil))
+(insn 9 8 10 2 (set (mem/c:SI (reg:SI 127) [0 addr+0 S4 A64])
+        (reg:SI 128)) "periph_main.c":322:13 -1
+     (nil))
+(insn 10 9 11 2 (set (reg:HI 129)
+        (subreg:HI (reg:SI 128) 0)) "periph_main.c":322:13 -1
+     (nil))
+(insn 11 10 12 2 (set (mem/c:HI (plus:SI (reg:SI 127)
+                (const_int 4 [0x4])) [0 addr+4 S2 A32])
+        (reg:HI 129)) "periph_main.c":322:13 -1
+     (nil))
+(debug_insn 12 11 13 2 (debug_marker) "periph_main.c":323:5 -1
+     (nil))
+(insn 13 12 14 2 (set (reg:SI 130)
+        (symbol_ref/v/f:SI ("*.LC0") [flags 0x82]  <var_decl 0000026c5d254240 *.LC0>)) "periph_main.c":323:5 -1
+     (nil))
+(insn 14 13 15 2 (set (reg:SI 0 r0)
+        (reg:SI 130)) "periph_main.c":323:5 -1
+     (nil))
+(call_insn 15 14 16 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("WsfTrace") [flags 0x41]  <function_decl 0000026c5ce18e00 WsfTrace>) [0 WsfTrace S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":323:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 16 15 17 2 (debug_marker) "periph_main.c":324:5 -1
+     (nil))
+(insn 17 16 18 2 (set (reg:SI 131)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -8 [0xfffffffffffffff8]))) "periph_main.c":324:5 -1
+     (nil))
+(insn 18 17 19 2 (set (reg:SI 0 r0)
+        (reg:SI 131)) "periph_main.c":324:5 -1
+     (nil))
+(call_insn 19 18 20 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("AppGetBdAddr") [flags 0x41]  <function_decl 0000026c5d11ab00 AppGetBdAddr>) [0 AppGetBdAddr S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":324:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 20 19 21 2 (debug_marker) "periph_main.c":325:5 -1
+     (nil))
+(insn 21 20 22 2 (set (reg:SI 114 [ _1 ])
+        (zero_extend:SI (mem/c:QI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                    (const_int -3 [0xfffffffffffffffd])) [0 addr[5]+0 S1 A8]))) "periph_main.c":325:5 -1
+     (nil))
+(insn 22 21 23 2 (set (reg:SI 116 [ _3 ])
+        (zero_extend:SI (mem/c:QI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                    (const_int -4 [0xfffffffffffffffc])) [0 addr[4]+0 S1 A32]))) "periph_main.c":325:5 -1
+     (nil))
+(insn 23 22 24 2 (set (reg:SI 118 [ _5 ])
+        (zero_extend:SI (mem/c:QI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                    (const_int -5 [0xfffffffffffffffb])) [0 addr[3]+0 S1 A8]))) "periph_main.c":325:5 -1
+     (nil))
+(insn 24 23 25 2 (set (reg:SI 120 [ _7 ])
+        (zero_extend:SI (mem/c:QI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                    (const_int -6 [0xfffffffffffffffa])) [0 addr[2]+0 S1 A16]))) "periph_main.c":325:5 -1
+     (nil))
+(insn 25 24 26 2 (set (reg:SI 122 [ _9 ])
+        (zero_extend:SI (mem/c:QI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                    (const_int -7 [0xfffffffffffffff9])) [0 addr[1]+0 S1 A8]))) "periph_main.c":325:5 -1
+     (nil))
+(insn 26 25 27 2 (set (reg:SI 124 [ _11 ])
+        (zero_extend:SI (mem/c:QI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                    (const_int -8 [0xfffffffffffffff8])) [0 addr[0]+0 S1 A64]))) "periph_main.c":325:5 -1
+     (nil))
+(insn 27 26 28 2 (set (reg:SI 132)
+        (symbol_ref/v/f:SI ("*.LC1") [flags 0x82]  <var_decl 0000026c5d254480 *.LC1>)) "periph_main.c":325:5 -1
+     (nil))
+(insn 28 27 29 2 (set (mem:SI (plus:SI (reg/f:SI 111 virtual-outgoing-args)
+                (const_int 8 [0x8])) [0  S4 A32])
+        (reg:SI 124 [ _11 ])) "periph_main.c":325:5 -1
+     (nil))
+(insn 29 28 30 2 (set (mem:SI (plus:SI (reg/f:SI 111 virtual-outgoing-args)
+                (const_int 4 [0x4])) [0  S4 A32])
+        (reg:SI 122 [ _9 ])) "periph_main.c":325:5 -1
+     (nil))
+(insn 30 29 31 2 (set (mem:SI (reg/f:SI 111 virtual-outgoing-args) [0  S4 A32])
+        (reg:SI 120 [ _7 ])) "periph_main.c":325:5 -1
+     (nil))
+(insn 31 30 32 2 (set (reg:SI 3 r3)
+        (reg:SI 118 [ _5 ])) "periph_main.c":325:5 -1
+     (nil))
+(insn 32 31 33 2 (set (reg:SI 2 r2)
+        (reg:SI 116 [ _3 ])) "periph_main.c":325:5 -1
+     (nil))
+(insn 33 32 34 2 (set (reg:SI 1 r1)
+        (reg:SI 114 [ _1 ])) "periph_main.c":325:5 -1
+     (nil))
+(insn 34 33 35 2 (set (reg:SI 0 r0)
+        (reg:SI 132)) "periph_main.c":325:5 -1
+     (nil))
+(call_insn 35 34 36 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("WsfTrace") [flags 0x41]  <function_decl 0000026c5ce18e00 WsfTrace>) [0 WsfTrace S4 A32])
+                (const_int 16 [0x10]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":325:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (expr_list:SI (use (reg:SI 2 r2))
+                    (expr_list:SI (use (reg:SI 3 r3))
+                        (expr_list:SI (use (mem:SI (reg/f:SI 111 virtual-outgoing-args) [0  S4 A32]))
+                            (expr_list:SI (use (mem:SI (plus:SI (reg/f:SI 111 virtual-outgoing-args)
+                                            (const_int 4 [0x4])) [0  S4 A32]))
+                                (expr_list:SI (use (mem:SI (plus:SI (reg/f:SI 111 virtual-outgoing-args)
+                                                (const_int 8 [0x8])) [0  S4 A32]))
+                                    (nil))))))))))
+(debug_insn 36 35 37 2 (debug_marker) "periph_main.c":327:5 -1
+     (nil))
+(insn 37 36 38 2 (set (reg:SI 133)
+        (const:SI (plus:SI (symbol_ref:SI ("periphAdvDataDisc") [flags 0x2]  <var_decl 0000026c5d18b1b0 periphAdvDataDisc>)
+                (const_int 5 [0x5])))) "periph_main.c":327:5 -1
+     (nil))
+(insn 38 37 39 2 (set (reg:SI 134)
+        (symbol_ref/v/f:SI ("*.LC2") [flags 0x82]  <var_decl 0000026c5d2546c0 *.LC2>)) "periph_main.c":327:5 -1
+     (nil))
+(insn 39 38 40 2 (set (reg:SI 1 r1)
+        (reg:SI 133)) "periph_main.c":327:5 -1
+     (nil))
+(insn 40 39 41 2 (set (reg:SI 0 r0)
+        (reg:SI 134)) "periph_main.c":327:5 -1
+     (nil))
+(call_insn 41 40 42 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("WsfTrace") [flags 0x41]  <function_decl 0000026c5ce18e00 WsfTrace>) [0 WsfTrace S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":327:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(debug_insn 42 41 43 2 (debug_marker) "periph_main.c":330:5 -1
+     (nil))
+(insn 43 42 44 2 (set (reg/f:SI 135)
+        (symbol_ref:SI ("periphCb") [flags 0x2]  <var_decl 0000026c5d18b360 periphCb>)) "periph_main.c":330:24 -1
+     (nil))
+(insn 44 43 45 2 (set (reg:QI 136)
+        (subreg/s/v:QI (reg/v:SI 126 [ handlerId ]) 0)) "periph_main.c":330:24 -1
+     (nil))
+(insn 45 44 46 2 (set (mem/c:QI (reg/f:SI 135) [0 periphCb.handlerId+0 S1 A32])
+        (reg:QI 136)) "periph_main.c":330:24 -1
+     (nil))
+(debug_insn 46 45 47 2 (debug_marker) "periph_main.c":333:5 -1
+     (nil))
+(insn 47 46 48 2 (set (reg/f:SI 137)
+        (symbol_ref:SI ("periphCb") [flags 0x2]  <var_decl 0000026c5d18b360 periphCb>)) "periph_main.c":333:19 -1
+     (nil))
+(insn 48 47 49 2 (set (reg:SI 138)
+        (const_int 0 [0])) "periph_main.c":333:19 -1
+     (nil))
+(insn 49 48 50 2 (set (mem/f/c:SI (plus:SI (reg/f:SI 137)
+                (const_int 4 [0x4])) [7 periphCb.rxCb+0 S4 A32])
+        (reg:SI 138)) "periph_main.c":333:19 -1
+     (nil))
+(debug_insn 50 49 51 2 (debug_marker) "periph_main.c":336:5 -1
+     (nil))
+(insn 51 50 52 2 (set (reg/f:SI 139)
+        (symbol_ref:SI ("pAppSlaveCfg") [flags 0x40]  <var_decl 0000026c5d0a9750 pAppSlaveCfg>)) "periph_main.c":336:18 -1
+     (nil))
+(insn 52 51 53 2 (set (reg/f:SI 140)
+        (symbol_ref:SI ("periphSlaveCfg") [flags 0x2]  <var_decl 0000026c5d18b090 periphSlaveCfg>)) "periph_main.c":336:18 -1
+     (nil))
+(insn 53 52 54 2 (set (mem/f/c:SI (reg/f:SI 139) [93 pAppSlaveCfg+0 S4 A32])
+        (reg/f:SI 140)) "periph_main.c":336:18 -1
+     (nil))
+(debug_insn 54 53 55 2 (debug_marker) "periph_main.c":337:5 -1
+     (nil))
+(insn 55 54 56 2 (set (reg/f:SI 141)
+        (symbol_ref:SI ("pAppAdvCfg") [flags 0x40]  <var_decl 0000026c5d0a9630 pAppAdvCfg>)) "periph_main.c":337:16 -1
+     (nil))
+(insn 56 55 57 2 (set (reg/f:SI 142)
+        (symbol_ref:SI ("periphAdvCfg") [flags 0x2]  <var_decl 0000026c5d18b000 periphAdvCfg>)) "periph_main.c":337:16 -1
+     (nil))
+(insn 57 56 58 2 (set (mem/f/c:SI (reg/f:SI 141) [94 pAppAdvCfg+0 S4 A32])
+        (reg/f:SI 142)) "periph_main.c":337:16 -1
+     (nil))
+(debug_insn 58 57 59 2 (debug_marker) "periph_main.c":338:5 -1
+     (nil))
+(insn 59 58 60 2 (set (reg/f:SI 143)
+        (symbol_ref:SI ("pAttCfg") [flags 0x40]  <var_decl 0000026c5d0a9510 pAttCfg>)) "periph_main.c":338:13 -1
+     (nil))
+(insn 60 59 61 2 (set (reg/f:SI 144)
+        (symbol_ref:SI ("periphAttCfg") [flags 0x2]  <var_decl 0000026c5d18b120 periphAttCfg>)) "periph_main.c":338:13 -1
+     (nil))
+(insn 61 60 62 2 (set (mem/f/c:SI (reg/f:SI 143) [95 pAttCfg+0 S4 A32])
+        (reg/f:SI 144)) "periph_main.c":338:13 -1
+     (nil))
+(debug_insn 62 61 63 2 (debug_marker) "periph_main.c":341:5 -1
+     (nil))
+(call_insn 63 62 64 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("AppSlaveInit") [flags 0x41]  <function_decl 0000026c5d0efa00 AppSlaveInit>) [0 AppSlaveInit S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":341:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+(debug_insn 64 63 65 2 (debug_marker) "periph_main.c":342:5 -1
+     (nil))
+(call_insn 65 64 0 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("AppServerInit") [flags 0x41]  <function_decl 0000026c5d114700 AppServerInit>) [0 AppServerInit S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":342:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+
+;; Function PeriphHandler (PeriphHandler, funcdef_no=10, decl_uid=10319, cgraph_uid=11, symbol_order=16)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+;; Generating RTL for gimple basic block 6
+
+;; Generating RTL for gimple basic block 7
+
+;; Generating RTL for gimple basic block 8
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Edge 2->9 redirected to 10
+Merging block 9 into block 8...
+Merged blocks 8 and 9.
+Merged 8 and 9 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 5 NOTE_INSN_DELETED)
+(note 5 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 5 3 2 (set (reg/v:SI 119 [ event ])
+        (reg:SI 0 r0 [ event ])) "periph_main.c":356:1 -1
+     (nil))
+(insn 3 2 4 2 (set (reg/v/f:SI 120 [ pMsg ])
+        (reg:SI 1 r1 [ pMsg ])) "periph_main.c":356:1 -1
+     (nil))
+(note 4 3 7 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 7 4 8 2 (debug_marker) "periph_main.c":357:5 -1
+     (nil))
+(insn 8 7 9 2 (set (reg:CC 100 cc)
+        (compare:CC (reg/v/f:SI 120 [ pMsg ])
+            (const_int 0 [0]))) "periph_main.c":357:8 -1
+     (nil))
+(jump_insn 9 8 10 2 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 55)
+            (pc))) "periph_main.c":357:8 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 499612076 (nil))
+ -> 55)
+(note 10 9 11 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 11 10 12 4 (debug_marker) "periph_main.c":358:9 -1
+     (nil))
+(insn 12 11 13 4 (set (reg:SI 114 [ _1 ])
+        (zero_extend:SI (mem:QI (plus:SI (reg/v/f:SI 120 [ pMsg ])
+                    (const_int 2 [0x2])) [0 pMsg_8(D)->event+0 S1 A16]))) "periph_main.c":358:9 -1
+     (nil))
+(insn 13 12 14 4 (set (reg:SI 121)
+        (symbol_ref/v/f:SI ("*.LC3") [flags 0x82]  <var_decl 0000026c5d254900 *.LC3>)) "periph_main.c":358:9 -1
+     (nil))
+(insn 14 13 15 4 (set (reg:SI 1 r1)
+        (reg:SI 114 [ _1 ])) "periph_main.c":358:9 -1
+     (nil))
+(insn 15 14 16 4 (set (reg:SI 0 r0)
+        (reg:SI 121)) "periph_main.c":358:9 -1
+     (nil))
+(call_insn 16 15 17 4 (parallel [
+            (call (mem:SI (symbol_ref:SI ("WsfTrace") [flags 0x41]  <function_decl 0000026c5ce18e00 WsfTrace>) [0 WsfTrace S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":358:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(debug_insn 17 16 18 4 (debug_marker) "periph_main.c":361:9 -1
+     (nil))
+(insn 18 17 19 4 (set (reg:SI 116 [ _3 ])
+        (zero_extend:SI (mem:QI (plus:SI (reg/v/f:SI 120 [ pMsg ])
+                    (const_int 2 [0x2])) [0 pMsg_8(D)->event+0 S1 A16]))) "periph_main.c":361:17 -1
+     (nil))
+(insn 19 18 20 4 (set (reg:SI 122)
+        (plus:SI (reg:SI 116 [ _3 ])
+            (const_int -2 [0xfffffffffffffffe]))) "periph_main.c":361:44 -1
+     (nil))
+(insn 20 19 25 4 (set (reg:SI 117 [ _4 ])
+        (zero_extend:SI (subreg:QI (reg:SI 122) 0))) "periph_main.c":361:44 -1
+     (nil))
+(insn 25 20 26 4 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 117 [ _4 ])
+            (const_int 22 [0x16]))) "periph_main.c":361:12 -1
+     (nil))
+(jump_insn 26 25 27 4 (set (pc)
+        (if_then_else (gtu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 33)
+            (pc))) "periph_main.c":361:12 -1
+     (int_list:REG_BR_PROB 719407028 (nil))
+ -> 33)
+(note 27 26 28 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 28 27 29 5 (debug_marker) "periph_main.c":363:13 -1
+     (nil))
+(insn 29 28 30 5 (set (reg:SI 0 r0)
+        (reg/v/f:SI 120 [ pMsg ])) "periph_main.c":363:13 -1
+     (nil))
+(call_insn 30 29 31 5 (parallel [
+            (call (mem:SI (symbol_ref:SI ("AppServerProcAttMsg") [flags 0x41]  <function_decl 0000026c5d114900 AppServerProcAttMsg>) [0 AppServerProcAttMsg S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":363:13 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(jump_insn 31 30 32 5 (set (pc)
+        (label_ref 48)) -1
+     (nil)
+ -> 48)
+(barrier 32 31 33)
+(code_label 33 32 34 6 51 (nil) [1 uses])
+(note 34 33 35 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 35 34 36 6 (debug_marker) "periph_main.c":364:16 -1
+     (nil))
+(insn 36 35 37 6 (set (reg:SI 125)
+        (plus:SI (reg:SI 116 [ _3 ])
+            (const_int -32 [0xffffffffffffffe0]))) "periph_main.c":364:50 -1
+     (nil))
+(insn 37 36 42 6 (set (reg:SI 118 [ _5 ])
+        (zero_extend:SI (subreg:QI (reg:SI 125) 0))) "periph_main.c":364:50 -1
+     (nil))
+(insn 42 37 43 6 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 118 [ _5 ])
+            (const_int 89 [0x59]))) "periph_main.c":364:19 -1
+     (nil))
+(jump_insn 43 42 44 6 (set (pc)
+        (if_then_else (gtu (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 48)
+            (pc))) "periph_main.c":364:19 -1
+     (int_list:REG_BR_PROB 719407028 (nil))
+ -> 48)
+(note 44 43 45 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 45 44 46 7 (debug_marker) "periph_main.c":367:13 -1
+     (nil))
+(insn 46 45 47 7 (set (reg:SI 0 r0)
+        (reg/v/f:SI 120 [ pMsg ])) "periph_main.c":367:13 -1
+     (nil))
+(call_insn 47 46 48 7 (parallel [
+            (call (mem:SI (symbol_ref:SI ("AppSlaveProcDmMsg") [flags 0x41]  <function_decl 0000026c5d114300 AppSlaveProcDmMsg>) [0 AppSlaveProcDmMsg S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":367:13 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(code_label 48 47 49 8 52 (nil) [2 uses])
+(note 49 48 50 8 [bb 8] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 50 49 51 8 (debug_marker) "periph_main.c":371:9 -1
+     (nil))
+(insn 51 50 52 8 (set (reg:SI 0 r0)
+        (reg/v/f:SI 120 [ pMsg ])) "periph_main.c":371:9 -1
+     (nil))
+(call_insn 52 51 55 8 (parallel [
+            (call (mem:SI (symbol_ref:SI ("periphProcMsg") [flags 0x3]  <function_decl 0000026c5d1a0900 periphProcMsg>) [0 periphProcMsg S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":371:9 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(code_label 55 52 56 10 49 (nil) [1 uses])
+(note 56 55 0 10 [bb 10] NOTE_INSN_BASIC_BLOCK)
+
+;; Function PeriphStart (PeriphStart, funcdef_no=11, decl_uid=10314, cgraph_uid=12, symbol_order=17)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 3 NOTE_INSN_DELETED)
+(note 3 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 2 3 5 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 5 2 6 2 (debug_marker) "periph_main.c":385:5 -1
+     (nil))
+(insn 6 5 7 2 (set (reg:SI 114)
+        (symbol_ref:SI ("periphDmCback") [flags 0x3]  <function_decl 0000026c5d186f00 periphDmCback>)) "periph_main.c":385:5 -1
+     (nil))
+(insn 7 6 8 2 (set (reg:SI 0 r0)
+        (reg:SI 114)) "periph_main.c":385:5 -1
+     (nil))
+(call_insn 8 7 9 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("DmRegister") [flags 0x41]  <function_decl 0000026c5ce90700 DmRegister>) [0 DmRegister S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":385:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 9 8 10 2 (debug_marker) "periph_main.c":386:5 -1
+     (nil))
+(insn 10 9 11 2 (set (reg:SI 115)
+        (symbol_ref:SI ("periphDmCback") [flags 0x3]  <function_decl 0000026c5d186f00 periphDmCback>)) "periph_main.c":386:5 -1
+     (nil))
+(insn 11 10 12 2 (set (reg:SI 1 r1)
+        (reg:SI 115)) "periph_main.c":386:5 -1
+     (nil))
+(insn 12 11 13 2 (set (reg:SI 0 r0)
+        (const_int 3 [0x3])) "periph_main.c":386:5 -1
+     (nil))
+(call_insn 13 12 14 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("DmConnRegister") [flags 0x41]  <function_decl 0000026c5d052500 DmConnRegister>) [0 DmConnRegister S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":386:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(debug_insn 14 13 15 2 (debug_marker) "periph_main.c":387:5 -1
+     (nil))
+(insn 15 14 16 2 (set (reg:SI 116)
+        (symbol_ref:SI ("periphAttCback") [flags 0x3]  <function_decl 0000026c5d1a0100 periphAttCback>)) "periph_main.c":387:5 -1
+     (nil))
+(insn 16 15 17 2 (set (reg:SI 0 r0)
+        (reg:SI 116)) "periph_main.c":387:5 -1
+     (nil))
+(call_insn 17 16 18 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("AttRegister") [flags 0x41]  <function_decl 0000026c5cfc5f00 AttRegister>) [0 AttRegister S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":387:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 18 17 19 2 (debug_marker) "periph_main.c":388:5 -1
+     (nil))
+(insn 19 18 20 2 (set (reg:SI 117)
+        (symbol_ref:SI ("AppServerConnCback") [flags 0x41]  <function_decl 0000026c5d114800 AppServerConnCback>)) "periph_main.c":388:5 -1
+     (nil))
+(insn 20 19 21 2 (set (reg:SI 0 r0)
+        (reg:SI 117)) "periph_main.c":388:5 -1
+     (nil))
+(call_insn 21 20 22 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("AttConnRegister") [flags 0x41]  <function_decl 0000026c5d0c9000 AttConnRegister>) [0 AttConnRegister S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":388:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 22 21 23 2 (debug_marker) "periph_main.c":389:5 -1
+     (nil))
+(insn 23 22 24 2 (set (reg:SI 118)
+        (symbol_ref:SI ("periphCccCback") [flags 0x3]  <function_decl 0000026c5d1a0300 periphCccCback>)) "periph_main.c":389:5 -1
+     (nil))
+(insn 24 23 25 2 (set (reg:SI 119)
+        (symbol_ref:SI ("periphCccSet") [flags 0x2]  <var_decl 0000026c5d18b2d0 periphCccSet>)) "periph_main.c":389:5 -1
+     (nil))
+(insn 25 24 26 2 (set (reg:SI 2 r2)
+        (reg:SI 118)) "periph_main.c":389:5 -1
+     (nil))
+(insn 26 25 27 2 (set (reg:SI 1 r1)
+        (reg:SI 119)) "periph_main.c":389:5 -1
+     (nil))
+(insn 27 26 28 2 (set (reg:SI 0 r0)
+        (const_int 2 [0x2])) "periph_main.c":389:5 -1
+     (nil))
+(call_insn 28 27 29 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("AttsCccRegister") [flags 0x41]  <function_decl 0000026c5d0cd200 AttsCccRegister>) [0 AttsCccRegister S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":389:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (expr_list:SI (use (reg:SI 2 r2))
+                    (nil))))))
+(debug_insn 29 28 30 2 (debug_marker) "periph_main.c":392:5 -1
+     (nil))
+(insn 30 29 31 2 (set (reg:SI 120)
+        (symbol_ref:SI ("GattWriteCback") [flags 0x41]  <function_decl 0000026c5d186700 GattWriteCback>)) "periph_main.c":392:5 -1
+     (nil))
+(insn 31 30 32 2 (set (reg:SI 121)
+        (symbol_ref:SI ("GattReadCback") [flags 0x41]  <function_decl 0000026c5d186600 GattReadCback>)) "periph_main.c":392:5 -1
+     (nil))
+(insn 32 31 33 2 (set (reg:SI 1 r1)
+        (reg:SI 120)) "periph_main.c":392:5 -1
+     (nil))
+(insn 33 32 34 2 (set (reg:SI 0 r0)
+        (reg:SI 121)) "periph_main.c":392:5 -1
+     (nil))
+(call_insn 34 33 35 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("SvcCoreGattCbackRegister") [flags 0x41]  <function_decl 0000026c5d139900 SvcCoreGattCbackRegister>) [0 SvcCoreGattCbackRegister S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":392:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(debug_insn 35 34 36 2 (debug_marker) "periph_main.c":393:5 -1
+     (nil))
+(call_insn 36 35 37 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("SvcCoreAddGroup") [flags 0x41]  <function_decl 0000026c5d139700 SvcCoreAddGroup>) [0 SvcCoreAddGroup S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":393:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+(debug_insn 37 36 38 2 (debug_marker) "periph_main.c":394:5 -1
+     (nil))
+(insn 38 37 39 2 (set (reg:SI 122)
+        (symbol_ref:SI ("periphWpWriteCback") [flags 0x3]  <function_decl 0000026c5d1a0500 periphWpWriteCback>)) "periph_main.c":394:5 -1
+     (nil))
+(insn 39 38 40 2 (set (reg:SI 1 r1)
+        (reg:SI 122)) "periph_main.c":394:5 -1
+     (nil))
+(insn 40 39 41 2 (set (reg:SI 0 r0)
+        (const_int 0 [0])) "periph_main.c":394:5 -1
+     (nil))
+(call_insn 41 40 42 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("SvcWpCbackRegister") [flags 0x41]  <function_decl 0000026c5d186000 SvcWpCbackRegister>) [0 SvcWpCbackRegister S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":394:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(debug_insn 42 41 43 2 (debug_marker) "periph_main.c":395:5 -1
+     (nil))
+(call_insn 43 42 44 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("SvcWpAddGroup") [flags 0x41]  <function_decl 0000026c5d139e00 SvcWpAddGroup>) [0 SvcWpAddGroup S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":395:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+(debug_insn 44 43 45 2 (debug_marker) "periph_main.c":398:5 -1
+     (nil))
+(insn 45 44 46 2 (set (reg:SI 0 r0)
+        (const_int 0 [0])) "periph_main.c":398:5 -1
+     (nil))
+(call_insn 46 45 47 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("GattSetSvcChangedIdx") [flags 0x41]  <function_decl 0000026c5d186800 GattSetSvcChangedIdx>) [0 GattSetSvcChangedIdx S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":398:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:QI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 47 46 48 2 (debug_marker) "periph_main.c":401:5 -1
+     (nil))
+(call_insn 48 47 0 2 (parallel [
+            (call (mem:SI (symbol_ref:SI ("DmDevReset") [flags 0x41]  <function_decl 0000026c5d05ea00 DmDevReset>) [0 DmDevReset S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "periph_main.c":401:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))

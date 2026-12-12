@@ -1,0 +1,143 @@
+=cmd-param-changed,param="logging enabled",value="on"
+14^done
+(gdb) 
+&"Function \"abort\" not defined.\n"
+~"Make breakpoint pending on future shared library load? (y or [n]) [answered N; input not from terminal]\n"
+15^done
+(gdb) 
+&"Function \"_exit\" not defined.\n"
+~"Make breakpoint pending on future shared library load? (y or [n]) [answered N; input not from terminal]\n"
+16^done
+(gdb) 
+=cmd-param-changed,param="remotetimeout",value="60"
+17^done
+(gdb) 
+@"SWD DPIDR 0x2ba01477\n"
+@"[max32xxx.cpu] halted due to debug-request, current mode: Thread \n"
+@"xPSR: 0x01000000 pc: 0x0000fff4 msp: 0x2000a900\n"
+18^done
+(gdb) 
+19+download,{section="rom_start",section-size="512",total-size="1543274"}
+19+download,{section="rom_start",section-sent="512",section-size="512",total-sent="512",total-size="1543274"}
+19+download,{section="text",section-size="40960",total-size="1543274"}
+19+download,{section=".ARM.exidx",section-size="8",total-size="1543274"}
+19+download,{section="initlevel",section-size="136",total-size="1543274"}
+19+download,{section="device_area",section-size="384",total-size="1543274"}
+19+download,{section="sw_isr_table",section-size="896",total-size="1543274"}
+19+download,{section="flash_driver_api_area",section-size="24",total-size="1543274"}
+19+download,{section="gpio_driver_api_area",section-size="36",total-size="1543274"}
+19+download,{section="spi_driver_api_area",section-size="8",total-size="1543274"}
+19+download,{section="clock_control_driver_api_area",section-size="28",total-size="1543274"}
+19+download,{section="display_driver_api_area",section-size="44",total-size="1543274"}
+19+download,{section="mipi_dbi_driver_api_area",section-size="24",total-size="1543274"}
+19+download,{section="uart_driver_api_area",section-size="76",total-size="1543274"}
+19+download,{section="log_const_area",section-size="128",total-size="1543274"}
+19+download,{section="log_backend_area",section-size="16",total-size="1543274"}
+19+download,{section="zephyr_dbg_info",section-size="68",total-size="1543274"}
+19+download,{section="rodata",section-size="5520",total-size="1543274"}
+19+download,{section=".ramfunc",section-size="4096",total-size="1543274"}
+19+download,{section="datas",section-size="200",total-size="1543274"}
+19+download,{section="device_states",section-size="24",total-size="1543274"}
+19+download,{section="log_mpsc_pbuf_area",section-size="56",total-size="1543274"}
+19+download,{section="log_msg_ptr_area",section-size="4",total-size="1543274"}
+19+download,{section="k_heap_area",section-size="20",total-size="1543274"}
+19+download,{section="k_sem_area",section-size="32",total-size="1543274"}
+19+download,{section=".last_section",section-size="4",total-size="1543274"}
+19^done,address="0x10005828",load-size="53304",transfer-rate="236768",write-rate="1974"
+(gdb) 
+@"SWD DPIDR 0x2ba01477\n"
+@"[max32xxx.cpu] halted due to breakpoint, current mode: Thread \n"
+@"xPSR: 0x01000000 pc: 0x0000fff4 msp: 0x2000a900\n"
+20^done
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+21^done
+(gdb) 
+~"Note: automatically using hardware breakpoints for read-only addresses.\n"
+22^done,bkpt={number="1",type="breakpoint",disp="del",enabled="y",addr="0x10000cbc",func="main",file="C:/Users/tharu/cfs/2.3.0/11_tft_dino_game/m4/build/zephyr/include/generated/zephyr/syscalls/device.h",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\11_tft_dino_game\\m4\\build\\zephyr\\include\\generated\\zephyr\\syscalls\\device.h",line="57",thread-groups=["i1"],times="0",original-location="-function main"}
+(gdb) 
+23^running
+*running,thread-id="all"
+(gdb) 
+=thread-created,id="2",group-id="i1"
+~"[New Thread 536876928]\n"
+=breakpoint-modified,bkpt={number="1",type="breakpoint",disp="del",enabled="y",addr="0x10000cbc",func="main",file="C:/Users/tharu/cfs/2.3.0/11_tft_dino_game/m4/build/zephyr/include/generated/zephyr/syscalls/device.h",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\11_tft_dino_game\\m4\\build\\zephyr\\include\\generated\\zephyr\\syscalls\\device.h",line="57",thread-groups=["i1"],times="1",original-location="-function main"}
+=thread-exited,id="1",group-id="i1"
+=thread-created,id="3",group-id="i1"
+~"[New Thread 536875360]\n"
+=thread-created,id="4",group-id="i1"
+~"[New Thread 536876736]\n"
+~"[Switching to Thread 536876928]\n"
+~"\n"
+~"Thread 2 \"main\" hit Temporary breakpoint 1, main () at C:/Users/tharu/cfs/2.3.0/11_tft_dino_game/m4/build/zephyr/include/generated/zephyr/syscalls/device.h:57\n"
+~"57\t\tcompiler_barrier();\n"
+*stopped,reason="breakpoint-hit",disp="del",bkptno="1",frame={addr="0x10000cbc",func="main",args=[],file="C:/Users/tharu/cfs/2.3.0/11_tft_dino_game/m4/build/zephyr/include/generated/zephyr/syscalls/device.h",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\11_tft_dino_game\\m4\\build\\zephyr\\include\\generated\\zephyr\\syscalls\\device.h",line="57",arch="armv7e-m"},thread-id="2",stopped-threads="all"
+=breakpoint-deleted,id="1"
+24^done,thread-ids={thread-id="2",thread-id="3",thread-id="4"},current-thread-id="2",number-of-threads="3"
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+25^done
+(gdb) 
+26^done,threads=[{id="2",target-id="Thread 536876928",details="Name: main, prio:0,useropts:1",name="main",frame={level="0",addr="0x10000cbc",func="main",args=[],file="C:/Users/tharu/cfs/2.3.0/11_tft_dino_game/m4/build/zephyr/include/generated/zephyr/syscalls/device.h",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\11_tft_dino_game\\m4\\build\\zephyr\\include\\generated\\zephyr\\syscalls\\device.h",line="57",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+27^done,threads=[{id="3",target-id="Thread 536875360",details="Name: logging, prio:14,useropts:0",name="logging",frame={level="0",addr="0x10008cac",func="arch_swap",args=[{name="key",value="<optimized out>"}],file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/kernel/include/kswap.h",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\kernel\\include\\kswap.h",line="217",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+28^done,threads=[{id="4",target-id="Thread 536876736",details="Name: idle, prio:15,useropts:1",name="idle",frame={level="0",addr="0x10005aa0",func="arch_cpu_idle",args=[],file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/arch/arm/core/cortex_m/cpu_idle.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\arch\\arm\\core\\cortex_m\\cpu_idle.c",line="106",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+29^done,stack=[frame={level="0",addr="0x10000cbc",func="main",file="C:/Users/tharu/cfs/2.3.0/11_tft_dino_game/m4/build/zephyr/include/generated/zephyr/syscalls/device.h",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\11_tft_dino_game\\m4\\build\\zephyr\\include\\generated\\zephyr\\syscalls\\device.h",line="57",arch="armv7e-m"}]
+(gdb) 
+30^done,thread-ids={thread-id="2",thread-id="3",thread-id="4"},current-thread-id="2",number-of-threads="3"
+(gdb) 
+31^done,threads=[{id="2",target-id="Thread 536876928",details="Name: main, prio:0,useropts:1",name="main",frame={level="0",addr="0x10000cbc",func="main",args=[],file="C:/Users/tharu/cfs/2.3.0/11_tft_dino_game/m4/build/zephyr/include/generated/zephyr/syscalls/device.h",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\11_tft_dino_game\\m4\\build\\zephyr\\include\\generated\\zephyr\\syscalls\\device.h",line="57",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+32^done,threads=[{id="3",target-id="Thread 536875360",details="Name: logging, prio:14,useropts:0",name="logging",frame={level="0",addr="0x10008cac",func="arch_swap",args=[{name="key",value="<optimized out>"}],file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/kernel/include/kswap.h",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\kernel\\include\\kswap.h",line="217",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+33^done,threads=[{id="4",target-id="Thread 536876736",details="Name: idle, prio:15,useropts:1",name="idle",frame={level="0",addr="0x10005aa0",func="arch_cpu_idle",args=[],file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/arch/arm/core/cortex_m/cpu_idle.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\arch\\arm\\core\\cortex_m\\cpu_idle.c",line="106",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+34^done,frame={level="0",addr="0x10000cbc",func="main",file="C:/Users/tharu/cfs/2.3.0/11_tft_dino_game/m4/build/zephyr/include/generated/zephyr/syscalls/device.h",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\11_tft_dino_game\\m4\\build\\zephyr\\include\\generated\\zephyr\\syscalls\\device.h",line="57",arch="armv7e-m"}
+(gdb) 
+35^done,variables=[{name="was_pressed",type="_Bool",value="false"}]
+(gdb) 
+36^done,name="var_was_pressed_8192",numchild="0",value="false",type="_Bool",has_more="0"
+(gdb) 
+37^error,msg="-var-create: unable to create variable object"
+(gdb) 
+38^running
+*running,thread-id="all"
+(gdb) 
+39^done
+(gdb) 
+~"\nThread "
+~"4 \"idle\" received signal SIGINT, Interrupt.\n"
+~"[Switching to Thread 536876736]\n"
+~"arch_irq_lock () at C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/include/zephyr/arch/arm/asm_inline_gcc.h:56\n"
+~"56\t\tkey = __get_BASEPRI();\n"
+*stopped,reason="signal-received",signal-name="SIGINT",signal-meaning="Interrupt",frame={addr="0x10008524",func="arch_irq_lock",args=[],file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/include/zephyr/arch/arm/asm_inline_gcc.h",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\include\\zephyr\\arch\\arm\\asm_inline_gcc.h",line="56",arch="armv7e-m"},thread-id="4",stopped-threads="all"
+40^done,thread-ids={thread-id="2",thread-id="3",thread-id="4"},current-thread-id="4",number-of-threads="3"
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+41^done
+(gdb) 
+42^done,threads=[{id="2",target-id="Thread 536876928",details="Name: main, prio:0,useropts:1",name="main",frame={level="0",addr="0x100090c4",func="z_is_aborted_timeout",args=[{name="to",value="<optimized out>"}],file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/kernel/include/timeout_q.h",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\kernel\\include\\timeout_q.h",line="49",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+43^done,threads=[{id="3",target-id="Thread 536875360",details="Name: logging, prio:14,useropts:0",name="logging",frame={level="0",addr="0x10008cac",func="arch_swap",args=[{name="key",value="<optimized out>"}],file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/kernel/include/kswap.h",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\kernel\\include\\kswap.h",line="217",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+44^done,threads=[{id="4",target-id="Thread 536876736",details="Name: idle, prio:15,useropts:1",name="idle",frame={level="0",addr="0x10008524",func="arch_irq_lock",args=[],file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/include/zephyr/arch/arm/asm_inline_gcc.h",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\include\\zephyr\\arch\\arm\\asm_inline_gcc.h",line="56",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+45^done,stack=[frame={level="0",addr="0x10008524",func="arch_irq_lock",file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/include/zephyr/arch/arm/asm_inline_gcc.h",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\include\\zephyr\\arch\\arm\\asm_inline_gcc.h",line="56",arch="armv7e-m"},frame={level="1",addr="0x10008524",func="idle",file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/kernel/idle.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\kernel\\idle.c",line="51",arch="armv7e-m"},frame={level="2",addr="0x100021c6",func="z_thread_entry",file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/lib/os/thread_entry.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\lib\\os\\thread_entry.c",line="48",arch="armv7e-m"},frame={level="3",addr="0xaaaaaaaa",func="??",arch="armv7e-m"}]
+(gdb) 
+46^done,stack=[frame={level="0",addr="0x100090c4",func="z_is_aborted_timeout",file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/kernel/include/timeout_q.h",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\kernel\\include\\timeout_q.h",line="49",arch="armv7e-m"},frame={level="1",addr="0x100090c4",func="z_is_aborted_thread_timeout",file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/kernel/include/timeout_q.h",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\kernel\\include\\timeout_q.h",line="72",arch="armv7e-m"},frame={level="2",addr="0x100090c4",func="z_tick_sleep",file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/kernel/sched.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\kernel\\sched.c",line="1121",arch="armv7e-m"},frame={level="3",addr="0x10009106",func="z_impl_k_sleep",file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/kernel/sched.c",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\kernel\\sched.c",line="1146",arch="armv7e-m"},frame={level="4",addr="0x10000fae",func="k_sleep",file="C:/Users/tharu/cfs/2.3.0/11_tft_dino_game/m4/build/zephyr/include/generated/zephyr/syscalls/kernel.h",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\11_tft_dino_game\\m4\\build\\zephyr\\include\\generated\\zephyr\\syscalls\\kernel.h",line="135",arch="armv7e-m"},frame={level="5",addr="0x10000fae",func="k_msleep",file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/include/zephyr/kernel.h",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\include\\zephyr\\kernel.h",line="602",arch="armv7e-m"},frame={level="6",addr="0x10000fae",func="main",file="C:/Users/tharu/cfs/2.3.0/11_tft_dino_game/m4/src/main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\11_tft_dino_game\\m4\\src\\main.c",line="742",arch="armv7e-m"}]
+(gdb) 
+47^done,frame={level="0",addr="0x10008524",func="arch_irq_lock",file="C:/analog/cfs/2.3.0/SDK/zephyr/zephyr/include/zephyr/arch/arm/asm_inline_gcc.h",fullname="C:\\analog\\cfs\\2.3.0\\SDK\\zephyr\\zephyr\\include\\zephyr\\arch\\arm\\asm_inline_gcc.h",line="56",arch="armv7e-m"}
+(gdb) 
+48^done,variables=[]
+(gdb) 
+49^done
+(gdb) 
+=thread-exited,id="2",group-id="i1"
+=thread-exited,id="3",group-id="i1"
+=thread-exited,id="4",group-id="i1"
+=thread-group-exited,id="i1"
+50^done
+(gdb) 
+^exit

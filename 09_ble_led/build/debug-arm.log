@@ -1,0 +1,123 @@
+=cmd-param-changed,param="logging enabled",value="on"
+14^done
+(gdb) 
+&"warning: could not convert 'abort' from the host encoding (CP1252) to UTF-32.\nThis normally should not happen, please file a bug report."
+&"\n"
+~"Temporary breakpoint 1 at 0x1002fe7c\n"
+=breakpoint-created,bkpt={number="1",type="breakpoint",disp="del",enabled="y",addr="0x1002fe7c",at="<abort+4>",thread-groups=["i1"],times="0",original-location="abort"}
+~"Note: automatically using hardware breakpoints for read-only addresses.\n"
+15^done
+(gdb) 
+~"Temporary breakpoint 2 at 0x1002ff10\n"
+=breakpoint-created,bkpt={number="2",type="breakpoint",disp="del",enabled="y",addr="0x1002ff10",at="<_exit>",thread-groups=["i1"],times="0",original-location="_exit"}
+16^done
+(gdb) 
+=cmd-param-changed,param="remotetimeout",value="60"
+17^done
+(gdb) 
+@"SWD DPIDR 0x2ba01477\n"
+@"[max32xxx.cpu] halted due to debug-request, current mode: Thread \n"
+@"xPSR: 0x01000000 pc: 0x0000fff4 msp: 0x2000a900\n"
+18^done
+(gdb) 
+19+download,{section=".text",section-size="219212",total-size="4033464"}
+19+download,{section=".text",section-sent="16112",section-size="219212",total-sent="16112",total-size="4033464"}
+19+download,{section=".ARM.exidx",section-size="8",total-size="4033464"}
+19+download,{section=".data",section-size="4760",total-size="4033464"}
+19^done,address="0x100014fc",load-size="223980",transfer-rate="343128",write-rate="13998"
+(gdb) 
+@"SWD DPIDR 0x2ba01477\n"
+@"[max32xxx.cpu] halted due to breakpoint, current mode: Thread \n"
+@"xPSR: 0x01000000 pc: 0x0000fff4 msp: 0x2000a900\n"
+20^done
+(gdb) 
+21^done,thread-ids={thread-id="1"},current-thread-id="1",number-of-threads="1"
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+22^done
+(gdb) 
+23^done,threads=[{id="1",target-id="Remote target",frame={level="0",addr="0x100014fc",func="Reset_Handler",args=[],arch="armv7e-m"},state="stopped"}]
+(gdb) 
+24^done,stack=[frame={level="0",addr="0x100014fc",func="Reset_Handler",arch="armv7e-m"}]
+(gdb) 
+25^done,bkpt={number="3",type="breakpoint",disp="del",enabled="y",addr="0x100006dc",func="main",file="main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\09_ble_led\\main.c",line="357",thread-groups=["i1"],times="0",original-location="-function main"}
+(gdb) 
+26^running
+*running,thread-id="all"
+(gdb) 
+=thread-created,id="2",group-id="i1"
+~"[New Thread 1]\n"
+=breakpoint-modified,bkpt={number="3",type="breakpoint",disp="del",enabled="y",addr="0x100006dc",func="main",file="main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\09_ble_led\\main.c",line="357",thread-groups=["i1"],times="1",original-location="-function main"}
+~"[Remote target exited]\n"
+=thread-exited,id="1",group-id="i1"
+~"[Switching to Thread 1]\n"
+~"\n"
+~"Thread 2 \"max32xxx.cpu\" hit Temporary breakpoint 3, main () at main.c:357\n"
+~"357\t{\n"
+*stopped,reason="breakpoint-hit",disp="del",bkptno="3",frame={addr="0x100006dc",func="main",args=[],file="main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\09_ble_led\\main.c",line="357",arch="armv7e-m"},thread-id="2",stopped-threads="all"
+=breakpoint-deleted,id="3"
+27^done,stack=[frame={level="0",addr="0x100006dc",func="main",file="main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\09_ble_led\\main.c",line="357",arch="armv7e-m"}]
+(gdb) 
+28^done,thread-ids={thread-id="2"},current-thread-id="2",number-of-threads="1"
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+29^done
+(gdb) 
+30^done,threads=[{id="2",target-id="Thread 1",details="Name: max32xxx.cpu, state: breakpoint",name="max32xxx.cpu",frame={level="0",addr="0x100006dc",func="main",args=[],file="main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\09_ble_led\\main.c",line="357",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+31^done,stack=[frame={level="0",addr="0x100006dc",func="main",file="main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\09_ble_led\\main.c",line="357",arch="armv7e-m"}]
+(gdb) 
+32^done,thread-ids={thread-id="2"},current-thread-id="2",number-of-threads="1"
+(gdb) 
+33^done,threads=[{id="2",target-id="Thread 1",details="Name: max32xxx.cpu, state: breakpoint",name="max32xxx.cpu",frame={level="0",addr="0x100006dc",func="main",args=[],file="main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\09_ble_led\\main.c",line="357",arch="armv7e-m"},state="stopped"}]
+(gdb) 
+34^done,frame={level="0",addr="0x100006dc",func="main",file="main.c",fullname="C:\\Users\\tharu\\cfs\\2.3.0\\09_ble_led\\main.c",line="357",arch="armv7e-m"}
+(gdb) 
+35^done,variables=[]
+(gdb) 
+36^running
+*running,thread-id="all"
+(gdb) 
+~"\nThread "
+~"2 \"max32xxx.cpu\" stopped.\n"
+~"0x00000000 in ?? ()\n"
+*stopped,reason="signal-received",signal-name="0",signal-meaning="Signal 0",frame={addr="0x00000000",func="??",args=[],arch="armv7e-m"},thread-id="2",stopped-threads="all"
+37^done,stack=[frame={level="0",addr="0x00000000",func="??",arch="armv7e-m"}]
+(gdb) 
+38^done,thread-ids={thread-id="2"},current-thread-id="2",number-of-threads="1"
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+39^done
+(gdb) 
+40^done,threads=[{id="2",target-id="Thread 1",details="Name: max32xxx.cpu, state: target-not-halted",name="max32xxx.cpu",frame={level="0",addr="0x00000000",func="??",args=[],arch="armv7e-m"},state="stopped"}]
+(gdb) 
+41^done,stack=[frame={level="0",addr="0x00000000",func="??",arch="armv7e-m"}]
+(gdb) 
+42^running
+*running,thread-id="all"
+(gdb) 
+@"[max32xxx.cpu] not halted\n"
+@"[max32xxx.cpu] context restore failed, aborting resume\n"
+@"[max32xxx.cpu] target was not halted when resume was requested\n"
+~"\nThread "
+~"2 \"max32xxx.cpu\" stopped.\n"
+~"0x00000000 in ?? ()\n"
+*stopped,reason="signal-received",signal-name="0",signal-meaning="Signal 0",frame={addr="0x00000000",func="??",args=[],arch="armv7e-m"},thread-id="2",stopped-threads="all"
+43^done,stack=[frame={level="0",addr="0x00000000",func="??",arch="armv7e-m"}]
+(gdb) 
+~"The target architecture is set to \"auto\" (currently \"armv7e-m\").\n"
+44^done
+(gdb) 
+45^done,thread-ids={thread-id="2"},current-thread-id="2",number-of-threads="1"
+(gdb) 
+46^done,threads=[{id="2",target-id="Thread 1",details="Name: max32xxx.cpu, state: target-not-halted",name="max32xxx.cpu",frame={level="0",addr="0x00000000",func="??",args=[],arch="armv7e-m"},state="stopped"}]
+(gdb) 
+47^done,stack=[frame={level="0",addr="0x00000000",func="??",arch="armv7e-m"}]
+(gdb) 
+48^done
+(gdb) 
+=thread-exited,id="2",group-id="i1"
+=thread-group-exited,id="i1"
+49^done
+(gdb) 
+^exit

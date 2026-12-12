@@ -1,0 +1,4071 @@
+
+;; Function solve_ik (solve_ik, funcdef_no=139, decl_uid=9314, cgraph_uid=140, symbol_order=143)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+;; Generating RTL for gimple basic block 6
+
+;; Generating RTL for gimple basic block 7
+
+;; Generating RTL for gimple basic block 8
+
+;; Generating RTL for gimple basic block 9
+Edge 2->9 redirected to 12
+Edge 3->9 redirected to 13
+Edge 4->9 redirected to 14
+Edge 5->8 redirected to 15
+Edge 6->8 redirected to 16
+Purged non-fallthru edges from bb 20
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Edge 8->11 redirected to 12
+Edge 9->11 redirected to 12
+Forwarding edge 9->10 to 14 failed.
+Forwarding edge 9->10 to 14 failed.
+deleting block 11
+Removing jump 215.
+Merging block 20 into block 19...
+Merged blocks 19 and 20.
+Merged 19 and 20 without moving.
+
+
+try_optimize_cfg iteration 2
+
+Forwarding edge 9->10 to 14 failed.
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 13 NOTE_INSN_DELETED)
+(note 13 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 13 3 2 (set (reg/v:DF 145 [ x ])
+        (reg:DF 0 r0 [ x ])) "src/main.c":139:1 -1
+     (nil))
+(insn 3 2 4 2 (set (reg/v:DF 146 [ y ])
+        (reg:DF 2 r2 [ y ])) "src/main.c":139:1 -1
+     (nil))
+(insn 4 3 5 2 (set (reg/v:DF 147 [ z ])
+        (mem/c:DF (reg/f:SI 108 virtual-incoming-args) [2 z+0 S8 A64])) "src/main.c":139:1 -1
+     (expr_list:REG_EQUIV (mem/c:DF (reg/f:SI 108 virtual-incoming-args) [2 z+0 S8 A64])
+        (nil)))
+(insn 5 4 6 2 (set (reg/v/f:SI 148 [ out ])
+        (mem/f/c:SI (plus:SI (reg/f:SI 108 virtual-incoming-args)
+                (const_int 24 [0x18])) [7 out+0 S4 A64])) "src/main.c":139:1 -1
+     (expr_list:REG_EQUIV (mem/f/c:SI (plus:SI (reg/f:SI 108 virtual-incoming-args)
+                (const_int 24 [0x18])) [7 out+0 S4 A64])
+        (nil)))
+(note 6 5 15 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 15 6 16 2 (debug_marker) "src/main.c":140:5 -1
+     (nil))
+(insn 16 15 17 2 (set (reg:DF 114 [ _1 ])
+        (mem/c:DF (plus:SI (reg/f:SI 108 virtual-incoming-args)
+                (const_int 8 [0x8])) [2 tool.dx+0 S8 A64])) "src/main.c":140:28 -1
+     (nil))
+(insn 17 16 18 2 (set (reg:DF 2 r2)
+        (const_double:DF 1.44e+2 [0x0.9p+8])) "src/main.c":140:12 -1
+     (nil))
+(insn 18 17 19 2 (set (reg:DF 0 r0)
+        (reg:DF 114 [ _1 ])) "src/main.c":140:12 -1
+     (nil))
+(call_insn/u 19 18 20 2 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dadd") [flags 0x41]  <function_decl 000002669d552600 __aeabi_dadd>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":140:12 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 20 19 21 2 (set (reg:DF 149 [ a_28 ])
+        (reg:DF 0 r0)) "src/main.c":140:12 -1
+     (expr_list:REG_EQUAL (plus:DF (reg:DF 114 [ _1 ])
+            (const_double:DF 1.44e+2 [0x0.9p+8]))
+        (nil)))
+(insn 21 20 22 2 (set (reg/v:DF 138 [ a ])
+        (reg:DF 149 [ a_28 ])) "src/main.c":140:12 -1
+     (nil))
+(debug_insn 22 21 23 2 (var_location:DF a (reg/v:DF 138 [ a ])) "src/main.c":140:12 -1
+     (nil))
+(insn 23 22 24 2 (set (reg/v:DF 139 [ b ])
+        (mem/c:DF (plus:SI (reg/f:SI 108 virtual-incoming-args)
+                (const_int 16 [0x10])) [2 tool.dy+0 S8 A64])) "src/main.c":140:33 -1
+     (nil))
+(debug_insn 24 23 25 2 (var_location:DF b (reg/v:DF 139 [ b ])) "src/main.c":140:33 -1
+     (nil))
+(debug_insn 25 24 26 2 (debug_marker) "src/main.c":141:5 -1
+     (nil))
+(insn 26 25 27 2 (set (reg:DF 2 r2)
+        (reg/v:DF 139 [ b ])) "src/main.c":141:17 -1
+     (nil))
+(insn 27 26 28 2 (set (reg:DF 0 r0)
+        (reg/v:DF 138 [ a ])) "src/main.c":141:17 -1
+     (nil))
+(call_insn 28 27 29 2 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("hypot") [flags 0x41]  <function_decl 000002669d38d700 hypot>) [0 __builtin_hypot S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":141:17 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:DF (use (reg:DF 0 r0))
+            (expr_list:DF (use (reg:DF 2 r2))
+                (nil)))))
+(insn 29 28 30 2 (set (reg/v:DF 140 [ le ])
+        (reg:DF 0 r0)) "src/main.c":141:17 -1
+     (nil))
+(debug_insn 30 29 31 2 (var_location:DF le (reg/v:DF 140 [ le ])) "src/main.c":141:17 -1
+     (nil))
+(insn 31 30 32 2 (set (reg:DF 2 r2)
+        (reg/v:DF 138 [ a ])) "src/main.c":141:38 discrim 1 -1
+     (nil))
+(insn 32 31 33 2 (set (reg:DF 0 r0)
+        (reg/v:DF 139 [ b ])) "src/main.c":141:38 discrim 1 -1
+     (nil))
+(call_insn 33 32 34 2 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("atan2") [flags 0x41]  <function_decl 000002669d363900 atan2>) [0 __builtin_atan2 S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":141:38 discrim 1 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:DF (use (reg:DF 0 r0))
+            (expr_list:DF (use (reg:DF 2 r2))
+                (nil)))))
+(insn 34 33 35 2 (set (reg/v:DF 141 [ delta ])
+        (reg:DF 0 r0)) "src/main.c":141:38 discrim 1 -1
+     (nil))
+(debug_insn 35 34 36 2 (var_location:DF delta (reg/v:DF 141 [ delta ])) "src/main.c":141:38 discrim 1 -1
+     (nil))
+(debug_insn 36 35 37 2 (debug_marker) "src/main.c":142:5 -1
+     (nil))
+(insn 37 36 38 2 (set (reg:DF 2 r2)
+        (reg/v:DF 145 [ x ])) "src/main.c":142:18 -1
+     (nil))
+(insn 38 37 39 2 (set (reg:DF 0 r0)
+        (reg/v:DF 145 [ x ])) "src/main.c":142:18 -1
+     (nil))
+(call_insn/u 39 38 40 2 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dmul") [flags 0x41]  <function_decl 000002669d552800 __aeabi_dmul>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":142:18 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 40 39 41 2 (set (reg:DF 150 [ _2 ])
+        (reg:DF 0 r0)) "src/main.c":142:18 -1
+     (expr_list:REG_EQUAL (mult:DF (reg/v:DF 145 [ x ])
+            (reg/v:DF 145 [ x ]))
+        (nil)))
+(insn 41 40 42 2 (set (reg:DF 115 [ _2 ])
+        (reg:DF 150 [ _2 ])) "src/main.c":142:18 -1
+     (nil))
+(insn 42 41 43 2 (set (reg:DF 2 r2)
+        (reg/v:DF 146 [ y ])) "src/main.c":142:24 -1
+     (nil))
+(insn 43 42 44 2 (set (reg:DF 0 r0)
+        (reg/v:DF 146 [ y ])) "src/main.c":142:24 -1
+     (nil))
+(call_insn/u 44 43 45 2 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dmul") [flags 0x41]  <function_decl 000002669d552800 __aeabi_dmul>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":142:24 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 45 44 46 2 (set (reg:DF 151 [ _3 ])
+        (reg:DF 0 r0)) "src/main.c":142:24 -1
+     (expr_list:REG_EQUAL (mult:DF (reg/v:DF 146 [ y ])
+            (reg/v:DF 146 [ y ]))
+        (nil)))
+(insn 46 45 47 2 (set (reg:DF 116 [ _3 ])
+        (reg:DF 151 [ _3 ])) "src/main.c":142:24 -1
+     (nil))
+(insn 47 46 48 2 (set (reg:DF 2 r2)
+        (reg:DF 116 [ _3 ])) "src/main.c":142:21 -1
+     (nil))
+(insn 48 47 49 2 (set (reg:DF 0 r0)
+        (reg:DF 115 [ _2 ])) "src/main.c":142:21 -1
+     (nil))
+(call_insn/u 49 48 50 2 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dadd") [flags 0x41]  <function_decl 000002669d552600 __aeabi_dadd>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":142:21 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 50 49 51 2 (set (reg:DF 152 [ _4 ])
+        (reg:DF 0 r0)) "src/main.c":142:21 -1
+     (expr_list:REG_EQUAL (plus:DF (reg:DF 115 [ _2 ])
+            (reg:DF 116 [ _3 ]))
+        (nil)))
+(insn 51 50 52 2 (set (reg:DF 117 [ _4 ])
+        (reg:DF 152 [ _4 ])) "src/main.c":142:21 -1
+     (nil))
+(insn 52 51 53 2 (set (reg:DF 2 r2)
+        (const_double:DF 5.1984e+4 [0x0.cb1p+16])) "src/main.c":142:27 -1
+     (nil))
+(insn 53 52 54 2 (set (reg:DF 0 r0)
+        (reg:DF 117 [ _4 ])) "src/main.c":142:27 -1
+     (nil))
+(call_insn/u 54 53 55 2 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dsub") [flags 0x41]  <function_decl 000002669d552a00 __aeabi_dsub>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":142:27 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 55 54 56 2 (set (reg:DF 153 [ _5 ])
+        (reg:DF 0 r0)) "src/main.c":142:27 -1
+     (expr_list:REG_EQUAL (minus:DF (reg:DF 117 [ _4 ])
+            (const_double:DF 5.1984e+4 [0x0.cb1p+16]))
+        (nil)))
+(insn 56 55 57 2 (set (reg:DF 118 [ _5 ])
+        (reg:DF 153 [ _5 ])) "src/main.c":142:27 -1
+     (nil))
+(insn 57 56 58 2 (set (reg:DF 2 r2)
+        (reg/v:DF 140 [ le ])) "src/main.c":142:45 -1
+     (nil))
+(insn 58 57 59 2 (set (reg:DF 0 r0)
+        (reg/v:DF 140 [ le ])) "src/main.c":142:45 -1
+     (nil))
+(call_insn/u 59 58 60 2 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dmul") [flags 0x41]  <function_decl 000002669d552800 __aeabi_dmul>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":142:45 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 60 59 61 2 (set (reg:DF 154 [ _6 ])
+        (reg:DF 0 r0)) "src/main.c":142:45 -1
+     (expr_list:REG_EQUAL (mult:DF (reg/v:DF 140 [ le ])
+            (reg/v:DF 140 [ le ]))
+        (nil)))
+(insn 61 60 62 2 (set (reg:DF 119 [ _6 ])
+        (reg:DF 154 [ _6 ])) "src/main.c":142:45 -1
+     (nil))
+(insn 62 61 63 2 (set (reg:DF 2 r2)
+        (reg:DF 119 [ _6 ])) "src/main.c":142:41 -1
+     (nil))
+(insn 63 62 64 2 (set (reg:DF 0 r0)
+        (reg:DF 118 [ _5 ])) "src/main.c":142:41 -1
+     (nil))
+(call_insn/u 64 63 65 2 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dsub") [flags 0x41]  <function_decl 000002669d552a00 __aeabi_dsub>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":142:41 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 65 64 66 2 (set (reg:DF 155 [ _7 ])
+        (reg:DF 0 r0)) "src/main.c":142:41 -1
+     (expr_list:REG_EQUAL (minus:DF (reg:DF 118 [ _5 ])
+            (reg:DF 119 [ _6 ]))
+        (nil)))
+(insn 66 65 67 2 (set (reg:DF 120 [ _7 ])
+        (reg:DF 155 [ _7 ])) "src/main.c":142:41 -1
+     (nil))
+(insn 67 66 68 2 (set (reg:DF 2 r2)
+        (const_double:DF 4.56e+2 [0x0.e4p+9])) "src/main.c":142:62 -1
+     (nil))
+(insn 68 67 69 2 (set (reg:DF 0 r0)
+        (reg/v:DF 140 [ le ])) "src/main.c":142:62 -1
+     (nil))
+(call_insn/u 69 68 70 2 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dmul") [flags 0x41]  <function_decl 000002669d552800 __aeabi_dmul>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":142:62 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 70 69 71 2 (set (reg:DF 156 [ _8 ])
+        (reg:DF 0 r0)) "src/main.c":142:62 -1
+     (expr_list:REG_EQUAL (mult:DF (reg/v:DF 140 [ le ])
+            (const_double:DF 4.56e+2 [0x0.e4p+9]))
+        (nil)))
+(insn 71 70 72 2 (set (reg:DF 121 [ _8 ])
+        (reg:DF 156 [ _8 ])) "src/main.c":142:62 -1
+     (nil))
+(insn 72 71 73 2 (set (reg:DF 2 r2)
+        (reg:DF 121 [ _8 ])) "src/main.c":142:12 -1
+     (nil))
+(insn 73 72 74 2 (set (reg:DF 0 r0)
+        (reg:DF 120 [ _7 ])) "src/main.c":142:12 -1
+     (nil))
+(call_insn/u 74 73 75 2 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_ddiv") [flags 0x41]  <function_decl 000002669d552700 __aeabi_ddiv>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":142:12 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 75 74 76 2 (set (reg:DF 157 [ d_36 ])
+        (reg:DF 0 r0)) "src/main.c":142:12 -1
+     (expr_list:REG_EQUAL (div:DF (reg:DF 120 [ _7 ])
+            (reg:DF 121 [ _8 ]))
+        (nil)))
+(insn 76 75 77 2 (set (reg/v:DF 142 [ d ])
+        (reg:DF 157 [ d_36 ])) "src/main.c":142:12 -1
+     (nil))
+(debug_insn 77 76 78 2 (var_location:DF d (reg/v:DF 142 [ d ])) "src/main.c":142:12 -1
+     (nil))
+(debug_insn 78 77 79 2 (debug_marker) "src/main.c":143:5 -1
+     (nil))
+(insn 79 78 80 2 (set (reg:DF 158)
+        (const_double:DF 1.0e+0 [0x0.8p+1])) "src/main.c":143:8 -1
+     (nil))
+(insn 80 79 81 2 (set (reg:DF 2 r2)
+        (reg:DF 158)) "src/main.c":143:8 -1
+     (nil))
+(insn 81 80 82 2 (set (reg:DF 0 r0)
+        (reg/v:DF 140 [ le ])) "src/main.c":143:8 -1
+     (nil))
+(call_insn/u 82 81 83 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dcmplt") [flags 0x41]  <function_decl 000002669d552c00 __aeabi_dcmplt>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":143:8 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 83 82 84 2 (set (reg:SI 159)
+        (reg:SI 0 r0)) "src/main.c":143:8 -1
+     (expr_list:REG_EQUAL (lt:SI (reg/v:DF 140 [ le ])
+            (reg:DF 158))
+        (nil)))
+(insn 84 83 85 2 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 159)
+            (const_int 0 [0]))) "src/main.c":143:8 -1
+     (nil))
+(jump_insn 85 84 86 2 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 224)
+            (pc))) "src/main.c":143:8 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 283038348 (nil))
+ -> 224)
+(note 86 85 87 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(insn 87 86 88 4 (set (reg:DF 160)
+        (const_double:DF -1.0e+0 [-0x0.8p+1])) "src/main.c":143:18 discrim 2 -1
+     (nil))
+(insn 88 87 89 4 (set (reg:DF 2 r2)
+        (reg:DF 160)) "src/main.c":143:18 discrim 2 -1
+     (nil))
+(insn 89 88 90 4 (set (reg:DF 0 r0)
+        (reg/v:DF 142 [ d ])) "src/main.c":143:18 discrim 2 -1
+     (nil))
+(call_insn/u 90 89 91 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dcmplt") [flags 0x41]  <function_decl 000002669d552c00 __aeabi_dcmplt>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":143:18 discrim 2 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 91 90 92 4 (set (reg:SI 161)
+        (reg:SI 0 r0)) "src/main.c":143:18 discrim 2 -1
+     (expr_list:REG_EQUAL (lt:SI (reg/v:DF 142 [ d ])
+            (reg:DF 160))
+        (nil)))
+(insn 92 91 93 4 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 161)
+            (const_int 0 [0]))) "src/main.c":143:18 discrim 2 -1
+     (nil))
+(jump_insn 93 92 94 4 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 228)
+            (pc))) "src/main.c":143:18 discrim 2 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 283038348 (nil))
+ -> 228)
+(note 94 93 95 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(insn 95 94 96 5 (set (reg:DF 162)
+        (const_double:DF 1.0e+0 [0x0.8p+1])) "src/main.c":143:30 discrim 4 -1
+     (nil))
+(insn 96 95 97 5 (set (reg:DF 2 r2)
+        (reg:DF 162)) "src/main.c":143:30 discrim 4 -1
+     (nil))
+(insn 97 96 98 5 (set (reg:DF 0 r0)
+        (reg/v:DF 142 [ d ])) "src/main.c":143:30 discrim 4 -1
+     (nil))
+(call_insn/u 98 97 99 5 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dcmpgt") [flags 0x41]  <function_decl 000002669d554000 __aeabi_dcmpgt>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":143:30 discrim 4 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 99 98 100 5 (set (reg:SI 163)
+        (reg:SI 0 r0)) "src/main.c":143:30 discrim 4 -1
+     (expr_list:REG_EQUAL (gt:SI (reg/v:DF 142 [ d ])
+            (reg:DF 162))
+        (nil)))
+(insn 100 99 101 5 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 163)
+            (const_int 0 [0]))) "src/main.c":143:30 discrim 4 -1
+     (nil))
+(jump_insn 101 100 102 5 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 232)
+            (pc))) "src/main.c":143:30 discrim 4 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 645104092 (nil))
+ -> 232)
+(note 102 101 103 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 103 102 104 6 (debug_marker) "src/main.c":144:5 -1
+     (nil))
+(insn 104 103 105 6 (set (reg:DF 2 r2)
+        (reg/v:DF 142 [ d ])) "src/main.c":144:57 -1
+     (nil))
+(insn 105 104 106 6 (set (reg:DF 0 r0)
+        (reg/v:DF 142 [ d ])) "src/main.c":144:57 -1
+     (nil))
+(call_insn/u 106 105 107 6 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dmul") [flags 0x41]  <function_decl 000002669d552800 __aeabi_dmul>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":144:57 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 107 106 108 6 (set (reg:DF 164 [ _9 ])
+        (reg:DF 0 r0)) "src/main.c":144:57 -1
+     (expr_list:REG_EQUAL (mult:DF (reg/v:DF 142 [ d ])
+            (reg/v:DF 142 [ d ]))
+        (nil)))
+(insn 108 107 109 6 (set (reg:DF 122 [ _9 ])
+        (reg:DF 164 [ _9 ])) "src/main.c":144:57 -1
+     (nil))
+(insn 109 108 110 6 (set (reg:DF 165)
+        (const_double:DF 0.0 [0x0.0p+0])) "src/main.c":144:16 -1
+     (nil))
+(insn 110 109 111 6 (set (reg:DF 2 r2)
+        (reg:DF 122 [ _9 ])) "src/main.c":144:16 -1
+     (nil))
+(insn 111 110 112 6 (set (reg:DF 0 r0)
+        (const_double:DF 1.0e+0 [0x0.8p+1])) "src/main.c":144:16 -1
+     (nil))
+(call_insn/u 112 111 113 6 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dsub") [flags 0x41]  <function_decl 000002669d552a00 __aeabi_dsub>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":144:16 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 113 112 114 6 (set (reg:DF 166 [ _10 ])
+        (reg:DF 0 r0)) "src/main.c":144:16 -1
+     (expr_list:REG_EQUAL (minus:DF (const_double:DF 1.0e+0 [0x0.8p+1])
+            (reg:DF 122 [ _9 ]))
+        (nil)))
+(insn 114 113 115 6 (set (reg:DF 2 r2)
+        (reg:DF 165)) "src/main.c":144:16 -1
+     (nil))
+(insn 115 114 116 6 (set (reg:DF 0 r0)
+        (reg:DF 166 [ _10 ])) "src/main.c":144:16 -1
+     (nil))
+(call_insn/u 116 115 117 6 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("fmax") [flags 0x41]  <function_decl 000002669d386500 fmax>) [0 __builtin_fmax S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":144:16 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:DF (use (reg:DF 0 r0))
+            (expr_list:DF (use (reg:DF 2 r2))
+                (nil)))))
+(insn 117 116 118 6 (set (reg:DF 124 [ _11 ])
+        (reg:DF 0 r0)) "src/main.c":144:16 -1
+     (nil))
+(insn 118 117 119 6 (set (reg:DF 0 r0)
+        (reg:DF 124 [ _11 ])) "src/main.c":144:16 discrim 1 -1
+     (nil))
+(call_insn 119 118 120 6 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("sqrt") [flags 0x41]  <function_decl 000002669d3c8e00 sqrt>) [0 __builtin_sqrt S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":144:16 discrim 1 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:DF (use (reg:DF 0 r0))
+            (nil))))
+(insn 120 119 121 6 (set (reg:DF 125 [ _12 ])
+        (reg:DF 0 r0)) "src/main.c":144:16 discrim 1 -1
+     (nil))
+(insn 121 120 122 6 (set (reg:DF 2 r2)
+        (reg/v:DF 142 [ d ])) "src/main.c":144:16 discrim 2 -1
+     (nil))
+(insn 122 121 123 6 (set (reg:DF 0 r0)
+        (reg:DF 125 [ _12 ])) "src/main.c":144:16 discrim 2 -1
+     (nil))
+(call_insn 123 122 124 6 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("atan2") [flags 0x41]  <function_decl 000002669d363900 atan2>) [0 __builtin_atan2 S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":144:16 discrim 2 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:DF (use (reg:DF 0 r0))
+            (expr_list:DF (use (reg:DF 2 r2))
+                (nil)))))
+(insn 124 123 125 6 (set (reg/v:DF 143 [ q ])
+        (reg:DF 0 r0)) "src/main.c":144:16 discrim 2 -1
+     (nil))
+(debug_insn 125 124 126 6 (var_location:DF q (reg/v:DF 143 [ q ])) "src/main.c":144:16 discrim 2 -1
+     (nil))
+(debug_insn 126 125 127 6 (debug_marker) "src/main.c":145:5 -1
+     (nil))
+(insn 127 126 128 6 (set (reg:DF 2 r2)
+        (reg/v:DF 145 [ x ])) "src/main.c":145:21 -1
+     (nil))
+(insn 128 127 129 6 (set (reg:DF 0 r0)
+        (reg/v:DF 146 [ y ])) "src/main.c":145:21 -1
+     (nil))
+(call_insn 129 128 130 6 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("atan2") [flags 0x41]  <function_decl 000002669d363900 atan2>) [0 __builtin_atan2 S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":145:21 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:DF (use (reg:DF 0 r0))
+            (expr_list:DF (use (reg:DF 2 r2))
+                (nil)))))
+(insn 130 129 131 6 (set (reg:DF 126 [ _13 ])
+        (reg:DF 0 r0)) "src/main.c":145:21 -1
+     (nil))
+(insn 131 130 132 6 (set (reg:DF 0 r0)
+        (reg/v:DF 143 [ q ])) "src/main.c":145:44 discrim 1 -1
+     (nil))
+(call_insn/u 132 131 133 6 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("sin") [flags 0x41]  <function_decl 000002669d3c6000 sin>) [0 __builtin_sin S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":145:44 discrim 1 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:DF (use (reg:DF 0 r0))
+            (nil))))
+(insn 133 132 134 6 (set (reg:DF 127 [ _14 ])
+        (reg:DF 0 r0)) "src/main.c":145:44 discrim 1 -1
+     (nil))
+(insn 134 133 135 6 (set (reg:DF 0 r0)
+        (reg/v:DF 143 [ q ])) "src/main.c":145:63 discrim 2 -1
+     (nil))
+(call_insn/u 135 134 136 6 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("cos") [flags 0x41]  <function_decl 000002669d36bf00 cos>) [0 __builtin_cos S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":145:63 discrim 2 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:DF (use (reg:DF 0 r0))
+            (nil))))
+(insn 136 135 137 6 (set (reg:DF 129 [ _16 ])
+        (reg:DF 0 r0)) "src/main.c":145:63 discrim 2 -1
+     (nil))
+(insn 137 136 138 6 (set (reg:DF 2 r2)
+        (reg/v:DF 140 [ le ])) "src/main.c":145:62 discrim 3 -1
+     (nil))
+(insn 138 137 139 6 (set (reg:DF 0 r0)
+        (reg:DF 129 [ _16 ])) "src/main.c":145:62 discrim 3 -1
+     (nil))
+(call_insn/u 139 138 140 6 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dmul") [flags 0x41]  <function_decl 000002669d552800 __aeabi_dmul>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":145:62 discrim 3 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 140 139 141 6 (set (reg:DF 167 [ _17 ])
+        (reg:DF 0 r0)) "src/main.c":145:62 discrim 3 -1
+     (expr_list:REG_EQUAL (mult:DF (reg:DF 129 [ _16 ])
+            (reg/v:DF 140 [ le ]))
+        (nil)))
+(insn 141 140 142 6 (set (reg:DF 130 [ _17 ])
+        (reg:DF 167 [ _17 ])) "src/main.c":145:62 discrim 3 -1
+     (nil))
+(insn 142 141 143 6 (set (reg:DF 2 r2)
+        (const_double:DF 2.28e+2 [0x0.e4p+8])) "src/main.c":145:35 discrim 3 -1
+     (nil))
+(insn 143 142 144 6 (set (reg:DF 0 r0)
+        (reg:DF 130 [ _17 ])) "src/main.c":145:35 discrim 3 -1
+     (nil))
+(call_insn/u 144 143 145 6 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dadd") [flags 0x41]  <function_decl 000002669d552600 __aeabi_dadd>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":145:35 discrim 3 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 145 144 146 6 (set (reg:DF 168 [ _18 ])
+        (reg:DF 0 r0)) "src/main.c":145:35 discrim 3 -1
+     (expr_list:REG_EQUAL (plus:DF (reg:DF 130 [ _17 ])
+            (const_double:DF 2.28e+2 [0x0.e4p+8]))
+        (nil)))
+(insn 146 145 147 6 (set (reg:DF 2 r2)
+        (reg/v:DF 140 [ le ])) "src/main.c":145:35 discrim 2 -1
+     (nil))
+(insn 147 146 148 6 (set (reg:DF 0 r0)
+        (reg:DF 127 [ _14 ])) "src/main.c":145:35 discrim 2 -1
+     (nil))
+(call_insn/u 148 147 149 6 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dmul") [flags 0x41]  <function_decl 000002669d552800 __aeabi_dmul>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":145:35 discrim 2 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 149 148 150 6 (set (reg:DF 169 [ _15 ])
+        (reg:DF 0 r0)) "src/main.c":145:35 discrim 2 -1
+     (expr_list:REG_EQUAL (mult:DF (reg:DF 127 [ _14 ])
+            (reg/v:DF 140 [ le ]))
+        (nil)))
+(insn 150 149 151 6 (set (reg:DF 2 r2)
+        (reg:DF 168 [ _18 ])) "src/main.c":145:35 discrim 3 -1
+     (nil))
+(insn 151 150 152 6 (set (reg:DF 0 r0)
+        (reg:DF 169 [ _15 ])) "src/main.c":145:35 discrim 3 -1
+     (nil))
+(call_insn 152 151 153 6 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("atan2") [flags 0x41]  <function_decl 000002669d363900 atan2>) [0 __builtin_atan2 S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":145:35 discrim 3 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:DF (use (reg:DF 0 r0))
+            (expr_list:DF (use (reg:DF 2 r2))
+                (nil)))))
+(insn 153 152 154 6 (set (reg:DF 132 [ _19 ])
+        (reg:DF 0 r0)) "src/main.c":145:35 discrim 3 -1
+     (nil))
+(insn 154 153 155 6 (set (reg:DF 2 r2)
+        (reg:DF 132 [ _19 ])) "src/main.c":145:33 discrim 4 -1
+     (nil))
+(insn 155 154 156 6 (set (reg:DF 0 r0)
+        (reg:DF 126 [ _13 ])) "src/main.c":145:33 discrim 4 -1
+     (nil))
+(call_insn/u 156 155 157 6 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dsub") [flags 0x41]  <function_decl 000002669d552a00 __aeabi_dsub>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":145:33 discrim 4 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 157 156 158 6 (set (reg:DF 170 [ _20 ])
+        (reg:DF 0 r0)) "src/main.c":145:33 discrim 4 -1
+     (expr_list:REG_EQUAL (minus:DF (reg:DF 126 [ _13 ])
+            (reg:DF 132 [ _19 ]))
+        (nil)))
+(insn 158 157 159 6 (set (reg:DF 133 [ _20 ])
+        (reg:DF 170 [ _20 ])) "src/main.c":145:33 discrim 4 -1
+     (nil))
+(insn 159 158 160 6 (set (mem:DF (reg/v/f:SI 148 [ out ]) [2 out_42(D)->shoulder+0 S8 A64])
+        (reg:DF 133 [ _20 ])) "src/main.c":145:19 discrim 4 -1
+     (nil))
+(debug_insn 160 159 161 6 (debug_marker) "src/main.c":146:5 -1
+     (nil))
+(insn 161 160 162 6 (set (reg:DF 2 r2)
+        (reg/v:DF 141 [ delta ])) "src/main.c":146:20 -1
+     (nil))
+(insn 162 161 163 6 (set (reg:DF 0 r0)
+        (reg/v:DF 143 [ q ])) "src/main.c":146:20 -1
+     (nil))
+(call_insn/u 163 162 164 6 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dsub") [flags 0x41]  <function_decl 000002669d552a00 __aeabi_dsub>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":146:20 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 164 163 165 6 (set (reg:DF 171 [ _21 ])
+        (reg:DF 0 r0)) "src/main.c":146:20 -1
+     (expr_list:REG_EQUAL (minus:DF (reg/v:DF 143 [ q ])
+            (reg/v:DF 141 [ delta ]))
+        (nil)))
+(insn 165 164 166 6 (set (reg:DF 134 [ _21 ])
+        (reg:DF 171 [ _21 ])) "src/main.c":146:20 -1
+     (nil))
+(insn 166 165 167 6 (set (mem:DF (plus:SI (reg/v/f:SI 148 [ out ])
+                (const_int 8 [0x8])) [2 out_42(D)->elbow+0 S8 A64])
+        (reg:DF 134 [ _21 ])) "src/main.c":146:16 -1
+     (nil))
+(debug_insn 167 166 168 6 (debug_marker) "src/main.c":147:5 -1
+     (nil))
+(insn 168 167 169 6 (set (mem:DF (plus:SI (reg/v/f:SI 148 [ out ])
+                (const_int 16 [0x10])) [2 out_42(D)->z+0 S8 A64])
+        (reg/v:DF 147 [ z ])) "src/main.c":147:12 -1
+     (nil))
+(debug_insn 169 168 170 6 (debug_marker) "src/main.c":149:5 -1
+     (nil))
+(insn 170 169 171 6 (set (subreg:SI (reg:DF 135 [ _22 ]) 0)
+        (subreg:SI (reg:DF 133 [ _20 ]) 0)) "src/main.c":149:12 -1
+     (nil))
+(insn 171 170 172 6 (set (subreg:SI (reg:DF 135 [ _22 ]) 4)
+        (and:SI (subreg:SI (reg:DF 133 [ _20 ]) 4)
+            (const_int 2147483647 [0x7fffffff]))) "src/main.c":149:12 -1
+     (nil))
+(insn 172 171 173 6 (set (reg:DF 172)
+        (const_double:DF 1.79769313486231570814527423731704356798070567526e+308 [0x0.fffffffffffff8p+1024])) "src/main.c":149:36 -1
+     (nil))
+(insn 173 172 174 6 (set (reg:DF 2 r2)
+        (reg:DF 172)) "src/main.c":149:36 -1
+     (nil))
+(insn 174 173 175 6 (set (reg:DF 0 r0)
+        (reg:DF 135 [ _22 ])) "src/main.c":149:36 -1
+     (nil))
+(call_insn/u 175 174 176 6 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dcmpun") [flags 0x41]  <function_decl 000002669d554100 __aeabi_dcmpun>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":149:36 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 176 175 177 6 (set (reg:SI 173)
+        (reg:SI 0 r0)) "src/main.c":149:36 -1
+     (expr_list:REG_EQUAL (if_then_else:SI (ne:SI (reg:DF 135 [ _22 ])
+                (reg:DF 135 [ _22 ]))
+            (const_int 1 [0x1])
+            (ne:SI (reg:DF 172)
+                (reg:DF 172)))
+        (nil)))
+(insn 177 176 178 6 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 173)
+            (const_int 0 [0]))) "src/main.c":149:36 -1
+     (nil))
+(jump_insn 178 177 241 6 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 236)
+            (pc))) "src/main.c":149:36 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 5368716 (nil))
+ -> 236)
+(note 241 178 179 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(insn 179 241 180 7 (set (reg:DF 174)
+        (const_double:DF 1.79769313486231570814527423731704356798070567526e+308 [0x0.fffffffffffff8p+1024])) "src/main.c":149:36 -1
+     (nil))
+(insn 180 179 181 7 (set (reg:DF 2 r2)
+        (reg:DF 174)) "src/main.c":149:36 -1
+     (nil))
+(insn 181 180 182 7 (set (reg:DF 0 r0)
+        (reg:DF 135 [ _22 ])) "src/main.c":149:36 -1
+     (nil))
+(call_insn/u 182 181 183 7 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dcmpgt") [flags 0x41]  <function_decl 000002669d554000 __aeabi_dcmpgt>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":149:36 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 183 182 184 7 (set (reg:SI 175)
+        (reg:SI 0 r0)) "src/main.c":149:36 -1
+     (expr_list:REG_EQUAL (gt:SI (reg:DF 135 [ _22 ])
+            (reg:DF 174))
+        (nil)))
+(insn 184 183 185 7 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 175)
+            (const_int 0 [0]))) "src/main.c":149:36 -1
+     (nil))
+(jump_insn 185 184 186 7 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 236)
+            (pc))) "src/main.c":149:36 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 534173068 (nil))
+ -> 236)
+(note 186 185 187 8 [bb 8] NOTE_INSN_BASIC_BLOCK)
+(insn 187 186 188 8 (set (subreg:SI (reg:DF 136 [ _23 ]) 0)
+        (subreg:SI (reg:DF 134 [ _21 ]) 0)) "src/main.c":149:39 discrim 1 -1
+     (nil))
+(insn 188 187 189 8 (set (subreg:SI (reg:DF 136 [ _23 ]) 4)
+        (and:SI (subreg:SI (reg:DF 134 [ _21 ]) 4)
+            (const_int 2147483647 [0x7fffffff]))) "src/main.c":149:39 discrim 1 -1
+     (nil))
+(insn 189 188 190 8 (set (reg:DF 176)
+        (const_double:DF 1.79769313486231570814527423731704356798070567526e+308 [0x0.fffffffffffff8p+1024])) "src/main.c":149:36 discrim 1 -1
+     (nil))
+(insn 190 189 191 8 (set (reg:DF 2 r2)
+        (reg:DF 176)) "src/main.c":149:36 discrim 1 -1
+     (nil))
+(insn 191 190 192 8 (set (reg:DF 0 r0)
+        (reg:DF 136 [ _23 ])) "src/main.c":149:36 discrim 1 -1
+     (nil))
+(call_insn/u 192 191 193 8 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dcmpun") [flags 0x41]  <function_decl 000002669d554100 __aeabi_dcmpun>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":149:36 discrim 1 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 193 192 194 8 (set (reg:SI 177)
+        (reg:SI 0 r0)) "src/main.c":149:36 discrim 1 -1
+     (expr_list:REG_EQUAL (if_then_else:SI (ne:SI (reg:DF 136 [ _23 ])
+                (reg:DF 136 [ _23 ]))
+            (const_int 1 [0x1])
+            (ne:SI (reg:DF 176)
+                (reg:DF 176)))
+        (nil)))
+(insn 194 193 195 8 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 177)
+            (const_int 0 [0]))) "src/main.c":149:36 discrim 1 -1
+     (nil))
+(jump_insn 195 194 242 8 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 245)
+            (pc))) "src/main.c":149:36 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 5368716 (nil))
+ -> 245)
+(note 242 195 196 9 [bb 9] NOTE_INSN_BASIC_BLOCK)
+(insn 196 242 197 9 (set (reg:DF 178)
+        (const_double:DF 1.79769313486231570814527423731704356798070567526e+308 [0x0.fffffffffffff8p+1024])) "src/main.c":149:36 discrim 1 -1
+     (nil))
+(insn 197 196 198 9 (set (reg:DF 2 r2)
+        (reg:DF 178)) "src/main.c":149:36 discrim 1 -1
+     (nil))
+(insn 198 197 199 9 (set (reg:DF 0 r0)
+        (reg:DF 136 [ _23 ])) "src/main.c":149:36 discrim 1 -1
+     (nil))
+(call_insn/u 199 198 200 9 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dcmpgt") [flags 0x41]  <function_decl 000002669d554000 __aeabi_dcmpgt>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":149:36 discrim 1 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 200 199 201 9 (set (reg:SI 179)
+        (reg:SI 0 r0)) "src/main.c":149:36 discrim 1 -1
+     (expr_list:REG_EQUAL (gt:SI (reg:DF 136 [ _23 ])
+            (reg:DF 178))
+        (nil)))
+(insn 201 200 202 9 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 179)
+            (const_int 0 [0]))) "src/main.c":149:36 discrim 1 -1
+     (nil))
+(jump_insn 202 201 243 9 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 245)
+            (pc))) "src/main.c":149:36 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 534173068 (nil))
+ -> 245)
+(note 243 202 203 10 [bb 10] NOTE_INSN_BASIC_BLOCK)
+(jump_insn 203 243 204 10 (set (pc)
+        (label_ref:SI 240)) "src/main.c":149:36 discrim 1 288 {*arm_jump}
+     (nil)
+ -> 240)
+(barrier 204 203 245)
+(code_label 245 204 206 12 10 (nil) [2 uses])
+(note 206 245 8 12 [bb 12] NOTE_INSN_BASIC_BLOCK)
+(insn 8 206 233 12 (set (reg:SI 137 [ iftmp.1_25 ])
+        (const_int 0 [0])) "src/main.c":149:36 discrim 4 -1
+     (nil))
+(jump_insn 233 8 234 12 (set (pc)
+        (label_ref 207)) -1
+     (nil)
+ -> 207)
+(barrier 234 233 236)
+(code_label 236 234 235 13 8 (nil) [2 uses])
+(note 235 236 9 13 [bb 13] NOTE_INSN_BASIC_BLOCK)
+(insn 9 235 237 13 (set (reg:SI 137 [ iftmp.1_25 ])
+        (const_int 0 [0])) "src/main.c":149:36 discrim 4 -1
+     (nil))
+(jump_insn 237 9 238 13 (set (pc)
+        (label_ref 207)) -1
+     (nil)
+ -> 207)
+(barrier 238 237 240)
+(code_label 240 238 239 14 9 (nil) [1 uses])
+(note 239 240 7 14 [bb 14] NOTE_INSN_BASIC_BLOCK)
+(insn 7 239 207 14 (set (reg:SI 137 [ iftmp.1_25 ])
+        (const_int 1 [0x1])) "src/main.c":149:36 discrim 3 -1
+     (nil))
+(code_label 207 7 208 15 3 (nil) [2 uses])
+(note 208 207 209 15 [bb 15] NOTE_INSN_BASIC_BLOCK)
+(insn 209 208 210 15 (set (reg:QI 180)
+        (subreg:QI (reg:SI 137 [ iftmp.1_25 ]) 0)) "src/main.c":149:36 discrim 6 -1
+     (nil))
+(insn 210 209 211 15 (set (reg:SI 181)
+        (and:SI (subreg:SI (reg:QI 180) 0)
+            (const_int 1 [0x1]))) "src/main.c":149:36 discrim 6 -1
+     (nil))
+(insn 211 210 221 15 (set (reg:SI 144 [ <retval> ])
+        (zero_extend:SI (subreg:QI (reg:SI 181) 0))) "src/main.c":149:36 discrim 6 -1
+     (nil))
+(jump_insn 221 211 222 15 (set (pc)
+        (label_ref 212)) "src/main.c":149:36 -1
+     (nil)
+ -> 212)
+(barrier 222 221 224)
+(code_label 224 222 223 16 5 (nil) [1 uses])
+(note 223 224 11 16 [bb 16] NOTE_INSN_BASIC_BLOCK)
+(insn 11 223 225 16 (set (reg:SI 144 [ <retval> ])
+        (const_int 0 [0])) "src/main.c":143:49 discrim 5 -1
+     (nil))
+(jump_insn 225 11 226 16 (set (pc)
+        (label_ref 212)) -1
+     (nil)
+ -> 212)
+(barrier 226 225 228)
+(code_label 228 226 227 17 6 (nil) [1 uses])
+(note 227 228 10 17 [bb 17] NOTE_INSN_BASIC_BLOCK)
+(insn 10 227 229 17 (set (reg:SI 144 [ <retval> ])
+        (const_int 0 [0])) "src/main.c":143:49 discrim 5 -1
+     (nil))
+(jump_insn 229 10 230 17 (set (pc)
+        (label_ref 212)) -1
+     (nil)
+ -> 212)
+(barrier 230 229 232)
+(code_label 232 230 231 18 7 (nil) [1 uses])
+(note 231 232 12 18 [bb 18] NOTE_INSN_BASIC_BLOCK)
+(insn 12 231 212 18 (set (reg:SI 144 [ <retval> ])
+        (const_int 0 [0])) "src/main.c":143:49 discrim 5 -1
+     (nil))
+(code_label 212 12 213 19 2 (nil) [3 uses])
+(note 213 212 214 19 [bb 19] NOTE_INSN_BASIC_BLOCK)
+(insn 214 213 218 19 (set (reg:SI 144 [ <retval> ])
+        (reg:SI 144 [ <retval> ])) "src/main.c":150:1 -1
+     (nil))
+(insn 218 214 219 19 (set (reg/i:SI 0 r0)
+        (reg:SI 144 [ <retval> ])) "src/main.c":150:1 -1
+     (nil))
+(insn 219 218 0 19 (use (reg/i:SI 0 r0)) "src/main.c":150:1 -1
+     (nil))
+
+;; Function circle_angles (circle_angles, funcdef_no=140, decl_uid=9325, cgraph_uid=141, symbol_order=144)
+
+
+;; Generating RTL for gimple basic block 2
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 23.
+Merging block 4 into block 2...
+Merged blocks 2 and 4.
+Merged 2 and 4 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 6 NOTE_INSN_DELETED)
+(note 6 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 6 3 2 (set (reg/v:DF 115 [ x ])
+        (reg:DF 0 r0 [ x ])) "src/main.c":153:1 -1
+     (nil))
+(insn 3 2 4 2 (set (reg/v:DF 116 [ y ])
+        (reg:DF 2 r2 [ y ])) "src/main.c":153:1 -1
+     (nil))
+(insn 4 3 5 2 (set (reg/v/f:SI 117 [ out ])
+        (mem/f/c:SI (reg/f:SI 108 virtual-incoming-args) [7 out+0 S4 A64])) "src/main.c":153:1 -1
+     (expr_list:REG_EQUIV (mem/f/c:SI (reg/f:SI 108 virtual-incoming-args) [7 out+0 S4 A64])
+        (nil)))
+(note 5 4 8 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 8 5 9 2 (debug_marker) "src/main.c":154:5 -1
+     (nil))
+(insn 9 8 10 2 (set (mem:SI (plus:SI (reg/f:SI 111 virtual-outgoing-args)
+                (const_int 24 [0x18])) [0  S4 A32])
+        (reg/v/f:SI 117 [ out ])) "src/main.c":154:12 -1
+     (nil))
+(insn 10 9 11 2 (set (reg/f:SI 118)
+        (symbol_ref:SI ("cup") [flags 0x2]  <var_decl 000002669da7aab0 cup>)) "src/main.c":154:12 -1
+     (nil))
+(insn 11 10 12 2 (set (reg:SI 119)
+        (plus:SI (reg/f:SI 111 virtual-outgoing-args)
+            (const_int 8 [0x8]))) "src/main.c":154:12 -1
+     (nil))
+(insn 12 11 13 2 (set (reg:SI 120)
+        (reg/f:SI 118)) "src/main.c":154:12 -1
+     (nil))
+(insn 13 12 14 2 (parallel [
+            (set (reg:SI 0 r0)
+                (mem/u/c:SI (reg:SI 120) [3 cup+0 S4 A64]))
+            (set (reg:SI 1 r1)
+                (mem/u/c:SI (plus:SI (reg:SI 120)
+                        (const_int 4 [0x4])) [3 cup+4 S4 A32]))
+            (set (reg:SI 2 r2)
+                (mem/u/c:SI (plus:SI (reg:SI 120)
+                        (const_int 8 [0x8])) [3 cup+8 S4 A64]))
+            (set (reg:SI 3 r3)
+                (mem/u/c:SI (plus:SI (reg:SI 120)
+                        (const_int 12 [0xc])) [3 cup+12 S4 A32]))
+        ]) "src/main.c":154:12 -1
+     (nil))
+(insn 14 13 15 2 (parallel [
+            (set (mem:SI (reg:SI 119) [0  S4 A64])
+                (reg:SI 0 r0))
+            (set (mem:SI (plus:SI (reg:SI 119)
+                        (const_int 4 [0x4])) [0  S4 A32])
+                (reg:SI 1 r1))
+            (set (mem:SI (plus:SI (reg:SI 119)
+                        (const_int 8 [0x8])) [0  S4 A64])
+                (reg:SI 2 r2))
+            (set (mem:SI (plus:SI (reg:SI 119)
+                        (const_int 12 [0xc])) [0  S4 A32])
+                (reg:SI 3 r3))
+        ]) "src/main.c":154:12 -1
+     (nil))
+(insn 15 14 16 2 (set (reg:DF 121)
+        (const_double:DF 0.0 [0x0.0p+0])) "src/main.c":154:12 -1
+     (nil))
+(insn 16 15 17 2 (set (mem:DF (reg/f:SI 111 virtual-outgoing-args) [0  S8 A64])
+        (reg:DF 121)) "src/main.c":154:12 -1
+     (nil))
+(insn 17 16 18 2 (set (reg:DF 2 r2)
+        (reg/v:DF 116 [ y ])) "src/main.c":154:12 -1
+     (nil))
+(insn 18 17 19 2 (set (reg:DF 0 r0)
+        (reg/v:DF 115 [ x ])) "src/main.c":154:12 -1
+     (nil))
+(call_insn 19 18 20 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("solve_ik") [flags 0x3]  <function_decl 000002669da86700 solve_ik>) [0 solve_ik S4 A32])
+                    (const_int 32 [0x20])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":154:12 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:DF (use (reg:DF 0 r0))
+            (expr_list:DF (use (reg:DF 2 r2))
+                (expr_list:DF (use (mem:DF (reg/f:SI 111 virtual-outgoing-args) [0  S8 A64]))
+                    (expr_list:BLK (use (mem:BLK (plus:SI (reg/f:SI 111 virtual-outgoing-args)
+                                    (const_int 8 [0x8])) [0  S16 A64]))
+                        (expr_list:SI (use (mem/f:SI (plus:SI (reg/f:SI 111 virtual-outgoing-args)
+                                        (const_int 24 [0x18])) [0  S4 A32]))
+                            (nil))))))))
+(insn 20 19 21 2 (set (reg:SI 122)
+        (reg:SI 0 r0)) "src/main.c":154:12 -1
+     (nil))
+(insn 21 20 22 2 (set (reg:SI 114 [ <retval> ])
+        (reg:SI 122)) "src/main.c":154:12 -1
+     (nil))
+(insn 22 21 26 2 (set (reg:SI 114 [ <retval> ])
+        (reg:SI 114 [ <retval> ])) "src/main.c":154:12 discrim 1 -1
+     (nil))
+(insn 26 22 27 2 (set (reg/i:SI 0 r0)
+        (reg:SI 114 [ <retval> ])) "src/main.c":155:1 -1
+     (nil))
+(insn 27 26 0 2 (use (reg/i:SI 0 r0)) "src/main.c":155:1 -1
+     (nil))
+
+;; Function circle_preflight (circle_preflight, funcdef_no=142, decl_uid=9346, cgraph_uid=143, symbol_order=146) (executed once)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+;; Generating RTL for gimple basic block 6
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 75.
+Merging block 9 into block 8...
+Merged blocks 8 and 9.
+Merged 8 and 9 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 5 NOTE_INSN_DELETED)
+(note 5 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 2 5 7 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 7 2 8 2 (debug_marker) "src/main.c":196:5 -1
+     (nil))
+(debug_insn 8 7 9 2 (debug_marker) "src/main.c":197:5 -1
+     (nil))
+(debug_insn 9 8 10 2 (debug_marker) "src/main.c":197:10 -1
+     (nil))
+(debug_insn 10 9 3 2 (var_location:SI i (const_int 0 [0])) "src/main.c":197:14 -1
+     (nil))
+(insn 3 10 11 2 (set (reg/v:SI 123 [ i ])
+        (const_int 0 [0])) "src/main.c":197:14 -1
+     (nil))
+(jump_insn 11 3 12 2 (set (pc)
+        (label_ref 63)) "src/main.c":197:5 -1
+     (nil)
+ -> 63)
+(barrier 12 11 67)
+(code_label 67 12 13 4 23 (nil) [1 uses])
+(note 13 67 14 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 14 13 15 4 (debug_marker) "src/main.c":198:9 -1
+     (nil))
+(insn 15 14 16 4 (set (reg:SF 126 [ _1 ])
+        (float:SF (reg/v:SI 123 [ i ]))) "src/main.c":198:27 -1
+     (nil))
+(insn 16 15 17 4 (set (reg:SF 127)
+        (const_double:SF -6.283185482025146484375e+0 [-0x0.c90fdbp+3])) "src/main.c":198:27 -1
+     (nil))
+(insn 17 16 18 4 (set (reg:SF 115 [ _2 ])
+        (mult:SF (reg:SF 126 [ _1 ])
+            (reg:SF 127))) "src/main.c":198:27 -1
+     (nil))
+(insn 18 17 19 4 (set (reg:SF 128)
+        (const_double:SF 1.8e+2 [0x0.b4p+8])) "src/main.c":198:30 -1
+     (nil))
+(insn 19 18 20 4 (set (reg:SF 116 [ _3 ])
+        (div:SF (reg:SF 115 [ _2 ])
+            (reg:SF 128))) "src/main.c":198:30 -1
+     (nil))
+(insn 20 19 21 4 (set (reg:SF 0 r0)
+        (reg:SF 116 [ _3 ])) "src/main.c":198:16 -1
+     (nil))
+(call_insn/u 21 20 22 4 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_f2d") [flags 0x41]  <function_decl 000002669d556500 __aeabi_f2d>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":198:16 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:SF 0 r0))
+            (nil))))
+(insn 22 21 23 4 (set (reg:DF 129)
+        (reg:DF 0 r0)) "src/main.c":198:16 -1
+     (expr_list:REG_EQUAL (float_extend:DF (reg:SF 116 [ _3 ]))
+        (nil)))
+(insn 23 22 24 4 (set (reg/v:DF 124 [ a ])
+        (reg:DF 129)) "src/main.c":198:16 -1
+     (nil))
+(debug_insn 24 23 25 4 (var_location:DF a (reg/v:DF 124 [ a ])) "src/main.c":198:16 -1
+     (nil))
+(debug_insn 25 24 26 4 (debug_marker) "src/main.c":199:9 -1
+     (nil))
+(insn 26 25 27 4 (set (reg:DF 0 r0)
+        (reg/v:DF 124 [ a ])) "src/main.c":199:66 -1
+     (nil))
+(call_insn/u 27 26 28 4 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("cos") [flags 0x41]  <function_decl 000002669d36bf00 cos>) [0 __builtin_cos S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":199:66 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:DF (use (reg:DF 0 r0))
+            (nil))))
+(insn 28 27 29 4 (set (reg:DF 117 [ _4 ])
+        (reg:DF 0 r0)) "src/main.c":199:66 -1
+     (nil))
+(insn 29 28 30 4 (set (reg:DF 2 r2)
+        (const_double:DF 2.0e+1 [0x0.ap+5])) "src/main.c":199:65 discrim 1 -1
+     (nil))
+(insn 30 29 31 4 (set (reg:DF 0 r0)
+        (reg:DF 117 [ _4 ])) "src/main.c":199:65 discrim 1 -1
+     (nil))
+(call_insn/u 31 30 32 4 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dmul") [flags 0x41]  <function_decl 000002669d552800 __aeabi_dmul>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":199:65 discrim 1 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 32 31 33 4 (set (reg:DF 130 [ _5 ])
+        (reg:DF 0 r0)) "src/main.c":199:65 discrim 1 -1
+     (expr_list:REG_EQUAL (mult:DF (reg:DF 117 [ _4 ])
+            (const_double:DF 2.0e+1 [0x0.ap+5]))
+        (nil)))
+(insn 33 32 34 4 (set (reg:DF 118 [ _5 ])
+        (reg:DF 130 [ _5 ])) "src/main.c":199:65 discrim 1 -1
+     (nil))
+(insn 34 33 35 4 (set (reg:DF 0 r0)
+        (reg/v:DF 124 [ a ])) "src/main.c":200:66 -1
+     (nil))
+(call_insn/u 35 34 36 4 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("sin") [flags 0x41]  <function_decl 000002669d3c6000 sin>) [0 __builtin_sin S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":200:66 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:DF (use (reg:DF 0 r0))
+            (nil))))
+(insn 36 35 37 4 (set (reg:DF 120 [ _7 ])
+        (reg:DF 0 r0)) "src/main.c":200:66 -1
+     (nil))
+(insn 37 36 38 4 (set (reg:DF 2 r2)
+        (const_double:DF 2.0e+1 [0x0.ap+5])) "src/main.c":200:65 discrim 1 -1
+     (nil))
+(insn 38 37 39 4 (set (reg:DF 0 r0)
+        (reg:DF 120 [ _7 ])) "src/main.c":200:65 discrim 1 -1
+     (nil))
+(call_insn/u 39 38 40 4 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dmul") [flags 0x41]  <function_decl 000002669d552800 __aeabi_dmul>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":200:65 discrim 1 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 40 39 41 4 (set (reg:DF 131 [ _8 ])
+        (reg:DF 0 r0)) "src/main.c":200:65 discrim 1 -1
+     (expr_list:REG_EQUAL (mult:DF (reg:DF 120 [ _7 ])
+            (const_double:DF 2.0e+1 [0x0.ap+5]))
+        (nil)))
+(insn 41 40 42 4 (set (reg:DF 121 [ _8 ])
+        (reg:DF 131 [ _8 ])) "src/main.c":200:65 discrim 1 -1
+     (nil))
+(insn 42 41 43 4 (set (reg:DF 2 r2)
+        (const_double:DF 0.0 [0x0.0p+0])) "src/main.c":199:14 -1
+     (nil))
+(insn 43 42 44 4 (set (reg:DF 0 r0)
+        (reg:DF 121 [ _8 ])) "src/main.c":199:14 -1
+     (nil))
+(call_insn/u 44 43 45 4 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dadd") [flags 0x41]  <function_decl 000002669d552600 __aeabi_dadd>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":199:14 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 45 44 46 4 (set (reg:DF 132 [ _9 ])
+        (reg:DF 0 r0)) "src/main.c":199:14 -1
+     (expr_list:REG_EQUAL (plus:DF (reg:DF 121 [ _8 ])
+            (const_double:DF 0.0 [0x0.0p+0]))
+        (nil)))
+(insn 46 45 47 4 (set (reg:DF 2 r2)
+        (const_double:DF 2.4e+2 [0x0.fp+8])) "src/main.c":199:14 discrim 1 -1
+     (nil))
+(insn 47 46 48 4 (set (reg:DF 0 r0)
+        (reg:DF 118 [ _5 ])) "src/main.c":199:14 discrim 1 -1
+     (nil))
+(call_insn/u 48 47 49 4 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dadd") [flags 0x41]  <function_decl 000002669d552600 __aeabi_dadd>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":199:14 discrim 1 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 49 48 50 4 (set (reg:DF 133 [ _6 ])
+        (reg:DF 0 r0)) "src/main.c":199:14 discrim 1 -1
+     (expr_list:REG_EQUAL (plus:DF (reg:DF 118 [ _5 ])
+            (const_double:DF 2.4e+2 [0x0.fp+8]))
+        (nil)))
+(insn 50 49 51 4 (set (reg:SI 134)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -24 [0xffffffffffffffe8]))) "src/main.c":199:14 -1
+     (nil))
+(insn 51 50 52 4 (set (mem:SI (reg/f:SI 111 virtual-outgoing-args) [0  S4 A32])
+        (reg:SI 134)) "src/main.c":199:14 -1
+     (nil))
+(insn 52 51 53 4 (set (reg:DF 2 r2)
+        (reg:DF 132 [ _9 ])) "src/main.c":199:14 -1
+     (nil))
+(insn 53 52 54 4 (set (reg:DF 0 r0)
+        (reg:DF 133 [ _6 ])) "src/main.c":199:14 -1
+     (nil))
+(call_insn 54 53 55 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("circle_angles") [flags 0x3]  <function_decl 000002669da86900 circle_angles>) [0 circle_angles S4 A32])
+                    (const_int 8 [0x8])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":199:14 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:DF (use (reg:DF 0 r0))
+            (expr_list:DF (use (reg:DF 2 r2))
+                (expr_list:SI (use (mem/f:SI (reg/f:SI 111 virtual-outgoing-args) [0  S4 A32]))
+                    (nil))))))
+(insn 55 54 56 4 (set (reg:SI 135)
+        (reg:SI 0 r0)) "src/main.c":199:14 -1
+     (nil))
+(insn 56 55 57 4 (set (reg:SI 125 [ <retval> ])
+        (reg:SI 135)) "src/main.c":199:14 -1
+     (nil))
+(insn 57 56 58 4 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 125 [ <retval> ])
+            (const_int 0 [0]))) "src/main.c":199:12 discrim 1 -1
+     (nil))
+(jump_insn 58 57 59 4 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 72)
+            (pc))) "src/main.c":199:12 discrim 1 -1
+     (int_list:REG_BR_PROB 59055804 (nil))
+ -> 72)
+(note 59 58 60 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 60 59 61 5 (debug_marker) "src/main.c":197:43 discrim 2 -1
+     (nil))
+(insn 61 60 62 5 (set (reg/v:SI 123 [ i ])
+        (plus:SI (reg/v:SI 123 [ i ])
+            (const_int 1 [0x1]))) "src/main.c":197:43 discrim 2 -1
+     (nil))
+(debug_insn 62 61 63 5 (var_location:SI i (reg/v:SI 123 [ i ])) "src/main.c":197:43 discrim 2 -1
+     (nil))
+(code_label 63 62 64 6 21 (nil) [1 uses])
+(note 64 63 65 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 65 64 66 6 (var_location:SI i (reg/v:SI 123 [ i ])) -1
+     (nil))
+(debug_insn 66 65 70 6 (debug_marker) "src/main.c":197:23 discrim 1 -1
+     (nil))
+(insn 70 66 71 6 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 123 [ i ])
+            (const_int 180 [0xb4]))) "src/main.c":197:23 discrim 1 -1
+     (nil))
+(jump_insn 71 70 81 6 (set (pc)
+        (if_then_else (le (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 67)
+            (pc))) "src/main.c":197:23 discrim 1 -1
+     (int_list:REG_BR_PROB 1063004412 (nil))
+ -> 67)
+(note 81 71 4 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(insn 4 81 72 7 (set (reg:SI 125 [ <retval> ])
+        (const_int 1 [0x1])) "src/main.c":202:12 -1
+     (nil))
+(code_label 72 4 73 8 22 (nil) [1 uses])
+(note 73 72 74 8 [bb 8] NOTE_INSN_BASIC_BLOCK)
+(insn 74 73 78 8 (set (reg:SI 125 [ <retval> ])
+        (reg:SI 125 [ <retval> ])) "src/main.c":203:1 -1
+     (nil))
+(insn 78 74 79 8 (set (reg/i:SI 0 r0)
+        (reg:SI 125 [ <retval> ])) "src/main.c":203:1 -1
+     (nil))
+(insn 79 78 0 8 (use (reg/i:SI 0 r0)) "src/main.c":203:1 -1
+     (nil))
+
+;; Function circle_gpio_init (circle_gpio_init, funcdef_no=138, decl_uid=9301, cgraph_uid=139, symbol_order=142) (executed once)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+;; Generating RTL for gimple basic block 6
+
+;; Generating RTL for gimple basic block 7
+Edge 2->7 redirected to 10
+Edge 3->7 redirected to 11
+Edge 4->7 redirected to 12
+Edge 5->7 redirected to 13
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Redirecting jump 103 from 12 to 13.
+Redirecting jump 107 from 12 to 13.
+Redirecting jump 111 from 12 to 13.
+Redirecting jump 115 from 12 to 13.
+Merging block 12 into block 11...
+Merged blocks 11 and 12.
+Merged 11 and 12 without moving.
+Removing jump 97.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 7 NOTE_INSN_DELETED)
+(note 7 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 2 7 9 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 9 2 10 2 (debug_marker) "src/main.c":114:5 -1
+     (nil))
+(debug_insn 10 9 11 2 (var_location:SI p0_mask (const_int 768 [0x300])) "src/main.c":114:20 -1
+     (nil))
+(debug_insn 11 10 12 2 (debug_marker) "src/main.c":115:5 -1
+     (nil))
+(debug_insn 12 11 13 2 (var_location:SI p2_mask (const_int 201326592 [0xc000000])) "src/main.c":115:20 -1
+     (nil))
+(debug_insn 13 12 14 2 (debug_marker) "src/main.c":116:5 -1
+     (nil))
+(insn 14 13 15 2 (set (reg/f:SI 124)
+        (symbol_ref:SI ("*.LANCHOR0") [flags 0x182])) "src/main.c":116:20 -1
+     (nil))
+(insn 15 14 16 2 (set (reg:SI 125)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -12 [0xfffffffffffffff4]))) "src/main.c":116:20 -1
+     (nil))
+(insn 16 15 17 2 (set (reg:SI 126)
+        (reg/f:SI 124)) "src/main.c":116:20 -1
+     (nil))
+(insn 17 16 18 2 (parallel [
+            (set (reg:SI 0 r0)
+                (mem/u/c:SI (reg:SI 126) [0  S4 A32]))
+            (set (reg:SI 1 r1)
+                (mem/u/c:SI (plus:SI (reg:SI 126)
+                        (const_int 4 [0x4])) [0  S4 A32]))
+            (set (reg:SI 2 r2)
+                (mem/u/c:SI (plus:SI (reg:SI 126)
+                        (const_int 8 [0x8])) [0  S4 A32]))
+        ]) "src/main.c":116:20 -1
+     (nil))
+(insn 18 17 19 2 (parallel [
+            (set (mem/c:SI (reg:SI 125) [4 p0+0 S4 A32])
+                (reg:SI 0 r0))
+            (set (mem/c:SI (plus:SI (reg:SI 125)
+                        (const_int 4 [0x4])) [4 p0+4 S4 A32])
+                (reg:SI 1 r1))
+            (set (mem/c:SI (plus:SI (reg:SI 125)
+                        (const_int 8 [0x8])) [4 p0+8 S4 A32])
+                (reg:SI 2 r2))
+        ]) "src/main.c":116:20 -1
+     (nil))
+(debug_insn 19 18 20 2 (debug_marker) "src/main.c":119:5 -1
+     (nil))
+(insn 20 19 21 2 (set (reg/f:SI 127)
+        (symbol_ref:SI ("*.LANCHOR0") [flags 0x182])) "src/main.c":119:20 -1
+     (nil))
+(insn 21 20 22 2 (set (reg:SI 128)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -24 [0xffffffffffffffe8]))) "src/main.c":119:20 -1
+     (nil))
+(insn 22 21 23 2 (set (reg:SI 129)
+        (plus:SI (reg/f:SI 127)
+            (const_int 12 [0xc]))) "src/main.c":119:20 -1
+     (nil))
+(insn 23 22 24 2 (parallel [
+            (set (reg:SI 0 r0)
+                (mem/u/c:SI (reg:SI 129) [0  S4 A32]))
+            (set (reg:SI 1 r1)
+                (mem/u/c:SI (plus:SI (reg:SI 129)
+                        (const_int 4 [0x4])) [0  S4 A32]))
+            (set (reg:SI 2 r2)
+                (mem/u/c:SI (plus:SI (reg:SI 129)
+                        (const_int 8 [0x8])) [0  S4 A32]))
+        ]) "src/main.c":119:20 -1
+     (nil))
+(insn 24 23 25 2 (parallel [
+            (set (mem/c:SI (reg:SI 128) [4 p2+0 S4 A64])
+                (reg:SI 0 r0))
+            (set (mem/c:SI (plus:SI (reg:SI 128)
+                        (const_int 4 [0x4])) [4 p2+4 S4 A32])
+                (reg:SI 1 r1))
+            (set (mem/c:SI (plus:SI (reg:SI 128)
+                        (const_int 8 [0x8])) [4 p2+8 S4 A64])
+                (reg:SI 2 r2))
+        ]) "src/main.c":119:20 -1
+     (nil))
+(debug_insn 25 24 26 2 (debug_marker) "src/main.c":122:5 -1
+     (nil))
+(insn 26 25 27 2 (set (reg:SI 130)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -12 [0xfffffffffffffff4]))) "src/main.c":122:13 -1
+     (nil))
+(insn 27 26 28 2 (set (reg:SI 0 r0)
+        (reg:SI 130)) "src/main.c":122:13 -1
+     (nil))
+(call_insn 28 27 29 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_GPIO_Config") [flags 0x41]  <function_decl 000002669da5b000 MXC_GPIO_Config>) [0 MXC_GPIO_Config S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":122:13 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 29 28 30 2 (set (reg/v:SI 122 [ a ])
+        (reg:SI 0 r0)) "src/main.c":122:13 -1
+     (nil))
+(debug_insn 30 29 31 2 (var_location:SI a (reg/v:SI 122 [ a ])) "src/main.c":122:13 -1
+     (nil))
+(debug_insn 31 30 32 2 (debug_marker) "src/main.c":123:5 -1
+     (nil))
+(insn 32 31 33 2 (set (reg:SI 131)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -24 [0xffffffffffffffe8]))) "src/main.c":123:13 -1
+     (nil))
+(insn 33 32 34 2 (set (reg:SI 0 r0)
+        (reg:SI 131)) "src/main.c":123:13 -1
+     (nil))
+(call_insn 34 33 35 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_GPIO_Config") [flags 0x41]  <function_decl 000002669da5b000 MXC_GPIO_Config>) [0 MXC_GPIO_Config S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":123:13 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 35 34 36 2 (set (reg/v:SI 123 [ <retval> ])
+        (reg:SI 0 r0)) "src/main.c":123:13 -1
+     (nil))
+(debug_insn 36 35 37 2 (var_location:SI b (reg/v:SI 123 [ <retval> ])) "src/main.c":123:13 -1
+     (nil))
+(debug_insn 37 36 38 2 (debug_marker) "src/main.c":124:5 -1
+     (nil))
+(insn 38 37 39 2 (set (reg/f:SI 132)
+        (const_int 1073774592 [0x40008000])) "src/main.c":124:26 -1
+     (nil))
+(insn 39 38 40 2 (set (reg:SI 133)
+        (const_int 768 [0x300])) "src/main.c":124:26 -1
+     (nil))
+(insn 40 39 41 2 (set (mem/v:SI (plus:SI (reg/f:SI 132)
+                (const_int 20 [0x14])) [6 MEM[(struct mxc_gpio_regs_t *)1073774592B].outen_clr+0 S4 A32])
+        (reg:SI 133)) "src/main.c":124:26 -1
+     (nil))
+(debug_insn 41 40 42 2 (debug_marker) "src/main.c":125:5 -1
+     (nil))
+(insn 42 41 43 2 (set (reg/f:SI 134)
+        (const_int 1073782784 [0x4000a000])) "src/main.c":125:26 -1
+     (nil))
+(insn 43 42 44 2 (set (reg:SI 135)
+        (const_int 201326592 [0xc000000])) "src/main.c":125:26 -1
+     (nil))
+(insn 44 43 45 2 (set (mem/v:SI (plus:SI (reg/f:SI 134)
+                (const_int 20 [0x14])) [6 MEM[(struct mxc_gpio_regs_t *)1073782784B].outen_clr+0 S4 A32])
+        (reg:SI 135)) "src/main.c":125:26 -1
+     (nil))
+(debug_insn 45 44 46 2 (debug_marker) "src/main.c":126:5 -1
+     (nil))
+(insn 46 45 47 2 (set (reg/f:SI 136)
+        (const_int 1073774592 [0x40008000])) "src/main.c":126:14 -1
+     (nil))
+(insn 47 46 48 2 (set (reg:SI 114 [ _1 ])
+        (mem/v:SI (plus:SI (reg/f:SI 136)
+                (const_int 192 [0xc0])) [6 MEM[(struct mxc_gpio_regs_t *)1073774592B].vssel+0 S4 A64])) "src/main.c":126:14 -1
+     (nil))
+(insn 48 47 49 2 (set (reg:SI 115 [ _2 ])
+        (ior:SI (reg:SI 114 [ _1 ])
+            (const_int 768 [0x300]))) "src/main.c":126:22 -1
+     (nil))
+(insn 49 48 50 2 (set (reg/f:SI 137)
+        (const_int 1073774592 [0x40008000])) "src/main.c":126:22 -1
+     (nil))
+(insn 50 49 51 2 (set (mem/v:SI (plus:SI (reg/f:SI 137)
+                (const_int 192 [0xc0])) [6 MEM[(struct mxc_gpio_regs_t *)1073774592B].vssel+0 S4 A64])
+        (reg:SI 115 [ _2 ])) "src/main.c":126:22 -1
+     (nil))
+(debug_insn 51 50 52 2 (debug_marker) "src/main.c":127:5 -1
+     (nil))
+(insn 52 51 53 2 (set (reg/f:SI 138)
+        (const_int 1073782784 [0x4000a000])) "src/main.c":127:14 -1
+     (nil))
+(insn 53 52 54 2 (set (reg:SI 116 [ _3 ])
+        (mem/v:SI (plus:SI (reg/f:SI 138)
+                (const_int 192 [0xc0])) [6 MEM[(struct mxc_gpio_regs_t *)1073782784B].vssel+0 S4 A64])) "src/main.c":127:14 -1
+     (nil))
+(insn 54 53 55 2 (set (reg:SI 117 [ _4 ])
+        (ior:SI (reg:SI 116 [ _3 ])
+            (const_int 201326592 [0xc000000]))) "src/main.c":127:22 -1
+     (nil))
+(insn 55 54 56 2 (set (reg/f:SI 139)
+        (const_int 1073782784 [0x4000a000])) "src/main.c":127:22 -1
+     (nil))
+(insn 56 55 57 2 (set (mem/v:SI (plus:SI (reg/f:SI 139)
+                (const_int 192 [0xc0])) [6 MEM[(struct mxc_gpio_regs_t *)1073782784B].vssel+0 S4 A64])
+        (reg:SI 117 [ _4 ])) "src/main.c":127:22 -1
+     (nil))
+(debug_insn 57 56 58 2 (debug_marker) "src/main.c":128:5 -1
+     (nil))
+(insn 58 57 59 2 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 122 [ a ])
+            (const_int 0 [0]))) "src/main.c":128:8 -1
+     (nil))
+(jump_insn 59 58 60 2 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 106)
+            (pc))) "src/main.c":128:8 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 11166916 (nil))
+ -> 106)
+(note 60 59 61 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(insn 61 60 62 4 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 123 [ <retval> ])
+            (const_int 0 [0]))) "src/main.c":128:11 discrim 1 -1
+     (nil))
+(jump_insn 62 61 63 4 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 110)
+            (pc))) "src/main.c":128:11 discrim 1 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 11166916 (nil))
+ -> 110)
+(note 63 62 64 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(insn 64 63 65 5 (set (reg/f:SI 140)
+        (const_int 1073774592 [0x40008000])) "src/main.c":128:29 discrim 2 -1
+     (nil))
+(insn 65 64 66 5 (set (reg:SI 118 [ _5 ])
+        (mem/v:SI (plus:SI (reg/f:SI 140)
+                (const_int 192 [0xc0])) [6 MEM[(struct mxc_gpio_regs_t *)1073774592B].vssel+0 S4 A64])) "src/main.c":128:29 discrim 2 -1
+     (nil))
+(insn 66 65 67 5 (set (reg:SI 119 [ _6 ])
+        (and:SI (reg:SI 118 [ _5 ])
+            (const_int 768 [0x300]))) "src/main.c":128:37 discrim 2 -1
+     (nil))
+(insn 67 66 68 5 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 119 [ _6 ])
+            (const_int 768 [0x300]))) "src/main.c":128:16 discrim 2 -1
+     (nil))
+(jump_insn 68 67 69 5 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 114)
+            (pc))) "src/main.c":128:16 discrim 2 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 21474844 (nil))
+ -> 114)
+(note 69 68 70 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(insn 70 69 71 6 (set (reg/f:SI 141)
+        (const_int 1073782784 [0x4000a000])) "src/main.c":129:19 -1
+     (nil))
+(insn 71 70 72 6 (set (reg:SI 120 [ _7 ])
+        (mem/v:SI (plus:SI (reg/f:SI 141)
+                (const_int 192 [0xc0])) [6 MEM[(struct mxc_gpio_regs_t *)1073782784B].vssel+0 S4 A64])) "src/main.c":129:19 -1
+     (nil))
+(insn 72 71 73 6 (set (reg:SI 121 [ _8 ])
+        (and:SI (reg:SI 120 [ _7 ])
+            (const_int 201326592 [0xc000000]))) "src/main.c":129:27 -1
+     (nil))
+(insn 73 72 74 6 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 121 [ _8 ])
+            (const_int 201326592 [0xc000000]))) "src/main.c":128:59 discrim 3 -1
+     (nil))
+(jump_insn 74 73 75 6 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 118)
+            (pc))) "src/main.c":128:59 discrim 3 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 42734932 (nil))
+ -> 118)
+(note 75 74 76 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 76 75 77 7 (debug_marker) "src/main.c":130:5 -1
+     (nil))
+(insn 77 76 78 7 (set (reg:SI 142)
+        (const_int 1073774592 [0x40008000])) "src/main.c":130:5 -1
+     (nil))
+(insn 78 77 79 7 (set (reg:SI 1 r1)
+        (const_int 768 [0x300])) "src/main.c":130:5 -1
+     (nil))
+(insn 79 78 80 7 (set (reg:SI 0 r0)
+        (reg:SI 142)) "src/main.c":130:5 -1
+     (nil))
+(call_insn 80 79 81 7 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_GPIO_OutClr") [flags 0x41]  <function_decl 000002669da5b300 MXC_GPIO_OutClr>) [0 MXC_GPIO_OutClr S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":130:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(debug_insn 81 80 82 7 (debug_marker) "src/main.c":131:5 -1
+     (nil))
+(insn 82 81 83 7 (set (reg:SI 143)
+        (const_int 1073782784 [0x4000a000])) "src/main.c":131:5 -1
+     (nil))
+(insn 83 82 84 7 (set (reg:SI 1 r1)
+        (const_int 201326592 [0xc000000])) "src/main.c":131:5 -1
+     (nil))
+(insn 84 83 85 7 (set (reg:SI 0 r0)
+        (reg:SI 143)) "src/main.c":131:5 -1
+     (nil))
+(call_insn 85 84 86 7 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_GPIO_OutClr") [flags 0x41]  <function_decl 000002669da5b300 MXC_GPIO_OutClr>) [0 MXC_GPIO_OutClr S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":131:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(debug_insn 86 85 87 7 (debug_marker) "src/main.c":132:5 -1
+     (nil))
+(insn 87 86 88 7 (set (reg/f:SI 144)
+        (const_int 1073774592 [0x40008000])) "src/main.c":132:26 -1
+     (nil))
+(insn 88 87 89 7 (set (reg:SI 145)
+        (const_int 768 [0x300])) "src/main.c":132:26 -1
+     (nil))
+(insn 89 88 90 7 (set (mem/v:SI (plus:SI (reg/f:SI 144)
+                (const_int 16 [0x10])) [6 MEM[(struct mxc_gpio_regs_t *)1073774592B].outen_set+0 S4 A64])
+        (reg:SI 145)) "src/main.c":132:26 -1
+     (nil))
+(debug_insn 90 89 91 7 (debug_marker) "src/main.c":133:5 -1
+     (nil))
+(insn 91 90 92 7 (set (reg/f:SI 146)
+        (const_int 1073782784 [0x4000a000])) "src/main.c":133:26 -1
+     (nil))
+(insn 92 91 93 7 (set (reg:SI 147)
+        (const_int 201326592 [0xc000000])) "src/main.c":133:26 -1
+     (nil))
+(insn 93 92 94 7 (set (mem/v:SI (plus:SI (reg/f:SI 146)
+                (const_int 16 [0x10])) [6 MEM[(struct mxc_gpio_regs_t *)1073782784B].outen_set+0 S4 A64])
+        (reg:SI 147)) "src/main.c":133:26 -1
+     (nil))
+(debug_insn 94 93 103 7 (debug_marker) "src/main.c":134:5 -1
+     (nil))
+(jump_insn 103 94 104 7 (set (pc)
+        (label_ref:SI 99)) "src/main.c":134:12 288 {*arm_jump}
+     (nil)
+ -> 99)
+(barrier 104 103 106)
+(code_label 106 104 105 8 30 (nil) [1 uses])
+(note 105 106 4 8 [bb 8] NOTE_INSN_BASIC_BLOCK)
+(insn 4 105 107 8 (set (reg/v:SI 123 [ <retval> ])
+        (const_int -1 [0xffffffffffffffff])) "src/main.c":129:57 -1
+     (nil))
+(jump_insn 107 4 108 8 (set (pc)
+        (label_ref:SI 99)) 288 {*arm_jump}
+     (nil)
+ -> 99)
+(barrier 108 107 110)
+(code_label 110 108 109 9 31 (nil) [1 uses])
+(note 109 110 3 9 [bb 9] NOTE_INSN_BASIC_BLOCK)
+(insn 3 109 111 9 (set (reg/v:SI 123 [ <retval> ])
+        (const_int -1 [0xffffffffffffffff])) "src/main.c":129:57 -1
+     (nil))
+(jump_insn 111 3 112 9 (set (pc)
+        (label_ref:SI 99)) 288 {*arm_jump}
+     (nil)
+ -> 99)
+(barrier 112 111 114)
+(code_label 114 112 113 10 32 (nil) [1 uses])
+(note 113 114 6 10 [bb 10] NOTE_INSN_BASIC_BLOCK)
+(insn 6 113 115 10 (set (reg/v:SI 123 [ <retval> ])
+        (const_int -1 [0xffffffffffffffff])) "src/main.c":129:57 -1
+     (nil))
+(jump_insn 115 6 116 10 (set (pc)
+        (label_ref:SI 99)) 288 {*arm_jump}
+     (nil)
+ -> 99)
+(barrier 116 115 118)
+(code_label 118 116 117 11 33 (nil) [1 uses])
+(note 117 118 5 11 [bb 11] NOTE_INSN_BASIC_BLOCK)
+(insn 5 117 99 11 (set (reg/v:SI 123 [ <retval> ])
+        (const_int -1 [0xffffffffffffffff])) "src/main.c":129:57 -1
+     (nil))
+(code_label 99 5 102 13 28 (nil) [4 uses])
+(note 102 99 100 13 [bb 13] NOTE_INSN_BASIC_BLOCK)
+(insn 100 102 101 13 (set (reg/i:SI 0 r0)
+        (reg/v:SI 123 [ <retval> ])) "src/main.c":135:1 -1
+     (nil))
+(insn 101 100 0 13 (use (reg/i:SI 0 r0)) "src/main.c":135:1 -1
+     (nil))
+
+;; Function circle_sync_start (circle_sync_start, funcdef_no=143, decl_uid=9356, cgraph_uid=144, symbol_order=147) (executed once)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 57.
+Merging block 6 into block 5...
+Merged blocks 5 and 6.
+Merged 5 and 6 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 3 NOTE_INSN_DELETED)
+(note 3 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 2 3 5 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 5 2 6 2 (debug_marker) "src/main.c":210:5 -1
+     (nil))
+(debug_insn 6 5 7 2 (debug_marker) "src/main.c":211:5 -1
+     (nil))
+(insn 7 6 8 2 (set (reg:DF 123)
+        (const_double:DF 0.0 [0x0.0p+0])) "src/main.c":211:10 -1
+     (nil))
+(insn 8 7 9 2 (set (reg:DF 124)
+        (const_double:DF 2.6e+2 [0x0.82p+9])) "src/main.c":211:10 -1
+     (nil))
+(insn 9 8 10 2 (set (reg:SI 125)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -24 [0xffffffffffffffe8]))) "src/main.c":211:10 -1
+     (nil))
+(insn 10 9 11 2 (set (mem:SI (reg/f:SI 111 virtual-outgoing-args) [0  S4 A32])
+        (reg:SI 125)) "src/main.c":211:10 -1
+     (nil))
+(insn 11 10 12 2 (set (reg:DF 2 r2)
+        (reg:DF 123)) "src/main.c":211:10 -1
+     (nil))
+(insn 12 11 13 2 (set (reg:DF 0 r0)
+        (reg:DF 124)) "src/main.c":211:10 -1
+     (nil))
+(call_insn 13 12 14 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("circle_angles") [flags 0x3]  <function_decl 000002669da86900 circle_angles>) [0 circle_angles S4 A32])
+                    (const_int 8 [0x8])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":211:10 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:DF (use (reg:DF 0 r0))
+            (expr_list:DF (use (reg:DF 2 r2))
+                (expr_list:SI (use (mem/f:SI (reg/f:SI 111 virtual-outgoing-args) [0  S4 A32]))
+                    (nil))))))
+(insn 14 13 15 2 (set (reg:SI 126)
+        (reg:SI 0 r0)) "src/main.c":211:10 -1
+     (nil))
+(insn 15 14 16 2 (set (reg:SI 122 [ <retval> ])
+        (reg:SI 126)) "src/main.c":211:10 -1
+     (nil))
+(insn 16 15 17 2 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 122 [ <retval> ])
+            (const_int 0 [0]))) "src/main.c":211:8 discrim 1 -1
+     (nil))
+(jump_insn 17 16 18 2 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 54)
+            (pc))) "src/main.c":211:8 discrim 1 -1
+     (int_list:REG_BR_PROB 548896828 (nil))
+ -> 54)
+(note 18 17 19 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 19 18 20 4 (debug_marker) "src/main.c":213:5 -1
+     (nil))
+(insn 20 19 21 4 (set (reg:DF 114 [ _2 ])
+        (mem/c:DF (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -24 [0xffffffffffffffe8])) [2 start.shoulder+0 S8 A64])) "src/main.c":213:44 -1
+     (nil))
+(insn 21 20 22 4 (set (reg:DF 2 r2)
+        (const_double:DF 8.0e+3 [0x0.fap+13])) "src/main.c":213:54 -1
+     (nil))
+(insn 22 21 23 4 (set (reg:DF 0 r0)
+        (reg:DF 114 [ _2 ])) "src/main.c":213:54 -1
+     (nil))
+(call_insn/u 23 22 24 4 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dmul") [flags 0x41]  <function_decl 000002669d552800 __aeabi_dmul>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":213:54 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 24 23 25 4 (set (reg:DF 127 [ _3 ])
+        (reg:DF 0 r0)) "src/main.c":213:54 -1
+     (expr_list:REG_EQUAL (mult:DF (reg:DF 114 [ _2 ])
+            (const_double:DF 8.0e+3 [0x0.fap+13]))
+        (nil)))
+(insn 25 24 26 4 (set (reg:DF 115 [ _3 ])
+        (reg:DF 127 [ _3 ])) "src/main.c":213:54 -1
+     (nil))
+(insn 26 25 27 4 (set (reg:DF 2 r2)
+        (const_double:DF 6.283185482025146484375e+0 [0x0.c90fdbp+3])) "src/main.c":213:23 -1
+     (nil))
+(insn 27 26 28 4 (set (reg:DF 0 r0)
+        (reg:DF 115 [ _3 ])) "src/main.c":213:23 -1
+     (nil))
+(call_insn/u 28 27 29 4 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_ddiv") [flags 0x41]  <function_decl 000002669d552700 __aeabi_ddiv>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":213:23 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 29 28 30 4 (set (reg:DF 128 [ _4 ])
+        (reg:DF 0 r0)) "src/main.c":213:23 -1
+     (expr_list:REG_EQUAL (div:DF (reg:DF 115 [ _3 ])
+            (const_double:DF 6.283185482025146484375e+0 [0x0.c90fdbp+3]))
+        (nil)))
+(insn 30 29 31 4 (set (reg:DF 0 r0)
+        (reg:DF 128 [ _4 ])) "src/main.c":213:23 -1
+     (nil))
+(call_insn 31 30 32 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("lround") [flags 0x41]  <function_decl 000002669d3a9d00 lround>) [0 __builtin_lround S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":213:23 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:DF (use (reg:DF 0 r0))
+            (nil))))
+(insn 32 31 33 4 (set (reg:SI 129)
+        (reg:SI 0 r0)) "src/main.c":213:23 -1
+     (nil))
+(insn 33 32 34 4 (set (reg:SI 117 [ _5 ])
+        (reg:SI 129)) "src/main.c":213:23 -1
+     (nil))
+(insn 34 33 35 4 (set (reg/f:SI 130)
+        (symbol_ref:SI ("circle_steps") [flags 0x2]  <var_decl 000002669da7abd0 circle_steps>)) "src/main.c":213:21 discrim 1 -1
+     (nil))
+(insn 35 34 36 4 (set (mem/c:SI (reg/f:SI 130) [6 circle_steps[0]+0 S4 A32])
+        (reg:SI 117 [ _5 ])) "src/main.c":213:21 discrim 1 -1
+     (nil))
+(debug_insn 36 35 37 4 (debug_marker) "src/main.c":215:5 -1
+     (nil))
+(insn 37 36 38 4 (set (reg:DF 118 [ _6 ])
+        (mem/c:DF (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -16 [0xfffffffffffffff0])) [2 start.elbow+0 S8 A64])) "src/main.c":215:44 -1
+     (nil))
+(insn 38 37 39 4 (set (reg:DF 2 r2)
+        (const_double:DF 1.2e+4 [0x0.bb8p+14])) "src/main.c":215:51 -1
+     (nil))
+(insn 39 38 40 4 (set (reg:DF 0 r0)
+        (reg:DF 118 [ _6 ])) "src/main.c":215:51 -1
+     (nil))
+(call_insn/u 40 39 41 4 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dmul") [flags 0x41]  <function_decl 000002669d552800 __aeabi_dmul>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":215:51 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 41 40 42 4 (set (reg:DF 131 [ _7 ])
+        (reg:DF 0 r0)) "src/main.c":215:51 -1
+     (expr_list:REG_EQUAL (mult:DF (reg:DF 118 [ _6 ])
+            (const_double:DF 1.2e+4 [0x0.bb8p+14]))
+        (nil)))
+(insn 42 41 43 4 (set (reg:DF 119 [ _7 ])
+        (reg:DF 131 [ _7 ])) "src/main.c":215:51 -1
+     (nil))
+(insn 43 42 44 4 (set (reg:DF 2 r2)
+        (const_double:DF 6.283185482025146484375e+0 [0x0.c90fdbp+3])) "src/main.c":215:23 -1
+     (nil))
+(insn 44 43 45 4 (set (reg:DF 0 r0)
+        (reg:DF 119 [ _7 ])) "src/main.c":215:23 -1
+     (nil))
+(call_insn/u 45 44 46 4 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_ddiv") [flags 0x41]  <function_decl 000002669d552700 __aeabi_ddiv>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":215:23 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 46 45 47 4 (set (reg:DF 132 [ _8 ])
+        (reg:DF 0 r0)) "src/main.c":215:23 -1
+     (expr_list:REG_EQUAL (div:DF (reg:DF 119 [ _7 ])
+            (const_double:DF 6.283185482025146484375e+0 [0x0.c90fdbp+3]))
+        (nil)))
+(insn 47 46 48 4 (set (reg:DF 0 r0)
+        (reg:DF 132 [ _8 ])) "src/main.c":215:23 -1
+     (nil))
+(call_insn 48 47 49 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("lround") [flags 0x41]  <function_decl 000002669d3a9d00 lround>) [0 __builtin_lround S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":215:23 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:DF (use (reg:DF 0 r0))
+            (nil))))
+(insn 49 48 50 4 (set (reg:SI 133)
+        (reg:SI 0 r0)) "src/main.c":215:23 -1
+     (nil))
+(insn 50 49 51 4 (set (reg:SI 121 [ _9 ])
+        (reg:SI 133)) "src/main.c":215:23 -1
+     (nil))
+(insn 51 50 52 4 (set (reg/f:SI 134)
+        (symbol_ref:SI ("circle_steps") [flags 0x2]  <var_decl 000002669da7abd0 circle_steps>)) "src/main.c":215:21 discrim 1 -1
+     (nil))
+(insn 52 51 53 4 (set (mem/c:SI (plus:SI (reg/f:SI 134)
+                (const_int 4 [0x4])) [6 circle_steps[1]+0 S4 A32])
+        (reg:SI 121 [ _9 ])) "src/main.c":215:21 discrim 1 -1
+     (nil))
+(debug_insn 53 52 54 4 (debug_marker) "src/main.c":217:5 -1
+     (nil))
+(code_label 54 53 55 5 38 (nil) [1 uses])
+(note 55 54 56 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(insn 56 55 60 5 (set (reg:SI 122 [ <retval> ])
+        (reg:SI 122 [ <retval> ])) "src/main.c":218:1 -1
+     (nil))
+(insn 60 56 61 5 (set (reg/i:SI 0 r0)
+        (reg:SI 122 [ <retval> ])) "src/main.c":218:1 -1
+     (nil))
+(insn 61 60 0 5 (use (reg/i:SI 0 r0)) "src/main.c":218:1 -1
+     (nil))
+
+;; Function circle_move_to (circle_move_to, funcdef_no=141, decl_uid=9328, cgraph_uid=142, symbol_order=145)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+;; Generating RTL for gimple basic block 6
+
+;; Generating RTL for gimple basic block 7
+
+;; Generating RTL for gimple basic block 8
+
+;; Generating RTL for gimple basic block 9
+
+;; Generating RTL for gimple basic block 10
+
+;; Generating RTL for gimple basic block 11
+
+;; Generating RTL for gimple basic block 12
+
+;; Generating RTL for gimple basic block 13
+
+;; Generating RTL for gimple basic block 14
+
+;; Generating RTL for gimple basic block 15
+
+;; Generating RTL for gimple basic block 16
+
+;; Generating RTL for gimple basic block 17
+
+;; Generating RTL for gimple basic block 18
+
+;; Generating RTL for gimple basic block 19
+
+;; Generating RTL for gimple basic block 20
+
+;; Generating RTL for gimple basic block 21
+
+;; Generating RTL for gimple basic block 22
+
+;; Generating RTL for gimple basic block 23
+
+;; Generating RTL for gimple basic block 24
+
+;; Generating RTL for gimple basic block 25
+Edge 2->25 redirected to 28
+Edge 10->12 redirected to 29
+Edge 12->14 redirected to 30
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 235.
+Merging block 30 into block 29...
+Merged blocks 29 and 30.
+Merged 29 and 30 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 13 NOTE_INSN_DELETED)
+(note 13 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(insn 2 13 3 2 (parallel [
+            (set (mem/c:SI (reg/f:SI 108 virtual-incoming-args) [1 target+0 S4 A64])
+                (reg:SI 0 r0))
+            (set (mem/c:SI (plus:SI (reg/f:SI 108 virtual-incoming-args)
+                        (const_int 4 [0x4])) [1 target+4 S4 A32])
+                (reg:SI 1 r1))
+            (set (mem/c:SI (plus:SI (reg/f:SI 108 virtual-incoming-args)
+                        (const_int 8 [0x8])) [1 target+8 S4 A64])
+                (reg:SI 2 r2))
+            (set (mem/c:SI (plus:SI (reg/f:SI 108 virtual-incoming-args)
+                        (const_int 12 [0xc])) [1 target+12 S4 A32])
+                (reg:SI 3 r3))
+        ]) "src/main.c":158:1 -1
+     (nil))
+(note 3 2 15 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 15 3 16 2 (debug_marker) "src/main.c":159:5 -1
+     (nil))
+(insn 16 15 17 2 (set (reg:DF 114 [ _1 ])
+        (mem/c:DF (reg/f:SI 108 virtual-incoming-args) [2 target.shoulder+0 S8 A64])) "src/main.c":160:31 -1
+     (nil))
+(insn 17 16 18 2 (set (reg:DF 2 r2)
+        (const_double:DF 8.0e+3 [0x0.fap+13])) "src/main.c":160:41 -1
+     (nil))
+(insn 18 17 19 2 (set (reg:DF 0 r0)
+        (reg:DF 114 [ _1 ])) "src/main.c":160:41 -1
+     (nil))
+(call_insn/u 19 18 20 2 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dmul") [flags 0x41]  <function_decl 000002669d552800 __aeabi_dmul>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":160:41 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 20 19 21 2 (set (reg:DF 135 [ _2 ])
+        (reg:DF 0 r0)) "src/main.c":160:41 -1
+     (expr_list:REG_EQUAL (mult:DF (reg:DF 114 [ _1 ])
+            (const_double:DF 8.0e+3 [0x0.fap+13]))
+        (nil)))
+(insn 21 20 22 2 (set (reg:DF 115 [ _2 ])
+        (reg:DF 135 [ _2 ])) "src/main.c":160:41 -1
+     (nil))
+(insn 22 21 23 2 (set (reg:DF 2 r2)
+        (const_double:DF 6.283185482025146484375e+0 [0x0.c90fdbp+3])) "src/main.c":160:9 -1
+     (nil))
+(insn 23 22 24 2 (set (reg:DF 0 r0)
+        (reg:DF 115 [ _2 ])) "src/main.c":160:9 -1
+     (nil))
+(call_insn/u 24 23 25 2 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_ddiv") [flags 0x41]  <function_decl 000002669d552700 __aeabi_ddiv>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":160:9 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 25 24 26 2 (set (reg:DF 136 [ _3 ])
+        (reg:DF 0 r0)) "src/main.c":160:9 -1
+     (expr_list:REG_EQUAL (div:DF (reg:DF 115 [ _2 ])
+            (const_double:DF 6.283185482025146484375e+0 [0x0.c90fdbp+3]))
+        (nil)))
+(insn 26 25 27 2 (set (reg:DF 0 r0)
+        (reg:DF 136 [ _3 ])) "src/main.c":160:9 -1
+     (nil))
+(call_insn 27 26 28 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("lround") [flags 0x41]  <function_decl 000002669d3a9d00 lround>) [0 __builtin_lround S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":160:9 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:DF (use (reg:DF 0 r0))
+            (nil))))
+(insn 28 27 29 2 (set (reg:SI 137)
+        (reg:SI 0 r0)) "src/main.c":160:9 -1
+     (nil))
+(insn 29 28 30 2 (set (reg:SI 117 [ _4 ])
+        (reg:SI 137)) "src/main.c":160:9 -1
+     (nil))
+(insn 30 29 31 2 (set (mem/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -8 [0xfffffffffffffff8])) [6 goal[0]+0 S4 A64])
+        (reg:SI 117 [ _4 ])) "src/main.c":159:13 -1
+     (nil))
+(insn 31 30 32 2 (set (reg:DF 118 [ _5 ])
+        (mem/c:DF (plus:SI (reg/f:SI 108 virtual-incoming-args)
+                (const_int 8 [0x8])) [2 target.elbow+0 S8 A64])) "src/main.c":161:31 -1
+     (nil))
+(insn 32 31 33 2 (set (reg:DF 2 r2)
+        (const_double:DF 1.2e+4 [0x0.bb8p+14])) "src/main.c":161:38 -1
+     (nil))
+(insn 33 32 34 2 (set (reg:DF 0 r0)
+        (reg:DF 118 [ _5 ])) "src/main.c":161:38 -1
+     (nil))
+(call_insn/u 34 33 35 2 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dmul") [flags 0x41]  <function_decl 000002669d552800 __aeabi_dmul>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":161:38 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 35 34 36 2 (set (reg:DF 138 [ _6 ])
+        (reg:DF 0 r0)) "src/main.c":161:38 -1
+     (expr_list:REG_EQUAL (mult:DF (reg:DF 118 [ _5 ])
+            (const_double:DF 1.2e+4 [0x0.bb8p+14]))
+        (nil)))
+(insn 36 35 37 2 (set (reg:DF 119 [ _6 ])
+        (reg:DF 138 [ _6 ])) "src/main.c":161:38 -1
+     (nil))
+(insn 37 36 38 2 (set (reg:DF 2 r2)
+        (const_double:DF 6.283185482025146484375e+0 [0x0.c90fdbp+3])) "src/main.c":161:9 -1
+     (nil))
+(insn 38 37 39 2 (set (reg:DF 0 r0)
+        (reg:DF 119 [ _6 ])) "src/main.c":161:9 -1
+     (nil))
+(call_insn/u 39 38 40 2 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_ddiv") [flags 0x41]  <function_decl 000002669d552700 __aeabi_ddiv>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":161:9 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 40 39 41 2 (set (reg:DF 139 [ _7 ])
+        (reg:DF 0 r0)) "src/main.c":161:9 -1
+     (expr_list:REG_EQUAL (div:DF (reg:DF 119 [ _6 ])
+            (const_double:DF 6.283185482025146484375e+0 [0x0.c90fdbp+3]))
+        (nil)))
+(insn 41 40 42 2 (set (reg:DF 0 r0)
+        (reg:DF 139 [ _7 ])) "src/main.c":161:9 -1
+     (nil))
+(call_insn 42 41 43 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("lround") [flags 0x41]  <function_decl 000002669d3a9d00 lround>) [0 __builtin_lround S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":161:9 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:DF (use (reg:DF 0 r0))
+            (nil))))
+(insn 43 42 44 2 (set (reg:SI 140)
+        (reg:SI 0 r0)) "src/main.c":161:9 -1
+     (nil))
+(insn 44 43 45 2 (set (reg:SI 121 [ _8 ])
+        (reg:SI 140)) "src/main.c":161:9 -1
+     (nil))
+(insn 45 44 46 2 (set (mem/c:SI (plus:SI (reg/f:SI 109 virtual-stack-vars)
+                (const_int -4 [0xfffffffffffffffc])) [6 goal[1]+0 S4 A32])
+        (reg:SI 121 [ _8 ])) "src/main.c":159:13 -1
+     (nil))
+(debug_insn 46 45 47 2 (debug_marker) "src/main.c":163:5 -1
+     (nil))
+(insn 47 46 48 2 (set (reg/f:SI 141)
+        (symbol_ref:SI ("circle_steps") [flags 0x2]  <var_decl 000002669da7abd0 circle_steps>)) "src/main.c":163:40 -1
+     (nil))
+(insn 48 47 49 2 (set (reg:SI 122 [ _9 ])
+        (mem/c:SI (reg/f:SI 141) [6 circle_steps[0]+0 S4 A32])) "src/main.c":163:40 -1
+     (nil))
+(insn 49 48 50 2 (set (reg/v:SI 129 [ dx ])
+        (minus:SI (reg:SI 117 [ _4 ])
+            (reg:SI 122 [ _9 ]))) "src/main.c":163:13 -1
+     (nil))
+(debug_insn 50 49 51 2 (var_location:SI dx (reg/v:SI 129 [ dx ])) "src/main.c":163:13 -1
+     (nil))
+(debug_insn 51 50 52 2 (debug_marker) "src/main.c":164:5 -1
+     (nil))
+(insn 52 51 53 2 (set (reg/f:SI 142)
+        (symbol_ref:SI ("circle_steps") [flags 0x2]  <var_decl 000002669da7abd0 circle_steps>)) "src/main.c":164:40 -1
+     (nil))
+(insn 53 52 54 2 (set (reg:SI 123 [ _10 ])
+        (mem/c:SI (plus:SI (reg/f:SI 142)
+                (const_int 4 [0x4])) [6 circle_steps[1]+0 S4 A32])) "src/main.c":164:40 -1
+     (nil))
+(insn 54 53 55 2 (set (reg/v:SI 130 [ dz ])
+        (minus:SI (reg:SI 121 [ _8 ])
+            (reg:SI 123 [ _10 ]))) "src/main.c":164:13 -1
+     (nil))
+(debug_insn 55 54 56 2 (var_location:SI dz (reg/v:SI 130 [ dz ])) "src/main.c":164:13 -1
+     (nil))
+(debug_insn 56 55 57 2 (debug_marker) "src/main.c":165:5 -1
+     (nil))
+(insn 57 56 58 2 (parallel [
+            (set (reg/v:SI 131 [ nx ])
+                (abs:SI (reg/v:SI 129 [ dx ])))
+            (clobber (reg:CC 100 cc))
+        ]) "src/main.c":165:13 -1
+     (nil))
+(debug_insn 58 57 59 2 (var_location:SI nx (reg/v:SI 131 [ nx ])) "src/main.c":165:13 -1
+     (nil))
+(insn 59 58 60 2 (parallel [
+            (set (reg/v:SI 132 [ nz ])
+                (abs:SI (reg/v:SI 130 [ dz ])))
+            (clobber (reg:CC 100 cc))
+        ]) "src/main.c":165:28 -1
+     (nil))
+(debug_insn 60 59 61 2 (var_location:SI nz (reg/v:SI 132 [ nz ])) "src/main.c":165:28 -1
+     (nil))
+(debug_insn 61 60 62 2 (debug_marker) "src/main.c":166:5 -1
+     (nil))
+(insn 62 61 63 2 (parallel [
+            (set (reg/v:SI 133 [ ticks ])
+                (smax:SI (reg/v:SI 131 [ nx ])
+                    (reg/v:SI 132 [ nz ])))
+            (clobber (reg:CC 100 cc))
+        ]) "src/main.c":166:13 -1
+     (nil))
+(debug_insn 63 62 64 2 (var_location:SI ticks (reg/v:SI 133 [ ticks ])) "src/main.c":166:13 -1
+     (nil))
+(debug_insn 64 63 65 2 (debug_marker) "src/main.c":167:5 -1
+     (nil))
+(debug_insn 65 64 66 2 (var_location:SI ex (const_int 0 [0])) "src/main.c":167:13 -1
+     (nil))
+(debug_insn 66 65 67 2 (var_location:SI ez (const_int 0 [0])) "src/main.c":167:21 -1
+     (nil))
+(debug_insn 67 66 70 2 (debug_marker) "src/main.c":168:5 -1
+     (nil))
+(insn 70 67 71 2 (set (reg:SI 143)
+        (const_int 10000 [0x2710])) "src/main.c":168:8 -1
+     (nil))
+(insn 71 70 72 2 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 133 [ ticks ])
+            (reg:SI 143))) "src/main.c":168:8 -1
+     (nil))
+(jump_insn 72 71 73 2 (set (pc)
+        (if_then_else (gt (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 244)
+            (pc))) "src/main.c":168:8 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 365072228 (nil))
+ -> 244)
+(note 73 72 74 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 74 73 77 4 (debug_marker) "src/main.c":170:5 -1
+     (nil))
+(insn 77 74 78 4 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 129 [ dx ])
+            (const_int 0 [0]))) "src/main.c":170:8 -1
+     (nil))
+(jump_insn 78 77 79 4 (set (pc)
+        (if_then_else (ge (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 87)
+            (pc))) "src/main.c":170:8 -1
+     (int_list:REG_BR_PROB 633507684 (nil))
+ -> 87)
+(note 79 78 80 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 80 79 81 5 (debug_marker) "src/main.c":170:17 discrim 1 -1
+     (nil))
+(insn 81 80 82 5 (set (reg:SI 144)
+        (const_int 1073774592 [0x40008000])) "src/main.c":170:17 discrim 1 -1
+     (nil))
+(insn 82 81 83 5 (set (reg:SI 1 r1)
+        (const_int 512 [0x200])) "src/main.c":170:17 discrim 1 -1
+     (nil))
+(insn 83 82 84 5 (set (reg:SI 0 r0)
+        (reg:SI 144)) "src/main.c":170:17 discrim 1 -1
+     (nil))
+(call_insn 84 83 85 5 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_GPIO_OutClr") [flags 0x41]  <function_decl 000002669da5b300 MXC_GPIO_OutClr>) [0 MXC_GPIO_OutClr S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":170:17 discrim 1 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(jump_insn 85 84 86 5 (set (pc)
+        (label_ref 94)) -1
+     (nil)
+ -> 94)
+(barrier 86 85 87)
+(code_label 87 86 88 6 45 (nil) [1 uses])
+(note 88 87 89 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 89 88 90 6 (debug_marker) "src/main.c":171:10 -1
+     (nil))
+(insn 90 89 91 6 (set (reg:SI 145)
+        (const_int 1073774592 [0x40008000])) "src/main.c":171:10 -1
+     (nil))
+(insn 91 90 92 6 (set (reg:SI 1 r1)
+        (const_int 512 [0x200])) "src/main.c":171:10 -1
+     (nil))
+(insn 92 91 93 6 (set (reg:SI 0 r0)
+        (reg:SI 145)) "src/main.c":171:10 -1
+     (nil))
+(call_insn 93 92 94 6 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_GPIO_OutSet") [flags 0x41]  <function_decl 000002669da5b200 MXC_GPIO_OutSet>) [0 MXC_GPIO_OutSet S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":171:10 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(code_label 94 93 95 7 46 (nil) [1 uses])
+(note 95 94 96 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 96 95 99 7 (debug_marker) "src/main.c":172:5 -1
+     (nil))
+(insn 99 96 100 7 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 130 [ dz ])
+            (const_int 0 [0]))) "src/main.c":172:8 -1
+     (nil))
+(jump_insn 100 99 101 7 (set (pc)
+        (if_then_else (ge (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 109)
+            (pc))) "src/main.c":172:8 -1
+     (int_list:REG_BR_PROB 633507684 (nil))
+ -> 109)
+(note 101 100 102 8 [bb 8] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 102 101 103 8 (debug_marker) "src/main.c":172:17 discrim 1 -1
+     (nil))
+(insn 103 102 104 8 (set (reg:SI 146)
+        (const_int 1073782784 [0x4000a000])) "src/main.c":172:17 discrim 1 -1
+     (nil))
+(insn 104 103 105 8 (set (reg:SI 1 r1)
+        (const_int 134217728 [0x8000000])) "src/main.c":172:17 discrim 1 -1
+     (nil))
+(insn 105 104 106 8 (set (reg:SI 0 r0)
+        (reg:SI 146)) "src/main.c":172:17 discrim 1 -1
+     (nil))
+(call_insn 106 105 107 8 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_GPIO_OutClr") [flags 0x41]  <function_decl 000002669da5b300 MXC_GPIO_OutClr>) [0 MXC_GPIO_OutClr S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":172:17 discrim 1 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(jump_insn 107 106 108 8 (set (pc)
+        (label_ref 116)) -1
+     (nil)
+ -> 116)
+(barrier 108 107 109)
+(code_label 109 108 110 9 47 (nil) [1 uses])
+(note 110 109 111 9 [bb 9] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 111 110 112 9 (debug_marker) "src/main.c":173:10 -1
+     (nil))
+(insn 112 111 113 9 (set (reg:SI 147)
+        (const_int 1073782784 [0x4000a000])) "src/main.c":173:10 -1
+     (nil))
+(insn 113 112 114 9 (set (reg:SI 1 r1)
+        (const_int 134217728 [0x8000000])) "src/main.c":173:10 -1
+     (nil))
+(insn 114 113 115 9 (set (reg:SI 0 r0)
+        (reg:SI 147)) "src/main.c":173:10 -1
+     (nil))
+(call_insn 115 114 116 9 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_GPIO_OutSet") [flags 0x41]  <function_decl 000002669da5b200 MXC_GPIO_OutSet>) [0 MXC_GPIO_OutSet S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":173:10 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(code_label 116 115 117 10 48 (nil) [1 uses])
+(note 117 116 118 10 [bb 10] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 118 117 119 10 (debug_marker) "src/main.c":174:5 -1
+     (nil))
+(insn 119 118 120 10 (set (reg:SI 0 r0)
+        (const_int 20 [0x14])) "src/main.c":174:5 -1
+     (nil))
+(call_insn 120 119 121 10 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_Delay") [flags 0x41]  <function_decl 000002669da5f500 MXC_Delay>) [0 MXC_Delay S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":174:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 121 120 122 10 (debug_marker) "src/main.c":176:5 -1
+     (nil))
+(debug_insn 122 121 123 10 (debug_marker) "src/main.c":176:10 -1
+     (nil))
+(debug_insn 123 122 8 10 (var_location:SI i (const_int 0 [0])) "src/main.c":176:18 -1
+     (nil))
+(insn 8 123 9 10 (set (reg/v:SI 126 [ i ])
+        (const_int 0 [0])) "src/main.c":176:18 -1
+     (nil))
+(insn 9 8 10 10 (set (reg/v:SI 125 [ ez ])
+        (const_int 0 [0])) "src/main.c":167:21 -1
+     (nil))
+(insn 10 9 124 10 (set (reg/v:SI 124 [ ex ])
+        (const_int 0 [0])) "src/main.c":167:13 -1
+     (nil))
+(jump_insn 124 10 125 10 (set (pc)
+        (label_ref 215)) "src/main.c":176:5 -1
+     (nil)
+ -> 215)
+(barrier 125 124 221)
+(code_label 221 125 126 11 56 (nil) [1 uses])
+(note 126 221 127 11 [bb 11] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 127 126 128 11 (debug_marker) "src/main.c":177:9 -1
+     (nil))
+(debug_insn 128 127 129 11 (var_location:SI p0 (const_int 0 [0])) "src/main.c":177:18 -1
+     (nil))
+(debug_insn 129 128 130 11 (var_location:SI p2 (const_int 0 [0])) "src/main.c":177:26 -1
+     (nil))
+(debug_insn 130 129 131 11 (debug_marker) "src/main.c":178:9 -1
+     (nil))
+(insn 131 130 132 11 (set (reg/v:SI 124 [ ex ])
+        (plus:SI (reg/v:SI 124 [ ex ])
+            (reg/v:SI 131 [ nx ]))) "src/main.c":178:12 -1
+     (nil))
+(debug_insn 132 131 133 11 (var_location:SI ex (reg/v:SI 124 [ ex ])) "src/main.c":178:12 -1
+     (nil))
+(debug_insn 133 132 134 11 (debug_marker) "src/main.c":179:9 -1
+     (nil))
+(insn 134 133 135 11 (set (reg/v:SI 125 [ ez ])
+        (plus:SI (reg/v:SI 125 [ ez ])
+            (reg/v:SI 132 [ nz ]))) "src/main.c":179:12 -1
+     (nil))
+(debug_insn 135 134 136 11 (var_location:SI ez (reg/v:SI 125 [ ez ])) "src/main.c":179:12 -1
+     (nil))
+(debug_insn 136 135 137 11 (debug_marker) "src/main.c":180:9 -1
+     (nil))
+(insn 137 136 138 11 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 133 [ ticks ])
+            (reg/v:SI 124 [ ex ]))) "src/main.c":180:12 -1
+     (nil))
+(jump_insn 138 137 139 11 (set (pc)
+        (if_then_else (gt (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 248)
+            (pc))) "src/main.c":180:12 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 536870916 (nil))
+ -> 248)
+(note 139 138 140 12 [bb 12] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 140 139 141 12 (debug_marker) "src/main.c":180:28 discrim 1 -1
+     (nil))
+(insn 141 140 142 12 (set (reg/v:SI 124 [ ex ])
+        (minus:SI (reg/v:SI 124 [ ex ])
+            (reg/v:SI 133 [ ticks ]))) "src/main.c":180:31 discrim 1 -1
+     (nil))
+(debug_insn 142 141 143 12 (var_location:SI ex (reg/v:SI 124 [ ex ])) "src/main.c":180:31 discrim 1 -1
+     (nil))
+(debug_insn 143 142 144 12 (debug_marker) "src/main.c":180:41 -1
+     (nil))
+(debug_insn 144 143 5 12 (var_location:SI p0 (const_int 256 [0x100])) "src/main.c":180:44 discrim 1 -1
+     (nil))
+(insn 5 144 245 12 (set (reg/v:SI 127 [ p0 ])
+        (const_int 256 [0x100])) "src/main.c":180:44 discrim 1 -1
+     (nil))
+(jump_insn 245 5 246 12 (set (pc)
+        (label_ref 145)) -1
+     (nil)
+ -> 145)
+(barrier 246 245 248)
+(code_label 248 246 247 13 58 (nil) [1 uses])
+(note 247 248 4 13 [bb 13] NOTE_INSN_BASIC_BLOCK)
+(insn 4 247 145 13 (set (reg/v:SI 127 [ p0 ])
+        (const_int 0 [0])) "src/main.c":177:18 -1
+     (nil))
+(code_label 145 4 146 14 50 (nil) [1 uses])
+(note 146 145 147 14 [bb 14] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 147 146 148 14 (var_location:SI p0 (reg/v:SI 127 [ p0 ])) -1
+     (nil))
+(debug_insn 148 147 149 14 (var_location:SI ex (reg/v:SI 124 [ ex ])) -1
+     (nil))
+(debug_insn 149 148 150 14 (debug_marker) "src/main.c":181:9 -1
+     (nil))
+(insn 150 149 151 14 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 133 [ ticks ])
+            (reg/v:SI 125 [ ez ]))) "src/main.c":181:12 -1
+     (nil))
+(jump_insn 151 150 152 14 (set (pc)
+        (if_then_else (gt (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref:SI 252)
+            (pc))) "src/main.c":181:12 277 {arm_cond_branch}
+     (int_list:REG_BR_PROB 536870916 (nil))
+ -> 252)
+(note 152 151 153 15 [bb 15] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 153 152 154 15 (debug_marker) "src/main.c":181:28 discrim 1 -1
+     (nil))
+(insn 154 153 155 15 (set (reg/v:SI 125 [ ez ])
+        (minus:SI (reg/v:SI 125 [ ez ])
+            (reg/v:SI 133 [ ticks ]))) "src/main.c":181:31 discrim 1 -1
+     (nil))
+(debug_insn 155 154 156 15 (var_location:SI ez (reg/v:SI 125 [ ez ])) "src/main.c":181:31 discrim 1 -1
+     (nil))
+(debug_insn 156 155 157 15 (debug_marker) "src/main.c":181:41 -1
+     (nil))
+(debug_insn 157 156 7 15 (var_location:SI p2 (const_int 67108864 [0x4000000])) "src/main.c":181:44 discrim 1 -1
+     (nil))
+(insn 7 157 249 15 (set (reg/v:SI 128 [ p2 ])
+        (const_int 67108864 [0x4000000])) "src/main.c":181:44 discrim 1 -1
+     (nil))
+(jump_insn 249 7 250 15 (set (pc)
+        (label_ref 158)) -1
+     (nil)
+ -> 158)
+(barrier 250 249 252)
+(code_label 252 250 251 16 59 (nil) [1 uses])
+(note 251 252 6 16 [bb 16] NOTE_INSN_BASIC_BLOCK)
+(insn 6 251 158 16 (set (reg/v:SI 128 [ p2 ])
+        (const_int 0 [0])) "src/main.c":177:26 -1
+     (nil))
+(code_label 158 6 159 17 51 (nil) [1 uses])
+(note 159 158 160 17 [bb 17] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 160 159 161 17 (var_location:SI p2 (reg/v:SI 128 [ p2 ])) -1
+     (nil))
+(debug_insn 161 160 162 17 (var_location:SI ez (reg/v:SI 125 [ ez ])) -1
+     (nil))
+(debug_insn 162 161 163 17 (debug_marker) "src/main.c":182:9 -1
+     (nil))
+(insn 163 162 164 17 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 127 [ p0 ])
+            (const_int 0 [0]))) "src/main.c":182:12 -1
+     (nil))
+(jump_insn 164 163 165 17 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 171)
+            (pc))) "src/main.c":182:12 -1
+     (int_list:REG_BR_PROB 719407028 (nil))
+ -> 171)
+(note 165 164 166 18 [bb 18] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 166 165 167 18 (debug_marker) "src/main.c":182:17 discrim 1 -1
+     (nil))
+(insn 167 166 168 18 (set (reg:SI 148)
+        (const_int 1073774592 [0x40008000])) "src/main.c":182:17 discrim 1 -1
+     (nil))
+(insn 168 167 169 18 (set (reg:SI 1 r1)
+        (reg/v:SI 127 [ p0 ])) "src/main.c":182:17 discrim 1 -1
+     (nil))
+(insn 169 168 170 18 (set (reg:SI 0 r0)
+        (reg:SI 148)) "src/main.c":182:17 discrim 1 -1
+     (nil))
+(call_insn 170 169 171 18 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_GPIO_OutSet") [flags 0x41]  <function_decl 000002669da5b200 MXC_GPIO_OutSet>) [0 MXC_GPIO_OutSet S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":182:17 discrim 1 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(code_label 171 170 172 19 52 (nil) [1 uses])
+(note 172 171 173 19 [bb 19] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 173 172 174 19 (debug_marker) "src/main.c":183:9 -1
+     (nil))
+(insn 174 173 175 19 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 128 [ p2 ])
+            (const_int 0 [0]))) "src/main.c":183:12 -1
+     (nil))
+(jump_insn 175 174 176 19 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 182)
+            (pc))) "src/main.c":183:12 -1
+     (int_list:REG_BR_PROB 719407028 (nil))
+ -> 182)
+(note 176 175 177 20 [bb 20] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 177 176 178 20 (debug_marker) "src/main.c":183:17 discrim 1 -1
+     (nil))
+(insn 178 177 179 20 (set (reg:SI 149)
+        (const_int 1073782784 [0x4000a000])) "src/main.c":183:17 discrim 1 -1
+     (nil))
+(insn 179 178 180 20 (set (reg:SI 1 r1)
+        (reg/v:SI 128 [ p2 ])) "src/main.c":183:17 discrim 1 -1
+     (nil))
+(insn 180 179 181 20 (set (reg:SI 0 r0)
+        (reg:SI 149)) "src/main.c":183:17 discrim 1 -1
+     (nil))
+(call_insn 181 180 182 20 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_GPIO_OutSet") [flags 0x41]  <function_decl 000002669da5b200 MXC_GPIO_OutSet>) [0 MXC_GPIO_OutSet S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":183:17 discrim 1 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(code_label 182 181 183 21 53 (nil) [1 uses])
+(note 183 182 184 21 [bb 21] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 184 183 185 21 (debug_marker) "src/main.c":184:9 -1
+     (nil))
+(insn 185 184 186 21 (set (reg:SI 0 r0)
+        (const_int 229 [0xe5])) "src/main.c":184:9 -1
+     (nil))
+(call_insn 186 185 187 21 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_Delay") [flags 0x41]  <function_decl 000002669da5f500 MXC_Delay>) [0 MXC_Delay S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":184:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 187 186 188 21 (debug_marker) "src/main.c":185:9 -1
+     (nil))
+(insn 188 187 189 21 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 127 [ p0 ])
+            (const_int 0 [0]))) "src/main.c":185:12 -1
+     (nil))
+(jump_insn 189 188 190 21 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 196)
+            (pc))) "src/main.c":185:12 -1
+     (int_list:REG_BR_PROB 719407028 (nil))
+ -> 196)
+(note 190 189 191 22 [bb 22] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 191 190 192 22 (debug_marker) "src/main.c":185:17 discrim 1 -1
+     (nil))
+(insn 192 191 193 22 (set (reg:SI 150)
+        (const_int 1073774592 [0x40008000])) "src/main.c":185:17 discrim 1 -1
+     (nil))
+(insn 193 192 194 22 (set (reg:SI 1 r1)
+        (reg/v:SI 127 [ p0 ])) "src/main.c":185:17 discrim 1 -1
+     (nil))
+(insn 194 193 195 22 (set (reg:SI 0 r0)
+        (reg:SI 150)) "src/main.c":185:17 discrim 1 -1
+     (nil))
+(call_insn 195 194 196 22 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_GPIO_OutClr") [flags 0x41]  <function_decl 000002669da5b300 MXC_GPIO_OutClr>) [0 MXC_GPIO_OutClr S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":185:17 discrim 1 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(code_label 196 195 197 23 54 (nil) [1 uses])
+(note 197 196 198 23 [bb 23] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 198 197 199 23 (debug_marker) "src/main.c":186:9 -1
+     (nil))
+(insn 199 198 200 23 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 128 [ p2 ])
+            (const_int 0 [0]))) "src/main.c":186:12 -1
+     (nil))
+(jump_insn 200 199 201 23 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 207)
+            (pc))) "src/main.c":186:12 -1
+     (int_list:REG_BR_PROB 719407028 (nil))
+ -> 207)
+(note 201 200 202 24 [bb 24] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 202 201 203 24 (debug_marker) "src/main.c":186:17 discrim 1 -1
+     (nil))
+(insn 203 202 204 24 (set (reg:SI 151)
+        (const_int 1073782784 [0x4000a000])) "src/main.c":186:17 discrim 1 -1
+     (nil))
+(insn 204 203 205 24 (set (reg:SI 1 r1)
+        (reg/v:SI 128 [ p2 ])) "src/main.c":186:17 discrim 1 -1
+     (nil))
+(insn 205 204 206 24 (set (reg:SI 0 r0)
+        (reg:SI 151)) "src/main.c":186:17 discrim 1 -1
+     (nil))
+(call_insn 206 205 207 24 (parallel [
+            (call (mem:SI (symbol_ref:SI ("MXC_GPIO_OutClr") [flags 0x41]  <function_decl 000002669da5b300 MXC_GPIO_OutClr>) [0 MXC_GPIO_OutClr S4 A32])
+                (const_int 0 [0]))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":186:17 discrim 1 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (expr_list:SI (use (reg:SI 1 r1))
+                (nil)))))
+(code_label 207 206 208 25 55 (nil) [1 uses])
+(note 208 207 209 25 [bb 25] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 209 208 210 25 (debug_marker) "src/main.c":187:9 -1
+     (nil))
+(insn 210 209 211 25 (set (reg:SI 0 r0)
+        (const_int 229 [0xe5])) "src/main.c":187:9 -1
+     (nil))
+(call_insn 211 210 212 25 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_Delay") [flags 0x41]  <function_decl 000002669da5f500 MXC_Delay>) [0 MXC_Delay S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":187:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 212 211 213 25 (debug_marker) "src/main.c":176:36 discrim 2 -1
+     (nil))
+(insn 213 212 214 25 (set (reg/v:SI 126 [ i ])
+        (plus:SI (reg/v:SI 126 [ i ])
+            (const_int 1 [0x1]))) "src/main.c":176:36 discrim 2 -1
+     (nil))
+(debug_insn 214 213 215 25 (var_location:SI i (reg/v:SI 126 [ i ])) "src/main.c":176:36 discrim 2 -1
+     (nil))
+(code_label 215 214 216 26 49 (nil) [1 uses])
+(note 216 215 217 26 [bb 26] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 217 216 218 26 (var_location:SI i (reg/v:SI 126 [ i ])) -1
+     (nil))
+(debug_insn 218 217 219 26 (var_location:SI ez (reg/v:SI 125 [ ez ])) -1
+     (nil))
+(debug_insn 219 218 220 26 (var_location:SI ex (reg/v:SI 124 [ ex ])) -1
+     (nil))
+(debug_insn 220 219 222 26 (debug_marker) "src/main.c":176:27 discrim 1 -1
+     (nil))
+(insn 222 220 223 26 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 126 [ i ])
+            (reg/v:SI 133 [ ticks ]))) "src/main.c":176:27 discrim 1 -1
+     (nil))
+(jump_insn 223 222 224 26 (set (pc)
+        (if_then_else (lt (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 221)
+            (pc))) "src/main.c":176:27 discrim 1 -1
+     (int_list:REG_BR_PROB 955630228 (nil))
+ -> 221)
+(note 224 223 225 27 [bb 27] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 225 224 226 27 (debug_marker) "src/main.c":189:5 -1
+     (nil))
+(insn 226 225 227 27 (set (reg/f:SI 152)
+        (symbol_ref:SI ("circle_steps") [flags 0x2]  <var_decl 000002669da7abd0 circle_steps>)) "src/main.c":189:21 -1
+     (nil))
+(insn 227 226 228 27 (set (mem/c:SI (reg/f:SI 152) [6 circle_steps[0]+0 S4 A32])
+        (reg:SI 117 [ _4 ])) "src/main.c":189:21 -1
+     (nil))
+(debug_insn 228 227 229 27 (debug_marker) "src/main.c":190:5 -1
+     (nil))
+(insn 229 228 230 27 (set (reg/f:SI 153)
+        (symbol_ref:SI ("circle_steps") [flags 0x2]  <var_decl 000002669da7abd0 circle_steps>)) "src/main.c":190:21 -1
+     (nil))
+(insn 230 229 231 27 (set (mem/c:SI (plus:SI (reg/f:SI 153)
+                (const_int 4 [0x4])) [6 circle_steps[1]+0 S4 A32])
+        (reg:SI 121 [ _8 ])) "src/main.c":190:21 -1
+     (nil))
+(debug_insn 231 230 12 27 (debug_marker) "src/main.c":191:5 -1
+     (nil))
+(insn 12 231 241 27 (set (reg:SI 134 [ <retval> ])
+        (const_int 1 [0x1])) "src/main.c":191:12 -1
+     (nil))
+(jump_insn 241 12 242 27 (set (pc)
+        (label_ref 232)) "src/main.c":191:12 -1
+     (nil)
+ -> 232)
+(barrier 242 241 244)
+(code_label 244 242 243 28 57 (nil) [1 uses])
+(note 243 244 11 28 [bb 28] NOTE_INSN_BASIC_BLOCK)
+(insn 11 243 232 28 (set (reg:SI 134 [ <retval> ])
+        (const_int 0 [0])) "src/main.c":168:31 discrim 1 -1
+     (nil))
+(code_label 232 11 233 29 44 (nil) [1 uses])
+(note 233 232 234 29 [bb 29] NOTE_INSN_BASIC_BLOCK)
+(insn 234 233 238 29 (set (reg:SI 134 [ <retval> ])
+        (reg:SI 134 [ <retval> ])) "src/main.c":192:1 -1
+     (nil))
+(insn 238 234 239 29 (set (reg/i:SI 0 r0)
+        (reg:SI 134 [ <retval> ])) "src/main.c":192:1 -1
+     (nil))
+(insn 239 238 0 29 (use (reg/i:SI 0 r0)) "src/main.c":192:1 -1
+     (nil))
+
+;; Function draw_circle (draw_circle, funcdef_no=144, decl_uid=9360, cgraph_uid=145, symbol_order=148)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+;; Generating RTL for gimple basic block 6
+
+;; Generating RTL for gimple basic block 7
+
+;; Generating RTL for gimple basic block 8
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+Removing jump 94.
+Merging block 11 into block 10...
+Merged blocks 10 and 11.
+Merged 10 and 11 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 6 NOTE_INSN_DELETED)
+(note 6 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 2 6 8 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 8 2 9 2 (debug_marker) "src/main.c":222:5 -1
+     (nil))
+(debug_insn 9 8 10 2 (debug_marker) "src/main.c":223:5 -1
+     (nil))
+(debug_insn 10 9 11 2 (debug_marker) "src/main.c":223:10 -1
+     (nil))
+(debug_insn 11 10 3 2 (var_location:SI i (const_int 0 [0])) "src/main.c":223:14 -1
+     (nil))
+(insn 3 11 12 2 (set (reg/v:SI 125 [ i ])
+        (const_int 0 [0])) "src/main.c":223:14 -1
+     (nil))
+(jump_insn 12 3 13 2 (set (pc)
+        (label_ref 82)) "src/main.c":223:5 -1
+     (nil)
+ -> 82)
+(barrier 13 12 86)
+(code_label 86 13 14 4 75 (nil) [1 uses])
+(note 14 86 15 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 15 14 16 4 (debug_marker) "src/main.c":224:9 -1
+     (nil))
+(insn 16 15 17 4 (set (reg:SF 128 [ _1 ])
+        (float:SF (reg/v:SI 125 [ i ]))) "src/main.c":224:27 -1
+     (nil))
+(insn 17 16 18 4 (set (reg:SF 129)
+        (const_double:SF -6.283185482025146484375e+0 [-0x0.c90fdbp+3])) "src/main.c":224:27 -1
+     (nil))
+(insn 18 17 19 4 (set (reg:SF 115 [ _2 ])
+        (mult:SF (reg:SF 128 [ _1 ])
+            (reg:SF 129))) "src/main.c":224:27 -1
+     (nil))
+(insn 19 18 20 4 (set (reg:SF 130)
+        (const_double:SF 1.8e+2 [0x0.b4p+8])) "src/main.c":224:30 -1
+     (nil))
+(insn 20 19 21 4 (set (reg:SF 116 [ _3 ])
+        (div:SF (reg:SF 115 [ _2 ])
+            (reg:SF 130))) "src/main.c":224:30 -1
+     (nil))
+(insn 21 20 22 4 (set (reg:SF 0 r0)
+        (reg:SF 116 [ _3 ])) "src/main.c":224:16 -1
+     (nil))
+(call_insn/u 22 21 23 4 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_f2d") [flags 0x41]  <function_decl 000002669d556500 __aeabi_f2d>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":224:16 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:SF 0 r0))
+            (nil))))
+(insn 23 22 24 4 (set (reg:DF 131)
+        (reg:DF 0 r0)) "src/main.c":224:16 -1
+     (expr_list:REG_EQUAL (float_extend:DF (reg:SF 116 [ _3 ]))
+        (nil)))
+(insn 24 23 25 4 (set (reg/v:DF 126 [ a ])
+        (reg:DF 131)) "src/main.c":224:16 -1
+     (nil))
+(debug_insn 25 24 26 4 (var_location:DF a (reg/v:DF 126 [ a ])) "src/main.c":224:16 -1
+     (nil))
+(debug_insn 26 25 27 4 (debug_marker) "src/main.c":225:9 -1
+     (nil))
+(insn 27 26 28 4 (set (reg:DF 0 r0)
+        (reg/v:DF 126 [ a ])) "src/main.c":225:66 -1
+     (nil))
+(call_insn/u 28 27 29 4 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("cos") [flags 0x41]  <function_decl 000002669d36bf00 cos>) [0 __builtin_cos S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":225:66 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:DF (use (reg:DF 0 r0))
+            (nil))))
+(insn 29 28 30 4 (set (reg:DF 117 [ _4 ])
+        (reg:DF 0 r0)) "src/main.c":225:66 -1
+     (nil))
+(insn 30 29 31 4 (set (reg:DF 2 r2)
+        (const_double:DF 2.0e+1 [0x0.ap+5])) "src/main.c":225:65 discrim 1 -1
+     (nil))
+(insn 31 30 32 4 (set (reg:DF 0 r0)
+        (reg:DF 117 [ _4 ])) "src/main.c":225:65 discrim 1 -1
+     (nil))
+(call_insn/u 32 31 33 4 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dmul") [flags 0x41]  <function_decl 000002669d552800 __aeabi_dmul>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":225:65 discrim 1 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 33 32 34 4 (set (reg:DF 132 [ _5 ])
+        (reg:DF 0 r0)) "src/main.c":225:65 discrim 1 -1
+     (expr_list:REG_EQUAL (mult:DF (reg:DF 117 [ _4 ])
+            (const_double:DF 2.0e+1 [0x0.ap+5]))
+        (nil)))
+(insn 34 33 35 4 (set (reg:DF 118 [ _5 ])
+        (reg:DF 132 [ _5 ])) "src/main.c":225:65 discrim 1 -1
+     (nil))
+(insn 35 34 36 4 (set (reg:DF 0 r0)
+        (reg/v:DF 126 [ a ])) "src/main.c":226:66 -1
+     (nil))
+(call_insn/u 36 35 37 4 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("sin") [flags 0x41]  <function_decl 000002669d3c6000 sin>) [0 __builtin_sin S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":226:66 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:DF (use (reg:DF 0 r0))
+            (nil))))
+(insn 37 36 38 4 (set (reg:DF 120 [ _7 ])
+        (reg:DF 0 r0)) "src/main.c":226:66 -1
+     (nil))
+(insn 38 37 39 4 (set (reg:DF 2 r2)
+        (const_double:DF 2.0e+1 [0x0.ap+5])) "src/main.c":226:65 discrim 1 -1
+     (nil))
+(insn 39 38 40 4 (set (reg:DF 0 r0)
+        (reg:DF 120 [ _7 ])) "src/main.c":226:65 discrim 1 -1
+     (nil))
+(call_insn/u 40 39 41 4 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dmul") [flags 0x41]  <function_decl 000002669d552800 __aeabi_dmul>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":226:65 discrim 1 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 41 40 42 4 (set (reg:DF 133 [ _8 ])
+        (reg:DF 0 r0)) "src/main.c":226:65 discrim 1 -1
+     (expr_list:REG_EQUAL (mult:DF (reg:DF 120 [ _7 ])
+            (const_double:DF 2.0e+1 [0x0.ap+5]))
+        (nil)))
+(insn 42 41 43 4 (set (reg:DF 121 [ _8 ])
+        (reg:DF 133 [ _8 ])) "src/main.c":226:65 discrim 1 -1
+     (nil))
+(insn 43 42 44 4 (set (reg:DF 2 r2)
+        (const_double:DF 0.0 [0x0.0p+0])) "src/main.c":225:14 -1
+     (nil))
+(insn 44 43 45 4 (set (reg:DF 0 r0)
+        (reg:DF 121 [ _8 ])) "src/main.c":225:14 -1
+     (nil))
+(call_insn/u 45 44 46 4 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dadd") [flags 0x41]  <function_decl 000002669d552600 __aeabi_dadd>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":225:14 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 46 45 47 4 (set (reg:DF 134 [ _9 ])
+        (reg:DF 0 r0)) "src/main.c":225:14 -1
+     (expr_list:REG_EQUAL (plus:DF (reg:DF 121 [ _8 ])
+            (const_double:DF 0.0 [0x0.0p+0]))
+        (nil)))
+(insn 47 46 48 4 (set (reg:DF 2 r2)
+        (const_double:DF 2.4e+2 [0x0.fp+8])) "src/main.c":225:14 discrim 1 -1
+     (nil))
+(insn 48 47 49 4 (set (reg:DF 0 r0)
+        (reg:DF 118 [ _5 ])) "src/main.c":225:14 discrim 1 -1
+     (nil))
+(call_insn/u 49 48 50 4 (parallel [
+            (set (reg:DF 0 r0)
+                (call (mem:SI (symbol_ref:SI ("__aeabi_dadd") [flags 0x41]  <function_decl 000002669d552600 __aeabi_dadd>) [0  S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":225:14 discrim 1 -1
+     (expr_list:REG_EH_REGION (const_int -2147483648 [0xffffffff80000000])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:DF 2 r2))
+            (expr_list (use (reg:DF 0 r0))
+                (nil)))))
+(insn 50 49 51 4 (set (reg:DF 135 [ _6 ])
+        (reg:DF 0 r0)) "src/main.c":225:14 discrim 1 -1
+     (expr_list:REG_EQUAL (plus:DF (reg:DF 118 [ _5 ])
+            (const_double:DF 2.4e+2 [0x0.fp+8]))
+        (nil)))
+(insn 51 50 52 4 (set (reg:SI 136)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -24 [0xffffffffffffffe8]))) "src/main.c":225:14 -1
+     (nil))
+(insn 52 51 53 4 (set (mem:SI (reg/f:SI 111 virtual-outgoing-args) [0  S4 A32])
+        (reg:SI 136)) "src/main.c":225:14 -1
+     (nil))
+(insn 53 52 54 4 (set (reg:DF 2 r2)
+        (reg:DF 134 [ _9 ])) "src/main.c":225:14 -1
+     (nil))
+(insn 54 53 55 4 (set (reg:DF 0 r0)
+        (reg:DF 135 [ _6 ])) "src/main.c":225:14 -1
+     (nil))
+(call_insn 55 54 56 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("circle_angles") [flags 0x3]  <function_decl 000002669da86900 circle_angles>) [0 circle_angles S4 A32])
+                    (const_int 8 [0x8])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":225:14 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:DF (use (reg:DF 0 r0))
+            (expr_list:DF (use (reg:DF 2 r2))
+                (expr_list:SI (use (mem/f:SI (reg/f:SI 111 virtual-outgoing-args) [0  S4 A32]))
+                    (nil))))))
+(insn 56 55 57 4 (set (reg:SI 137)
+        (reg:SI 0 r0)) "src/main.c":225:14 -1
+     (nil))
+(insn 57 56 58 4 (set (reg:SI 123 [ _10 ])
+        (reg:SI 137)) "src/main.c":225:14 -1
+     (nil))
+(insn 58 57 59 4 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 123 [ _10 ])
+            (const_int 0 [0]))) "src/main.c":225:12 discrim 1 -1
+     (nil))
+(jump_insn 59 58 60 4 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 72)
+            (pc))) "src/main.c":225:12 discrim 1 -1
+     (int_list:REG_BR_PROB 39298956 (nil))
+ -> 72)
+(note 60 59 61 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(insn 61 60 62 5 (set (reg:SI 138)
+        (reg/f:SI 111 virtual-outgoing-args)) "src/main.c":227:14 -1
+     (nil))
+(insn 62 61 63 5 (set (reg:SI 139)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -8 [0xfffffffffffffff8]))) "src/main.c":227:14 -1
+     (nil))
+(insn 63 62 64 5 (parallel [
+            (set (reg:SI 0 r0)
+                (mem/c:SI (reg:SI 139) [1 j+16 S4 A64]))
+            (set (reg:SI 1 r1)
+                (mem/c:SI (plus:SI (reg:SI 139)
+                        (const_int 4 [0x4])) [1 j+20 S4 A32]))
+        ]) "src/main.c":227:14 -1
+     (nil))
+(insn 64 63 65 5 (parallel [
+            (set (mem:SI (reg:SI 138) [0  S4 A64])
+                (reg:SI 0 r0))
+            (set (mem:SI (plus:SI (reg:SI 138)
+                        (const_int 4 [0x4])) [0  S4 A32])
+                (reg:SI 1 r1))
+        ]) "src/main.c":227:14 -1
+     (nil))
+(insn 65 64 66 5 (set (reg:SI 140)
+        (plus:SI (reg/f:SI 109 virtual-stack-vars)
+            (const_int -24 [0xffffffffffffffe8]))) "src/main.c":227:14 -1
+     (nil))
+(insn 66 65 67 5 (parallel [
+            (set (reg:SI 0 r0)
+                (mem/c:SI (reg:SI 140) [1 j+0 S4 A64]))
+            (set (reg:SI 1 r1)
+                (mem/c:SI (plus:SI (reg:SI 140)
+                        (const_int 4 [0x4])) [1 j+4 S4 A32]))
+            (set (reg:SI 2 r2)
+                (mem/c:SI (plus:SI (reg:SI 140)
+                        (const_int 8 [0x8])) [1 j+8 S4 A64]))
+            (set (reg:SI 3 r3)
+                (mem/c:SI (plus:SI (reg:SI 140)
+                        (const_int 12 [0xc])) [1 j+12 S4 A32]))
+        ]) "src/main.c":227:14 -1
+     (nil))
+(call_insn 67 66 68 5 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("circle_move_to") [flags 0x3]  <function_decl 000002669da86b00 circle_move_to>) [0 circle_move_to S4 A32])
+                    (const_int 8 [0x8])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":227:14 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list (use (reg:SI 3 r3))
+            (expr_list (use (reg:SI 2 r2))
+                (expr_list (use (reg:SI 1 r1))
+                    (expr_list (use (reg:SI 0 r0))
+                        (expr_list:BLK (use (mem:DI (reg/f:SI 111 virtual-outgoing-args) [0  S8 A64]))
+                            (nil))))))))
+(insn 68 67 69 5 (set (reg:SI 141)
+        (reg:SI 0 r0)) "src/main.c":227:14 -1
+     (nil))
+(insn 69 68 70 5 (set (reg:SI 124 [ _11 ])
+        (reg:SI 141)) "src/main.c":227:14 -1
+     (nil))
+(insn 70 69 71 5 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 124 [ _11 ])
+            (const_int 0 [0]))) "src/main.c":226:78 -1
+     (nil))
+(jump_insn 71 70 72 5 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 77)
+            (pc))) "src/main.c":226:78 -1
+     (int_list:REG_BR_PROB 1034442876 (nil))
+ -> 77)
+(code_label 72 71 73 6 72 (nil) [1 uses])
+(note 73 72 74 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 74 73 4 6 (debug_marker) "src/main.c":227:33 -1
+     (nil))
+(insn 4 74 75 6 (set (reg:SI 127 [ <retval> ])
+        (const_int 0 [0])) "src/main.c":227:40 -1
+     (nil))
+(jump_insn 75 4 76 6 (set (pc)
+        (label_ref 91)) "src/main.c":227:40 -1
+     (nil)
+ -> 91)
+(barrier 76 75 77)
+(code_label 77 76 78 7 73 (nil) [1 uses])
+(note 78 77 79 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 79 78 80 7 (debug_marker) "src/main.c":223:43 discrim 2 -1
+     (nil))
+(insn 80 79 81 7 (set (reg/v:SI 125 [ i ])
+        (plus:SI (reg/v:SI 125 [ i ])
+            (const_int 1 [0x1]))) "src/main.c":223:43 discrim 2 -1
+     (nil))
+(debug_insn 81 80 82 7 (var_location:SI i (reg/v:SI 125 [ i ])) "src/main.c":223:43 discrim 2 -1
+     (nil))
+(code_label 82 81 83 8 71 (nil) [1 uses])
+(note 83 82 84 8 [bb 8] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 84 83 85 8 (var_location:SI i (reg/v:SI 125 [ i ])) -1
+     (nil))
+(debug_insn 85 84 89 8 (debug_marker) "src/main.c":223:23 discrim 1 -1
+     (nil))
+(insn 89 85 90 8 (set (reg:CC 100 cc)
+        (compare:CC (reg/v:SI 125 [ i ])
+            (const_int 180 [0xb4]))) "src/main.c":223:23 discrim 1 -1
+     (nil))
+(jump_insn 90 89 100 8 (set (pc)
+        (if_then_else (le (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 86)
+            (pc))) "src/main.c":223:23 discrim 1 -1
+     (int_list:REG_BR_PROB 1063004412 (nil))
+ -> 86)
+(note 100 90 5 9 [bb 9] NOTE_INSN_BASIC_BLOCK)
+(insn 5 100 91 9 (set (reg:SI 127 [ <retval> ])
+        (const_int 1 [0x1])) "src/main.c":229:12 -1
+     (nil))
+(code_label 91 5 92 10 74 (nil) [1 uses])
+(note 92 91 93 10 [bb 10] NOTE_INSN_BASIC_BLOCK)
+(insn 93 92 97 10 (set (reg:SI 127 [ <retval> ])
+        (reg:SI 127 [ <retval> ])) "src/main.c":230:1 -1
+     (nil))
+(insn 97 93 98 10 (set (reg/i:SI 0 r0)
+        (reg:SI 127 [ <retval> ])) "src/main.c":230:1 -1
+     (nil))
+(insn 98 97 0 10 (use (reg/i:SI 0 r0)) "src/main.c":230:1 -1
+     (nil))
+
+;; Function main (main, funcdef_no=152, decl_uid=9440, cgraph_uid=153, symbol_order=156) (executed once)
+
+
+;; Generating RTL for gimple basic block 2
+
+;; Generating RTL for gimple basic block 3
+
+;; Generating RTL for gimple basic block 4
+
+;; Generating RTL for gimple basic block 5
+
+;; Generating RTL for gimple basic block 6
+
+;; Generating RTL for gimple basic block 7
+
+;; Generating RTL for gimple basic block 8
+
+;; Generating RTL for gimple basic block 9
+
+;; Generating RTL for gimple basic block 10
+
+;; Generating RTL for gimple basic block 11
+
+;; Generating RTL for gimple basic block 12
+
+;; Generating RTL for gimple basic block 13
+
+;; Generating RTL for gimple basic block 14
+
+;; Generating RTL for gimple basic block 15
+
+;; Generating RTL for gimple basic block 16
+
+;; Generating RTL for gimple basic block 17
+
+;; Generating RTL for gimple basic block 18
+
+;; Generating RTL for gimple basic block 19
+
+;; Generating RTL for gimple basic block 20
+deleting block 23
+
+
+try_optimize_cfg iteration 1
+
+Merging block 3 into block 2...
+Merged blocks 2 and 3.
+Merged 2 and 3 without moving.
+
+
+try_optimize_cfg iteration 2
+
+
+
+;;
+;; Full RTL generated for this function:
+;;
+(note 1 0 3 NOTE_INSN_DELETED)
+(note 3 1 2 2 [bb 2] NOTE_INSN_BASIC_BLOCK)
+(note 2 3 5 2 NOTE_INSN_FUNCTION_BEG)
+(debug_insn 5 2 6 2 (debug_marker) "src/main.c":362:5 -1
+     (nil))
+(insn 6 5 7 2 (set (reg:SI 122)
+        (symbol_ref/v/f:SI ("*.LC2") [flags 0x82]  <var_decl 000002669db9a480 *.LC2>)) "src/main.c":362:5 -1
+     (nil))
+(insn 7 6 8 2 (set (reg:SI 0 r0)
+        (reg:SI 122)) "src/main.c":362:5 -1
+     (nil))
+(call_insn 8 7 9 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("puts") [flags 0x41]  <function_decl 000002669d407600 __builtin_puts>) [0 __builtin_puts S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":362:5 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 9 8 10 2 (debug_marker) "src/main.c":363:5 -1
+     (nil))
+(debug_insn 10 9 11 2 (debug_marker) "src/main.c":364:9 -1
+     (nil))
+(call_insn 11 10 12 2 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("circle_preflight") [flags 0x3]  <function_decl 000002669da86d00 circle_preflight>) [0 circle_preflight S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":366:14 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+(insn 12 11 13 2 (set (reg:SI 123)
+        (reg:SI 0 r0)) "src/main.c":366:14 -1
+     (nil))
+(insn 13 12 14 2 (set (reg:SI 114 [ _1 ])
+        (reg:SI 123)) "src/main.c":366:14 -1
+     (nil))
+(insn 14 13 15 2 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 114 [ _1 ])
+            (const_int 0 [0]))) "src/main.c":364:12 -1
+     (nil))
+(jump_insn 15 14 16 2 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 28)
+            (pc))) "src/main.c":364:12 -1
+     (int_list:REG_BR_PROB 536870916 (nil))
+ -> 28)
+(note 16 15 17 4 [bb 4] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 17 16 18 4 (debug_marker) "src/main.c":367:13 -1
+     (nil))
+(insn 18 17 19 4 (set (reg:SI 124)
+        (symbol_ref/v/f:SI ("*.LC3") [flags 0x82]  <var_decl 000002669db9a5a0 *.LC3>)) "src/main.c":367:13 -1
+     (nil))
+(insn 19 18 20 4 (set (reg:SI 0 r0)
+        (reg:SI 124)) "src/main.c":367:13 -1
+     (nil))
+(call_insn 20 19 25 4 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("puts") [flags 0x41]  <function_decl 000002669d407600 __builtin_puts>) [0 __builtin_puts S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":367:13 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(code_label 25 20 21 5 82 (nil) [1 uses])
+(note 21 25 22 5 [bb 5] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 22 21 23 5 (debug_marker) "src/main.c":368:13 -1
+     (nil))
+(debug_insn 23 22 24 5 (debug_marker) "src/main.c":368:24 -1
+     (nil))
+(debug_insn 24 23 26 5 (debug_marker) "src/main.c":368:19 -1
+     (nil))
+(jump_insn 26 24 27 5 (set (pc)
+        (label_ref 25)) -1
+     (nil)
+ -> 25)
+(barrier 27 26 28)
+(code_label 28 27 29 6 81 (nil) [1 uses])
+(note 29 28 30 6 [bb 6] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 30 29 31 6 (debug_marker) "src/main.c":370:9 -1
+     (nil))
+(call_insn 31 30 32 6 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("PB_Init") [flags 0x41]  <function_decl 000002669da5fa00 PB_Init>) [0 PB_Init S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":370:13 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+(insn 32 31 33 6 (set (reg:SI 115 [ _2 ])
+        (reg:SI 0 r0)) "src/main.c":370:13 -1
+     (nil))
+(insn 33 32 34 6 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 115 [ _2 ])
+            (const_int 0 [0]))) "src/main.c":370:12 discrim 1 -1
+     (nil))
+(jump_insn 34 33 35 6 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 40)
+            (pc))) "src/main.c":370:12 discrim 1 -1
+     (int_list:REG_BR_PROB 536870916 (nil))
+ -> 40)
+(note 35 34 36 7 [bb 7] NOTE_INSN_BASIC_BLOCK)
+(call_insn 36 35 37 7 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("circle_gpio_init") [flags 0x3]  <function_decl 000002669da86500 circle_gpio_init>) [0 circle_gpio_init S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":370:31 discrim 1 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+(insn 37 36 38 7 (set (reg:SI 116 [ _3 ])
+        (reg:SI 0 r0)) "src/main.c":370:31 discrim 1 -1
+     (nil))
+(insn 38 37 39 7 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 116 [ _3 ])
+            (const_int 0 [0]))) "src/main.c":370:28 discrim 1 -1
+     (nil))
+(jump_insn 39 38 40 7 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 53)
+            (pc))) "src/main.c":370:28 discrim 1 -1
+     (int_list:REG_BR_PROB 354334804 (nil))
+ -> 53)
+(code_label 40 39 41 8 83 (nil) [1 uses])
+(note 41 40 42 8 [bb 8] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 42 41 43 8 (debug_marker) "src/main.c":371:13 -1
+     (nil))
+(insn 43 42 44 8 (set (reg:SI 125)
+        (symbol_ref/v/f:SI ("*.LC4") [flags 0x82]  <var_decl 000002669db9a630 *.LC4>)) "src/main.c":371:13 -1
+     (nil))
+(insn 44 43 45 8 (set (reg:SI 0 r0)
+        (reg:SI 125)) "src/main.c":371:13 -1
+     (nil))
+(call_insn 45 44 50 8 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("puts") [flags 0x41]  <function_decl 000002669d407600 __builtin_puts>) [0 __builtin_puts S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":371:13 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(code_label 50 45 46 9 85 (nil) [1 uses])
+(note 46 50 47 9 [bb 9] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 47 46 48 9 (debug_marker) "src/main.c":372:13 -1
+     (nil))
+(debug_insn 48 47 49 9 (debug_marker) "src/main.c":372:24 -1
+     (nil))
+(debug_insn 49 48 51 9 (debug_marker) "src/main.c":372:19 -1
+     (nil))
+(jump_insn 51 49 52 9 (set (pc)
+        (label_ref 50)) -1
+     (nil)
+ -> 50)
+(barrier 52 51 53)
+(code_label 53 52 54 10 84 (nil) [1 uses])
+(note 54 53 55 10 [bb 10] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 55 54 56 10 (debug_marker) "src/main.c":374:9 -1
+     (nil))
+(insn 56 55 57 10 (set (reg:SI 126)
+        (symbol_ref/v/f:SI ("*.LC5") [flags 0x82]  <var_decl 000002669db9a7e0 *.LC5>)) "src/main.c":374:9 -1
+     (nil))
+(insn 57 56 58 10 (set (reg:SI 0 r0)
+        (reg:SI 126)) "src/main.c":374:9 -1
+     (nil))
+(call_insn 58 57 59 10 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("puts") [flags 0x41]  <function_decl 000002669d407600 __builtin_puts>) [0 __builtin_puts S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":374:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 59 58 60 10 (debug_marker) "src/main.c":375:9 -1
+     (nil))
+(insn 60 59 61 10 (set (reg:SI 127)
+        (symbol_ref/v/f:SI ("*.LC6") [flags 0x82]  <var_decl 000002669db9a870 *.LC6>)) "src/main.c":375:9 -1
+     (nil))
+(insn 61 60 62 10 (set (reg:SI 0 r0)
+        (reg:SI 127)) "src/main.c":375:9 -1
+     (nil))
+(call_insn 62 61 63 10 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("puts") [flags 0x41]  <function_decl 000002669d407600 __builtin_puts>) [0 __builtin_puts S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":375:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(debug_insn 63 62 64 10 (debug_marker) "src/main.c":376:9 -1
+     (nil))
+(jump_insn 64 63 65 10 (set (pc)
+        (label_ref 70)) "src/main.c":376:15 -1
+     (nil)
+ -> 70)
+(barrier 65 64 76)
+(code_label 76 65 66 11 87 (nil) [1 uses])
+(note 66 76 67 11 [bb 11] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 67 66 68 11 (debug_marker) "src/main.c":376:28 discrim 2 -1
+     (nil))
+(insn 68 67 69 11 (set (reg:SI 0 r0)
+        (const_int 20000 [0x4e20])) "src/main.c":376:28 discrim 2 -1
+     (nil))
+(call_insn 69 68 70 11 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_Delay") [flags 0x41]  <function_decl 000002669da5f500 MXC_Delay>) [0 MXC_Delay S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":376:28 discrim 2 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(code_label 70 69 71 12 86 (nil) [1 uses])
+(note 71 70 72 12 [bb 12] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 72 71 73 12 (debug_marker) "src/main.c":376:16 discrim 1 -1
+     (nil))
+(insn 73 72 74 12 (set (reg:SI 0 r0)
+        (const_int 0 [0])) "src/main.c":376:17 discrim 1 -1
+     (nil))
+(call_insn 74 73 75 12 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("PB_Get") [flags 0x41]  <function_decl 000002669da86100 PB_Get>) [0 PB_Get S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":376:17 discrim 1 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 75 74 77 12 (set (reg:SI 117 [ _4 ])
+        (reg:SI 0 r0)) "src/main.c":376:17 discrim 1 -1
+     (nil))
+(insn 77 75 78 12 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 117 [ _4 ])
+            (const_int 0 [0]))) "src/main.c":376:16 discrim 1 -1
+     (nil))
+(jump_insn 78 77 81 12 (set (pc)
+        (if_then_else (eq (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 76)
+            (pc))) "src/main.c":376:16 discrim 1 -1
+     (int_list:REG_BR_PROB 955630228 (nil))
+ -> 76)
+(note 81 78 79 13 [bb 13] NOTE_INSN_BASIC_BLOCK)
+(jump_insn 79 81 80 13 (set (pc)
+        (label_ref 86)) -1
+     (nil)
+ -> 86)
+(barrier 80 79 92)
+(code_label 92 80 82 14 89 (nil) [1 uses])
+(note 82 92 83 14 [bb 14] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 83 82 84 14 (debug_marker) "src/main.c":377:27 discrim 2 -1
+     (nil))
+(insn 84 83 85 14 (set (reg:SI 0 r0)
+        (const_int 20000 [0x4e20])) "src/main.c":377:27 discrim 2 -1
+     (nil))
+(call_insn 85 84 86 14 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("MXC_Delay") [flags 0x41]  <function_decl 000002669da5f500 MXC_Delay>) [0 MXC_Delay S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":377:27 discrim 2 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(code_label 86 85 87 15 88 (nil) [1 uses])
+(note 87 86 88 15 [bb 15] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 88 87 89 15 (debug_marker) "src/main.c":377:16 discrim 1 -1
+     (nil))
+(insn 89 88 90 15 (set (reg:SI 0 r0)
+        (const_int 0 [0])) "src/main.c":377:16 discrim 1 -1
+     (nil))
+(call_insn 90 89 91 15 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("PB_Get") [flags 0x41]  <function_decl 000002669da86100 PB_Get>) [0 PB_Get S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":377:16 discrim 1 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(insn 91 90 93 15 (set (reg:SI 118 [ _5 ])
+        (reg:SI 0 r0)) "src/main.c":377:16 discrim 1 -1
+     (nil))
+(insn 93 91 94 15 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 118 [ _5 ])
+            (const_int 0 [0]))) "src/main.c":377:16 discrim 1 -1
+     (nil))
+(jump_insn 94 93 95 15 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 92)
+            (pc))) "src/main.c":377:16 discrim 1 -1
+     (int_list:REG_BR_PROB 955630228 (nil))
+ -> 92)
+(note 95 94 96 16 [bb 16] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 96 95 97 16 (debug_marker) "src/main.c":378:9 -1
+     (nil))
+(call_insn 97 96 98 16 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("circle_sync_start") [flags 0x3]  <function_decl 000002669da86f00 circle_sync_start>) [0 circle_sync_start S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":378:14 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+(insn 98 97 99 16 (set (reg:SI 128)
+        (reg:SI 0 r0)) "src/main.c":378:14 -1
+     (nil))
+(insn 99 98 100 16 (set (reg:SI 119 [ _6 ])
+        (reg:SI 128)) "src/main.c":378:14 -1
+     (nil))
+(insn 100 99 101 16 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 119 [ _6 ])
+            (const_int 0 [0]))) "src/main.c":378:12 discrim 1 -1
+     (nil))
+(jump_insn 101 100 102 16 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 114)
+            (pc))) "src/main.c":378:12 discrim 1 -1
+     (int_list:REG_BR_PROB 536870916 (nil))
+ -> 114)
+(note 102 101 103 17 [bb 17] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 103 102 104 17 (debug_marker) "src/main.c":379:13 -1
+     (nil))
+(insn 104 103 105 17 (set (reg:SI 129)
+        (symbol_ref/v/f:SI ("*.LC7") [flags 0x82]  <var_decl 000002669db9a900 *.LC7>)) "src/main.c":379:13 -1
+     (nil))
+(insn 105 104 106 17 (set (reg:SI 0 r0)
+        (reg:SI 129)) "src/main.c":379:13 -1
+     (nil))
+(call_insn 106 105 111 17 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("puts") [flags 0x41]  <function_decl 000002669d407600 __builtin_puts>) [0 __builtin_puts S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":379:13 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(code_label 111 106 107 18 91 (nil) [1 uses])
+(note 107 111 108 18 [bb 18] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 108 107 109 18 (debug_marker) "src/main.c":380:13 -1
+     (nil))
+(debug_insn 109 108 110 18 (debug_marker) "src/main.c":380:24 -1
+     (nil))
+(debug_insn 110 109 112 18 (debug_marker) "src/main.c":380:19 -1
+     (nil))
+(jump_insn 112 110 113 18 (set (pc)
+        (label_ref 111)) -1
+     (nil)
+ -> 111)
+(barrier 113 112 114)
+(code_label 114 113 115 19 90 (nil) [1 uses])
+(note 115 114 116 19 [bb 19] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 116 115 117 19 (debug_marker) "src/main.c":382:9 -1
+     (nil))
+(insn 117 116 118 19 (set (reg:SI 130)
+        (symbol_ref/v/f:SI ("*.LC8") [flags 0x82]  <var_decl 000002669db9aa20 *.LC8>)) "src/main.c":382:9 -1
+     (nil))
+(insn 118 117 119 19 (set (reg:SI 0 r0)
+        (reg:SI 130)) "src/main.c":382:9 -1
+     (nil))
+(call_insn 119 118 126 19 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("puts") [flags 0x41]  <function_decl 000002669d407600 __builtin_puts>) [0 __builtin_puts S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":382:9 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(code_label 126 119 120 20 92 (nil) [1 uses])
+(note 120 126 121 20 [bb 20] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 121 120 122 20 (debug_marker) "src/main.c":383:9 -1
+     (nil))
+(debug_insn 122 121 123 20 (debug_marker) "src/main.c":384:13 -1
+     (nil))
+(call_insn 123 122 124 20 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("draw_circle") [flags 0x3]  <function_decl 000002669daa7100 draw_circle>) [0 draw_circle S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":384:18 -1
+     (expr_list:REG_EH_REGION (const_int 0 [0])
+        (nil))
+    (expr_list (clobber (reg:SI 12 ip))
+        (nil)))
+(insn 124 123 125 20 (set (reg:SI 131)
+        (reg:SI 0 r0)) "src/main.c":384:18 -1
+     (nil))
+(insn 125 124 127 20 (set (reg:SI 120 [ _7 ])
+        (reg:SI 131)) "src/main.c":384:18 -1
+     (nil))
+(insn 127 125 128 20 (set (reg:CC 100 cc)
+        (compare:CC (reg:SI 120 [ _7 ])
+            (const_int 0 [0]))) "src/main.c":384:16 discrim 1 -1
+     (nil))
+(jump_insn 128 127 129 20 (set (pc)
+        (if_then_else (ne (reg:CC 100 cc)
+                (const_int 0 [0]))
+            (label_ref 126)
+            (pc))) "src/main.c":384:16 discrim 1 -1
+     (int_list:REG_BR_PROB 955630228 (nil))
+ -> 126)
+(note 129 128 130 21 [bb 21] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 130 129 131 21 (debug_marker) "src/main.c":385:17 -1
+     (nil))
+(insn 131 130 132 21 (set (reg:SI 132)
+        (symbol_ref/v/f:SI ("*.LC9") [flags 0x82]  <var_decl 000002669db9ab40 *.LC9>)) "src/main.c":385:17 -1
+     (nil))
+(insn 132 131 133 21 (set (reg:SI 0 r0)
+        (reg:SI 132)) "src/main.c":385:17 -1
+     (nil))
+(call_insn 133 132 138 21 (parallel [
+            (set (reg:SI 0 r0)
+                (call (mem:SI (symbol_ref:SI ("puts") [flags 0x41]  <function_decl 000002669d407600 __builtin_puts>) [0 __builtin_puts S4 A32])
+                    (const_int 0 [0])))
+            (use (const_int 0 [0]))
+            (clobber (reg:SI 14 lr))
+        ]) "src/main.c":385:17 -1
+     (nil)
+    (expr_list (clobber (reg:SI 12 ip))
+        (expr_list:SI (use (reg:SI 0 r0))
+            (nil))))
+(code_label 138 133 134 22 93 (nil) [1 uses])
+(note 134 138 135 22 [bb 22] NOTE_INSN_BASIC_BLOCK)
+(debug_insn 135 134 136 22 (debug_marker) "src/main.c":386:17 -1
+     (nil))
+(debug_insn 136 135 137 22 (debug_marker) "src/main.c":386:28 -1
+     (nil))
+(debug_insn 137 136 139 22 (debug_marker) "src/main.c":386:23 -1
+     (nil))
+(jump_insn 139 137 140 22 (set (pc)
+        (label_ref 138)) -1
+     (nil)
+ -> 138)
+(barrier 140 139 0)
