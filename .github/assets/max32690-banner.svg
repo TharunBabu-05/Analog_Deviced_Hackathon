@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#07111f"/>
+      <stop offset=".48" stop-color="#102744"/>
+      <stop offset="1" stop-color="#17123a"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" x2="1">
+      <stop stop-color="#22d3ee"/>
+      <stop offset=".5" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .scan{animation:scan 4s linear infinite}.pulse1{animation:p1 1.5s ease-in-out infinite}.pulse2{animation:p2 1.5s ease-in-out infinite}.float{animation:float 3s ease-in-out infinite}
+      @keyframes scan{from{transform:translateX(-150px)}to{transform:translateX(1350px)}}@keyframes p1{0%,100%{opacity:.15}50%{opacity:1}}@keyframes p2{0%,100%{opacity:1}50%{opacity:.15}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <g opacity=".13" stroke="#7dd3fc">
+    <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200"/>
+    <path d="M150 0V300M300 0V300M450 0V300M600 0V300M750 0V300M900 0V300M1050 0V300"/>
+  </g>
+  <rect class="scan" x="0" y="0" width="150" height="300" fill="url(#cyan)" opacity=".09"/>
+
+  <g class="float" transform="translate(70 58)">
+    <rect width="230" height="184" rx="18" fill="#0f172a" stroke="#38bdf8" stroke-width="3"/>
+    <rect x="22" y="22" width="186" height="140" rx="12" fill="#111827" stroke="#334155"/>
+    <circle cx="115" cy="92" r="48" fill="#172554" stroke="#60a5fa" stroke-width="3"/>
+    <text x="115" y="83" fill="#e0f2fe" font-size="18" font-family="monospace" text-anchor="middle" font-weight="700">MAX32690</text>
+    <text x="115" y="106" fill="#67e8f9" font-size="13" font-family="monospace" text-anchor="middle">CORTEX-M4F</text>
+    <circle cx="35" cy="35" r="7" fill="#22c55e"/><circle cx="195" cy="35" r="7" fill="#22c55e"/>
+  </g>
+
+  <g filter="url(#glow)">
+    <circle class="pulse1" cx="370" cy="150" r="15" fill="#ef4444"/>
+    <circle class="pulse2" cx="420" cy="150" r="15" fill="#22c55e"/>
+  </g>
+  <path d="M445 150H590" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" stroke-dasharray="12 12">
+    <animate attributeName="stroke-dashoffset" from="48" to="0" dur="1s" repeatCount="indefinite"/>
+  </path>
+
+  <g transform="translate(620 54)">
+    <text x="0" y="55" fill="#f8fafc" font-size="54" font-family="Segoe UI,Arial" font-weight="800">MAX32690</text>
+    <text x="2" y="95" fill="#67e8f9" font-size="30" font-family="Segoe UI,Arial" font-weight="700">LEARNING LAB</text>
+    <text x="2" y="132" fill="#cbd5e1" font-size="18" font-family="monospace">Zephyr • MSDK • Cordio • SCARA</text>
+    <rect x="0" y="150" width="510" height="8" rx="4" fill="#1e293b"/>
+    <rect x="0" y="150" width="510" height="8" rx="4" fill="url(#cyan)">
+      <animate attributeName="width" values="40;510;40" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

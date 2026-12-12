@@ -1,10 +1,52 @@
-# MAX32690 Learning and SCARA Motion Projects
+<h1 align="center" id="max32690-learning-and-scara-motion-projects">MAX32690 Learning and SCARA Motion Projects</h1>
 
-This repository is a hands-on learning portfolio for the **Analog Devices MAX32690EVKIT**, **CodeFusion Studio 2.3.0**, **Zephyr 4.3.0**, and the **Analog Devices MSDK/Cordio stack**.
+<div align="center">
+<img src=".github/assets/max32690-banner.svg" alt="MAX32690 Learning Lab animated banner" width="100%">
+</div>
+
+<div align="center">
+
+[![CFS](https://img.shields.io/badge/CodeFusion%20Studio-2.3.0-00AEEF?style=for-the-badge&logo=visual-studio-code&logoColor=white)](https://www.analog.com/en/design-center/evaluation-hardware-and-software/software/software-modules/codefusion-studio.html)
+[![Zephyr](https://img.shields.io/badge/Zephyr-4.3.0-785EF0?style=for-the-badge)](https://docs.zephyrproject.org/)
+[![MSDK](https://img.shields.io/badge/Analog%20Devices-MSDK-C724B1?style=for-the-badge)](https://analogdevicesinc.github.io/msdk/USERGUIDE/)
+[![Target](https://img.shields.io/badge/Target-MAX32690EVKIT-FF6B6B?style=for-the-badge)](https://www.analog.com/en/resources/evaluation-hardware-and-software/evaluation-boards-kits/max32690evkit.html)
+
+<br>
+
+![Status](https://img.shields.io/badge/Modules-15-22C55E?style=flat-square)
+![Verified](https://img.shields.io/badge/Verified_on_Board-LED%20%7C%20Button%20%7C%20Shell%20%7C%20PWM%20%7C%20TFT%20%7C%20BLE-22C55E?style=flat-square)
+![Safety](https://img.shields.io/badge/Mechanics-Calibration%20Required-F59E0B?style=flat-square)
+
+</div>
+
+<br>
+
+This repository is a vibrant, hands-on learning portfolio for the **Analog Devices MAX32690EVKIT**, **CodeFusion Studio 2.3.0**, **Zephyr 4.3.0**, and the **Analog Devices MSDK/Cordio stack**.
 
 It contains step-by-step firmware modules, Bluetooth demonstrations, display experiments, stepper-motor tests, and early SCARA/dosa-motion prototypes. The projects are kept as separate workspaces instead of being merged into one application so each module can be demonstrated, built, flashed, and explained independently.
 
 > **Safety notice:** Several directories are mechanical-motion experiments or calibration prototypes. They do not have a complete emergency-stop, homing, encoder, force, or collision system. Do not run stepper or SCARA motion with people, loose clothing, jewelry, hot batter, or unattended hardware in the work area. Disconnect the mechanism and use an independent emergency stop while testing.
+
+<details open>
+<summary><strong>📚 Table of Contents</strong></summary>
+
+- [Repository at a Glance](#repository-at-a-glance)
+- [Hardware Platform](#hardware-platform)
+- [Animated System Map](#animated-system-map)
+- [Workspace Map](#workspace-map)
+- [Project Details](#project-details)
+- [Board-Proof Media](#board-proof-media)
+- [Hardware Wiring Notes](#hardware-wiring-notes)
+- [Development Environment](#development-environment)
+- [Building](#building)
+- [Flashing and Debugging](#flashing-and-debugging)
+- [BLE Verification](#ble-verification)
+- [Key Technical Lessons](#key-technical-lessons)
+- [Creating a New Module](#creating-a-new-module)
+- [SCARA and Dosa Motion Files](#scara-and-dosa-motion-files)
+- [Repository Maintenance](#repository-maintenance)
+
+</details>
 
 ---
 
@@ -21,6 +63,14 @@ It contains step-by-step firmware modules, Bluetooth demonstrations, display exp
 | MSDK stepper motor test | MSDK | Complete | Motor rotation verified |
 | SCARA/TFT and three-motor experiments | Zephyr/MSDK | Experimental | Calibration and mechanical validation required |
 | Dosa spiral and relay prototypes | MSDK | Experimental | Motion intentionally locked until calibration |
+
+<div align="center">
+
+| <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1200&color=22D3EE&center=true&vCenter=true&width=260&lines=120+MHz+Cortex-M4F" alt="Typing: Cortex M4F"> | <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=260&lines=768+KB+SRAM" alt="Typing: SRAM"> | <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1200&color=34D399&center=true&vCenter=true&width=260&lines=115200+UART" alt="Typing: UART"> |
+|:---:|:---:|:---:|
+| Red + Green LEDs | TFT + GPIO | BLE + Cordio |
+
+</div>
 
 ---
 
@@ -60,6 +110,34 @@ It contains step-by-step firmware modules, Bluetooth demonstrations, display exp
 
 ---
 
+## Animated System Map
+
+<div align="center">
+
+<img src=".github/assets/system-map.svg" alt="Animated MAX32690 software and hardware system map" width="92%">
+
+</div>
+
+```mermaid
+flowchart LR
+    A[Zephyr Workspace] --> C{MAX32690}
+    B[MSDK / Cordio Workspace] --> C
+    C --> D[GPIO<br/>LEDs + Button]
+    C --> E[Timer + ADC]
+    C --> F[UART2<br/>115200]
+    C --> G[TFT]
+    C --> H[BLE Radio]
+    C --> I[TMC2209]
+    D --> J[Hands-on Proof]
+    E --> J
+    F --> J
+    G --> J
+    H --> J
+    I --> J
+```
+
+---
+
 ## Workspace Map
 
 ### Numbered learning modules
@@ -96,6 +174,16 @@ It contains step-by-step firmware modules, Bluetooth demonstrations, display exp
 | [`14_msdk_stepper_test_`](./14_msdk_stepper_test_/) | Copy/variant of the stepper test and SCARA experiments |
 
 Some folders contain build outputs, repeated backups, PDFs, generated HTML, screen captures, videos, and duplicate development stages. The source folders named in the tables are the primary starting points.
+
+---
+
+<div align="center">
+
+<img src=".github/assets/learning-path.svg" alt="Animated MAX32690 learning path" width="92%">
+
+<img src=".github/assets/learning-pulse.gif" alt="Animated MAX32690 learning workflow" width="92%">
+
+</div>
 
 ---
 
@@ -311,6 +399,31 @@ It deliberately stops if:
 Do not enable motion based only on nominal dimensions. First measure link offsets, gear ratios, joint limits, Z datum, nozzle/cup offsets, tawa center, homing switches, and emergency-stop behavior.
 
 Primary source: [`15_msdk_dosa_spiral/main.c`](./15_msdk_dosa_spiral/main.c)
+
+---
+
+## Board-Proof Media
+
+<div align="center">
+
+<img src="uart_verification.png" alt="MAX32690 UART shell and blink verification screenshot" width="92%">
+
+<br>
+
+<em>Verified UART console, LED shell commands, board information, uptime, and button states.</em>
+
+</div>
+
+<details>
+<summary><strong>▶️ Watch MSDK stepper motor proof</strong></summary>
+
+<br>
+
+[![Motor working sample](https://img.shields.io/badge/Watch-Motor_Working_Sample-8B5CF6?style=for-the-badge&logo=video&logoColor=white)](./14_msdk_stepper_test/video_working_sample.mp4)
+
+The recorded MP4 demonstrates the verified MSDK motor test. It is linked directly rather than duplicated or re-encoded.
+
+</details>
 
 ---
 
@@ -753,3 +866,13 @@ This is primarily a personal learning repository, but fixes and improvements are
 - [nRF Connect for Mobile](https://www.nordicsemi.com/Products/Development-tools/nRF-Connect-for-mobile)
 
 These links are useful for board setup, MSDK build system behavior, Zephyr APIs, and BLE phone testing.
+
+<div align="center">
+
+### <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=26&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&lines=MAX32690+%E2%86%92+Zephyr+%E2%86%92+MSDK;LED+%E2%86%92+Shell+%E2%86%92+BLE+%E2%86%92+Motion;Build.+Flash.+Measure.+Improve."></source><img alt="Animated repository footer" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=26&pause=1000&color=0891B2&center=true&vCenter=true&width=650&lines=MAX32690+%E2%86%92+Zephyr+%E2%86%92+MSDK;LED+%E2%86%92+Shell+%E2%86%92+BLE+%E2%86%92+Motion;Build.+Flash.+Measure.+Improve."></picture>
+
+**Made for board demonstrations, mentor reviews, and incremental embedded-learning milestones.**
+
+[![Back to Top](https://img.shields.io/badge/⬆-Back_to_Top-0EA5E9?style=for-the-badge)](#max32690-learning-and-scara-motion-projects)
+
+</div>
